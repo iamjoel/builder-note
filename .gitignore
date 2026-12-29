@@ -1,0 +1,10 @@
+# Operating system metadata
+.DS_Store
+Thumbs.db
+
+# Local editor settings and temporary files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
