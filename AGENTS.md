@@ -10,10 +10,28 @@ Apply these guidelines to both English and Chinese notes.
 
 In `docs/`, start the body immediately after the title. Omit navigation links back to the homepage or to the other language version.
 
+### Explaining a design principle
+
+Use **Principle → Practical steps → Real-world example → Illustration** for each principle in both languages.
+
+1. **Principle.** Open with one bold sentence that tells the reader what to do.
+2. **Practical steps.** Name the elements to adjust and explain how to change them.
+3. **Real-world example.** Show how the change helps someone complete a specific task.
+4. **Illustration.** Place the before-and-after comparison directly below the example. Match its labels and visual changes to the text.
+
 ## Assets
 
-- **Note-specific assets** belong in the note's own `assets/` subdirectory. Both language versions should reference the same files using relative paths such as `./assets/contrast.svg`.
+- **Note-specific assets** belong in the note's own `assets/` subdirectory, which sits alongside the English and Chinese Markdown files. Store all illustrations and attachments there. Both versions share these files using relative paths such as `./assets/scale.svg`.
 - **Shared assets** belong in the repository's top-level `assets/` directory. Reserve it for files used by multiple distinct notes.
+
+### Design principle illustrations
+
+Follow the examples in `docs/principles/design-principles/assets/`.
+
+- **Show one change.** Divide a 960 × 400 canvas into equal halves with a dashed vertical line. Repeat the same scene under a red cross (`#db453c`) on the left and a green check (`#13835f`) on the right. Vary only what illustrates the principle.
+- **Match the hand-drawn style.** Use slightly uneven charcoal strokes (`#25252a`) with rounded caps and joins on a cream background (`#fffaf0`). Reuse the animal motifs, gray lines for body text, and yellow highlights (`#ffd354`) where helpful.
+- **Share one self-contained SVG.** Draw short labels as paths and avoid external assets or fonts. Include a descriptive `<title>`. In each note, explain the comparison in the local language using Markdown alt text.
+- **Check the result.** Validate the XML and preview both notes at desktop and mobile widths. Check for clipping, unintended overlaps, and a clear difference between the two halves.
 
 ## README indexes
 
