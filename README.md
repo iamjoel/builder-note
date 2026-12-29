@@ -67,6 +67,34 @@ Principles are best practices for **consistently producing high-quality work**.
 
 A good eye helps you **see what makes a piece of work effective**.
 
+<table align="left">
+  <tr>
+    <td align="center" valign="top">
+      <a href="docs/aesthetics/color-examples/README.md" title="Color Palettes in Practice">
+        <img src="docs/aesthetics/color-examples/assets/cover.svg" width="148" alt=""><br>
+        Color in Practice
+      </a>
+    </td>
+    <td align="center" valign="top">
+      <a href="docs/aesthetics/motion-examples/README.md" title="Motion Design in Practice">
+        <img src="docs/aesthetics/motion-examples/assets/cover.svg" width="148" alt=""><br>
+        Motion in Practice
+      </a>
+    </td>
+  </tr>
+</table>
+<table align="left">
+  <tr>
+    <td align="center" valign="top">
+      <a href="docs/aesthetics/37signals-writing.md" title="How 37signals Writes">
+        <img src="docs/aesthetics/assets/37signals-writing.svg" width="148" alt=""><br>
+        37signals Writing
+      </a>
+    </td>
+  </tr>
+</table>
+<br clear="all">
+
 ## 03 Resources and Tools
 
 The right assets and tools **cut down on repetitive work**.

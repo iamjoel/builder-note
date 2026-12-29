@@ -67,6 +67,34 @@
 
 审美是**看出作品好在哪里**的能力。
 
+<table align="left">
+  <tr>
+    <td align="center" valign="top">
+      <a href="docs/aesthetics/color-examples/README.zh-CN.md" title="优秀配色赏析">
+        <img src="docs/aesthetics/color-examples/assets/cover.svg" width="148" alt=""><br>
+        优秀配色赏析
+      </a>
+    </td>
+    <td align="center" valign="top">
+      <a href="docs/aesthetics/motion-examples/README.zh-CN.md" title="优秀动效赏析">
+        <img src="docs/aesthetics/motion-examples/assets/cover.svg" width="148" alt=""><br>
+        优秀动效赏析
+      </a>
+    </td>
+  </tr>
+</table>
+<table align="left">
+  <tr>
+    <td align="center" valign="top">
+      <a href="docs/aesthetics/37signals-writing.zh-CN.md" title="37signals 的写作风格">
+        <img src="docs/aesthetics/assets/37signals-writing.svg" width="148" alt=""><br>
+        37signals 写作风格
+      </a>
+    </td>
+  </tr>
+</table>
+<br clear="all">
+
 ## 03 资源与工具
 
 合适的素材和工具能**减少重复劳动**。

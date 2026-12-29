@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">A pencil and a short note with the main point highlighted at the top</title>
+  <rect width="200" height="128" rx="14" fill="#dff2ed"/>
+  <defs>
+    <path id="marker" d="M6 3 L217 0 L210 51 L0 54Z" fill="#ffd354" stroke="none"/>
+    <path id="heading" d="M10 0 Q47 -2 85 0 M113 0 L183 0" stroke-width="21"/>
+    <path id="paragraph" d="M5 0 Q104 -2 247 0 M5 28 Q89 29 214 27 M5 56 H145" stroke="#67636a" stroke-width="10"/>
+  </defs>
+  <g stroke="#25252a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g transform="rotate(-4 88 65)">
+      <path d="M35 14 Q85 12 142 15 L141 114 Q90 112 34 114Z" fill="#fffef9"/>
+      <use xlink:href="#marker" transform="translate(46 28) scale(.36 .44)"/>
+      <use xlink:href="#heading" transform="translate(51 40) scale(.36)"/>
+      <use xlink:href="#paragraph" transform="translate(48 66) scale(.32 .46)"/>
+    </g>
+    <g transform="translate(113 101) rotate(35)">
+      <path d="M-10 -19 L-10 -87 Q-10 -94 -4 -94 H4 Q10 -94 10 -87 L10 -19Z" fill="#ffd354"/>
+      <path d="M-10 -78 V-87 Q-10 -94 -4 -94 H4 Q10 -94 10 -87 V-78Z" fill="#ff967f"/>
+      <path d="M-10 -70 H10 M0 -69 V-20" stroke-width="2.6"/>
+      <path d="M-10 -19 L0 1 L10 -19Z" fill="#ffe2b6"/>
+      <path d="M-3 -6 L0 1 L3 -6Z" fill="#25252a" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

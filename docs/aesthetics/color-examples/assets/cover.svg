@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">A lighthouse and its palette of sky blue, sea blue and orange-red</title>
+  <rect width="200" height="128" rx="14" fill="#fff3db"/>
+  <defs>
+    <path id="frame" d="M26 10 Q95 9 174 10 Q183 10 183 19 L182 81 Q182 90 173 90 L26 91 Q17 91 17 82 L17 19 Q17 10 26 10Z"/>
+    <clipPath id="view"><use xlink:href="#frame"/></clipPath>
+    <path id="gull" d="M-26 -4 Q-10 -7 0 7 Q9 -7 26 -5"/>
+    <path id="tower" d="M-28 -1 L28 -1 Q33 57 49 120 L-49 120 Q-34 63 -28 -1Z"/>
+    <clipPath id="paint"><use xlink:href="#tower"/></clipPath>
+  </defs>
+  <g fill="none" stroke="#25252a" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4">
+    <g clip-path="url(#view)">
+      <use xlink:href="#frame" fill="#A8D8F0" stroke="none"/>
+      <path d="M12 45 Q18 34 24 37 C28 19 47 26 47 39 Q54 39 56 49 L12 49Z" fill="#fffaf0" stroke="none"/>
+      <use xlink:href="#gull" transform="translate(87 27) rotate(-12) scale(.46)" stroke-width="7"/>
+      <use xlink:href="#gull" transform="translate(68 43) rotate(12) scale(.32)" stroke-width="9"/>
+      <path d="M11 60 Q84 58 189 60 V96 H11Z" fill="#276AA3"/>
+      <path d="M29 70 H51 M53 81 H80 M158 69 H173" stroke="#A8D8F0" stroke-width="3"/>
+      <path d="M64 69 H84 M27 81 H37 M154 81 H164" stroke="#fffaf0" stroke-width="3"/>
+      <g transform="translate(124 42) scale(.34)" stroke-width="8">
+        <use xlink:href="#tower" fill="#fffaf0"/>
+        <path d="M-43 14 Q-1 20 45 14 L45 38 Q0 45 -44 38Z M-49 61 Q-2 68 47 61 L48 85 Q-2 93 -50 85Z" fill="#FF5E3A" stroke="none" clip-path="url(#paint)"/>
+        <use xlink:href="#tower"/>
+        <path d="M-22 -40 L22 -40 L23 -9 L-22 -9Z" fill="#fffaf0"/>
+        <path d="M-32 -40 Q-20 -56 -1 -65 Q20 -58 32 -40 Q-1 -38 -32 -40Z" fill="#FF5E3A"/>
+        <path d="M-1 -65 V-76 M-42 -8 H42"/>
+      </g>
+      <path d="M94 82 Q120 81 148 82" stroke="#fffaf0"/>
+    </g>
+    <use xlink:href="#frame"/>
+    <g stroke-width="2.8">
+      <rect x="24" y="100" width="46" height="18" rx="5" fill="#A8D8F0"/>
+      <rect x="77" y="100" width="46" height="18" rx="5" fill="#276AA3"/>
+      <rect x="130" y="100" width="46" height="18" rx="5" fill="#FF5E3A"/>
+    </g>
+  </g>
+</svg>
