@@ -11,8 +11,8 @@ My notes on content creation, with a focus on AI-generated content (AIGC).
 
 ## How the notes are organized
 
-Notes are grouped by topic in `docs/principles/`, `docs/aesthetics/`, and `docs/resources/`.
+Notes are grouped by topic under `docs/`. English and Chinese versions sit side by side, such as `tools.md` and `tools.zh-CN.md`.
 
-English and Chinese versions sit side by side, such as `tools.md` and `tools.zh-CN.md`. Each links to the other at the top of the page. Both share images from the root `assets/` directory.
+Both versions share images from the root `assets/` directory.
 
 [MIT License](LICENSE)

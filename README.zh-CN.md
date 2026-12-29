@@ -11,8 +11,8 @@
 
 ## 笔记结构
 
-笔记按主题归入 `docs/principles/`、`docs/aesthetics/` 和 `docs/resources/`。
+笔记按主题放在 `docs/` 下。中英文版放在一起，例如 `tools.md` 和 `tools.zh-CN.md`。
 
-同一篇笔记的两个版本放在一起，例如英文版 `tools.md` 和中文版 `tools.zh-CN.md`。两版在页首互链，共用根目录 `assets/` 下的图片。
+两版共用根目录 `assets/` 下的图片。
 
 [MIT 许可证](LICENSE)
