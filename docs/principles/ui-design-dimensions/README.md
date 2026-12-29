@@ -1,6 +1,8 @@
 # Ten Dimensions of UI Design
 
-**Walk through a specific task to find out where the interface needs work.** Imagine you have ¥400 for two tickets to Saturday’s Sunset Jazz show. You want to sit together.
+**The most important question when evaluating an interface is whether people can complete their task with ease.**
+
+Imagine you have ¥400 for two tickets to Saturday’s Sunset Jazz show. You want to sit together.
 
 I look at the experience from ten angles. Each comparison changes one aspect of the design. What does that save you from having to find or figure out?
 
