@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">An orange-red cap and stripes draw the eye to a lighthouse against a pale blue sky and a darker blue sea.</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <defs>
+    <path id="frame" d="M89 20 Q481 18 871 20 Q897 19 897 45 L896 271 Q897 294 871 293 Q480 295 88 293 Q63 293 63 271 L64 44 Q63 19 89 20Z"/>
+    <clipPath id="view"><use xlink:href="#frame"/></clipPath>
+    <path id="gull" d="M-26 -4 Q-10 -7 0 7 Q9 -7 26 -5"/>
+    <path id="tower" d="M-28 -1 L28 -1 Q33 57 49 120 L-49 120 Q-34 63 -28 -1Z"/>
+    <clipPath id="paint"><use xlink:href="#tower"/></clipPath>
+  </defs>
+  <g stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" fill="none">
+    <g clip-path="url(#view)">
+      <use xlink:href="#frame" fill="#A8D8F0" stroke="none"/>
+      <path d="M110 120 Q117 98 144 100 C152 68 206 52 225 97 Q267 84 276 121 Q201 124 110 120Z M732 100 C739 83 749 77 764 81 Q791 35 821 81 Q847 76 856 101 Q793 98 732 100Z" fill="#fffaf0" stroke="none" opacity=".83"/>
+      <path d="M51 149 Q93 129 142 153 T222 166 Q264 169 315 197 L315 218 H51Z M765 193 Q801 155 834 159 T912 139 V226 H765Z" fill="#276AA3" opacity=".4" stroke="none"/>
+      <g stroke-width="4.5">
+        <use xlink:href="#gull" transform="translate(398 77) rotate(-12)"/>
+        <use xlink:href="#gull" transform="translate(338 114) rotate(12) scale(.7)"/>
+        <use xlink:href="#gull" transform="translate(469 105) rotate(-8) scale(.67)"/>
+      </g>
+      <path d="M47 191 Q478 188 912 191 V309 H47Z" fill="#276AA3"/>
+      <path d="M86 210 Q144 207 194 210 M126 225 L161 224 M208 208 H232 M297 222 Q356 220 409 222 M379 208 H425 M282 263 H326 M154 253 H194 M717 210 L756 209 M821 235 L863 234 M775 271 H828 M465 276 H532" stroke="#A8D8F0" stroke-width="4.5"/>
+      <path d="M106 269 Q126 267 152 268 M217 237 H294 M340 253 H373 M434 232 H467 M597 271 H653 M787 216 H822 M712 255 H735" stroke="#fffaf0" stroke-width="4"/>
+      <g transform="translate(617 112)">
+        <use xlink:href="#tower" fill="#fffaf0"/>
+        <path d="M-43 14 Q-1 20 45 14 L45 38 Q0 45 -44 38Z M-49 61 Q-2 68 47 61 L48 85 Q-2 93 -50 85Z" fill="#FF5E3A" stroke="none" clip-path="url(#paint)"/>
+        <use xlink:href="#tower"/>
+        <path d="M-10 117 L-10 104 C-10 91 10 91 10 104 L10 117Z" fill="#276AA3"/>
+        <path d="M-22 -40 L22 -40 L23 -9 L-22 -9Z" fill="#fffaf0"/>
+        <path d="M-9 -38 L-9 -10 M10 -38 L10 -10" stroke-width="3.5"/>
+        <path d="M-32 -40 Q-20 -56 -1 -65 Q20 -58 32 -40 Q-1 -38 -32 -40Z" fill="#FF5E3A"/>
+        <path d="M-1 -65 L-1 -76 M-41 -10 L-41 -23 L41 -23 L41 -9 M-32 -22 L-32 -10 M32 -22 L32 -10" stroke-width="3.5"/>
+        <path d="M-44 -10 Q0 -12 44 -10 L39 0 Q-2 2 -39 0Z" fill="#276AA3"/>
+      </g>
+      <path d="M476 245 L508 229 L524 231 L552 213 L589 222 L610 226 L650 219 L672 213 L698 227 L726 224 L766 243 Q638 248 476 245Z" fill="#276AA3"/>
+      <path d="M506 230 L527 235 L552 214 L572 239 M672 214 L655 234 L698 228 M728 226 L712 241" stroke="#25252a" stroke-width="3"/>
+      <path d="M445 246 Q486 244 514 246 M542 253 Q605 250 682 252 M742 245 H786" stroke="#fffaf0" stroke-width="5"/>
+    </g>
+    <use xlink:href="#frame"/>
+    <rect x="180" y="325" width="180" height="52" rx="9" fill="#A8D8F0"/>
+    <rect x="390" y="325" width="180" height="52" rx="9" fill="#276AA3"/>
+    <rect x="600" y="325" width="180" height="52" rx="9" fill="#FF5E3A"/>
+  </g>
+</svg>

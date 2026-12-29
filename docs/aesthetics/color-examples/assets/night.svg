@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">An amber lantern lights the entrance of a blue tent beside a moonlit lake. Deep navy, blue-green and amber.</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g stroke="#25252a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <defs>
+      <path id="scene" d="M83 19 Q489 17 878 19 Q898 19 898 39 L897 276 Q897 294 879 295 Q504 297 80 295 Q62 295 62 276 L63 39 Q63 19 83 19Z"/>
+      <clipPath id="window"><use xlink:href="#scene"/></clipPath>
+      <path id="star" d="M0 -11 Q1 -1 8 0 Q1 1 0 11 Q-1 1 -8 0 Q-1 -1 0 -11Z" stroke="none" fill="#fffaf0"/>
+      <path id="pine" d="M-6 0 L-6 -23 L-47 -21 Q-26 -48 -19 -68 L-36 -64 Q-22 -88 -15 -108 L-25 -107 Q-6 -139 1 -175 Q9 -138 25 -106 L14 -110 Q19 -93 36 -64 L21 -66 Q28 -47 48 -21 L6 -23 L6 0Z"/>
+      <g id="tuft" stroke="#368CA1" stroke-width="4">
+        <path d="M-12 -9 Q-3 -7 0 0 Q-2 -11 -7 -16 M4 0 Q5 -8 12 -11"/>
+      </g>
+    </defs>
+    <g clip-path="url(#window)">
+      <path d="M60 15 H900 V300 H60Z" fill="#162B50" stroke="none"/>
+      <path d="M311 46 C279 26 245 66 267 96 C287 121 321 106 327 85 C300 98 281 65 311 46Z" fill="#fffaf0" stroke="none"/>
+      <use xlink:href="#star" x="212" y="59"/>
+      <use xlink:href="#star" x="391" y="88"/>
+      <use xlink:href="#star" transform="translate(490 46) scale(.8)"/>
+      <use xlink:href="#star" x="681" y="65"/>
+      <use xlink:href="#star" transform="translate(745 96) scale(.68)"/>
+      <path d="M101 51 h.4 M182 81 h.4 M243 101 h.4 M361 47 h.4 M417 74 h.4 M474 105 h.4 M542 69 h.4 M619 44 h.4 M706 39 h.4 M804 56 h.4 M710 111 h.4" stroke="#fffaf0" stroke-width="5"/>
+      <path d="M585 47 Q549 75 507 87" stroke="#368CA1" stroke-width="3.5"/>
+      <use xlink:href="#star" x="509" y="87"/>
+      <path d="M55 131 L125 89 Q131 85 141 92 L227 143 Q260 161 307 125 L329 111 Q334 109 341 114 L408 150 L458 112 L524 157 L650 105 L707 152 L815 81 L914 135 V204 H55Z" fill="#368CA1" opacity=".5" stroke="none"/>
+      <path d="M58 164 L157 117 L228 170 L286 138 L321 156 L355 131 Q363 125 370 132 L432 168 L497 132 L552 159 L634 122 L724 168 L844 115 L910 162 V222 H58Z" fill="#368CA1" stroke="none"/>
+      <path d="M57 156 Q195 147 250 167 Q271 174 323 170 Q358 175 399 163 Q525 148 605 171 L900 123 V207 H57Z" fill="#162B50" stroke="none"/>
+      <path d="M60 182 Q301 179 557 182 L624 291 H60Z" fill="#368CA1" stroke="none"/>
+      <path d="M263 189 q21 -2 56 0 M279 198 l25 0 M242 208 h51 M305 209 h27 M282 220 h30" stroke="#fffaf0" stroke-width="4.5" opacity=".8"/>
+      <path d="M140 191 h69 M167 202 h71 M354 195 h57 M347 204 h34 M185 220 h65" stroke="#162B50" stroke-width="3.5" opacity=".7"/>
+      <g fill="#162B50" stroke="none">
+        <use xlink:href="#pine" transform="translate(174 179) scale(.37)"/>
+        <use xlink:href="#pine" transform="translate(203 183) scale(.23)"/>
+        <use xlink:href="#pine" transform="translate(381 182) scale(.21)"/>
+        <use xlink:href="#pine" transform="translate(424 184) scale(.35)"/>
+        <use xlink:href="#pine" transform="translate(462 184) scale(.27)"/>
+        <use xlink:href="#pine" transform="translate(786 200) scale(.57)"/>
+        <use xlink:href="#pine" transform="translate(845 231) scale(1.06)" stroke="#368CA1" stroke-width="2.5"/>
+      </g>
+      <path d="M51 209 Q121 183 186 224 Q243 258 369 215 Q464 185 609 193 Q778 206 901 152 V302 H51Z" fill="#162B50" stroke="none"/>
+      <g fill="#162B50" stroke="#368CA1" stroke-width="3">
+        <use xlink:href="#pine" transform="translate(127 237) scale(1.15)"/>
+      </g>
+      <path d="M472 249 L578 102 L698 117 L794 244 M468 240 l6 14 M798 235 l-6 14" stroke="#fffaf0" stroke-width="3"/>
+      <path d="M495 244 Q533 192 578 102 Q630 121 698 117 Q714 165 772 235 L631 252Z" fill="#368CA1" stroke="#25252a" stroke-width="5"/>
+      <path d="M578 102 Q605 172 664 249 L495 244 Q536 183 578 102Z" fill="#368CA1" stroke-width="5"/>
+      <path d="M521 244 Q554 202 577 143 Q591 212 628 248Z" fill="#FFC15A" stroke-width="5"/>
+      <path d="M567 171 Q557 221 570 246 L521 244 Q553 199 567 171Z" fill="#368CA1"/>
+      <path d="M619 121 Q642 177 684 231 M670 126 Q697 184 735 226" stroke="#162B50" opacity=".58"/>
+      <path d="M524 247 L625 250 L712 276 Q576 281 447 262Z" fill="#FFC15A" opacity=".25" stroke="none"/>
+      <g transform="translate(468 236)">
+        <circle r="48" fill="#FFC15A" opacity=".12" stroke="none"/>
+        <circle r="34" fill="#FFC15A" opacity=".2" stroke="none"/>
+        <path d="M-11 -18 C-25 -47 24 -48 12 -18" stroke="#FFC15A" stroke-width="3.5"/>
+        <path d="M-13 -17 L-17 18 L18 18 L13 -17Z" fill="#FFC15A"/>
+        <path d="M-19 -15 Q-15 -27 0 -26 Q14 -27 19 -15Z M-21 23 Q-21 15 -16 15 H16 Q21 16 21 23Z" fill="#368CA1"/>
+        <path d="M0 -5 v11" stroke="#fffaf0" stroke-width="7"/>
+        <path d="M-34 -9 l-9 -4 M-35 3 l-6 3 M33 -8 l7 -5" stroke="#FFC15A" stroke-width="3.5"/>
+      </g>
+      <use xlink:href="#tuft" x="126" y="259"/>
+      <use xlink:href="#tuft" x="253" y="280"/>
+      <use xlink:href="#tuft" x="381" y="250"/>
+      <use xlink:href="#tuft" x="770" y="277"/>
+      <use xlink:href="#tuft" x="832" y="240"/>
+    </g>
+    <use xlink:href="#scene"/>
+    <rect x="180" y="325" width="180" height="52" rx="9" fill="#162B50"/>
+    <rect x="390" y="325" width="180" height="52" rx="9" fill="#368CA1"/>
+    <rect x="600" y="325" width="180" height="52" rx="9" fill="#FFC15A"/>
+  </g>
+</svg>

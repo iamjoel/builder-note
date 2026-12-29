@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Four weeks of reading. Darker greens and more strokes indicate longer reading sessions. The last three days are all dark green.</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <defs>
+      <path id="day" d="M-26 -18 Q0 -19 26 -18 Q34 -18 34 -10 L34 11 Q34 18 26 18 Q0 19 -26 18 Q-34 18 -34 10 L-34 -10 Q-34 -18 -26 -18Z" stroke-width="3"/>
+      <path id="mark" d="M-1 7 Q1 0 2 -7" stroke-width="5.5"/>
+      <g id="short">
+        <use xlink:href="#day" fill="#C3EBD7"/>
+        <use xlink:href="#mark"/>
+      </g>
+      <g id="medium">
+        <use xlink:href="#day" fill="#57C38D"/>
+        <use xlink:href="#mark" x="-7"/>
+        <use xlink:href="#mark" x="7"/>
+      </g>
+      <g id="long">
+        <use xlink:href="#day" fill="#14683E"/>
+        <g stroke="#fffaf0">
+          <use xlink:href="#mark" x="-14"/>
+          <use xlink:href="#mark"/>
+          <use xlink:href="#mark" x="14"/>
+        </g>
+      </g>
+      <g id="ring">
+        <circle cy="55" r="8" fill="#25252a"/>
+        <path d="M-7 54 L-7 29 C-7 18 7 18 7 29 L7 54 C7 63 -7 63 -7 54Z" fill="#fffaf0"/>
+      </g>
+    </defs>
+    <path d="M201 38 Q480 35 759 38 Q782 38 782 59 L781 267 Q781 291 760 291 Q480 294 200 291 Q178 291 178 269 L179 60 Q179 38 201 38Z" stroke-width="5"/>
+    <use xlink:href="#ring" x="245"/>
+    <use xlink:href="#ring" x="313"/>
+    <use xlink:href="#ring" x="647"/>
+    <use xlink:href="#ring" x="715"/>
+    <path d="M181 77 Q302 79 426 77 M534 77 Q652 75 779 77"/>
+    <g transform="translate(480 50)" fill="#C3EBD7">
+      <path d="M0 24 Q-16 13 -39 15 L-39 -20 Q-12 -22 0 -10 Q14 -22 39 -20 L39 15 Q17 13 0 24Z"/>
+      <path d="M0 -10 Q1 4 0 24 M-29 -7 L-12 -3 M11 -3 L29 -7 M-29 3 L-12 7 M12 7 L29 3" stroke-width="3.5"/>
+    </g>
+    <g transform="translate(0 110)">
+      <use xlink:href="#short" x="234"/>
+      <use xlink:href="#medium" x="316"/>
+      <use xlink:href="#short" x="398"/>
+      <use xlink:href="#short" x="480"/>
+      <use xlink:href="#medium" x="562"/>
+      <use xlink:href="#long" x="644"/>
+      <use xlink:href="#medium" x="726"/>
+    </g>
+    <g transform="translate(0 158)">
+      <use xlink:href="#medium" x="234"/>
+      <use xlink:href="#short" x="316"/>
+      <use xlink:href="#long" x="398"/>
+      <use xlink:href="#medium" x="480"/>
+      <use xlink:href="#short" x="562"/>
+      <use xlink:href="#short" x="644"/>
+      <use xlink:href="#long" x="726"/>
+    </g>
+    <g transform="translate(0 206)">
+      <use xlink:href="#short" x="234"/>
+      <use xlink:href="#short" x="316"/>
+      <use xlink:href="#medium" x="398"/>
+      <use xlink:href="#long" x="480"/>
+      <use xlink:href="#medium" x="562"/>
+      <use xlink:href="#medium" x="644"/>
+      <use xlink:href="#short" x="726"/>
+    </g>
+    <g transform="translate(0 254)">
+      <use xlink:href="#medium" x="234"/>
+      <use xlink:href="#long" x="316"/>
+      <use xlink:href="#short" x="398"/>
+      <use xlink:href="#medium" x="480"/>
+      <use xlink:href="#long" x="562"/>
+      <use xlink:href="#long" x="644"/>
+      <use xlink:href="#long" x="726"/>
+    </g>
+    <rect x="180" y="325" width="180" height="52" rx="9" fill="#C3EBD7"/>
+    <rect x="390" y="325" width="180" height="52" rx="9" fill="#57C38D"/>
+    <rect x="600" y="325" width="180" height="52" rx="9" fill="#14683E"/>
+  </g>
+</svg>

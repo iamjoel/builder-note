@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Two sparkling fruit drinks share the same plum band. Lemon yellow and berry pink distinguish the flavors.</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <defs>
+      <g id="can">
+        <path d="M-63 -119 Q-76 -105 -76 -91 L-75 97 Q-75 105 -63 117 L63 117 Q75 105 75 94 L76 -90 Q76 -105 63 -119Z"/>
+        <path d="M-75 -85 Q0 -82 76 -85 L75 -30 Q0 -28 -76 -30Z" fill="#49335F"/>
+        <path d="M-63 -119 Q-74 -124 -63 -130 H63 Q75 -125 63 -119Z M-63 117 H63 Q72 125 62 128 H-62 Q-72 125 -63 117Z" fill="#fffaf0"/>
+        <g fill="#fffaf0" stroke="none">
+          <circle cx="-27" cy="-58" r="8"/>
+          <circle cy="-58" r="13"/>
+          <circle cx="27" cy="-58" r="8"/>
+        </g>
+        <g stroke="#49335F" stroke-width="3.5" fill="none">
+          <circle cx="-51" cy="2" r="5"/>
+          <circle cx="48" cy="64" r="8"/>
+          <circle cx="56" cy="82" r="3"/>
+          <path d="M-28 91 Q0 89 28 91" stroke-width="6"/>
+        </g>
+      </g>
+      <g id="lemon">
+        <path d="M-41 6 C-39 -8 -20 -32 13 -29 Q24 -38 30 -25 Q44 -13 36 6 C25 23 4 32 -22 26 Q-37 35 -37 20 Q-44 15 -41 6Z" fill="#FFDC5A"/>
+        <path d="M3 -29 Q-4 -46 -26 -44 Q-19 -25 3 -29Z" fill="#49335F"/>
+        <path d="M-23 4 Q-20 -3 -12 -7" stroke="#fffaf0" stroke-width="6"/>
+      </g>
+      <g id="berry">
+        <path d="M-35 -9 C-38 -36 34 -37 34 -10 Q34 12 5 36 Q-4 42 -13 32 Q-34 12 -35 -9Z" fill="#F58297"/>
+        <path d="M-25 -32 L-9 -28 L-5 -43 L5 -32 L24 -39 L13 -25 L23 -17 L5 -20 L-1 -10 L-9 -21 L-21 -18 L-16 -24Z" fill="#49335F"/>
+        <path d="M-19 -5 l1 3 M0 0 v3 M18 -6 v3 M-10 12 l1 3 M9 11 l-1 3" stroke="#49335F"/>
+      </g>
+    </defs>
+    <g transform="translate(344 157) rotate(-5)">
+      <use xlink:href="#can" fill="#FFDC5A"/>
+      <circle cy="30" r="50" fill="#fffaf0"/>
+      <use xlink:href="#lemon" transform="translate(0 34) scale(.88)"/>
+    </g>
+    <g transform="translate(616 157) rotate(5)">
+      <use xlink:href="#can" fill="#F58297"/>
+      <circle cy="30" r="50" fill="#fffaf0"/>
+      <use xlink:href="#berry" transform="translate(0 33) rotate(12) scale(.91)"/>
+    </g>
+    <use xlink:href="#lemon" transform="translate(164 231) rotate(-9) scale(1.55)"/>
+    <use xlink:href="#berry" transform="translate(798 224) rotate(15) scale(1.55)"/>
+    <g stroke="#49335F">
+      <circle cx="162" cy="105" r="11"/>
+      <circle cx="203" cy="74" r="7"/>
+      <circle cx="765" cy="85" r="12"/>
+      <circle cx="808" cy="56" r="6"/>
+    </g>
+    <rect x="180" y="325" width="180" height="52" rx="9" fill="#49335F"/>
+    <rect x="390" y="325" width="180" height="52" rx="9" fill="#FFDC5A"/>
+    <rect x="600" y="325" width="180" height="52" rx="9" fill="#F58297"/>
+  </g>
+</svg>

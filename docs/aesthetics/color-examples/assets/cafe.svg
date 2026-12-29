@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">A rabbit in a yellow circle on a green café sign, a cup sleeve and a takeaway bag.</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <defs>
+      <g id="bunny">
+        <path d="M-22 -11 C-37 -49 -15 -55 -9 -17 L6 -17 C11 -54 34 -53 21 -11 C39 2 33 29 1 29 C-30 30 -41 4 -22 -11Z" fill="#fff"/>
+        <path d="M-20 -30 l3 11 M17 -30 l-3 11 M-21 11 h4 M17 11 h4" stroke="#f09880" stroke-width="5"/>
+        <path d="M-11 2 v3 M11 2 v3" stroke-width="5"/>
+        <path d="M-3 8 l6 5 M3 8 l-6 5" stroke-width="2.8"/>
+      </g>
+      <g id="logo">
+        <circle r="54" fill="#FFCA47"/>
+        <use xlink:href="#bunny" y="8"/>
+      </g>
+    </defs>
+    <g transform="translate(213 157)">
+      <path d="M-130 -129 Q-6 -127 130 -129 M-71 -128 V-96 M72 -128 V-96" stroke-width="8"/>
+      <path d="M-121 -96 Q0 -99 122 -96 Q140 -96 140 -79 L140 77 Q140 96 122 96 Q0 98 -122 96 Q-140 96 -140 76 L-140 -79 Q-140 -96 -121 -96Z" fill="#175C4D" stroke-width="6"/>
+      <path d="M-101 0 h23 M78 0 h23 M-86 -22 l-18 -9 M86 -22 l18 -9 M-86 22 l-18 9 M86 22 l18 9" stroke="#FFEDC9" stroke-width="6"/>
+      <use xlink:href="#logo" transform="scale(1.2)"/>
+    </g>
+    <g transform="translate(483 173) rotate(-5)">
+      <path d="M-75 -92 L-56 99 Q-55 109 -44 110 Q0 114 47 110 Q57 109 58 99 L76 -92Z" fill="#FFEDC9"/>
+      <path d="M-78 -101 L-68 -123 L68 -124 L78 -101 M-85 -102 H85 L87 -84 L-87 -84Z" fill="#175C4D"/>
+      <path d="M-73 -42 Q0 -39 74 -42 L65 65 Q0 69 -64 65Z" fill="#175C4D"/>
+      <use xlink:href="#logo" transform="translate(0 13) scale(.78)" stroke-width="5"/>
+    </g>
+    <g transform="translate(734 184)">
+      <path d="M-49 -70 C-49 -190 50 -190 50 -70" stroke="#175C4D" stroke-width="12"/>
+      <path d="M-114 -91 L78 -92 L116 -73 L124 100 L85 107 L-123 106Z" fill="#175C4D"/>
+      <path d="M-114 -91 L78 -92 L85 107 L-123 106Z" fill="#FFEDC9"/>
+      <path d="M-117 -60 Q-28 -57 79 -60 L84 75 Q-23 79 -121 75Z" fill="#175C4D"/>
+      <path d="M98 -66 L103 76 L86 105 M103 76 L123 100" stroke="#FFEDC9" stroke-width="3"/>
+      <use xlink:href="#logo" x="-19" y="9"/>
+    </g>
+    <rect x="180" y="325" width="180" height="52" rx="9" fill="#FFEDC9"/>
+    <rect x="390" y="325" width="180" height="52" rx="9" fill="#175C4D"/>
+    <rect x="600" y="325" width="180" height="52" rx="9" fill="#FFCA47"/>
+  </g>
+</svg>

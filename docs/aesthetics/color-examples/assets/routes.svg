@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">A blue line with round stops connects a red line with square stops and a gold line with triangular stops. Two double rings mark the transfers.</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <defs>
+      <path id="blue" d="M94 157 Q201 155 320 157 Q487 160 640 157 Q742 155 866 157"/>
+      <path id="red" d="M136 48 Q213 46 268 48 Q277 48 284 56 L312 84 Q320 92 320 101 L320 211 Q320 220 328 228 L358 258 Q365 266 376 266 L475 265"/>
+      <path id="gold" d="M485 48 Q544 46 587 48 Q596 48 604 56 L632 84 Q640 92 640 101 L640 211 Q640 220 648 228 L678 258 Q685 266 696 266 L827 265"/>
+      <path id="round-stop" d="M-16 0 C-16 -21 15 -21 16 -1 C17 21 -15 22 -16 0Z" fill="#fffaf0"/>
+      <path id="square-stop" d="M-15 -15 Q-1 -16 15 -15 L16 15 Q0 16 -15 15Z" fill="#fffaf0"/>
+      <path id="triangle-stop" d="M0 -19 L19 15 Q0 16 -19 15Z" fill="#fffaf0"/>
+      <g id="transfer" fill="#fffaf0" stroke-width="6">
+        <path d="M-31 0 C-31 -41 30 -42 31 0 C31 42 -32 41 -31 0Z"/>
+        <path d="M-16 0 C-16 -21 15 -22 16 0 C16 21 -16 22 -16 0Z"/>
+      </g>
+    </defs>
+    <g stroke-width="24">
+      <use xlink:href="#blue"/>
+      <use xlink:href="#red"/>
+      <use xlink:href="#gold"/>
+    </g>
+    <g stroke-width="17">
+      <use xlink:href="#blue" stroke="#2877C7"/>
+      <use xlink:href="#red" stroke="#E95348"/>
+      <use xlink:href="#gold" stroke="#EDA714"/>
+    </g>
+    <g stroke-width="5">
+      <use xlink:href="#round-stop" x="94" y="157"/>
+      <use xlink:href="#round-stop" x="205" y="156"/>
+      <use xlink:href="#round-stop" x="426" y="158"/>
+      <use xlink:href="#round-stop" x="534" y="158"/>
+      <use xlink:href="#round-stop" x="755" y="156"/>
+      <use xlink:href="#round-stop" x="866" y="157"/>
+      <use xlink:href="#square-stop" x="136" y="48"/>
+      <use xlink:href="#square-stop" x="235" y="47"/>
+      <use xlink:href="#square-stop" x="320" y="96"/>
+      <use xlink:href="#square-stop" x="320" y="218"/>
+      <use xlink:href="#square-stop" x="398" y="266"/>
+      <use xlink:href="#square-stop" x="475" y="265"/>
+      <use xlink:href="#triangle-stop" x="485" y="48"/>
+      <use xlink:href="#triangle-stop" x="580" y="47"/>
+      <use xlink:href="#triangle-stop" x="640" y="96"/>
+      <use xlink:href="#triangle-stop" x="640" y="218"/>
+      <use xlink:href="#triangle-stop" x="741" y="266"/>
+      <use xlink:href="#triangle-stop" x="827" y="265"/>
+      <use xlink:href="#transfer" x="320" y="157"/>
+      <use xlink:href="#transfer" x="640" y="157"/>
+    </g>
+    <rect x="180" y="325" width="180" height="52" rx="9" fill="#2877C7"/>
+    <rect x="390" y="325" width="180" height="52" rx="9" fill="#E95348"/>
+    <rect x="600" y="325" width="180" height="52" rx="9" fill="#EDA714"/>
+  </g>
+</svg>
