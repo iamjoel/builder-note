@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">Four design principles — the same elements before and after alignment and grouping</title>
+  <rect width="200" height="128" rx="14" fill="#ffe3dc"/>
+  <defs>
+    <path id="page" d="M7 14 Q40 13 64 14 Q71 14 71 21 L70 108 Q70 114 64 114 L7 115 Q0 115 0 108 L0 21 Q0 14 7 14Z" fill="#fffef9" stroke-width="3.2"/>
+    <path id="heading" d="M0 0 Q22 -1 40 0" stroke-width="7"/>
+    <circle id="dot" r="8" fill="#ff9473" stroke-width="2.6"/>
+    <path id="lines" d="M0 0 H26 M0 10 H18" stroke="#7b7477" stroke-width="4.5"/>
+  </defs>
+  <g fill="none" stroke="#25252a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#page" x="10"/>
+    <use xlink:href="#page" x="119"/>
+    <g transform="translate(10 0)">
+      <use xlink:href="#heading" x="17" y="30"/>
+      <use xlink:href="#dot" x="22" y="50"/>
+      <use xlink:href="#lines" x="36" y="57"/>
+      <use xlink:href="#dot" x="15" y="90"/>
+      <use xlink:href="#lines" x="28" y="79"/>
+    </g>
+    <path d="M89 64 Q97 63 110 64 M101 55 L111 64 L101 73" stroke-width="4.5"/>
+    <g transform="translate(119 0)">
+      <path d="M6 23 L57 22 L58 37 L6 38Z" fill="#ffd354" stroke="none"/>
+      <use xlink:href="#heading" x="11" y="30"/>
+      <use xlink:href="#dot" x="18" y="58"/>
+      <use xlink:href="#lines" x="33" y="53"/>
+      <use xlink:href="#dot" x="18" y="90"/>
+      <use xlink:href="#lines" x="33" y="85"/>
+    </g>
+  </g>
+</svg>

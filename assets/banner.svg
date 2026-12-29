@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="268" viewBox="0 0 960 268" role="img" aria-labelledby="title">
+  <title id="title">A tabby sketches a landscape, a rabbit picks colors and a bear works on a laptop at the same desk</title>
+  <defs>
+    <clipPath id="frame">
+      <rect width="960" height="268" rx="18"/>
+    </clipPath>
+    <g id="cat">
+      <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+      <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+      <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+      <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+      <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+      <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+    </g>
+    <g id="bunny">
+      <path d="M-22 -11 C-37 -49 -15 -55 -9 -17 L6 -17 C11 -54 34 -53 21 -11 C39 2 33 29 1 29 C-30 30 -41 4 -22 -11Z" fill="#fff"/>
+      <path d="M-20 -30 l3 11 M17 -30 l-3 11 M-21 11 h4 M17 11 h4" stroke="#f09880" stroke-width="5"/>
+      <path d="M-11 2 v3 M11 2 v3" stroke-width="5"/>
+      <path d="M-3 8 l6 5 M3 8 l-6 5" stroke-width="2.8"/>
+    </g>
+    <g id="bear">
+      <path d="M-31 -6 C-53 -23 -25 -42 -16 -23 Q0 -29 15 -23 C29 -45 51 -19 31 -6 C42 19 20 29 0 29 C-24 29 -41 17 -31 -6Z" fill="#c6936e"/>
+      <ellipse cy="10" rx="15" ry="12" fill="#ffe2b4" stroke="none"/>
+      <path d="M-13 -3 v3 M13 -3 v3" stroke-width="5.5"/>
+      <path d="M-3 6 Q0 4 3 6 L0 8Z" fill="#25252a"/>
+      <path d="M0 10 L0 13 M-5 13 Q0 17 5 13" stroke-width="2.7"/>
+    </g>
+    <path id="spark" d="M0 -16 Q2 -3 13 0 Q2 2 0 16 Q-2 3 -13 0 Q-3 -2 0 -16Z"/>
+    <g id="card">
+      <path d="M-16 6 L-17 -71 Q-17 -76 -12 -76 L13 -75 Q17 -75 17 -70 L16 6 Q16 12 10 12 L-10 12 Q-16 12 -16 6Z" fill="#fffef9"/>
+      <path d="M-15 -47 L-15 -71 Q-15 -74 -12 -74 L12 -73 Q15 -73 15 -70 L15 -47Z" fill="currentColor" stroke="none"/>
+      <path d="M-16 -47 H16"/>
+      <path d="M-11 -40 H10 M-11 -33 H2" stroke="#968d88" stroke-width="2.7"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)" fill="none" stroke="#25252a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="960" height="268" fill="#fffaf0" stroke="none"/>
+    <!-- A color study pinned above the sketchbook. -->
+    <g transform="translate(325 72) rotate(-9)" stroke-width="3.5">
+      <path d="M-39 -34 L39 -33 L40 33 L-39 34Z" fill="#fffef9"/>
+      <path d="M-31 -25 H31 V18 H-31Z" fill="#bce2ee" stroke="none"/>
+      <circle cx="10" cy="-10" r="10" fill="#ff955f" stroke="none"/>
+      <path d="M-31 4 Q-13 -14 14 18 H-31Z" fill="#70b5a2" stroke="none"/>
+      <path d="M-20 18 Q9 -4 31 3 V18Z" fill="#a8ca78" stroke="none"/>
+      <path d="M-18 -41 H18 L15 -25 L-20 -26Z" fill="#ffd354" opacity=".85" stroke="none"/>
+    </g>
+    <use xlink:href="#spark" transform="translate(77 59) rotate(9)" fill="#ffd354" stroke-width="3"/>
+    <use xlink:href="#spark" transform="translate(594 83) rotate(-8)" fill="#ffd354" stroke-width="3"/>
+    <use xlink:href="#spark" transform="translate(618 58) scale(.57)" fill="#ffa17c"/>
+    <path d="M854 64 l16 -10 M858 80 l20 2 M847 49 l6 -15" stroke="#e89b39" stroke-width="5"/>
+    <!-- The three artists share one work surface. -->
+    <path d="M141 193 Q141 128 192 130 Q248 124 254 194Z" fill="#ffcc65"/>
+    <path d="M412 196 Q413 134 464 133 Q517 131 521 196Z" fill="#fff"/>
+    <path d="M674 194 Q677 129 744 122 Q810 119 828 195Z" fill="#c6936e"/>
+    <path d="M-7 179 Q218 175 466 179 Q706 182 965 177 V275 H-7Z" fill="#ffdda1"/>
+    <path d="M-5 247 Q303 244 543 247 T968 246 V278 H-5Z" fill="#efb873" stroke-width="3.5"/>
+    <path d="M27 258 l66 -1 M100 257 h8 M355 257 l39 1 M816 258 l78 -1 M900 257 h18" stroke="#d49757" stroke-width="3"/>
+    <!-- Pencils in a glazed blue cup. -->
+    <g transform="translate(63 192) rotate(-4)">
+      <ellipse cx="1" cy="26" rx="37" ry="7" fill="#e6ac61" stroke="none"/>
+      <path d="M-11 -22 L-23 -80 L-16 -92 L-8 -80 L1 -22Z" fill="#ffd354"/>
+      <path d="M-23 -80 L-8 -80 L-16 -92Z" fill="#ffecbc" stroke-width="3"/>
+      <path d="M-1 -18 L4 -85 Q6 -90 17 -85 L12 -18Z" fill="#f88c75"/>
+      <path d="M4 -76 l12 1" stroke-width="3"/>
+      <path d="M9 -19 L22 -63 Q25 -68 35 -60 L21 -17Z" fill="#8cc6a2"/>
+      <path d="M-24 -28 Q-2 -25 26 -29 L22 19 Q20 29 -16 25 Q-22 24 -21 18Z" fill="#88c4de"/>
+      <path d="M-21 -13 Q0 -10 23 -14" stroke="#fffef9" stroke-width="6"/>
+    </g>
+    <!-- The tabby draws the scene from the pinned study. -->
+    <use xlink:href="#cat" transform="translate(192 95) rotate(8) scale(1.96)" stroke-width="2.25"/>
+    <path d="M139 190 L277 189 L305 229 L121 235Z" fill="#80bda3"/>
+    <path d="M135 184 Q173 177 210 186 Q239 178 279 183 L302 224 Q258 220 211 230 Q177 221 119 229Z" fill="#fffef9"/>
+    <path d="M210 187 L211 228" stroke="#b7afa2" stroke-width="3"/>
+    <path d="M138 210 Q160 209 189 211 M136 218 L165 217" stroke="#b7afa2" stroke-width="4"/>
+    <g stroke-width="3" stroke="#736d67">
+      <circle cx="247" cy="198" r="6"/>
+      <path d="M223 212 Q233 198 251 215 M242 214 Q264 199 282 212"/>
+    </g>
+    <path d="M153 155 C115 162 126 206 151 203 C178 204 177 174 156 173" fill="#ffcc65"/>
+    <path d="M230 148 Q254 144 269 174 L245 189 L228 175" fill="#ffcc65"/>
+    <g transform="translate(257 213) rotate(24)" stroke-width="3.5">
+      <path d="M0 0 L-8 -16 L-8 -79 Q-8 -85 7 -81 L8 -16Z" fill="#ffd354"/>
+      <path d="M-8 -16 H8 L0 0Z" fill="#fff1d1"/>
+      <path d="M-8 -68 V-79 Q-7 -85 7 -81 L8 -68Z" fill="#f58e7e"/>
+      <path d="M-7 -62 H7"/>
+    </g>
+    <path d="M249 162 C270 149 289 174 273 188 Q257 201 240 184" fill="#ffcc65"/>
+    <!-- The rabbit compares a fan of swatches. -->
+    <use xlink:href="#bunny" transform="translate(461 106) rotate(-6) scale(1.94)" stroke-width="2.3"/>
+    <path d="M429 153 Q391 157 393 191 Q397 207 430 201 M502 154 Q536 145 548 183 Q549 201 517 201" fill="#fff"/>
+    <g transform="translate(473 215) scale(.94)" stroke-width="3.7">
+      <use xlink:href="#card" transform="rotate(-61)" color="#f2826d"/>
+      <use xlink:href="#card" transform="rotate(-29)" color="#ffd354"/>
+      <use xlink:href="#card" transform="rotate(3)" color="#a8ca78"/>
+      <use xlink:href="#card" transform="rotate(35)" color="#66b9a4"/>
+      <use xlink:href="#card" transform="rotate(67)" color="#85c4e6"/>
+      <circle r="4.5" fill="#ffd354" stroke-width="3"/>
+    </g>
+    <path d="M394 181 C405 162 440 180 432 199 Q422 222 399 201 Q390 192 394 181Z M544 178 C523 171 502 195 517 208 Q538 221 550 195 Q553 184 544 178Z" fill="#fff"/>
+    <!-- A bear works at a laptop. -->
+    <use xlink:href="#bear" transform="translate(742 86) rotate(-6) scale(2.02)" stroke-width="2.2"/>
+    <path d="M785 152 Q826 142 834 182 Q835 205 796 203" fill="#c6936e"/>
+    <path d="M775 196 Q817 191 857 196 L875 223 Q828 228 774 224Z" fill="#79bcaa" stroke-width="3.5"/>
+    <path d="M803 210 C799 188 840 181 843 207 Q844 218 824 218 Q805 219 803 210Z" fill="#fffef9"/>
+    <path d="M799 172 C820 160 842 178 831 197 Q819 211 796 196" fill="#c6936e"/>
+    <path d="M635 216 L622 149 Q620 138 633 138 Q701 136 762 138 Q774 138 775 151 L786 216Z" fill="#a9bce9"/>
+    <path d="M636 216 Q711 214 799 216 Q799 228 786 229 L646 229 Q636 228 636 216Z" fill="#d8e4ff"/>
+    <use xlink:href="#spark" transform="translate(703 177) scale(1.15)" fill="#fffef9" stroke-width="3"/>
+    <!-- A small potted plant at the end of the desk. -->
+    <path d="M911 169 Q913 131 921 105 M911 160 Q908 144 893 137 M915 148 L930 132"/>
+    <path d="M917 122 Q901 94 934 85 Q941 116 917 122Z" fill="#87c991"/>
+    <path d="M907 150 Q873 149 874 120 Q905 117 907 150Z" fill="#acd376"/>
+    <path d="M916 149 Q921 119 949 120 Q945 148 916 149Z" fill="#62b69c"/>
+    <path d="M885 165 L891 202 Q908 210 931 202 L937 164Z" fill="#f59b77"/>
+    <path d="M882 160 Q911 158 939 160 L938 172 Q909 175 883 172Z" fill="#ffbd8c"/>
+  </g>
+</svg>

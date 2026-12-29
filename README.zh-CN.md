@@ -1,32 +1,94 @@
+![小猫画草图，小兔挑色卡，小熊在一旁用电脑。](assets/banner.svg)
+
 # Builder Note
 
-[English](README.md) · 简体中文
+[English](README.md) · 简体中文 · [全部内容](#全部内容)
 
-我的内容创作笔记，重点关注 AI 生成内容（AIGC）。
+**用 AI 做东西越多，我越能体会到判断力的重要性。**
 
-- **创作原则** — 从选题到表达，我如何做取舍。
-  - **设计一个界面，要考虑什么？**
-    - [UI 设计的十个维度](docs/principles/ui-design-dimensions/README.zh-CN.md)
-  - **排版时，文字和图片怎么摆？**
-    - [设计四原则](docs/principles/design-principles/README.zh-CN.md)
-  - **颜色怎么选，用在哪里？**
-    - [如何配色](docs/principles/color-principles/README.zh-CN.md)
-    - [颜色给人什么感觉？](docs/principles/color-and-mood/README.zh-CN.md)
-  - **界面变化时，怎么让人跟得上？**
-    - [动效](docs/principles/motion/README.zh-CN.md)
-  - **排好后，怎么检查效果？**
+最近在补一些设计和写作的基础知识，边学边做，也顺手整理成了这些笔记。
+
+## 01 原则
+
+原则是**稳定产出高质量作品**的最佳实践。
+
+<table align="left">
+  <tr>
+    <td align="center" valign="top">
+      <a href="docs/principles/visual-design-principles/README.zh-CN.md" title="视觉设计五原则">
+        <img src="docs/principles/visual-design-principles/assets/cover.svg" width="148" alt=""><br>
+        视觉设计五原则
+      </a>
+    </td>
+    <td align="center" valign="top">
+      <a href="docs/principles/ui-design-dimensions/README.zh-CN.md" title="UI 设计的十个维度">
+        <img src="docs/principles/ui-design-dimensions/assets/cover.svg" width="148" alt=""><br>
+        UI 设计十维度
+      </a>
+    </td>
+  </tr>
+</table>
+<table align="left">
+  <tr>
+    <td align="center" valign="top">
+      <a href="docs/principles/design-principles/README.zh-CN.md" title="设计四原则">
+        <img src="docs/principles/design-principles/assets/cover.svg" width="148" alt=""><br>
+        设计四原则
+      </a>
+    </td>
+    <td align="center" valign="top">
+      <a href="docs/principles/color-and-mood/README.zh-CN.md" title="颜色给人什么感觉？">
+        <img src="docs/principles/color-and-mood/assets/cover.svg" width="148" alt=""><br>
+        色彩与情绪
+      </a>
+    </td>
+  </tr>
+</table>
+<br clear="all">
+<table align="left">
+  <tr>
+    <td align="center" valign="top">
+      <a href="docs/principles/color-principles/README.zh-CN.md" title="如何配色">
+        <img src="docs/principles/color-principles/assets/cover.svg" width="148" alt=""><br>
+        配色方法
+      </a>
+    </td>
+    <td align="center" valign="top">
+      <a href="docs/principles/motion/README.zh-CN.md" title="动效">
+        <img src="docs/principles/motion/assets/cover.svg" width="148" alt=""><br>
+        动效
+      </a>
+    </td>
+  </tr>
+</table>
+<br clear="all">
+
+## 02 审美
+
+审美是**看出作品好在哪里**的能力。
+
+## 03 资源与工具
+
+合适的素材和工具能**减少重复劳动**。
+
+## 全部内容
+
+- **01 原则**
+  - 界面与排版
     - [视觉设计五原则](docs/principles/visual-design-principles/README.zh-CN.md)
-- **审美参考** — 哪些作品打动了我，它们好在哪里。
-  - [37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md)
-  - [优秀动效赏析](docs/aesthetics/motion-examples/README.zh-CN.md)
-  - [优秀配色赏析](docs/aesthetics/color-examples/README.zh-CN.md)
-- **实用资源** — 值得反复使用的工具、提示词和工作流。
+    - [UI 设计的十个维度](docs/principles/ui-design-dimensions/README.zh-CN.md)
+    - [设计四原则](docs/principles/design-principles/README.zh-CN.md)
+  - 色彩
+    - [颜色给人什么感觉？](docs/principles/color-and-mood/README.zh-CN.md)
+    - [如何配色](docs/principles/color-principles/README.zh-CN.md)
+  - 交互
+    - [动效](docs/principles/motion/README.zh-CN.md)
+- **02 审美**
+  - 设计赏析
+    - [优秀配色赏析](docs/aesthetics/color-examples/README.zh-CN.md)
+    - [优秀动效赏析](docs/aesthetics/motion-examples/README.zh-CN.md)
+  - 写作
+    - [37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md)
+- **03 资源与工具**
+  - [插图素材库](assets/illustrations/README.md)
   - [创作工具](docs/resources/tools.zh-CN.md)
-
-## 笔记结构
-
-笔记按主题放在 `docs/` 下。中英文版放在一起，例如 `tools.md` 和 `tools.zh-CN.md`。
-
-专用图片和附件放在笔记目录的 `assets/` 子目录下，供中英文版共用。仓库根目录的 `assets/` 只存放多篇笔记共用的资源。
-
-[MIT 许可证](LICENSE)

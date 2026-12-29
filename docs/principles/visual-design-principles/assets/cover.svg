@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">Visual hierarchy — size and contrast draw the eye to the star</title>
+  <rect width="200" height="128" rx="14" fill="#ffeed0"/>
+  <g fill="none" stroke="#25252a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M23 30 Q101 28 175 30 M23 99 Q101 98 175 99" stroke="#c29c68" stroke-width="2" stroke-dasharray="4 7"/>
+    <circle cx="35" cy="81" r="18" fill="#80cfc5"/>
+    <path d="M150 65 L182 64 L183 98 L150 99Z" fill="#ff9772"/>
+    <path d="M96 21 Q99 15 103 21 L117 47 L145 51 Q152 52 147 58 L125 79 L130 107 Q131 114 125 111 L99 98 L73 112 Q67 115 68 108 L73 79 L52 59 Q46 53 53 52 L83 47Z" fill="#ffd354" transform="rotate(-7 99 64)"/>
+    <path d="M81 58 Q86 57 90 56 L97 40" stroke="#fff6c7" stroke-width="5"/>
+    <path d="M56 36 l-11 -9 M66 26 l-4 -11 M135 31 l9 -12 M145 40 l13 -3"/>
+  </g>
+</svg>

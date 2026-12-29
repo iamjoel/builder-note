@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">Color and mood — the same hills in cool and warm colors</title>
+  <rect width="200" height="128" rx="14" fill="#eee6ff"/>
+  <defs>
+    <path id="frame" d="M-39 -46 Q-5 -48 38 -46 L39 46 Q5 48 -38 46Z"/>
+    <g id="landscape" stroke="none">
+      <use xlink:href="#frame"/>
+      <circle cx="10" cy="-14" r="19" fill="currentColor"/>
+      <path d="M-30 -15 h15 M-22 -23 h12" stroke="#fffaf0" stroke-width="4"/>
+      <path d="M-38 -2 Q-14 -3 12 30 L-38 39Z" fill="#25252a" opacity=".28"/>
+      <path d="M-38 35 Q7 0 38 6 L38 46 H-38Z"/>
+      <path d="M-38 35 Q7 0 38 6 L38 46 H-38Z" fill="#25252a" opacity=".5"/>
+      <use xlink:href="#frame" fill="none" stroke="#25252a"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#25252a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#landscape" transform="translate(55 64) rotate(-5)" fill="#83adf2" color="#d5f8ff"/>
+    <use xlink:href="#landscape" transform="translate(145 64) rotate(5)" fill="#ff936d" color="#ffeb7d"/>
+  </g>
+</svg>

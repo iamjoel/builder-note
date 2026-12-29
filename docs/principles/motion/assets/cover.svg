@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">Motion — three stages of a rabbit’s jump along an arc</title>
+  <rect width="200" height="128" rx="14" fill="#dcf3e8"/>
+  <defs>
+    <g id="bunny-head">
+      <path d="M-22 -11 C-37 -49 -15 -55 -9 -17 L6 -17 C11 -54 34 -53 21 -11 C39 2 33 29 1 29 C-30 30 -41 4 -22 -11Z" fill="#fff"/>
+      <path d="M-20 -30 l3 11 M17 -30 l-3 11 M-21 11 h4 M17 11 h4" stroke="#f09880" stroke-width="5"/>
+    </g>
+    <g id="bunny-happy">
+      <use xlink:href="#bunny-head"/>
+      <path d="M-16 4 Q-12 -3 -7 4 M7 4 Q11 -3 16 4" fill="none" stroke-width="3.3"/>
+      <path d="M-3 8 l6 5 M3 8 l-6 5" stroke-width="2.8"/>
+    </g>
+    <g id="bunny-jump" fill="#fff" stroke-width="3.8">
+      <path d="M-9 -64 Q-27 -54 -35 -70 C-41 -83 -55 -73 -48 -61 Q-38 -45 -17 -45Z"/>
+      <path d="M10 -62 Q26 -56 36 -67 C45 -79 57 -66 46 -55 Q35 -43 16 -44Z"/>
+      <path d="M-13 -66 Q-25 -50 -20 -38 C-25 -36 -35 -38 -35 -29 Q-33 -17 -10 -23 Q-2 -20 5 -22 Q14 -8 24 -11 C35 -15 25 -29 21 -36 Q24 -53 12 -68Z"/>
+      <ellipse cx="1" cy="-40" rx="13" ry="15" fill="#ffe6db" stroke="none"/>
+      <use xlink:href="#bunny-happy" transform="translate(0 -88) rotate(11)"/>
+      <path d="M-32 -15 l-5 6 M-21 -12 l-2 6 M35 -16 l6 5" fill="none" stroke-width="3"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#25252a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="100" cy="114" rx="23" ry="4" fill="#97cdb6" stroke="none"/>
+    <path d="M19 51 Q94 -29 181 50" stroke="#358471" stroke-dasharray="6 8"/>
+    <path d="M168 50 L182 51 L181 38" stroke="#358471"/>
+    <use xlink:href="#bunny-jump" transform="translate(31 122) rotate(6) scale(.47)" opacity=".38"/>
+    <use xlink:href="#bunny-jump" transform="translate(169 122) rotate(-6) scale(.47)" opacity=".38"/>
+    <use xlink:href="#bunny-jump" transform="translate(100 101) rotate(-3) scale(.57)"/>
+  </g>
+</svg>
