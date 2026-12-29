@@ -26,8 +26,12 @@ Use **Principle → Practical steps → Real-world example → Illustration** fo
 
 ### Design principle illustrations
 
-Follow the examples in `docs/principles/design-principles/assets/`.
+Start with the [illustration catalog](assets/illustrations/README.md). See `docs/principles/design-principles/assets/` for finished examples.
 
+- **Group artwork by purpose.** Use `characters/` for recurring characters, `elements/` for individual shapes such as pointers and text placeholders, and `templates/` for reusable layouts under `assets/illustrations/`.
+- **Choose a character pose.** Use the face files for portraits and the `characters/*-poses.svg` sheets for full figures. Choose a named group such as `#cat-wave`. Align full figures at ground level and mirror the group to reverse its direction.
+- **Share only artwork that works across topics.** Keep scene-specific props and labels such as concert tickets, seat numbers and showtimes in the note, even when several notes use the same example. Add a preview and reusable IDs to the catalog for each new shared SVG.
+- **Reuse existing artwork.** Start before-and-after examples with a copy of `assets/illustrations/templates/comparison.svg` in the note's own `assets/` folder. Copy the chosen shapes and their dependencies into the local `<defs>` once. Reference them with `<use xlink:href="#cat"/>` or the corresponding local ID. Keep the original outlines and proportions.
 - **Show one change.** Divide a 960 × 400 canvas into equal halves with a dashed vertical line. Repeat the same scene under a red cross (`#db453c`) on the left and a green check (`#13835f`) on the right. Vary only what illustrates the principle.
 - **Match the hand-drawn style.** Use slightly uneven charcoal strokes (`#25252a`) with rounded caps and joins on a cream background (`#fffaf0`). Reuse the animal motifs, gray lines for body text, and yellow highlights (`#ffd354`) where helpful.
 - **Share one self-contained SVG.** Draw short labels as paths and avoid external assets or fonts. Include a descriptive `<title>`. In each note, explain the comparison in the local language using Markdown alt text.

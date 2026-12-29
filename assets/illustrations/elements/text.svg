@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312" height="180" viewBox="0 0 312 180" role="img" aria-labelledby="title">
+  <title id="title">Highlighted heading and three lines of placeholder text</title>
+  <rect width="312" height="180" rx="12" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <defs>
+      <path id="marker" d="M6 3 L217 0 L210 51 L0 54Z" fill="#ffd354" stroke="none"/>
+      <path id="heading" d="M10 0 Q47 -2 85 0 M113 0 L183 0" stroke-width="21"/>
+      <path id="paragraph" d="M5 0 Q104 -2 247 0 M5 28 Q89 29 214 27 M5 56 H145" stroke="#67636a" stroke-width="10"/>
+    </defs>
+    <use xlink:href="#marker" x="18" y="17"/>
+    <use xlink:href="#heading" x="29" y="44"/>
+    <use xlink:href="#paragraph" x="29" y="96"/>
+  </g>
+</svg>

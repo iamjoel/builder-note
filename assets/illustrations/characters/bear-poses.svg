@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="432" height="456" viewBox="0 0 432 456" role="img" aria-labelledby="title">
+  <title id="title">Brown bear from the front, side and back, then waving, pointing, sitting, walking, jumping and sleeping</title>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <defs>
+      <g id="bear-head">
+        <path d="M-31 -6 C-53 -23 -25 -42 -16 -23 Q0 -29 15 -23 C29 -45 51 -19 31 -6 C42 19 20 29 0 29 C-24 29 -41 17 -31 -6Z" fill="#c6936e"/>
+        <ellipse cy="10" rx="15" ry="12" fill="#ffe2b4" stroke="none"/>
+      </g>
+      <g id="bear-face">
+        <use xlink:href="#bear-head"/>
+        <path d="M-13 -3 v3 M13 -3 v3" stroke-width="5.5"/>
+        <path d="M-3 6 Q0 4 3 6 L0 8Z" fill="#25252a"/>
+        <path d="M0 10 L0 13 M-5 13 Q0 17 5 13" stroke-width="2.7"/>
+      </g>
+      <g id="bear-happy">
+        <use xlink:href="#bear-head"/>
+        <path d="M-18 0 Q-13 -8 -8 0 M8 0 Q13 -8 18 0" fill="none" stroke-width="3.5"/>
+        <path d="M-3 6 Q0 4 3 6 L0 8Z" fill="#25252a"/>
+        <path d="M0 10 L0 13 M-5 13 Q0 17 5 13" stroke-width="2.7"/>
+      </g>
+      <g id="bear-sleepy">
+        <use xlink:href="#bear-head"/>
+        <path d="M-18 -2 Q-13 4 -8 -2 M8 -2 Q13 4 18 -2" fill="none" stroke-width="3.3"/>
+        <path d="M-3 6 Q0 4 3 6 L0 8Z" fill="#25252a"/>
+        <path d="M0 10 L0 13 M-5 13 Q0 17 5 13" stroke-width="2.7"/>
+      </g>
+      <g id="bear-rear">
+        <path d="M-31 -6 C-53 -23 -25 -42 -16 -23 Q0 -29 15 -23 C29 -45 51 -19 31 -6 C42 19 20 29 0 29 C-24 29 -41 17 -31 -6Z" fill="#c6936e"/>
+      </g>
+      <g id="bear-turned">
+        <path d="M-31 -6 C-53 -23 -25 -42 -16 -23 Q0 -29 15 -23 C29 -45 51 -19 31 -6 C42 19 20 29 0 29 C-24 29 -41 17 -31 -6Z" fill="#c6936e"/>
+        <ellipse cx="10" cy="10" rx="14" ry="12" fill="#ffe2b4" stroke="none"/>
+        <path d="M-5 -3 v3 M20 -3 v3" fill="none" stroke-width="5.5"/>
+        <path d="M8 6 Q11 4 14 6 L11 8Z" fill="#25252a"/>
+        <path d="M11 10 v3 M6 13 Q11 17 16 13" fill="none" stroke-width="2.7"/>
+      </g>
+      <g id="bear-profile">
+        <path d="M-10 -18 C-10 -40 17 -39 12 -15Z" fill="#b7805d"/>
+        <path d="M-28 -8 C-47 -26 -18 -43 -10 -24 Q16 -28 26 -6 Q28 -2 33 1 C44 10 30 26 9 28 C-18 32 -40 17 -28 -8Z"/>
+        <path d="M12 13 C10 5 17 -2 26 0 C38 2 36 14 27 19 Q15 24 12 13Z" fill="#ffe2b4" stroke="none"/>
+        <path d="M11 -4 v3" stroke-width="5.5"/>
+        <path d="M25 5 Q28 3 31 5 L29 8Z" fill="#25252a"/>
+        <path d="M29 9 Q28 15 22 12" fill="none" stroke-width="2.7"/>
+      </g>
+      <g id="bear-tail" fill="#c6936e" stroke-width="3.6">
+        <path d="M-17 -32 C-32 -42 -43 -16 -21 -16 Q-11 -19 -17 -32Z"/>
+      </g>
+      <g id="bear-body" fill="#c6936e" stroke-width="3.6">
+        <path d="M-16 -58 Q-30 -40 -24 -19 C-30 1 -14 3 -6 -3 L-2 -10 Q1 -13 4 -8 C8 4 29 2 24 -15 Q31 -39 15 -58Z"/>
+      </g>
+      <g id="bear-arm" fill="#c6936e" stroke-width="3.6">
+        <path d="M-15 -54 Q-31 -51 -33 -35 C-35 -19 -20 -22 -18 -35 L-13 -41"/>
+      </g>
+      <g id="bear-standing">
+        <use xlink:href="#bear-arm"/>
+        <use xlink:href="#bear-arm" transform="scale(-1 1)"/>
+        <use xlink:href="#bear-body"/>
+        <ellipse cx="0" cy="-28" rx="14" ry="15" fill="#ffe2b4" stroke="none"/>
+      </g>
+      <g id="bear-front" fill="#c6936e" stroke-width="3.5">
+        <g transform="scale(1.10 1.04)">
+          <use xlink:href="#bear-standing"/>
+        </g>
+        <use xlink:href="#bear-face" transform="translate(0 -79)"/>
+      </g>
+      <g id="bear-back" fill="#c6936e" stroke-width="3.5">
+        <g transform="scale(1.10 1.04)">
+          <use xlink:href="#bear-arm"/>
+          <use xlink:href="#bear-arm" transform="scale(-1 1)"/>
+          <use xlink:href="#bear-body"/>
+          <use xlink:href="#bear-tail" transform="translate(25 2)"/>
+        </g>
+        <use xlink:href="#bear-rear" transform="translate(0 -79)"/>
+      </g>
+      <g id="bear-side-arm" fill="#c6936e" stroke-width="3.6">
+        <path d="M-11 -43 C-18 -29 -7 -16 3 -21 Q13 -26 5 -36 L3 -42"/>
+      </g>
+      <g id="bear-side-body" fill="#c6936e" stroke-width="3.6">
+        <path d="M-13 -56 C-24 -45 -28 -29 -23 -17 Q-25 -1 -10 0 Q5 2 5 -6 Q5 -10 0 -12 C19 -9 29 -20 23 -37 Q20 -46 10 -56Z"/>
+        <path d="M11 -44 C23 -39 26 -17 12 -16 Q0 -14 0 -27 Q0 -41 11 -44Z" fill="#ffe2b4" stroke="none"/>
+      </g>
+      <g id="bear-side" fill="#c6936e" stroke-width="3.5">
+        <g transform="scale(1.10 1.04)">
+          <use xlink:href="#bear-tail" transform="translate(-1 1)"/>
+          <path d="M-2 -18 L2 -3 Q11 1 20 -1 C29 -3 25 -13 18 -14 L16 -21Z"/>
+          <use xlink:href="#bear-side-body"/>
+          <use xlink:href="#bear-side-arm"/>
+        </g>
+        <use xlink:href="#bear-profile" transform="translate(4 -78) rotate(-3)"/>
+      </g>
+      <g id="bear-wave" fill="#c6936e" stroke-width="3.5">
+        <g transform="scale(1.10 1.04)">
+          <use xlink:href="#bear-arm"/>
+          <path d="M13 -49 Q30 -42 40 -59 C47 -74 64 -62 58 -48 Q46 -22 17 -29Z"/>
+          <ellipse cx="49" cy="-53" rx="4.8" ry="4.3" fill="#875032" stroke="none"/>
+          <path d="M46 -60 l0 .5 M53 -60 l0 .5" fill="none" stroke-width="3" stroke="#875032"/>
+          <use xlink:href="#bear-body"/>
+          <ellipse cx="0" cy="-28" rx="14" ry="15" fill="#ffe2b4" stroke="none"/>
+        </g>
+        <use xlink:href="#bear-happy" transform="translate(-4 -79) rotate(-10)"/>
+        <g transform="scale(1.10 1.04)"><path d="M47 -77 l2 -7 M57 -73 l6 -5" fill="none" stroke-width="3.2"/></g>
+      </g>
+      <g id="bear-point" fill="#c6936e" stroke-width="3.5">
+        <g transform="scale(1.10 1.04)">
+          <path d="M7 -46 Q18 -42 30 -45 Q46 -51 46 -41 Q46 -36 39 -35 Q34 -26 12 -27Z"/>
+          <use xlink:href="#bear-body" transform="translate(-5 0)"/>
+          <ellipse cx="1" cy="-28" rx="14" ry="15" fill="#ffe2b4" stroke="none"/>
+          <path d="M-25 -43 Q-33 -30 -21 -23 C-9 -16 -2 -30 -13 -36 L-16 -40"/>
+        </g>
+        <use xlink:href="#bear-turned" transform="translate(-5 -79) rotate(-5)"/>
+      </g>
+      <g id="bear-foot" fill="#c6936e" stroke-width="3.6">
+        <path d="M-11 -7 C-16 -22 2 -31 9 -15 Q15 0 -1 0 Q-8 0 -11 -7Z"/>
+        <ellipse cx="-1" cy="-10" rx="5.6" ry="6" fill="#875032" stroke="none"/>
+      </g>
+      <g id="bear-sit" fill="#c6936e" stroke-width="3.5">
+        <g transform="scale(1.10 1.04)">
+          <path d="M-14 -48 C-30 -42 -36 -9 -20 -5 Q0 0 20 -5 C37 -9 30 -42 14 -48Z"/>
+          <ellipse cx="0" cy="-22" rx="15" ry="16" fill="#ffe2b4" stroke="none"/>
+          <use xlink:href="#bear-foot" transform="translate(-20 -1) rotate(-23)"/>
+          <use xlink:href="#bear-foot" transform="translate(20 -1) scale(-1 1) rotate(-23)"/>
+          <path d="M-18 -34 C-21 -14 -5 -12 -6 -27 L-7 -32 M18 -34 C21 -14 5 -12 6 -27 L7 -32"/>
+        </g>
+        <use xlink:href="#bear-face" transform="translate(0 -67) rotate(5)"/>
+      </g>
+      <g id="bear-walk" fill="#c6936e" stroke-width="3.5">
+        <g transform="scale(1.10 1.04)">
+          <use xlink:href="#bear-tail" transform="translate(-12 -5) scale(.71)"/>
+          <path d="M8 -49 Q21 -38 29 -42 C42 -46 44 -30 32 -27 Q17 -23 8 -34Z"/>
+          <path d="M-18 -25 Q-20 -15 -25 -13 C-34 -9 -28 3 -19 -1 Q-8 -4 -2 -18Z"/>
+          <path d="M-12 -55 Q-31 -31 -17 -19 Q-12 -13 -3 -12 L14 -2 C25 4 35 -3 30 -13 Q28 -17 22 -15 L19 -22 Q25 -39 10 -55Z"/>
+          <path d="M10 -43 Q23 -32 15 -18 Q1 -16 1 -30 Q1 -39 10 -43Z" fill="#ffe2b4" stroke="none"/>
+          <path d="M-3 -45 Q-9 -36 -20 -35 C-34 -34 -34 -47 -24 -49 Q-18 -51 -14 -58"/>
+        </g>
+        <use xlink:href="#bear-profile" transform="translate(6 -78) rotate(3)"/>
+      </g>
+      <g id="bear-jump" fill="#c6936e" stroke-width="3.5">
+        <path d="M-11 -65 Q-28 -57 -39 -67 C-51 -79 -64 -62 -49 -51 Q-36 -41 -18 -44Z"/>
+        <path d="M12 -64 Q29 -58 39 -72 C49 -86 63 -70 51 -57 Q41 -44 18 -45Z"/>
+        <path d="M-16 -69 Q-30 -52 -26 -37 C-34 -28 -34 -17 -24 -16 Q-14 -14 -8 -22 Q-2 -19 5 -21 C15 -9 31 -9 31 -21 Q31 -27 26 -35 Q31 -52 14 -69Z"/>
+        <ellipse cx="1" cy="-40" rx="16" ry="16" fill="#ffe2b4" stroke="none"/>
+        <use xlink:href="#bear-happy" transform="translate(-2 -89) rotate(-8)"/>
+        <path d="M-37 -14 l-5 6 M-25 -9 l-2 5 M40 -17 l6 5" fill="none" stroke-width="3"/>
+      </g>
+      <g id="bear-sleep" fill="#c6936e" stroke-width="3.5">
+        <use xlink:href="#bear-tail" transform="translate(-14 4)"/>
+        <path d="M-35 -10 C-44 -48 -7 -60 20 -41 Q48 -17 26 -6 Q-12 0 -35 -10Z"/>
+        <use xlink:href="#bear-sleepy" transform="translate(18 -34) rotate(13)"/>
+        <path d="M-18 -10 C-23 -24 1 -25 4 -11 Q6 -3 -6 -3 Q-16 -3 -18 -10Z M26 -6 C23 -18 46 -18 46 -8 Q46 -1 36 -1 Q27 -1 26 -6Z"/>
+      </g>
+    </defs>
+    <use xlink:href="#bear-front" transform="translate(72 137)"/>
+    <use xlink:href="#bear-side" transform="translate(216 137)"/>
+    <use xlink:href="#bear-back" transform="translate(360 137)"/>
+    <use xlink:href="#bear-wave" transform="translate(72 289)"/>
+    <use xlink:href="#bear-point" transform="translate(216 289)"/>
+    <use xlink:href="#bear-sit" transform="translate(360 289)"/>
+    <use xlink:href="#bear-walk" transform="translate(72 441)"/>
+    <use xlink:href="#bear-jump" transform="translate(216 441)"/>
+    <use xlink:href="#bear-sleep" transform="translate(360 441)"/>
+  </g>
+</svg>
