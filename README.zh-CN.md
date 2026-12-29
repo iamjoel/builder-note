@@ -7,6 +7,7 @@
 - **创作原则** — 从选题到表达，我如何做取舍。
   - [设计四原则](docs/principles/design-principles/README.zh-CN.md)
 - **审美参考** — 哪些作品打动了我，它们好在哪里。
+  - [37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md)
 - **实用资源** — 值得反复使用的工具、提示词和工作流。
   - [创作工具](docs/resources/tools.zh-CN.md)
 

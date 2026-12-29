@@ -7,6 +7,7 @@ My notes on content creation, with a focus on AI-generated content (AIGC).
 - **Principles** — How I choose what to say and how to say it.
   - [Four Principles of Design](docs/principles/design-principles/README.md)
 - **Aesthetics** — Creative work that stays with me and why.
+  - [How 37signals Writes](docs/aesthetics/37signals-writing.md)
 - **Resources** — Tools, prompts, and workflows I keep coming back to.
   - [Creative Tools](docs/resources/tools.md)
 
