@@ -9,6 +9,9 @@ My notes on content creation, with a focus on AI-generated content (AIGC).
     - [Ten Dimensions of UI Design](docs/principles/ui-design-dimensions/README.md)
   - **How do I arrange text and images?**
     - [Four Principles of Design](docs/principles/design-principles/README.md)
+  - **Which colors should I use, and where?**
+    - [How to Choose a Color Palette](docs/principles/color-principles/README.md)
+    - [What Do Colors Convey?](docs/principles/color-and-mood/README.md)
   - **How do I check whether the layout works?**
     - [Five Principles of Visual Design](docs/principles/visual-design-principles/README.md)
 - **Aesthetics** — Creative work that stays with me and why.

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Each row changes one HSL value — hue around the wheel, saturation from gray to orange, and lightness from black to white</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <defs>
+      <path id="chip" d="M-20 -39 Q0 -41 20 -39 Q28 -39 28 -30 L29 30 Q29 39 20 39 Q0 40 -21 39 Q-29 39 -28 29 L-29 -30 Q-29 -39 -20 -39Z"/>
+      <path id="wide" d="M-67 -39 Q0 -41 66 -39 Q76 -39 76 -30 L77 30 Q77 39 66 39 Q0 40 -66 39 Q-76 39 -76 29 L-77 -30 Q-77 -39 -67 -39Z"/>
+    </defs>
+    <g stroke-width="9">
+      <path d="M43 55 L42 102 M78 54 L79 102 M43 78 L77 77"/>
+      <path d="M76 180 C62 164 28 186 57 197 C97 207 71 239 43 218"/>
+      <path d="M46 297 L45 345 L78 344"/>
+    </g>
+    <path d="M33 139 Q471 137 928 139 M33 260 Q471 262 928 260" stroke="#c9bead" stroke-width="3" stroke-dasharray="5 10"/>
+    <g transform="translate(0 79)" stroke-width="3.5">
+      <use xlink:href="#chip" x="147" fill="#ff0000"/>
+      <use xlink:href="#chip" x="216" fill="#ff8000"/>
+      <use xlink:href="#chip" x="285" fill="#ffff00"/>
+      <use xlink:href="#chip" x="354" fill="#80ff00"/>
+      <use xlink:href="#chip" x="423" fill="#00ff00"/>
+      <use xlink:href="#chip" x="492" fill="#00ff80"/>
+      <use xlink:href="#chip" x="561" fill="#00ffff"/>
+      <use xlink:href="#chip" x="630" fill="#007fff"/>
+      <use xlink:href="#chip" x="699" fill="#0000ff"/>
+      <use xlink:href="#chip" x="768" fill="#7f00ff"/>
+      <use xlink:href="#chip" x="837" fill="#ff00ff"/>
+      <use xlink:href="#chip" x="906" fill="#ff0080"/>
+    </g>
+    <g transform="translate(0 200)" stroke-width="3.5">
+      <use xlink:href="#wide" x="195" fill="#808080"/>
+      <use xlink:href="#wide" x="361" fill="#9f8060"/>
+      <use xlink:href="#wide" x="527" fill="#bf8040"/>
+      <use xlink:href="#wide" x="693" fill="#df8020"/>
+      <use xlink:href="#wide" x="859" fill="#ff8000"/>
+    </g>
+    <g transform="translate(0 321)" stroke-width="3.5">
+      <use xlink:href="#wide" x="195" fill="#000000"/>
+      <use xlink:href="#wide" x="361" fill="#804000"/>
+      <use xlink:href="#wide" x="527" fill="#ff8000"/>
+      <use xlink:href="#wide" x="693" fill="#ffbf80"/>
+      <use xlink:href="#wide" x="859" fill="#ffffff"/>
+    </g>
+  </g>
+</svg>

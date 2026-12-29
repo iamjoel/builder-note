@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Fresh green and cream at a spring picnic, pale blue and teal on a quiet morning sail</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <defs>
+    <path id="frame" d="M63 28 Q229 26 417 29 Q436 29 436 47 L435 277 Q435 295 416 295 Q240 297 62 294 Q44 294 44 276 L45 47 Q45 28 63 28Z"/>
+    <clipPath id="scene"><use xlink:href="#frame"/></clipPath>
+    <path id="chip" d="M-72 -21 Q0 -23 72 -21 Q81 -21 81 -12 L82 12 Q82 21 72 21 L-72 21 Q-82 21 -81 12 L-82 -12 Q-82 -21 -72 -21Z"/>
+    <g id="flower" stroke-width="3.5">
+      <path d="M1 7 Q-2 23 2 42 M2 33 Q10 20 16 23 Q14 31 2 33" fill="#659838"/>
+      <path d="M-7 -8 C-7 -24 9 -23 8 -8 C23 -14 25 2 12 4 C22 17 6 22 0 11 C-7 23 -21 14 -12 4 C-27 2 -21 -15 -7 -8Z" fill="#FFF4D8"/>
+      <circle r="6" fill="#ffd354" stroke-width="2.5"/>
+    </g>
+    <path id="cloth" d="M118 203 Q236 198 346 202 L410 311 L59 311Z"/>
+    <clipPath id="gingham"><use xlink:href="#cloth"/></clipPath>
+  </defs>
+  <g fill="none" stroke="#25252a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <g clip-path="url(#scene)">
+      <path fill="#FFF4D8" stroke="none" d="M35 20 H448 V310 H35Z"/>
+      <path d="M20 94 Q187 84 357 190 L356 320 H20Z" fill="#d1e99a" stroke="#69853b" stroke-width="3"/>
+      <path d="M21 170 Q175 105 455 95 V310 H21Z" fill="#AAD86F" stroke="#587f36" stroke-width="3"/>
+      <path d="M75 225 l-6 -8 M82 224 l4 -10 M383 194 l-6 -8 M391 193 l5 -11 M403 264 l5 -11 M395 263 l-5 -6 M153 153 l-6 -8 M161 153 l3 -10" stroke="#598635" stroke-width="3.5"/>
+      <use xlink:href="#flower" transform="translate(110 125) rotate(12) scale(.93)"/>
+      <use xlink:href="#flower" transform="translate(363 117) rotate(9) scale(1.1)"/>
+      <use xlink:href="#flower" transform="translate(397 141) rotate(-8) scale(.7)"/>
+      <use xlink:href="#cloth" fill="#FFF4D8"/>
+      <g clip-path="url(#gingham)" stroke="#87bf4b" stroke-width="21" opacity=".78">
+        <path d="M147 195 L96 320 M188 195 L162 320 M232 195 L230 324 M276 195 L302 320 M318 195 L372 320" opacity=".58"/>
+        <path d="M77 230 Q244 226 400 231 M60 273 Q245 269 425 275" opacity=".58"/>
+      </g>
+      <use xlink:href="#cloth"/>
+      <path d="M288 229 C351 239 313 171 352 180 C374 185 363 212 349 202 Q351 264 288 251Z" fill="#FFF4D8"/>
+      <path d="M188 228 Q182 145 249 142 Q312 143 310 231 Q310 253 246 252 Q187 253 188 228Z" fill="#FFF4D8"/>
+      <g transform="translate(245 119) rotate(-6) scale(1.92)" stroke-width="2.2">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#FFF4D8"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#c39851" stroke-width="3.4"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2"/>
+        <path d="M-18 1 Q-14 -6 -10 1 M10 1 Q14 -6 18 1 M-7 8 Q-4 14 0 8 Q4 14 7 8"/>
+        <path d="M-22 8 h4 M18 8 h4" stroke="#f19d78" stroke-width="4"/>
+      </g>
+      <path d="M215 190 Q248 188 283 190 L277 236 Q247 247 221 236Z" fill="#AAD86F"/>
+      <path d="M216 191 Q249 199 282 191 M249 221 Q228 205 244 204 Q248 204 249 209 Q253 201 259 205 Q265 211 249 221Z" fill="#fff4d8" stroke-width="3"/>
+      <path d="M198 205 C216 179 237 209 220 219 Q205 230 194 219 M300 204 C279 180 262 211 278 220 Q294 230 305 216" fill="#FFF4D8"/>
+      <g transform="translate(-13 0)">
+        <path d="M110 218 C115 155 178 156 181 218" stroke-width="7"/>
+        <path d="M96 214 Q147 216 192 213 L183 259 Q139 263 108 259Z" fill="#e3b568"/>
+        <path d="M120 222 L126 258 M144 221 L145 260 M168 221 L164 259 M107 240 L185 239" stroke="#936730" stroke-width="3.5"/>
+        <path d="M96 208 Q144 211 193 207 Q202 214 193 222 Q138 225 96 222 Q89 216 96 208Z" fill="#f6d38c"/>
+      </g>
+    </g>
+    <use xlink:href="#frame"/>
+    <use xlink:href="#chip" x="145" y="348" stroke-width="3.5" fill="#AAD86F"/>
+    <use xlink:href="#chip" x="335" y="348" stroke-width="3.5" fill="#FFF4D8"/>
+    <g transform="translate(480 0)">
+      <g clip-path="url(#scene)">
+        <path d="M35 19 H450 V310 H35Z" fill="#BCE4FB" stroke="none"/>
+        <circle cx="139" cy="109" r="39" fill="#fffaf0" stroke="none"/>
+        <path d="M25 126 C91 117 126 164 198 169 Q343 156 452 112 V199 H25Z" fill="#8bcfd1" stroke="#528b9e" stroke-width="3"/>
+        <path d="M26 148 Q88 150 146 185 L337 188 Q399 148 454 146 L451 200 H26Z" fill="#55abae" stroke="#3f7984" stroke-width="3"/>
+        <path d="M25 185 Q240 182 452 185 V315 H25Z" fill="#49B8AE" stroke="#32666d" stroke-width="3.5"/>
+        <path d="M90 198 H180 M123 211 L159 210 M85 225 H151 M74 252 H102 M136 264 H181 M302 276 H361 M344 206 H392 M383 237 H412" stroke="#c7f2ed" stroke-width="4"/>
+        <path d="M119 241 H132 M191 282 H231 M345 250 H359 M390 223 H400" stroke="#357777" stroke-width="3.5"/>
+        <path d="M321 91 Q336 88 345 102 Q352 88 370 88 M369 67 Q379 65 385 74 Q390 64 400 63"/>
+        <path d="M257 61 L258 215"/>
+        <path d="M247 90 Q210 137 180 189 Q212 184 247 191Z M268 102 Q316 142 321 188 Q293 185 268 191Z" fill="#fffef9"/>
+        <path d="M256 63 L228 72 L257 80Z" fill="#49B8AE"/>
+        <path d="M171 206 Q247 210 338 205 Q328 226 312 233 Q253 236 195 233 Q180 226 171 206Z" fill="#fffaf0"/>
+        <path d="M185 224 Q247 227 323 224" stroke="#357777" stroke-width="4"/>
+        <path d="M163 236 Q254 234 333 236" stroke="#32666d"/>
+        <path d="M207 246 Q252 245 294 246 M231 258 H271" stroke="#c7f2ed"/>
+      </g>
+      <use xlink:href="#frame"/>
+      <use xlink:href="#chip" x="145" y="348" stroke-width="3.5" fill="#BCE4FB"/>
+      <use xlink:href="#chip" x="335" y="348" stroke-width="3.5" fill="#49B8AE"/>
+    </g>
+  </g>
+</svg>

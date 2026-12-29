@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">On a 12-hue HSL wheel, red, orange and yellow are 30° apart in sequence. Orange and blue are 180° apart.</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="5 10" fill="none"/>
+  <defs>
+    <path id="swatch" d="M-41 -174 Q-42 -179 -37 -180 Q0 -188 38 -180 Q43 -179 41 -173 L27 -116 Q26 -112 21 -113 Q0 -117 -22 -113 Q-27 -112 -28 -118Z"/>
+    <g id="wheel" stroke="none">
+      <use xlink:href="#swatch" transform="rotate(0)" fill="#ee4f4f"/>
+      <use xlink:href="#swatch" transform="rotate(30)" fill="#ee9e4f"/>
+      <use xlink:href="#swatch" transform="rotate(60)" fill="#eeee4f"/>
+      <use xlink:href="#swatch" transform="rotate(90)" fill="#9eee4f"/>
+      <use xlink:href="#swatch" transform="rotate(120)" fill="#4fee4f"/>
+      <use xlink:href="#swatch" transform="rotate(150)" fill="#4fee9e"/>
+      <use xlink:href="#swatch" transform="rotate(180)" fill="#4feeee"/>
+      <use xlink:href="#swatch" transform="rotate(210)" fill="#4f9eee"/>
+      <use xlink:href="#swatch" transform="rotate(240)" fill="#4f4fee"/>
+      <use xlink:href="#swatch" transform="rotate(270)" fill="#9e4fee"/>
+      <use xlink:href="#swatch" transform="rotate(300)" fill="#ee4fee"/>
+      <use xlink:href="#swatch" transform="rotate(330)" fill="#ee4f9e"/>
+    </g>
+    <g id="ray">
+      <use xlink:href="#swatch" stroke-width="5.5"/>
+      <path d="M0 0 Q-1 -72 0 -149"/>
+      <circle cy="-149" r="10" fill="#25252a" stroke="#fffaf0" stroke-width="4"/>
+    </g>
+    <g id="zero">
+      <path d="M0 -18 C-17 -18 -16 19 0 18 C16 18 16 -18 0 -18Z"/>
+      <circle cx="25" cy="-15" r="5.5" stroke-width="4.5"/>
+    </g>
+    <g id="thirty" stroke-width="6">
+      <path d="M-34 -14 C-21 -25 -6 -11 -23 -1 C-4 -1 -13 26 -34 15"/>
+      <use xlink:href="#zero" x="6"/>
+    </g>
+    <g id="opposite" stroke-width="6">
+      <path d="M-49 -8 L-38 -18 L-39 17 M-48 18 L-30 18 M-9 0 C-29 -7 -17 -25 -3 -17 C7 -11 -3 -3 -9 0 C-26 5 -21 21 -8 18 C5 17 5 4 -9 0Z"/>
+      <use xlink:href="#zero" x="23"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+    <g transform="translate(240 200)">
+      <use xlink:href="#wheel"/>
+      <use xlink:href="#ray"/>
+      <use xlink:href="#ray" transform="rotate(30)"/>
+      <use xlink:href="#ray" transform="rotate(60)"/>
+      <path d="M0 -58 Q17 -59 29 -50 Q44 -42 50 -29" stroke-width="4"/>
+      <circle r="6" fill="#25252a"/>
+      <use xlink:href="#thirty" transform="translate(-53 -41) scale(.85)"/>
+      <use xlink:href="#thirty" transform="translate(62 15) scale(.85)"/>
+    </g>
+    <g transform="translate(720 200)">
+      <use xlink:href="#wheel"/>
+      <use xlink:href="#ray" transform="rotate(30)"/>
+      <use xlink:href="#ray" transform="rotate(210)"/>
+      <circle r="6" fill="#25252a"/>
+      <path d="M-44 76 A88 88 0 0 1 44 -76" stroke-width="4"/>
+      <use xlink:href="#opposite" transform="translate(-34 -20) rotate(-60) scale(.95)"/>
+    </g>
+  </g>
+</svg>

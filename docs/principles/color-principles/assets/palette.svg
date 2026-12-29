@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">The Saturday ticket picks up the gold of the setting sun and the cream and charcoal of the piano keys</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="poster">
+        <path d="M30 91 Q140 88 249 91 L250 357 Q130 359 31 357Z" fill="#ffe3cf"/>
+        <circle cx="140" cy="202" r="90" fill="#ffd354" stroke="none"/>
+        <path d="M45 188 Q148 186 233 188 M43 205 H237 M45 222 H235" stroke="#ffe3cf" stroke-width="6"/>
+        <g transform="translate(77 155) rotate(-9)">
+          <path d="M0 0 V-35 L31 -39 V-7 M0 -28 L31 -32" stroke-width="5"/>
+          <ellipse cx="-7" cy="0" rx="8" ry="5" fill="#25252a"/>
+          <ellipse cx="24" cy="-7" rx="8" ry="5" fill="#25252a"/>
+        </g>
+        <path d="M209 158 L211 118 Q233 126 228 138" stroke-width="6"/>
+        <ellipse cx="202" cy="158" rx="9" ry="6" fill="#25252a" transform="rotate(-17 202 158)"/>
+        <path d="M71 295 Q78 242 131 239 Q199 235 208 295Z" fill="#ffae71"/>
+        <g transform="translate(139 210) rotate(-9) scale(1.59)" stroke-width="2.7">
+          <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffae71"/>
+          <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c"/>
+          <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="2.2"/>
+          <path d="M-13 0 v3 M13 0 v3" stroke-width="4.5"/>
+          <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8"/>
+          <path d="M-22 9 h4 M18 9 h4" stroke="#ee7855" stroke-width="4"/>
+        </g>
+        <path d="M122 256 L140 264 L157 256 L158 277 L140 269 L122 278Z" fill="#25252a" stroke-width="3"/>
+        <path d="M31 295 Q147 293 250 295 L250 357 Q130 359 31 357Z" fill="#fffaf0"/>
+        <path d="M62 295 V357 M93 295 V357 M124 295 V357 M156 295 V357 M188 295 V357 M219 295 V357" stroke-width="3"/>
+        <path d="M62 299 V323 M93 299 V323 M156 299 V323 M188 299 V323 M219 299 V323" stroke-width="13"/>
+        <path d="M72 296 C72 268 110 270 109 296 Q92 305 72 296Z M170 296 C169 272 207 268 208 296 Q188 305 170 296Z" fill="#ffe4bd"/>
+      </g>
+      <path id="ticket" d="M291 108 Q362 106 433 108 Q449 108 449 124 L448 257 C426 257 426 282 448 282 L449 324 Q449 340 433 340 Q357 342 291 340 Q276 340 276 324 L276 282 C298 282 298 257 276 257 L275 124 Q275 108 291 108Z"/>
+      <path id="band" d="M291 108 Q362 106 433 108 Q449 108 449 124 L449 192 Q356 194 275 192 L275 124 Q275 108 291 108Z"/>
+      <g id="details">
+        <use xlink:href="#ticket"/>
+        <path d="M275 192 Q356 194 449 192"/>
+        <path d="M20 4 C6 -6 -7 9 8 14 C31 19 19 37 1 27 M30 31 L41 1 L52 31 M34 21 H48 M57 2 H80 M68 2 V31" transform="translate(302 126) scale(1.5)" stroke-width="5.6"/>
+        <path d="M3 8 L12 1 L12 28 M4 28 H20 M34 29 C46 25 55 0 40 0 C26 0 26 22 46 14 M65 6 v1 M65 21 v1 M83 4 C98 -5 111 11 91 14 C112 13 103 35 83 26 M124 0 C111 0 110 28 123 29 C137 30 137 0 124 0Z" transform="translate(294 214)" stroke-width="5.6"/>
+        <path d="M301 270 H424" stroke-dasharray="5 8" stroke-width="3"/>
+        <g stroke-linecap="butt">
+          <path d="M300 291 V322 M318 291 V322 M345 291 V322 M355 291 V322 M384 291 V322 M404 291 V322 M424 291 V322" stroke-width="7"/>
+          <path d="M309 291 V322 M327 291 V322 M332 291 V322 M337 291 V322 M364 291 V322 M370 291 V322 M376 291 V322 M394 291 V322 M413 291 V322 M418 291 V322" stroke-width="3"/>
+        </g>
+      </g>
+    </defs>
+    <use xlink:href="#poster"/>
+    <use xlink:href="#ticket" fill="#e5eaff" stroke="none"/>
+    <use xlink:href="#band" fill="#75d4ff" stroke="none"/>
+    <use xlink:href="#details" stroke="#352a82"/>
+    <g transform="translate(480 0)">
+      <use xlink:href="#poster"/>
+      <use xlink:href="#ticket" fill="#fffaf0" stroke="none"/>
+      <use xlink:href="#band" fill="#ffd354" stroke="none"/>
+      <use xlink:href="#details"/>
+    </g>
+  </g>
+</svg>

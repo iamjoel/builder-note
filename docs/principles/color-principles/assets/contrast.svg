@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">White and charcoal lettering on the same gold background show how contrast affects readability</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="ticket" d="M291 108 Q362 106 433 108 Q449 108 449 124 L448 257 C426 257 426 282 448 282 L449 324 Q449 340 433 340 Q357 342 291 340 Q276 340 276 324 L276 282 C298 282 298 257 276 257 L275 124 Q275 108 291 108Z"/>
+      <path id="band" d="M291 108 Q362 106 433 108 Q449 108 449 124 L449 192 Q356 194 275 192 L275 124 Q275 108 291 108Z"/>
+      <g id="details">
+        <use xlink:href="#ticket"/>
+        <path d="M275 192 Q356 194 449 192"/>
+        <path d="M3 8 L12 1 L12 28 M4 28 H20 M34 29 C46 25 55 0 40 0 C26 0 26 22 46 14 M65 6 v1 M65 21 v1 M83 4 C98 -5 111 11 91 14 C112 13 103 35 83 26 M124 0 C111 0 110 28 123 29 C137 30 137 0 124 0Z" transform="translate(294 214)" stroke-width="5.6"/>
+        <path d="M301 270 H424" stroke-dasharray="5 8" stroke-width="3"/>
+        <g stroke-linecap="butt">
+          <path d="M300 291 V322 M318 291 V322 M345 291 V322 M355 291 V322 M384 291 V322 M404 291 V322 M424 291 V322" stroke-width="7"/>
+          <path d="M309 291 V322 M327 291 V322 M332 291 V322 M337 291 V322 M364 291 V322 M370 291 V322 M376 291 V322 M394 291 V322 M413 291 V322 M418 291 V322" stroke-width="3"/>
+        </g>
+      </g>
+      <path id="sat" d="M20 4 C6 -6 -7 9 8 14 C31 19 19 37 1 27 M30 31 L41 1 L52 31 M34 21 H48 M57 2 H80 M68 2 V31" transform="translate(302 126) scale(1.5)" stroke-width="5.6"/>
+      <g id="stub">
+        <use xlink:href="#ticket" stroke="none"/>
+        <use xlink:href="#band" fill="#ffd354" stroke="none"/>
+        <use xlink:href="#details" fill="none"/>
+      </g>
+    </defs>
+    <g transform="translate(240 225) scale(1.2) translate(-362 -224)">
+      <use xlink:href="#stub" fill="#fffaf0"/>
+      <use xlink:href="#sat" stroke="#ffffff"/>
+    </g>
+    <g transform="translate(720 225) scale(1.2) translate(-362 -224)">
+      <use xlink:href="#stub" fill="#fffaf0"/>
+      <use xlink:href="#sat" stroke="#25252a"/>
+    </g>
+  </g>
+</svg>

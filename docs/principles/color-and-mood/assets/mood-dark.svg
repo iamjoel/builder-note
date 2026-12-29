@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">A midnight magic show in deep blue and violet and a quiet photography gallery in charcoal and warm gray</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <defs>
+    <path id="frame" d="M62 29 Q242 26 418 29 Q436 29 435 47 L436 277 Q436 294 418 294 Q232 296 62 294 Q44 294 44 277 L45 46 Q45 29 62 29Z"/>
+    <clipPath id="crop"><use xlink:href="#frame"/></clipPath>
+    <path id="chip" d="M-72 -21 Q0 -23 72 -21 Q81 -21 81 -12 L82 12 Q82 21 72 21 L-72 21 Q-82 21 -81 12 L-82 -12 Q-82 -21 -72 -21Z"/>
+    <path id="star" d="M0 -17 Q2 -2 13 0 Q2 2 0 16 Q-2 2 -13 0 Q-2 -2 0 -17Z" fill="#fffaf0" stroke="#fffaf0" stroke-width="2"/>
+    <g id="curtain">
+      <path d="M40 24 L151 23 Q146 111 86 168 Q121 208 127 300 H38Z" fill="#403879"/>
+      <path d="M80 31 Q93 97 65 157 M121 32 Q120 98 77 158 M67 178 Q84 227 72 294 M81 178 Q111 237 102 294" stroke="#8372e3"/>
+      <path d="M46 156 Q66 164 92 156 L96 173 Q75 184 44 173Z" fill="#b5a8ff"/>
+    </g>
+    <g id="print">
+      <path d="M-75 -65 Q-3 -67 75 -65 L76 65 Q4 67 -75 65Z" fill="#fffaf0" stroke-width="7"/>
+      <path d="M-60 -50 H60 V48 H-60Z" fill="#c5bfb6" stroke="none"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#25252a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <g clip-path="url(#crop)">
+      <use xlink:href="#frame" fill="#192355"/>
+      <path d="M217 26 L263 26 L362 258 H119Z" fill="#8372e3" stroke="none"/>
+      <path d="M43 253 Q242 245 438 253 V299 H43Z" fill="#332d71"/>
+      <ellipse cx="240" cy="259" rx="121" ry="19" stroke="none" fill="#b7aaff"/>
+      <use xlink:href="#curtain"/>
+      <use xlink:href="#curtain" transform="translate(480 0) scale(-1 1)"/>
+      <use xlink:href="#star" x="166" y="86"/>
+      <use xlink:href="#star" x="307" y="139"/>
+      <use xlink:href="#star" transform="translate(138 193) scale(.65)"/>
+      <use xlink:href="#star" transform="translate(323 68) scale(.62)"/>
+      <path d="M144 138 h1 M184 51 h1 M344 180 h1 M295 87 h1" stroke="#b7aaff" stroke-width="7"/>
+      <ellipse cx="240" cy="257" rx="70" ry="9" fill="#403879" stroke="none"/>
+      <path d="M180 181 L191 249 Q240 265 289 249 L300 181Z" fill="#25252a"/>
+      <path d="M182 197 Q240 212 298 197 L295 217 Q240 232 185 217Z" fill="#8372e3"/>
+      <ellipse cx="240" cy="181" rx="84" ry="17" fill="#443884"/>
+      <ellipse cx="240" cy="180" rx="61" ry="10" fill="#192355"/>
+      <path d="M206 174 Q181 141 213 121 C170 62 202 33 230 113 L248 112 C259 23 305 38 267 120 Q301 142 276 175 Q245 194 206 174Z" fill="#fffaf0"/>
+      <path d="M216 101 L204 80 M263 99 L271 74" stroke="#b7aaff" stroke-width="7"/>
+      <path d="M221 142 v4 M260 142 v4" stroke-width="7"/>
+      <path d="M230 159 Q235 165 241 156 Q248 165 252 158 M237 153 H245 L241 157Z" stroke-width="3.5"/>
+      <path d="M192 188 C193 165 218 165 220 189 Q207 201 192 188Z M261 189 C262 166 288 165 289 187 Q276 201 261 189Z" fill="#fffaf0"/>
+    </g>
+    <use xlink:href="#frame"/>
+    <use xlink:href="#chip" x="145" y="348" fill="#192355" stroke-width="3.5"/>
+    <use xlink:href="#chip" x="335" y="348" fill="#8372e3" stroke-width="3.5"/>
+    <g transform="translate(480 0)">
+      <g clip-path="url(#crop)">
+        <use xlink:href="#frame" fill="#c5bfb6"/>
+        <path d="M127 28 L178 28 L249 229 H50Z M305 28 H357 L433 229 H232Z" fill="#e3ded6" stroke="none"/>
+        <path d="M43 232 Q241 229 441 232 V299 H43Z" fill="#9e978f"/>
+        <g transform="translate(151 116) scale(.9)">
+          <use xlink:href="#print"/>
+          <circle cx="29" cy="-24" r="15" fill="#fffaf0" stroke="none"/>
+          <path d="M-60 17 L-18 -32 L21 12 L46 -5 L60 7 V48 H-60Z" fill="#706d6c" stroke="none"/>
+          <path d="M-38 -8 L-18 -32 L1 -10 L-14 -14 L-21 -7 L-27 -14Z" fill="#fffaf0" stroke="none"/>
+          <path d="M-60 25 Q-26 33 18 14 L60 0 V48 H-60Z" fill="#25252a" stroke="none"/>
+        </g>
+        <g transform="translate(330 116) scale(.9)">
+          <use xlink:href="#print"/>
+          <path d="M-60 11 H60 V48 H-60Z" fill="#706d6c" stroke="none"/>
+          <path d="M-38 -27 Q-28 -29 -21 -19 Q-16 -31 -6 -32 M3 -10 Q9 -12 14 -5 Q19 -14 26 -14" stroke-width="3.5"/>
+          <path d="M-60 23 Q-31 32 -12 27 Q28 17 60 20 M-9 39 Q18 31 38 35" stroke="#fffaf0" stroke-width="3"/>
+          <path d="M-36 11 L-12 11 L-19 18 L-31 18Z M-23 4 V-10 L-33 4Z" fill="#25252a" stroke-width="2.5"/>
+        </g>
+        <g transform="translate(240 284) scale(.72) translate(-240 -284)">
+          <ellipse cx="239" cy="284" rx="69" ry="7" fill="#706d6c" stroke="none"/>
+          <path d="M255 270 Q295 294 319 258 C335 232 352 260 334 263" stroke-width="15"/>
+          <path d="M198 279 Q193 245 216 218 L263 218 Q285 247 281 279 Q243 287 198 279Z" fill="#25252a"/>
+          <path d="M197 182 L196 151 L221 168 Q238 163 256 168 L280 150 L280 182 Q300 229 240 232 Q179 230 197 182Z" fill="#25252a"/>
+          <path d="M199 202 l-14 -4 M199 211 l-15 4 M277 202 l16 -4 M277 211 l16 5"/>
+          <path d="M211 226 Q239 237 267 226" stroke="#c5bfb6" stroke-width="6"/>
+        </g>
+      </g>
+      <use xlink:href="#frame"/>
+      <use xlink:href="#chip" x="145" y="348" fill="#25252a" stroke-width="3.5"/>
+      <use xlink:href="#chip" x="335" y="348" fill="#c5bfb6" stroke-width="3.5"/>
+    </g>
+  </g>
+</svg>

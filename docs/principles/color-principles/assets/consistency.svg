@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Match seat colors to the legend — blue for section A and orange for section B</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="stage">
+        <use xlink:href="#cat" transform="translate(240 108) rotate(-7) scale(.83)"/>
+        <path d="M85 125 Q235 133 395 125 L383 145 Q238 156 97 145Z" fill="#fffef9"/>
+        <path d="M225 131 C224 116 202 115 203 131 Q212 137 225 131Z M255 131 C254 116 277 116 277 131 Q267 137 255 131Z" fill="#ffe4a7" stroke-width="3.5"/>
+        <g transform="translate(151 110) rotate(-7)" fill="#25252a">
+          <path d="M0 0 V-22 L23 -26 V-4 M0 -17 L23 -21" fill="none"/>
+          <ellipse cx="-5" cy="0" rx="6" ry="4"/>
+          <ellipse cx="18" cy="-4" rx="6" ry="4"/>
+        </g>
+        <path d="M320 107 L322 80 Q340 87 336 96" stroke-width="5"/>
+        <ellipse cx="314" cy="108" rx="7" ry="4" fill="#25252a" transform="rotate(-18 314 108)"/>
+      </g>
+      <path id="a" d="M-15 19 L-1 -19 Q0 -22 2 -18 L15 19 M-10 6 L10 6"/>
+      <path id="b" d="M-12 19 L-13 -19 C17 -25 19 -3 -1 -1 C21 -3 19 23 -12 19Z M-12 -1 H-1"/>
+      <g id="seat">
+        <path d="M-21 -2 Q-21 -23 -15 -24 Q0 -26 15 -24 Q21 -24 21 -2 L20 13 L-20 13Z"/>
+        <path d="M-24 -4 Q-19 -5 -16 -3 L-15 10 Q-2 9 15 10 L16 -3 Q20 -5 24 -4 L24 16 Q24 23 16 23 L-16 23 Q-24 23 -24 16Z"/>
+      </g>
+      <g id="section">
+        <use xlink:href="#seat" transform="translate(55 -7) rotate(4)"/>
+        <use xlink:href="#seat" transform="translate(118 -3) rotate(2)"/>
+        <use xlink:href="#seat" x="181"/>
+        <use xlink:href="#seat" x="299"/>
+        <use xlink:href="#seat" transform="translate(362 -3) rotate(-2)"/>
+        <use xlink:href="#seat" transform="translate(425 -7) rotate(-4)"/>
+      </g>
+      <g id="labels" stroke-width="8">
+        <use xlink:href="#a" x="240" y="201"/>
+        <use xlink:href="#b" x="240" y="274"/>
+      </g>
+      <g id="legend" transform="translate(0 351)">
+        <circle cx="143" cy="0" r="20" fill="#8acdf6"/>
+        <use xlink:href="#a" transform="translate(195 0) scale(.85)" stroke-width="7"/>
+        <circle cx="286" cy="0" r="20" fill="#ffb277"/>
+        <use xlink:href="#b" transform="translate(338 0) scale(.85)" stroke-width="7"/>
+      </g>
+      <g id="map">
+        <use xlink:href="#stage"/>
+        <use xlink:href="#legend"/>
+        <use xlink:href="#section" y="201" fill="#8acdf6"/>
+        <use xlink:href="#section" y="274" fill="#ffb277"/>
+      </g>
+    </defs>
+    <use xlink:href="#stage"/>
+    <use xlink:href="#legend"/>
+    <use xlink:href="#section" y="201" fill="#ffb277"/>
+    <use xlink:href="#section" y="274" fill="#8acdf6"/>
+    <use xlink:href="#labels"/>
+    <g transform="translate(480 0)">
+      <use xlink:href="#map"/>
+      <use xlink:href="#labels"/>
+    </g>
+  </g>
+</svg>

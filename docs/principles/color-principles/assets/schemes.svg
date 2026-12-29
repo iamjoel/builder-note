@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Four palettes for the same poster, from left to right — monochromatic, analogous, complementary, and triadic</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <defs>
+      <g id="sky">
+        <path d="M30 91 Q140 88 249 91 L250 357 Q130 359 31 357Z"/>
+        <circle cx="140" cy="202" r="90" fill="currentColor" stroke="none"/>
+        <path d="M45 185 Q148 183 233 185 V191 Q148 189 45 191Z M43 202 H237 V208 H43Z M45 219 H235 V225 H45Z" stroke="none"/>
+      </g>
+      <g id="notes">
+        <g transform="translate(77 155) rotate(-9)">
+          <path d="M0 0 V-35 L31 -39 V-7 M0 -28 L31 -32" stroke-width="5"/>
+          <ellipse cx="-7" cy="0" rx="8" ry="5" fill="#25252a"/>
+          <ellipse cx="24" cy="-7" rx="8" ry="5" fill="#25252a"/>
+        </g>
+        <path d="M209 158 L211 118 Q233 126 228 138" stroke-width="6"/>
+        <ellipse cx="202" cy="158" rx="9" ry="6" fill="#25252a" transform="rotate(-17 202 158)"/>
+      </g>
+      <g id="cat">
+        <path d="M71 295 Q78 242 131 239 Q199 235 208 295Z"/>
+        <g transform="translate(139 210) rotate(-9) scale(1.59)" stroke-width="2.7">
+          <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z"/>
+          <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="currentColor"/>
+          <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" fill="none" stroke-width="2.2"/>
+          <path d="M-13 0 v3 M13 0 v3" stroke-width="4.5"/>
+          <path fill="none" d="M-7 8 Q-4 14 0 8 Q4 14 7 8"/>
+        </g>
+      </g>
+      <path id="cheeks" transform="translate(139 210) rotate(-9) scale(1.59)" d="M-22 9 h4 M18 9 h4" stroke-width="4"/>
+      <g id="piano">
+        <path d="M122 256 L140 264 L157 256 L158 277 L140 269 L122 278Z" fill="#25252a" stroke-width="3"/>
+        <path d="M31 295 Q147 293 250 295 L250 357 Q130 359 31 357Z" fill="#fffaf0"/>
+        <path d="M62 295 V357 M93 295 V357 M124 295 V357 M156 295 V357 M188 295 V357 M219 295 V357" stroke-width="3"/>
+        <path d="M62 299 V323 M93 299 V323 M156 299 V323 M188 299 V323 M219 299 V323" stroke-width="13"/>
+      </g>
+      <path id="paws" d="M72 296 C72 268 110 270 109 296 Q92 305 72 296Z M170 296 C169 272 207 268 208 296 Q188 305 170 296Z"/>
+      <path id="chip" d="M-23 -22 Q0 -24 23 -22 Q29 -22 29 -15 L30 16 Q30 22 23 22 L-23 22 Q-30 22 -29 15 L-30 -15 Q-30 -22 -23 -22Z"/>
+    </defs>
+    <g transform="translate(126 157) scale(.91) translate(-140 -224)">
+      <use xlink:href="#sky" fill="#fcebd9" color="#ff8f1f"/>
+      <use xlink:href="#notes"/>
+      <use xlink:href="#cat" fill="#f4ba80" color="#a36b33"/>
+      <use xlink:href="#cheeks" stroke="#de9145"/>
+      <use xlink:href="#piano"/>
+      <use xlink:href="#paws" fill="#f9e0c7"/>
+    </g>
+    <g transform="translate(126 337)" stroke-width="3.5">
+      <use xlink:href="#chip" x="-70" fill="#fcebd9"/>
+      <use xlink:href="#chip" fill="#ff8f1f"/>
+      <use xlink:href="#chip" x="70" fill="#f4ba80"/>
+    </g>
+    <g transform="translate(362 157) scale(.91) translate(-140 -224)">
+      <use xlink:href="#sky" fill="#fccaca" color="#ffff47"/>
+      <use xlink:href="#notes"/>
+      <use xlink:href="#cat" fill="#ffb266" color="#a36b33"/>
+      <use xlink:href="#cheeks" stroke="#de9145"/>
+      <use xlink:href="#piano"/>
+      <use xlink:href="#paws" fill="#f9e0c7"/>
+    </g>
+    <g transform="translate(362 337)" stroke-width="3.5">
+      <use xlink:href="#chip" x="-70" fill="#fccaca"/>
+      <use xlink:href="#chip" fill="#ffff47"/>
+      <use xlink:href="#chip" x="70" fill="#ffb266"/>
+    </g>
+    <g transform="translate(598 157) scale(.91) translate(-140 -224)">
+      <use xlink:href="#sky" fill="#92bde8" color="#ff9124"/>
+      <use xlink:href="#notes"/>
+      <use xlink:href="#cat" fill="#fcc48d" color="#a36b33"/>
+      <use xlink:href="#cheeks" stroke="#de9145"/>
+      <use xlink:href="#piano"/>
+      <use xlink:href="#paws" fill="#f9e0c7"/>
+    </g>
+    <g transform="translate(598 337)" stroke-width="3.5">
+      <use xlink:href="#chip" x="-70" fill="#92bde8"/>
+      <use xlink:href="#chip" fill="#ff9124"/>
+      <use xlink:href="#chip" x="70" fill="#fcc48d"/>
+    </g>
+    <g transform="translate(834 157) scale(.91) translate(-140 -224)">
+      <use xlink:href="#sky" fill="#b3e6cc" color="#ff9c38"/>
+      <use xlink:href="#notes"/>
+      <use xlink:href="#cat" fill="#c7a1ec" color="#6b33a3"/>
+      <use xlink:href="#cheeks" stroke="#9145de"/>
+      <use xlink:href="#piano"/>
+      <use xlink:href="#paws" fill="#e0c7f9"/>
+    </g>
+    <g transform="translate(834 337)" stroke-width="3.5">
+      <use xlink:href="#chip" x="-70" fill="#b3e6cc"/>
+      <use xlink:href="#chip" fill="#ff9c38"/>
+      <use xlink:href="#chip" x="70" fill="#c7a1ec"/>
+    </g>
+  </g>
+</svg>

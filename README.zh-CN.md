@@ -9,6 +9,9 @@
     - [UI 设计的十个维度](docs/principles/ui-design-dimensions/README.zh-CN.md)
   - **排版时，文字和图片怎么摆？**
     - [设计四原则](docs/principles/design-principles/README.zh-CN.md)
+  - **颜色怎么选，用在哪里？**
+    - [如何配色](docs/principles/color-principles/README.zh-CN.md)
+    - [颜色给人什么感觉？](docs/principles/color-and-mood/README.zh-CN.md)
   - **排好后，怎么检查效果？**
     - [视觉设计五原则](docs/principles/visual-design-principles/README.zh-CN.md)
 - **审美参考** — 哪些作品打动了我，它们好在哪里。
