@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">An upload progress ring fills, then its stroke draws a check mark in the same spot.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .line { animation: progress 4s linear infinite }
+      .arrow { animation: upload 4s ease-in-out infinite }
+      .disc { animation: complete 4s ease-in-out infinite }
+    }
+    /* The first 691 units trace the ring. A 60-unit bridge leads to the check. */
+    @keyframes progress {
+      0%, 10%, 100% { stroke-dasharray: 0 1000; stroke-dashoffset: 0; opacity: 0 }
+      11% { stroke-dasharray: 17 1000; stroke-dashoffset: 0; opacity: 1 }
+      50%, 53% { stroke-dasharray: 691 1000; stroke-dashoffset: 0; opacity: 1 }
+      63%, 89% { stroke-dasharray: 170 1000; stroke-dashoffset: -751; opacity: 1 }
+      94% { stroke-dasharray: 170 1000; stroke-dashoffset: -751; opacity: 0 }
+    }
+    @keyframes upload {
+      0%, 10%, 100% { opacity: 1; transform: translateY(0) }
+      50% { opacity: 1; transform: translateY(-14px) }
+      55%, 94% { opacity: 0; transform: translateY(-28px) }
+      95% { opacity: 0; transform: translateY(12px) }
+    }
+    @keyframes complete {
+      0%, 53%, 97%, 100% { fill: #fffef9; stroke: #ddd6c9 }
+      63%, 89% { fill: #ffd354; stroke: #25252a }
+    }
+  </style>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g transform="translate(480 200)" fill="none" stroke="#25252a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <circle class="disc" r="110" fill="#ffd354"/>
+    <g class="arrow" opacity="0">
+      <path d="M-44 -3 L0 -48 L45 -3 L19 -3 L18 29 L-18 30 L-18 -3Z" fill="#ffd354" stroke-width="8"/>
+      <path d="M-57 35 L-57 44 Q-57 57 -43 57 Q1 58 43 57 Q57 57 57 44 L57 35" stroke-width="8"/>
+    </g>
+    <path class="line" d="M-110 0 A110 110 0 1 1 110 0 A110 110 0 1 1 -110 0 L-50 0 L-11 41 Q23 -1 57 -39" stroke-width="16" stroke-dasharray="170 1000" stroke-dashoffset="-751"/>
+  </g>
+</svg>

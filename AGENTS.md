@@ -19,6 +19,12 @@ Use **Principle → Practical steps → Real-world example → Illustration** fo
 3. **Real-world example.** Show how the change helps someone complete a specific task.
 4. **Illustration.** Place the before-and-after comparison directly below the example. Match its labels and visual changes to the text.
 
+### Curating excellent examples
+
+- **Group examples by the problem they solve.** State the reader’s question for each category. If an example serves several purposes, place it under its main one.
+- **Choose representative examples.** Start with familiar situations that cover the main uses of the topic. Within each category, pick examples that demonstrate different techniques. Before adding another, check what it teaches that the others do not.
+- **Explain the judgment.** Show the example in context, point out the detail that makes it work, and describe when the same technique could get in the way.
+
 ## Assets
 
 - **Note-specific assets** belong in the note's own `assets/` subdirectory, which sits alongside the English and Chinese Markdown files. Store all illustrations and attachments there. Both versions share these files using relative paths such as `./assets/scale.svg`.

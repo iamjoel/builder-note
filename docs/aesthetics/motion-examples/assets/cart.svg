@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">A miniature cat tote arcs into the cart. The basket dips as the count reaches one.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .pointer { animation: tap 4s ease-in-out infinite }
+      .flight { animation: across 4s linear infinite }
+      .bag { animation: arc 4s linear infinite }
+      .basket { animation: catch 4s ease-out infinite }
+      .count { animation: count 4s ease-out infinite }
+    }
+    @keyframes tap {
+      0%, 6%, 40%, 100% { transform: translate(282px, 320px) scale(.76) }
+      15%, 25% { transform: translate(230px, 312px) scale(.76) }
+      20% { transform: translate(230px, 312px) scale(.57) }
+    }
+    @keyframes across {
+      0%, 20% { transform: translateX(213px); opacity: 0 }
+      21% { opacity: 1 }
+      40%, 84% { transform: translateX(740px); opacity: 1 }
+      92%, 100% { transform: translateX(740px); opacity: 0 }
+    }
+    @keyframes arc {
+      0%, 20% { transform: translateY(170px) rotate(0deg) scale(.85); animation-timing-function: cubic-bezier(.33,.67,.67,1) }
+      29% { transform: translateY(72px) rotate(14deg) scale(.54); animation-timing-function: cubic-bezier(.33,0,.67,.33) }
+      40%, 100% { transform: translateY(223px) rotate(-6deg) scale(.37) }
+    }
+    @keyframes catch {
+      0%, 40%, 49%, 100% { transform: translateY(0) }
+      43% { transform: translateY(12px) }
+    }
+    @keyframes count {
+      0%, 40%, 94%, 100% { opacity: 0; transform: scale(.6) }
+      45%, 84% { opacity: 1; transform: scale(1) }
+    }
+  </style>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <path id="pointer" d="M0 0 L11 62 L24 48 L41 74 L56 64 L39 38 L60 34Z" fill="#fffef9" stroke-width="5"/>
+      <g id="tote">
+        <path d="M-36 -48 Q-37 -111 0 -111 Q36 -111 36 -48" stroke-width="9"/>
+        <path d="M-81 -56 Q0 -54 81 -56 L73 70 Q73 86 56 86 L-56 87 Q-72 87 -73 71Z" fill="#ffe1b6"/>
+        <path d="M-79 -33 Q-1 -30 79 -33" stroke-width="4" stroke-dasharray="6 9"/>
+        <use xlink:href="#cat" transform="translate(0 26) scale(1.34)" stroke-width="4"/>
+      </g>
+    </defs>
+    <path d="M305 117 Q501 -7 696 179" stroke="#c9bead" stroke-width="5" stroke-dasharray="4 15"/>
+    <use xlink:href="#tote" x="213" y="170"/>
+    <path d="M155 283 Q213 282 272 283 C307 283 307 339 272 339 L155 340 C117 340 117 284 155 283Z" fill="#ffd354"/>
+    <path d="M198 311 H228 M213 297 V326" stroke-width="7"/>
+    <g class="pointer" transform="translate(282 320) scale(.76)">
+      <use xlink:href="#pointer"/>
+    </g>
+    <g class="basket">
+      <path d="M562 129 L611 128 Q621 128 625 142 L667 285 Q671 301 685 301 L824 301" stroke-width="9"/>
+      <path d="M635 177 Q741 174 851 177 L824 268 L663 270Z" fill="#ffe9a1" stroke-width="8"/>
+      <g class="flight" transform="translate(740 0)">
+        <g class="bag" transform="translate(0 223) rotate(-6) scale(.37)">
+          <use xlink:href="#tote"/>
+        </g>
+      </g>
+      <path d="M665 270 L823 268 M651 228 L685 228 M793 228 L835 228" stroke-width="6"/>
+      <circle cx="691" cy="329" r="13" fill="#25252a"/>
+      <circle cx="803" cy="329" r="13" fill="#25252a"/>
+      <g transform="translate(847 151)">
+        <g class="count">
+          <circle r="40" fill="#ffd354"/>
+          <path d="M-12 -8 L1 -19 L1 18 M-12 18 H15" stroke-width="8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

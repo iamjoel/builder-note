@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Dragging the cat to the bottom moves the rabbit and the bear up one row each before the pointer lets go.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .items { animation: reset 4s linear infinite }
+      .floating { animation: move 4s linear infinite }
+      .card { animation: lift 4s ease-in-out infinite }
+      .shadow { animation: shadow 4s ease-in-out infinite }
+      .bunny { animation: first 4s ease-in-out infinite }
+      .bear { animation: second 4s ease-in-out infinite }
+      .pointer { animation: grab 4s ease-in-out infinite }
+      @keyframes reset {
+        0%, 81%, 100% { opacity: 1 }
+        87%, 89% { opacity: 0 }
+      }
+      @keyframes move {
+        0%, 18%, 89%, 100% { transform: translateY(-118px) }
+        60%, 87% { transform: translateY(118px) }
+      }
+      @keyframes lift {
+        0%, 14%, 63%, 100% { transform: translateX(0) rotate(0) }
+        20%, 55% { transform: translateX(54px) rotate(-1.5deg) }
+      }
+      @keyframes shadow {
+        0%, 14%, 63%, 100% { opacity: 0 }
+        20%, 55% { opacity: .22 }
+      }
+      @keyframes first {
+        0%, 27%, 89%, 100% { transform: translateY(0) }
+        34%, 87% { transform: translateY(-118px) }
+      }
+      @keyframes second {
+        0%, 48%, 89%, 100% { transform: translateY(118px) }
+        55%, 87% { transform: translateY(0) }
+      }
+      @keyframes grab {
+        0%, 5%, 70%, 100% { opacity: 0 }
+        12%, 60% { opacity: 1 }
+      }
+    }
+  </style>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="bear">
+        <path d="M-31 -6 C-53 -23 -25 -42 -16 -23 Q0 -29 15 -23 C29 -45 51 -19 31 -6 C42 19 20 29 0 29 C-24 29 -41 17 -31 -6Z" fill="#c6936e"/>
+        <ellipse cy="10" rx="15" ry="12" fill="#ffe2b4" stroke="none"/>
+        <path d="M-13 -3 v3 M13 -3 v3" stroke-width="5.5"/>
+        <path d="M-3 6 Q0 4 3 6 L0 8Z" fill="#25252a"/>
+        <path d="M0 10 L0 13 M-5 13 Q0 17 5 13" stroke-width="2.7"/>
+      </g>
+      <g id="bunny">
+        <path d="M-22 -11 C-37 -49 -15 -55 -9 -17 L6 -17 C11 -54 34 -53 21 -11 C39 2 33 29 1 29 C-30 30 -41 4 -22 -11Z" fill="#fff"/>
+        <path d="M-20 -30 l3 11 M17 -30 l-3 11 M-21 11 h4 M17 11 h4" stroke="#f09880" stroke-width="5"/>
+        <path d="M-11 2 v3 M11 2 v3" stroke-width="5"/>
+        <path d="M-3 8 l6 5 M3 8 l-6 5" stroke-width="2.8"/>
+      </g>
+      <path id="pointer" d="M0 0 L11 62 L24 48 L41 74 L56 64 L39 38 L60 34Z" fill="#fffef9" stroke-width="5"/>
+      <g id="cat-item">
+        <use xlink:href="#cat" x="-196" y="3"/>
+        <path d="M-116 -15 Q-55 -17 14 -15" stroke-width="15"/>
+        <path d="M-118 17 Q8 15 154 17" stroke="#928e86" stroke-width="10"/>
+      </g>
+      <g id="bunny-item">
+        <use xlink:href="#bunny" x="-196" y="10"/>
+        <path d="M-116 -15 Q-22 -14 78 -15" stroke-width="15"/>
+        <path d="M-118 17 Q0 18 102 17" stroke="#928e86" stroke-width="10"/>
+      </g>
+      <g id="bear-item">
+        <use xlink:href="#bear" x="-196"/>
+        <path d="M-116 -15 Q-41 -13 48 -15" stroke-width="15"/>
+        <path d="M-118 17 Q0 16 172 17" stroke="#928e86" stroke-width="10"/>
+      </g>
+      <path id="row" d="M-254 -49 Q0 -51 254 -49 Q270 -49 270 -32 L270 32 Q270 49 254 49 Q0 51 -254 49 Q-270 49 -270 32 L-270 -32 Q-270 -49 -254 -49Z" stroke-width="5"/>
+      <path id="handle" d="M204 -9 L238 -9 M204 8 L238 8" stroke-width="7"/>
+    </defs>
+    <g class="items" transform="translate(480 200)">
+      <g class="bunny" transform="translate(0 -118)">
+        <use xlink:href="#row" fill="#fffef9"/>
+        <use xlink:href="#bunny-item"/>
+        <use xlink:href="#handle"/>
+      </g>
+      <g class="bear">
+        <use xlink:href="#row" fill="#fffef9"/>
+        <use xlink:href="#bear-item"/>
+        <use xlink:href="#handle"/>
+      </g>
+      <g class="floating" transform="translate(0 118)">
+        <g class="card">
+          <use class="shadow" xlink:href="#row" x="-9" y="10" fill="#25252a" opacity="0"/>
+          <use xlink:href="#row" fill="#ffd354"/>
+          <use xlink:href="#cat-item"/>
+          <use xlink:href="#handle"/>
+          <use class="pointer" xlink:href="#pointer" x="220" y="0" opacity="0"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

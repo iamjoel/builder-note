@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">The cat thumbnail grows from the left into a full photo and returns to its original place.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .gallery { animation: dim 4s ease-in-out infinite }
+      .photo { animation: open 4s cubic-bezier(.4,0,.15,1) infinite }
+      .pointer { animation: tap 4s ease-in-out infinite }
+      @keyframes dim {
+        0%, 20%, 89%, 100% { opacity: 1 }
+        39%, 69% { opacity: 0 }
+      }
+      @keyframes open {
+        0%, 20%, 89%, 100% { transform: translate(204px,200px) scale(1) }
+        40%, 69% { transform: translate(480px,200px) scale(2) }
+      }
+      @keyframes tap {
+        0%, 96%, 100% { transform: translate(342px,314px); opacity: 0 }
+        7% { opacity: 1 }
+        16% { transform: translate(267px,228px) }
+        20% { transform: translate(267px,228px) scale(.8); opacity: 1 }
+        25%, 90% { transform: translate(267px,228px); opacity: 0 }
+      }
+    }
+  </style>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="bear">
+        <path d="M-31 -6 C-53 -23 -25 -42 -16 -23 Q0 -29 15 -23 C29 -45 51 -19 31 -6 C42 19 20 29 0 29 C-24 29 -41 17 -31 -6Z" fill="#c6936e"/>
+        <ellipse cy="10" rx="15" ry="12" fill="#ffe2b4" stroke="none"/>
+        <path d="M-13 -3 v3 M13 -3 v3" stroke-width="5.5"/>
+        <path d="M-3 6 Q0 4 3 6 L0 8Z" fill="#25252a"/>
+        <path d="M0 10 L0 13 M-5 13 Q0 17 5 13" stroke-width="2.7"/>
+      </g>
+      <g id="bunny">
+        <path d="M-22 -11 C-37 -49 -15 -55 -9 -17 L6 -17 C11 -54 34 -53 21 -11 C39 2 33 29 1 29 C-30 30 -41 4 -22 -11Z" fill="#fff"/>
+        <path d="M-20 -30 l3 11 M17 -30 l-3 11 M-21 11 h4 M17 11 h4" stroke="#f09880" stroke-width="5"/>
+        <path d="M-11 2 v3 M11 2 v3" stroke-width="5"/>
+        <path d="M-3 8 l6 5 M3 8 l-6 5" stroke-width="2.8"/>
+      </g>
+      <path id="pointer" d="M0 0 L11 62 L24 48 L41 74 L56 64 L39 38 L60 34Z" fill="#fffef9" stroke-width="5"/>
+      <path id="print" d="M-111 -82 Q0 -84 111 -82 Q124 -82 124 -68 L123 68 Q124 82 111 82 Q0 84 -111 82 Q-124 82 -124 68 L-124 -68 Q-124 -82 -111 -82Z"/>
+      <path id="cloud" d="M-24 5 Q-25 -5 -14 -6 C-12 -24 9 -22 11 -9 Q25 -12 25 5Z" stroke="none" fill="#fffef9"/>
+      <g id="portrait">
+        <use xlink:href="#print" fill="#ffe1cb"/>
+        <circle cx="76" cy="-42" r="23" fill="#ffd354" stroke="none"/>
+        <use xlink:href="#cloud" transform="translate(-75 -43) scale(1.2)"/>
+        <path d="M-124 18 Q-56 -11 7 19 Q60 1 123 7 L123 68 Q124 82 111 82 Q0 84 -111 82 Q-124 82 -124 68Z" fill="#ef9a6b" stroke="none"/>
+        <path d="M-49 71 Q-40 22 0 24 Q37 22 51 71" fill="#ffcc65"/>
+        <use xlink:href="#cat" transform="translate(0 -4) rotate(-7) scale(1.32)" stroke-width="3.2"/>
+        <path d="M-124 55 Q-61 38 18 55 Q81 65 123 46 L123 68 Q124 82 111 82 Q0 84 -111 82 Q-124 82 -124 68Z" fill="#ffd354"/>
+        <use xlink:href="#print"/>
+      </g>
+    </defs>
+    <g class="gallery" opacity="0">
+      <g transform="translate(480 200)">
+        <use xlink:href="#print" fill="#b2dce4"/>
+        <use xlink:href="#cloud" x="-74" y="-37"/>
+        <use xlink:href="#cloud" x="79" y="20"/>
+        <use xlink:href="#bunny" transform="translate(0 14) scale(1.45)" stroke-width="3"/>
+      </g>
+      <g transform="translate(756 200)">
+        <use xlink:href="#print" fill="#c5dfc0"/>
+        <path d="M-100 23 L-78 -32 L-55 23Z M59 12 L77 -30 L94 12Z" fill="#86b392" stroke="none"/>
+        <use xlink:href="#bear" transform="scale(1.42)" stroke-width="3"/>
+      </g>
+    </g>
+    <use class="photo" xlink:href="#portrait" transform="translate(480 200) scale(2)"/>
+    <use class="pointer" xlink:href="#pointer" opacity="0"/>
+  </g>
+</svg>

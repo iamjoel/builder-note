@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">A notification switch slides right to turn on. A check mark replaces the cross and the track turns yellow.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .knob { animation: toggle 4s ease-in-out infinite }
+      .track { animation: tint 4s linear infinite }
+      .off { animation: off 4s linear infinite }
+      .on { animation: on 4s linear infinite }
+      .cursor { animation: tap 4s ease-in-out infinite }
+    }
+    @keyframes toggle {
+      0%, 24%, 91%, 100% { transform: translateX(-83px) }
+      30%, 85% { transform: translateX(83px) }
+    }
+    @keyframes tint {
+      0%, 24%, 91%, 100% { fill: #d6d2ca }
+      30%, 85% { fill: #ffd354 }
+    }
+    @keyframes off {
+      0%, 24%, 91%, 100% { opacity: 1 }
+      27%, 88% { opacity: 0 }
+    }
+    @keyframes on {
+      0%, 27%, 88%, 100% { opacity: 0 }
+      30%, 85% { opacity: 1 }
+    }
+    @keyframes tap {
+      0%, 6%, 50%, 68%, 99%, 100% { transform: translate(691px, 289px) }
+      21%, 29% { transform: translate(547px, 233px) }
+      24% { transform: translate(547px, 233px) scale(.83) }
+      82%, 89% { transform: translate(654px, 233px) }
+      85% { transform: translate(654px, 233px) scale(.83) }
+    }
+  </style>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <path id="pointer" d="M0 0 L11 62 L24 48 L41 74 L56 64 L39 38 L60 34Z" fill="#fffef9" stroke-width="5"/>
+      <g id="bell">
+        <path d="M-21 43 C-23 86 22 85 21 43 M-10 -53 C-12 -78 14 -78 11 -53" fill="#ffd354"/>
+        <path d="M-59 39 C-59 27 -45 27 -45 2 Q-46 -52 -1 -54 Q47 -55 45 1 C46 27 60 28 60 39 Q61 46 48 46 Q0 48 -50 46 Q-60 45 -59 39Z" fill="#fffef9"/>
+        <path d="M-26 -12 Q-25 -28 -10 -33" stroke-width="6"/>
+        <path class="on" d="M-69 -15 Q-71 -40 -49 -57 M70 -16 Q69 -40 51 -56" stroke-width="7"/>
+      </g>
+    </defs>
+    <use xlink:href="#bell" x="283" y="190"/>
+    <g transform="translate(580 190)">
+      <path class="track" d="M-83 -85 Q-3 -87 83 -85 C194 -86 198 86 83 85 Q-5 87 -83 85 C-195 84 -197 -85 -83 -85Z" fill="#ffd354"/>
+      <g class="knob" transform="translate(83 0)">
+        <path d="M0 -64 C86 -64 85 64 0 64 C-86 64 -84 -63 0 -64Z" fill="#fffef9"/>
+        <path class="off" d="M-20 -21 L19 21 M21 -21 L-21 20" stroke-width="10" opacity="0"/>
+        <path class="on" d="M-26 -1 L-8 19 Q9 0 27 -21" stroke-width="11"/>
+      </g>
+    </g>
+    <use class="cursor" xlink:href="#pointer" transform="translate(691 289)"/>
+  </g>
+</svg>

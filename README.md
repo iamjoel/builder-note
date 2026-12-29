@@ -18,6 +18,7 @@ My notes on content creation, with a focus on AI-generated content (AIGC).
     - [Five Principles of Visual Design](docs/principles/visual-design-principles/README.md)
 - **Aesthetics** — Creative work that stays with me and why.
   - [How 37signals Writes](docs/aesthetics/37signals-writing.md)
+  - [Motion Design in Practice](docs/aesthetics/motion-examples/README.md)
 - **Resources** — Tools, prompts, and workflows I keep coming back to.
   - [Creative Tools](docs/resources/tools.md)
 

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Pulling the list down exposes a refresh arrow. It springs back on release and settles while the arrow turns.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .pull { animation: pull 4s ease-in-out infinite }
+      .arrow { animation: spin 4s ease-in-out infinite }
+      .pointer { animation: drag 4s ease-in-out infinite }
+      @keyframes pull {
+        0%, 15%, 83%, 100% { transform: translateY(0) }
+        39% { transform: translateY(142px) }
+        46% { transform: translateY(82px) }
+        52% { transform: translateY(99px) }
+        57%, 72% { transform: translateY(94px) }
+      }
+      @keyframes spin {
+        0%, 39% { transform: rotate(0) }
+        72%, 100% { transform: rotate(360deg) }
+      }
+      @keyframes drag {
+        0%, 8%, 100% { transform: translate(130px,-55px) scale(1); opacity: 0 }
+        15% { transform: translate(130px,-55px) scale(.88); opacity: 1 }
+        39% { transform: translate(130px,87px) scale(.88); opacity: 1 }
+        46%, 87% { transform: translate(130px,87px) scale(1); opacity: 0 }
+      }
+    }
+  </style>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="bear">
+        <path d="M-31 -6 C-53 -23 -25 -42 -16 -23 Q0 -29 15 -23 C29 -45 51 -19 31 -6 C42 19 20 29 0 29 C-24 29 -41 17 -31 -6Z" fill="#c6936e"/>
+        <ellipse cy="10" rx="15" ry="12" fill="#ffe2b4" stroke="none"/>
+        <path d="M-13 -3 v3 M13 -3 v3" stroke-width="5.5"/>
+        <path d="M-3 6 Q0 4 3 6 L0 8Z" fill="#25252a"/>
+        <path d="M0 10 L0 13 M-5 13 Q0 17 5 13" stroke-width="2.7"/>
+      </g>
+      <g id="bunny">
+        <path d="M-22 -11 C-37 -49 -15 -55 -9 -17 L6 -17 C11 -54 34 -53 21 -11 C39 2 33 29 1 29 C-30 30 -41 4 -22 -11Z" fill="#fff"/>
+        <path d="M-20 -30 l3 11 M17 -30 l-3 11 M-21 11 h4 M17 11 h4" stroke="#f09880" stroke-width="5"/>
+        <path d="M-11 2 v3 M11 2 v3" stroke-width="5"/>
+        <path d="M-3 8 l6 5 M3 8 l-6 5" stroke-width="2.8"/>
+      </g>
+      <path id="pointer" d="M0 0 L11 62 L24 48 L41 74 L56 64 L39 38 L60 34Z" fill="#fffef9" stroke-width="5"/>
+      <clipPath id="window">
+        <rect x="-282" y="-170" width="564" height="340" rx="24"/>
+      </clipPath>
+      <path id="frame" d="M-255 -170 Q0 -172 256 -170 Q282 -170 282 -145 L281 145 Q282 170 256 170 Q0 172 -256 170 Q-282 170 -282 145 L-282 -145 Q-282 -170 -255 -170Z" stroke-width="6"/>
+      <g id="cat-item">
+        <use xlink:href="#cat" x="-196" y="3"/>
+        <path d="M-116 -15 Q-55 -17 14 -15" stroke-width="15"/>
+        <path d="M-118 17 Q8 15 154 17" stroke="#928e86" stroke-width="10"/>
+      </g>
+      <g id="bunny-item">
+        <use xlink:href="#bunny" x="-196" y="10"/>
+        <path d="M-116 -15 Q-22 -14 78 -15" stroke-width="15"/>
+        <path d="M-118 17 Q0 18 102 17" stroke="#928e86" stroke-width="10"/>
+      </g>
+      <g id="bear-item">
+        <use xlink:href="#bear" x="-196"/>
+        <path d="M-116 -15 Q-41 -13 48 -15" stroke-width="15"/>
+        <path d="M-118 17 Q0 16 172 17" stroke="#928e86" stroke-width="10"/>
+      </g>
+      <path id="chevron" d="M218 -12 L231 0 L218 12" stroke-width="7"/>
+      <g id="list">
+        <use xlink:href="#cat-item" y="-106"/>
+        <use xlink:href="#bunny-item"/>
+        <use xlink:href="#bear-item" y="106"/>
+        <path d="M-241 -53 Q10 -51 239 -53 M-241 53 Q0 51 240 53" stroke="#ded9cb" stroke-width="3"/>
+        <use xlink:href="#chevron" y="-106"/>
+        <use xlink:href="#chevron"/>
+        <use xlink:href="#chevron" y="106"/>
+      </g>
+    </defs>
+    <g transform="translate(480 200)">
+      <use xlink:href="#frame" fill="#fffef9"/>
+      <g clip-path="url(#window)">
+        <g class="pull" transform="translate(0 94)">
+          <g transform="translate(0 -217)">
+            <circle r="36" fill="#ffd354"/>
+            <path class="arrow" d="M14 14 A20 20 0 1 1 17 -10 L6 -11 M17 -10 L18 -21" stroke-width="6"/>
+          </g>
+          <use xlink:href="#list"/>
+        </g>
+        <use class="pointer" xlink:href="#pointer" opacity="0"/>
+      </g>
+      <use xlink:href="#frame"/>
+    </g>
+  </g>
+</svg>

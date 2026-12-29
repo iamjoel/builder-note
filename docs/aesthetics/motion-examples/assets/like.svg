@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">A tap turns the heart red. It springs up as stars and dots scatter, then settles while the red fill stays.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .cursor { animation: tap 4s ease-in-out infinite }
+      .heart { animation: pop 4s ease-in-out infinite }
+      .shine { animation: shine 4s linear infinite }
+      .burst { animation: scatter 4s ease-out infinite }
+      .rays { animation: rays 4s ease-out infinite }
+    }
+    @keyframes tap {
+      0%, 6%, 43%, 100% { transform: translate(626px, 268px) }
+      20%, 26% { transform: translate(537px, 222px) }
+      23% { transform: translate(537px, 222px) scale(.8) }
+    }
+    @keyframes pop {
+      0%, 19%, 100% { transform: scale(1); fill: #fffef9 }
+      23% { transform: scale(.86); fill: #fffef9 }
+      29% { transform: translateY(-24px) scale(1.19) rotate(-5deg); fill: #f36b61 }
+      35% { transform: translateY(3px) scale(.95) rotate(2deg); fill: #f36b61 }
+      40%, 90% { transform: scale(1); fill: #f36b61 }
+    }
+    @keyframes shine {
+      0%, 23%, 100% { opacity: 0 }
+      29%, 90% { opacity: 1 }
+    }
+    @keyframes scatter {
+      0%, 23% { transform: scale(.4); opacity: 0 }
+      28% { opacity: 1 }
+      37% { transform: scale(1); opacity: 1 }
+      47%, 100% { transform: scale(1.15); opacity: 0 }
+    }
+    @keyframes rays {
+      0%, 24% { transform: scale(.54); opacity: 0 }
+      30% { transform: scale(1); opacity: 1 }
+      38%, 100% { transform: scale(1.2); opacity: 0 }
+    }
+  </style>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="7">
+    <defs>
+      <path id="pointer" d="M0 0 L11 62 L24 48 L41 74 L56 64 L39 38 L60 34Z" fill="#fffef9" stroke-width="5"/>
+      <path id="star" d="M0 -22 Q3 -3 18 0 Q3 4 0 22 Q-4 4 -18 0 Q-3 -3 0 -22Z" fill="#ffd354" stroke-width="4.8"/>
+    </defs>
+    <g transform="translate(480 200)">
+      <g class="burst" stroke-width="4.5">
+        <use xlink:href="#star" transform="translate(-202 -86) rotate(-12)"/>
+        <use xlink:href="#star" transform="translate(188 -68) rotate(14) scale(1.16)"/>
+        <use xlink:href="#star" transform="translate(-128 116) rotate(8) scale(.76)"/>
+        <circle cx="-258" cy="23" r="10" fill="#f36b61"/>
+        <circle cx="-115" cy="-138" r="8" fill="#ffd354"/>
+        <circle cx="105" cy="-136" r="8" fill="#f36b61"/>
+        <circle cx="245" cy="17" r="12" fill="#ffd354"/>
+        <circle cx="94" cy="130" r="9" fill="#f36b61"/>
+      </g>
+      <g class="rays" opacity="0" stroke-width="8">
+        <path d="M-167 -8 l-43 -5 M-145 46 l-39 20 M167 -5 l39 -8 M138 46 l37 19" stroke="#ee8655"/>
+        <path d="M-38 -112 l-12 -31 M31 -112 l9 -22 M-65 113 l-13 23 M46 116 l11 19" stroke="#edab23"/>
+      </g>
+      <g class="heart" fill="#f36b61" stroke-width="9">
+        <path d="M0 -42 C-27 -103 -111 -86 -107 -22 C-104 20 -55 60 -1 98 Q5 101 12 94 C57 58 108 18 107 -26 C105 -86 29 -101 0 -42Z"/>
+        <path class="shine" d="M-81 -20 Q-81 -48 -55 -52" fill="none" stroke="#fffaf0" stroke-width="10"/>
+      </g>
+    </g>
+    <use xlink:href="#pointer" class="cursor" transform="translate(626 268)"/>
+  </g>
+</svg>

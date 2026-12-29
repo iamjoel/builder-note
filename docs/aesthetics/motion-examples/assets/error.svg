@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">An incomplete email address shakes briefly. A warning and the example cat@example.com remain visible.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .field { animation: shake 4s ease-in-out infinite }
+      .outline { animation: invalid 4s linear infinite }
+      .hint { animation: explain 4s linear infinite }
+    }
+    @keyframes shake {
+      0%, 25%, 33%, 100% { transform: translateX(0) }
+      26% { transform: translateX(-14px) }
+      28% { transform: translateX(12px) }
+      30% { transform: translateX(-8px) }
+      32% { transform: translateX(4px) }
+    }
+    @keyframes invalid {
+      0%, 25%, 95%, 100% { stroke: #25252a }
+      27%, 90% { stroke: #c63b36 }
+    }
+    @keyframes explain {
+      0%, 25%, 95%, 100% { opacity: 0 }
+      29%, 90% { opacity: 1 }
+    }
+  </style>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <path id="c" d="M16 3 C9 -4 1 2 1 10 C1 20 10 23 17 17"/>
+      <path id="a" d="M17 5 C13 -5 1 1 1 11 C1 24 13 23 17 13 M17 1 L18 20"/>
+      <path id="at" d="M24 5 C18 -2 10 4 10 11 C11 19 21 19 24 11 M25 2 Q21 22 30 16 C40 8 32 -9 18 -7 C-5 -5 -5 30 16 30 Q23 30 29 26"/>
+      <path id="e" d="M2 10 Q11 11 17 9 C17 -4 1 -3 1 11 C1 20 10 24 18 17"/>
+      <path id="m" d="M1 1 L2 20 M2 8 C4 -3 14 -3 14 6 L14 20 M14 9 C17 -4 28 -2 28 7 L28 20"/>
+      <g id="address">
+        <use xlink:href="#c"/>
+        <use xlink:href="#a" x="24"/>
+        <path d="M56 -7 L56 14 Q56 23 64 19 M49 1 L65 1"/>
+        <use xlink:href="#at" x="72"/>
+      </g>
+      <g id="domain">
+        <use xlink:href="#e"/>
+        <path d="M25 1 L41 20 M41 0 L25 21"/>
+        <use xlink:href="#a" x="48"/>
+        <use xlink:href="#m" x="72"/>
+        <path d="M109 1 L110 29 M110 6 C115 -4 127 0 126 10 C126 20 116 24 110 16 M135 -8 L135 19"/>
+        <use xlink:href="#e" x="143"/>
+        <path d="M170 19 v.5" stroke-width="6"/>
+        <use xlink:href="#c" x="178"/>
+        <path d="M211 0 C199 0 199 21 211 21 C223 21 224 0 211 0Z"/>
+        <use xlink:href="#m" x="227"/>
+      </g>
+    </defs>
+    <g class="field">
+      <path class="outline" d="M199 73 Q480 70 761 73 Q801 73 801 111 L802 204 Q803 241 761 241 Q480 243 199 241 Q158 241 158 205 L159 111 Q159 73 199 73Z" fill="#fffef9" stroke="#c63b36" stroke-width="8"/>
+      <g transform="translate(248 158)" stroke-width="6.5">
+        <path d="M-37 -30 Q2 -31 37 -30 Q47 -30 47 -20 L47 20 Q47 30 37 30 L-37 30 Q-47 30 -47 20 L-47 -20 Q-47 -30 -37 -30Z" fill="#ffd354"/>
+        <path d="M-43 -25 L-5 4 Q0 8 6 4 L43 -25"/>
+      </g>
+      <use xlink:href="#address" transform="translate(343 135) scale(2.05)"/>
+      <g class="hint" transform="translate(723 157)">
+        <circle r="35" fill="#c63b36" stroke="none"/>
+        <path d="M0 -17 L0 4 M0 16 v.5" stroke="#fffef9" stroke-width="8"/>
+      </g>
+    </g>
+    <g class="hint">
+      <path d="M207 278 L207 297 Q207 308 220 308 L261 308 M247 294 L262 308 L247 322" stroke="#c63b36" stroke-width="7"/>
+      <g transform="translate(293 294) scale(1.31)">
+        <use xlink:href="#address"/>
+        <use xlink:href="#domain" x="115"/>
+      </g>
+    </g>
+  </g>
+</svg>

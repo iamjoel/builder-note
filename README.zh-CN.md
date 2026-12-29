@@ -18,6 +18,7 @@
     - [视觉设计五原则](docs/principles/visual-design-principles/README.zh-CN.md)
 - **审美参考** — 哪些作品打动了我，它们好在哪里。
   - [37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md)
+  - [优秀动效赏析](docs/aesthetics/motion-examples/README.zh-CN.md)
 - **实用资源** — 值得反复使用的工具、提示词和工作流。
   - [创作工具](docs/resources/tools.zh-CN.md)
 

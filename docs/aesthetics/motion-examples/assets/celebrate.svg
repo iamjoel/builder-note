@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">The final task gets a check, then a tabby jumps for joy, lands and waves beside the completed list.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .last { animation: fill-box 4s linear infinite }
+      .mark { stroke-dasharray: 64 80; animation: check 4s ease-in-out infinite }
+      .standing { animation: wait 4s step-end infinite }
+      .jumping { animation: leap 4s step-end infinite }
+      .waving { animation: wave 4s step-end infinite }
+      .cat { animation: jump 4s ease-in-out infinite }
+      .shadow { animation: shrink 4s ease-in-out infinite }
+      .sparks { animation: sparkle 4s ease-out infinite }
+    }
+    @keyframes fill-box {
+      0%, 18%, 100% { fill: #fffef9 }
+      22%, 91% { fill: #ffd354 }
+    }
+    @keyframes check {
+      0%, 18%, 100% { stroke-dashoffset: 70 }
+      24%, 91% { stroke-dashoffset: 0 }
+    }
+    @keyframes wait {
+      0%, 94%, 100% { opacity: 1 }
+      31% { opacity: 0 }
+    }
+    @keyframes leap {
+      0%, 53%, 100% { opacity: 0 }
+      31% { opacity: 1 }
+    }
+    @keyframes wave {
+      0%, 94%, 100% { opacity: 0 }
+      53% { opacity: 1 }
+    }
+    @keyframes jump {
+      0%, 24%, 61%, 100% { transform: translateY(0) scale(1) }
+      29% { transform: translateY(0) scale(1.06,.89); animation-timing-function: ease-out }
+      41% { transform: translateY(-56px) scale(1); animation-timing-function: ease-in }
+      53% { transform: translateY(0) scale(1) }
+      56% { transform: translateY(0) scale(1.06,.92) }
+    }
+    @keyframes shrink {
+      0%, 29%, 53%, 100% { transform: scale(1); opacity: 1 }
+      41% { transform: scale(.65); opacity: .55 }
+    }
+    @keyframes sparkle {
+      0%, 30% { transform: scale(.5); opacity: 0 }
+      40% { transform: scale(1); opacity: 1 }
+      53%, 100% { transform: scale(1.14); opacity: 0 }
+    }
+  </style>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <defs>
+      <g id="cat-head">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="cat-face">
+        <use xlink:href="#cat-head"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+      </g>
+      <g id="cat-happy">
+        <use xlink:href="#cat-head"/>
+        <path d="M-19 2 Q-14 -6 -9 2 M9 2 Q14 -6 19 2" fill="none" stroke-width="3.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+      </g>
+      <g id="cat-tail" fill="#ffcc65" stroke-width="3.6">
+        <path d="M-13 -12 C-31 -5 -52 -15 -49 -35 C-47 -48 -34 -44 -36 -34 Q-39 -21 -16 -25"/>
+        <path d="M-47 -32 l9 2 M-44 -22 l8 -4" fill="none" stroke-width="3.6" stroke="#bd702c"/>
+      </g>
+      <g id="cat-body" fill="#ffcc65" stroke-width="3.6">
+        <path d="M-16 -58 Q-30 -40 -24 -19 C-30 1 -14 3 -6 -3 L-2 -10 Q1 -13 4 -8 C8 4 29 2 24 -15 Q31 -39 15 -58Z"/>
+      </g>
+      <g id="cat-arm" fill="#ffcc65" stroke-width="3.6">
+        <path d="M-15 -54 Q-31 -51 -33 -35 C-35 -19 -20 -22 -18 -35 L-13 -41"/>
+      </g>
+      <g id="cat-standing">
+        <use xlink:href="#cat-arm"/>
+        <use xlink:href="#cat-arm" transform="scale(-1 1)"/>
+        <use xlink:href="#cat-body"/>
+        <ellipse cx="0" cy="-28" rx="14" ry="15" fill="#ffe8ae" stroke="none"/>
+      </g>
+      <g id="cat-front" fill="#ffcc65" stroke-width="3.6">
+        <use xlink:href="#cat-tail"/>
+        <use xlink:href="#cat-standing"/>
+        <use xlink:href="#cat-face" transform="translate(0 -77)"/>
+      </g>
+      <g id="cat-jump" fill="#ffcc65" stroke-width="3.6">
+        <path d="M-16 -42 Q-40 -30 -47 -42 C-55 -54 -65 -42 -57 -32 Q-44 -17 -16 -28Z"/>
+        <path d="M-54 -33 l7 -5 M-44 -28 l3 -7" stroke="#bd702c" stroke-width="3.6"/>
+        <path d="M-12 -61 Q-26 -53 -37 -63 C-48 -74 -56 -61 -45 -52 Q-34 -42 -18 -43Z"/>
+        <path d="M12 -63 Q29 -57 38 -71 C45 -85 58 -74 50 -61 Q41 -46 18 -47Z"/>
+        <path d="M-15 -69 Q-24 -54 -24 -39 C-24 -28 -34 -25 -27 -17 Q-19 -9 -8 -22 Q-1 -19 6 -22 Q15 -7 23 -11 C34 -16 26 -27 23 -35 Q29 -53 12 -69Z"/>
+        <ellipse cx="1" cy="-40" rx="14" ry="15" fill="#ffe8ae" stroke="none"/>
+        <use xlink:href="#cat-happy" transform="translate(-2 -89) rotate(-8)"/>
+        <path d="M-37 -14 l-5 6 M-25 -8 l-2 5 M37 -17 l5 5" fill="none" stroke-width="3"/>
+      </g>
+      <g id="cat-wave" fill="#ffcc65" stroke-width="3.6">
+        <use xlink:href="#cat-tail"/>
+        <use xlink:href="#cat-arm"/>
+        <path d="M13 -49 Q30 -42 40 -59 C47 -74 64 -62 58 -48 Q46 -22 17 -29Z"/>
+        <ellipse cx="49" cy="-53" rx="4.8" ry="4.3" fill="#ee8655" stroke="none"/>
+        <path d="M46 -60 l0 .5 M53 -60 l0 .5" fill="none" stroke-width="3" stroke="#ee8655"/>
+        <use xlink:href="#cat-body"/>
+        <ellipse cx="0" cy="-28" rx="14" ry="15" fill="#ffe8ae" stroke="none"/>
+        <use xlink:href="#cat-happy" transform="translate(-4 -77) rotate(-10)"/>
+        <path d="M47 -77 l2 -7 M57 -73 l6 -5" fill="none" stroke-width="3.2"/>
+      </g>
+      <path id="box" d="M-19 -29 Q-29 -29 -29 -19 L-30 17 Q-30 29 -19 29 L20 30 Q30 29 30 18 L29 -20 Q29 -30 18 -30Z" stroke-width="6"/>
+      <path id="tick" d="M-15 0 L-4 12 Q6 -2 17 -13" stroke-width="7.5"/>
+      <g id="done">
+        <use xlink:href="#box" fill="#ffd354"/>
+        <use xlink:href="#tick"/>
+      </g>
+      <path id="star" d="M0 -23 Q3 -4 19 0 Q3 4 0 23 Q-4 4 -19 0 Q-4 -4 0 -23Z" fill="#ffd354" stroke-width="4.5"/>
+    </defs>
+    <g transform="translate(190 200)">
+      <use xlink:href="#done" y="-94"/>
+      <use xlink:href="#done"/>
+      <g transform="translate(0 94)">
+        <use xlink:href="#box" class="last" fill="#ffd354"/>
+        <use xlink:href="#tick" class="mark"/>
+      </g>
+      <path d="M66 -94 Q145 -96 231 -94 M66 0 Q159 2 270 -1 M66 94 Q147 92 204 94" stroke-width="15" stroke="#8e8984"/>
+    </g>
+    <g transform="translate(662 321)">
+      <ellipse class="shadow" rx="79" ry="11" fill="#e9dfce" stroke="none"/>
+      <g transform="translate(0 -171)">
+        <g class="sparks" opacity="0">
+          <use xlink:href="#star" transform="translate(-126 -63) rotate(-15)"/>
+          <use xlink:href="#star" transform="translate(135 -48) rotate(9) scale(1.24)"/>
+          <path d="M-110 -12 l-25 -5 M-102 8 l-18 7 M106 1 l24 -6 M120 23 l24 6" stroke="#ee8655" stroke-width="7"/>
+        </g>
+      </g>
+      <g class="cat">
+        <g transform="scale(1.75)">
+          <use xlink:href="#cat-front" class="standing" opacity="0"/>
+          <use xlink:href="#cat-jump" class="jumping" opacity="0"/>
+          <use xlink:href="#cat-wave" class="waving"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
