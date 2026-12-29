@@ -1,30 +1,30 @@
-# 文档维护规则
+# Documentation guidelines
 
-## 文档风格
+## Writing style
 
-中英文文档都遵循以下原则。
+Apply these guidelines to both English and Chinese notes.
 
-- **结论优先**。正文开头直接给出核心观点。
-- **突出重点**。用小标题组织内容，只加粗关键信息。
-- **简明**。一句话讲清一件事，删去无关铺垫和重复表述。
+- **Lead with the conclusion.** Open with the main point.
+- **Highlight what matters.** Use subheadings to organize ideas and reserve bold text for key information.
+- **Be concise.** Express one idea per sentence. Cut unnecessary introductions and repetition.
 
-`docs/` 下的文档在标题后直接进入正文，不添加返回首页或切换语言的导航行。
+In `docs/`, start the body immediately after the title. Omit navigation links back to the homepage or to the other language version.
 
-## 资源存放
+## Assets
 
-- **专用资源**放在该篇文档目录的 `assets/` 子目录下。中英文正文共用一份资源，用相对路径引用，例如 `./assets/contrast.svg`。
-- **通用资源**放在仓库根目录的 `assets/` 下，仅限多篇不同文档共用的文件。
+- **Note-specific assets** belong in the note's own `assets/` subdirectory. Both language versions should reference the same files using relative paths such as `./assets/contrast.svg`.
+- **Shared assets** belong in the repository's top-level `assets/` directory. Reserve it for files used by multiple distinct notes.
 
-## 首页索引
+## README indexes
 
-每次在 `docs/` 下新增文档，都必须在同一次提交中更新对应语言的首页。将链接放在相应分类下，用文档标题作为链接文字，使用相对路径。
+When adding a note under `docs/`, update the corresponding root README in the same commit. Place a relative link under the appropriate category and use the note's title as the link text.
 
-- 在 `README.md` 中引用英文文档（如 `tools.md`）。
-- 在 `README.zh-CN.md` 中引用中文文档（如 `tools.zh-CN.md`）。
+- Link English notes such as `tools.md` from `README.md`.
+- Link Simplified Chinese notes such as `tools.zh-CN.md` from `README.zh-CN.md`.
 
-同时新增中英文版时，两份首页都要更新。提交前检查每个链接是否能打开对应语言的文档。
+When adding both versions, update both indexes. Before committing, verify that each link opens the correct note in the intended language.
 
-## Git 提交
+## Git commits
 
-- 按功能拆分提交，每次提交只包含一个独立改动。相关中英文文档、配套资源和首页索引一起提交。
-- 提交信息使用英文，简明说明本次改动。
+- Split changes by feature. Keep each commit focused on one independent change. Include related English and Chinese notes, assets, and index updates in the same commit.
+- Write concise commit messages in English that describe the change.
