@@ -32,7 +32,9 @@ A wide black button on the right can make the date on the left easy to miss. Kee
 
 **Make differences in meaning or function visible.** Find two elements readers might confuse. Give them distinct shapes, fills, or type weights.
 
-“Sold out” reports a status. “Seats” invites a click. Remove the black fill behind “Sold out” and keep the solid button for “Seats.” Cover the labels. Can you still tell where to click?
+“Sold out” reports a status. “Seats” invites a click. Remove the black fill behind “Sold out” and keep the solid button for “Seats.”
+
+Cover the labels. Can you still tell where to click?
 
 ![On the left, both “Sold out” and “Seats” look clickable. On the right, Friday’s status is plain text and only Saturday has a button.](./assets/contrast.svg)
 
@@ -40,11 +42,13 @@ A wide black button on the right can make the date on the left easy to miss. Kee
 
 **Use distance to show what belongs together and similarity to show what’s alike.** Leave smaller gaps within groups than between them. Give the same kind of information a consistent style across groups.
 
-Move “3 left” next to Saturday so readers know which show has tickets. That’s proximity. Use the same size and weight for Friday and Saturday so readers can pick out both dates. That’s similarity.
+Move “3 left” next to Saturday so readers know which show has tickets. That’s proximity.
 
-These ideas help explain why proximity and repetition work in the [Four Principles of Design](../design-principles/README.md).
+Use the same size and weight for Friday and Saturday so readers can pick out both dates. That’s similarity.
 
 ![On the left, “3 left” sits midway between Friday and Saturday. On the right, it sits on the same line as Saturday.](./assets/gestalt.svg)
+
+These ideas help explain why proximity and repetition work in the [Four Principles of Design](../design-principles/README.md).
 
 ## Did the changes work?
 
