@@ -26,4 +26,6 @@
 
 ![左图的标题和段落等距排列，看起来像一整块。右图让标题贴近各自的正文，猫和熊两组内容之间留出更大的空隙。](./assets/proximity.svg)
 
+排好版后，用[视觉设计五原则](../visual-design-principles/README.zh-CN.md)检查读者会先看哪里，又会把哪些内容看成一组。
+
 参考 Robin Williams 的[《写给大家看的设计书》](https://www.peachpit.com/store/non-designers-design-book-9780133966350)。

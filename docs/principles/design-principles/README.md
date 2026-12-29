@@ -26,4 +26,6 @@ Good layouts make it easy to see **what matters most and which details belong to
 
 ![Even spacing makes the left side look like one block. On the right, each heading sits close to its paragraph, with a larger gap between the cat and bear sections.](./assets/proximity.svg)
 
+Once you have a layout, use the [Five Principles of Visual Design](../visual-design-principles/README.md) to check what readers notice first and which details they group together.
+
 Adapted from Robin Williams’s [*The Non-Designer’s Design Book*](https://www.peachpit.com/store/non-designers-design-book-9780133966350).

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Balance — the same seat selection button with less visual weight</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="paper" d="M48 82 Q220 79 433 82 Q455 82 455 103 L455 206 Q425 224 455 242 L455 346 Q455 368 435 368 Q232 371 46 368 Q24 368 24 348 L25 242 Q54 224 25 206 L25 103 Q25 82 48 82Z" fill="#fffef9" stroke-width="4.5"/>
+      <g id="listing">
+        <use xlink:href="#paper"/>
+        <path d="M54 225 Q240 223 427 225" stroke="#c9bead" stroke-dasharray="8 10" stroke-width="3"/>
+      </g>
+      <path id="week" d="M3 45 Q8 35 6 4 L42 3 L42 40 Q42 46 35 44 M24 8 V21 M14 13 L34 12 M12 22 L36 21 M15 40 L15 28 L33 28 L33 38 H15"/>
+      <path id="five" d="M6 6 Q23 5 42 5 M22 6 L15 42 M9 22 L36 21 L34 42 M3 42 Q23 41 45 42"/>
+      <path id="six" d="M21 3 L26 11 M3 18 Q23 17 45 18 M17 26 Q12 37 4 43 M31 26 Q39 34 44 43"/>
+      <path id="june" d="M17 1 C2 6 -3 31 11 31 C26 31 23 8 3 16 M43 0 L29 33 M52 9 L60 1 L60 30"/>
+      <g id="friday" stroke-width="4.8">
+        <use xlink:href="#week" x="-52" y="-38"/>
+        <use xlink:href="#five" x="3" y="-38"/>
+        <g transform="translate(-53 17) scale(.5)" stroke-width="5.8">
+          <path d="M2 31 L2 1 H21 M2 16 H18 M30 31 L30 2 C55 -1 54 21 31 18 L50 31 M60 1 H75 M67 1 V31 M60 31 H75"/>
+          <use xlink:href="#june" x="104"/>
+          <path d="M176 8 C179 -4 200 0 193 12 Q188 21 176 30 H196"/>
+        </g>
+      </g>
+      <g id="saturday" stroke-width="4.8">
+        <use xlink:href="#week" x="-52" y="-38"/>
+        <use xlink:href="#six" x="3" y="-38"/>
+        <g transform="translate(-53 17) scale(.5)" stroke-width="5.8">
+          <path d="M20 4 C6 -6 -7 9 8 14 C31 19 19 37 1 27 M30 31 L41 1 L52 31 M34 21 H48 M57 2 H80 M68 2 V31"/>
+          <use xlink:href="#june" x="104"/>
+          <path d="M176 4 C193 -6 201 13 182 15 C203 14 194 38 175 28"/>
+        </g>
+      </g>
+      <g id="dates">
+        <use xlink:href="#friday" x="103" y="155"/>
+        <use xlink:href="#saturday" x="103" y="299"/>
+      </g>
+      <path id="sold" d="M20 4 C6 -6 -7 9 8 14 C31 19 19 37 1 27 M40 1 C25 0 25 31 40 31 C55 31 56 1 40 1Z M61 1 L60 30 H77 M84 1 L84 30 C115 31 114 0 84 1Z"/>
+      <path id="out" d="M11 1 C-3 0 -3 30 11 30 C26 30 26 1 11 1Z M31 1 V20 Q31 30 41 30 Q51 30 51 20 L51 1 M60 1 L83 1 M71 1 L71 30"/>
+      <g id="sold-out" stroke-width="5.5">
+        <use xlink:href="#sold"/>
+        <use xlink:href="#out" x="120"/>
+      </g>
+      <g id="unavailable">
+        <g transform="translate(-38 -29) scale(.75)" stroke-width="4.3">
+          <path d="M14 2 Q10 10 2 16 M10 9 L10 30 M24 2 L28 7 M11 9 L43 8 M11 15 H40 M11 21 H40 M10 27 H44 M26 9 L26 27 M9 45 L9 34 H40 V44 H9"/>
+          <path transform="translate(55)" d="M21 2 L25 7 M4 17 L5 9 L43 9 L43 16 M14 18 H34 M5 27 L43 26 M18 27 Q18 40 4 45 M30 27 V39 Q30 46 43 43 L45 37"/>
+        </g>
+        <use xlink:href="#sold-out" transform="translate(-54 15) scale(.53)"/>
+      </g>
+      <g id="select">
+        <g transform="translate(-40 -28) scale(.78)" stroke-width="5">
+          <path d="M4 5 L11 11 M2 21 H11 L10 36 M2 43 Q8 34 14 39 Q22 45 47 42 M23 4 Q22 10 18 14 M23 10 H43 M32 3 V21 M17 21 H46 M27 21 Q27 32 18 36 M36 22 V33 Q36 39 46 36 L46 31"/>
+          <path transform="translate(56)" d="M22 3 L27 8 M45 9 L7 10 Q8 34 2 44 M18 15 Q16 25 11 29 M17 21 L22 27 M37 15 Q35 23 31 27 M36 21 L43 28 M27 15 L27 43 M14 34 H41 M10 43 L46 42"/>
+        </g>
+        <path transform="translate(-35 15) scale(.53)" stroke-width="5.8" d="M20 4 C6 -6 -7 9 8 14 C31 19 19 37 1 27 M48 1 L30 1 V30 H48 M30 15 H44 M56 30 L66 1 L77 30 M61 21 H72 M81 1 H103 M92 1 V30 M130 4 C116 -6 103 9 118 14 C141 19 129 37 111 27"/>
+      </g>
+      <path id="button" d="M-50 -44 Q2 -45 50 -44 Q63 -44 63 -31 L64 31 Q64 44 51 44 Q0 45 -51 44 Q-63 44 -63 32 L-64 -30 Q-64 -44 -50 -44Z" fill="#25252a"/>
+      <g id="choose">
+        <use xlink:href="#button"/>
+        <use xlink:href="#select" stroke="#fffaf0"/>
+      </g>
+      <path id="wide" d="M-116 -58 Q0 -60 116 -58 Q130 -58 130 -44 L130 44 Q130 58 116 58 L-116 58 Q-130 58 -130 44 L-130 -44 Q-130 -58 -116 -58Z" fill="#25252a"/>
+    </defs>
+    <g transform="translate(0 0)">
+      <use xlink:href="#listing"/>
+      <use xlink:href="#dates"/>
+      <use xlink:href="#unavailable" x="365" y="155" stroke="#66636a"/>
+      <use xlink:href="#wide" x="298" y="299"/>
+      <use xlink:href="#select" x="298" y="299" stroke="#fffaf0"/>
+    </g>
+    <g transform="translate(480 0)">
+      <use xlink:href="#listing"/>
+      <use xlink:href="#dates"/>
+      <use xlink:href="#unavailable" x="365" y="155" stroke="#66636a"/>
+      <use xlink:href="#choose" x="365" y="299"/>
+    </g>
+  </g>
+</svg>
