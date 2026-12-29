@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Light to dark blue clouds have one, two and three columns of rain. Hot sauce bottles darken with increasing heat, marked by one, two and three peppers.</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <defs>
+      <g id="cloud" stroke-width="4.5">
+        <path d="M-36 30 C-69 29 -74 -12 -46 -21 Q-36 -25 -30 -23 C-26 -57 23 -61 30 -21 C66 -27 80 28 39 30 Q0 32 -36 30Z"/>
+        <path d="M-15 -26 Q-12 -35 -3 -35" stroke="#fffaf0" stroke-width="5"/>
+      </g>
+      <g id="rain" stroke-width="3">
+        <path d="M4 0 C5 12 9 22 3 28 C-7 37 -19 25 -11 16Z"/>
+        <path d="M4 54 C5 66 9 76 3 82 C-7 91 -19 79 -11 70Z"/>
+      </g>
+      <g id="bottle" stroke-width="4.5">
+        <path d="M-25 -85 L25 -85 L26 -62 C26 -42 54 -48 54 -18 L54 101 Q54 118 39 118 Q0 120 -39 118 Q-54 118 -54 101 L-54 -18 C-54 -48 -26 -42 -26 -62Z"/>
+        <path d="M-24 -115 Q0 -116 24 -115 Q30 -115 30 -109 L30 -86 H-30 V-109 Q-30 -115 -24 -115Z" fill="#25252a"/>
+        <path d="M-15 -108 V-95 M0 -108 V-95 M15 -108 V-95" stroke="#fffaf0" stroke-width="3"/>
+        <path d="M-54 -14 Q0 -12 54 -14 V94 Q0 96 -54 94Z" fill="#fffaf0"/>
+        <path d="M-12 -69 V-59 Q-13 -50 -22 -44" stroke="#fffaf0" stroke-width="6"/>
+      </g>
+      <g id="pepper" stroke-width="3.5">
+        <path d="M-35 6 Q-18 8 0 -6 C21 -21 31 1 12 8 Q-11 18 -35 6Z" fill="#9A1515"/>
+        <path d="M18 -6 Q24 -14 33 -11" stroke-width="4.5"/>
+      </g>
+    </defs>
+    <g transform="translate(98 109)" fill="#BEDAF6">
+      <use xlink:href="#cloud"/>
+      <use xlink:href="#rain" x="3" y="52"/>
+    </g>
+    <g transform="translate(240 109)" fill="#589EE4">
+      <use xlink:href="#cloud"/>
+      <use xlink:href="#rain" x="-14" y="52"/>
+      <use xlink:href="#rain" x="20" y="52"/>
+    </g>
+    <g transform="translate(382 109)" fill="#14508C">
+      <use xlink:href="#cloud"/>
+      <use xlink:href="#rain" x="-31" y="52"/>
+      <use xlink:href="#rain" x="3" y="52"/>
+      <use xlink:href="#rain" x="37" y="52"/>
+    </g>
+    <g transform="translate(578 155)">
+      <use xlink:href="#bottle" fill="#FFB0B0"/>
+      <use xlink:href="#pepper" y="40"/>
+    </g>
+    <g transform="translate(720 155)">
+      <use xlink:href="#bottle" fill="#EA5A5A"/>
+      <use xlink:href="#pepper" y="24"/>
+      <use xlink:href="#pepper" y="56"/>
+    </g>
+    <g transform="translate(862 155)">
+      <use xlink:href="#bottle" fill="#9A1515"/>
+      <use xlink:href="#pepper" y="8"/>
+      <use xlink:href="#pepper" y="40"/>
+      <use xlink:href="#pepper" y="72"/>
+    </g>
+    <rect x="34" y="325" width="128" height="52" rx="9" fill="#BEDAF6" stroke="#25252a" stroke-width="4"/>
+    <rect x="176" y="325" width="128" height="52" rx="9" fill="#589EE4" stroke="#25252a" stroke-width="4"/>
+    <rect x="318" y="325" width="128" height="52" rx="9" fill="#14508C" stroke="#25252a" stroke-width="4"/>
+    <rect x="514" y="325" width="128" height="52" rx="9" fill="#FFB0B0" stroke="#25252a" stroke-width="4"/>
+    <rect x="656" y="325" width="128" height="52" rx="9" fill="#EA5A5A" stroke="#25252a" stroke-width="4"/>
+    <rect x="798" y="325" width="128" height="52" rx="9" fill="#9A1515" stroke="#25252a" stroke-width="4"/>
+  </g>
+</svg>

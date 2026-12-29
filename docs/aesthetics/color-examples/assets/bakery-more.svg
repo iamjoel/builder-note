@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Spring tea terraces in yellow-green, leaf green and teal. A field of flowers at sunset in peach, rose and plum.</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g stroke="#25252a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M480 24 Q478 207 481 376" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <defs>
+      <path id="frame" d="M44 21 Q251 19 435 21 Q454 21 453 40 L454 273 Q454 292 435 292 Q232 290 45 292 Q26 292 26 273 L27 40 Q27 21 44 21Z"/>
+      <clipPath id="scene"><use xlink:href="#frame"/></clipPath>
+      <g id="tea" stroke="#21866B" fill="#95CD59" stroke-width="4.5">
+        <path d="M1 0 Q9 -45 -8 -97 M3 -31 Q-47 -25 -54 -74 Q-15 -73 3 -31Z M3 -53 Q13 -95 59 -94 Q45 -54 3 -53Z M-4 -78 Q-30 -98 -11 -131 Q13 -111 -4 -78Z" />
+        <path d="M-32 -55 L3 -31 M3 -53 L37 -79 M-4 -80 L-9 -110" stroke-width="3"/>
+      </g>
+      <g id="blossom">
+        <path d="M-7 -7 C-23 -37 17 -43 10 -11 C32 -31 43 2 15 3 C45 14 17 39 7 14 C10 44 -26 33 -12 10 C-46 26 -40 -10 -12 -1 C-39 -13 -20 -36 -7 -7Z"/>
+        <circle r="8" fill="#FFB28A" stroke="none"/>
+      </g>
+      <path id="bird" d="M-17 -4 Q-5 -5 0 4 Q4 -5 15 -6" stroke-width="3.5"/>
+    </defs>
+    <g clip-path="url(#scene)">
+      <path d="M24 17 H457 V295 H24Z" fill="#E2F29F" stroke="none"/>
+      <circle cx="142" cy="90" r="41" fill="#fffaf0" stroke="none"/>
+      <path d="M61 105 H121 M103 117 H220 M335 70 H425 M303 82 H377" stroke="#fffaf0" stroke-width="7"/>
+      <use xlink:href="#bird" x="242" y="68" stroke="#21866B"/>
+      <use xlink:href="#bird" transform="translate(281 53) scale(.72)" stroke="#21866B"/>
+      <path d="M17 113 Q92 154 162 130 Q241 96 287 121 Q324 138 361 122 Q416 100 468 119 V299 H17Z" fill="#95CD59" stroke="none" opacity=".65"/>
+      <path d="M10 125 Q63 117 129 148 Q213 183 299 143 Q392 98 462 118 V300 H10Z" fill="#95CD59" stroke="none"/>
+      <path d="M335 157 V110 M374 143 V94 M403 145 V113" stroke="#21866B" stroke-width="6"/>
+      <path d="M317 119 Q309 95 335 88 Q356 88 352 115 Q340 127 317 119Z M354 100 Q349 71 371 63 Q399 71 393 99 Q382 114 354 100Z M391 113 Q384 93 401 88 Q425 89 422 110 Q412 121 391 113Z" fill="#21866B" stroke="none"/>
+      <path d="M14 191 Q110 132 198 170 Q285 214 359 157 Q412 129 469 140 L469 303 H14Z" fill="#21866B" stroke="none"/>
+      <g stroke-width="16" stroke="#95CD59">
+        <path d="M18 199 Q108 151 198 186 T370 174 Q423 147 458 154"/>
+        <path d="M15 229 Q100 181 192 213 T370 204 Q409 182 463 184"/>
+        <path d="M20 263 Q91 219 183 247 T371 239 Q421 221 462 227"/>
+      </g>
+      <path d="M19 241 Q51 220 73 233 Q113 198 133 237 Q168 207 199 256 Q237 244 258 265 L304 301 H9Z" fill="#E2F29F" stroke="none"/>
+      <use xlink:href="#tea" transform="translate(90 292) rotate(-10) scale(.95)"/>
+      <use xlink:href="#tea" transform="translate(146 301) rotate(17) scale(.78)"/>
+      <use xlink:href="#tea" transform="translate(198 302) rotate(22) scale(.5)"/>
+      <path d="M267 263 Q281 255 295 259 M337 217 L356 210 M366 176 L375 170" stroke="#E2F29F" stroke-width="5"/>
+    </g>
+    <use xlink:href="#frame"/>
+    <g transform="translate(480 0)">
+      <g clip-path="url(#scene)">
+        <path d="M22 16 H458 V297 H22Z" fill="#FFB28A" stroke="none"/>
+        <circle cx="286" cy="112" r="56" fill="#fffaf0" stroke="none"/>
+        <path d="M188 115 H269 M242 130 H365" stroke="#FFB28A" stroke-width="7"/>
+        <path d="M35 67 Q99 60 162 64 M96 80 H201 M338 45 H443" stroke="#F16C88" stroke-width="8" opacity=".7"/>
+        <use xlink:href="#bird" x="146" y="109" stroke="#972F69"/>
+        <use xlink:href="#bird" transform="translate(183 94) scale(.65)" stroke="#972F69"/>
+        <path d="M15 161 Q100 100 171 138 Q247 173 307 138 Q416 82 476 119 L476 295 H15Z" fill="#972F69" stroke="none"/>
+        <path d="M13 165 Q106 135 234 163 Q348 190 468 141 V311 H13Z" fill="#F16C88" stroke="none"/>
+        <path d="M54 174 l19 -3 M98 177 l13 -3 M197 185 h24 M311 179 h13 M351 193 l19 -4 M399 166 l12 -4 M412 192 l20 -6 M238 200 h23" stroke="#FFB28A" stroke-width="5"/>
+        <path d="M25 224 Q93 194 183 226 Q283 251 372 213 Q410 196 457 201 V301 H24Z" fill="#972F69" stroke="none"/>
+        <path d="M121 296 Q125 226 87 195 M139 296 Q165 218 180 209 M308 297 Q315 231 281 208 M356 296 Q362 235 398 195" stroke="#FFB28A" stroke-width="5"/>
+        <g fill="#972F69" stroke="#FFB28A" stroke-width="3.5">
+          <use xlink:href="#blossom" transform="translate(85 195) rotate(15) scale(1.14)"/>
+          <use xlink:href="#blossom" transform="translate(186 205) rotate(-15) scale(.81)"/>
+          <use xlink:href="#blossom" transform="translate(278 206) rotate(-7) scale(.85)"/>
+          <use xlink:href="#blossom" transform="translate(396 195) rotate(-13) scale(1.17)"/>
+        </g>
+        <g fill="#F16C88" stroke="none">
+          <use xlink:href="#blossom" transform="translate(56 269) rotate(7) scale(1.17)"/>
+          <use xlink:href="#blossom" transform="translate(157 264) rotate(-22) scale(.9)"/>
+          <use xlink:href="#blossom" transform="translate(239 263) rotate(12) scale(1.4)"/>
+          <use xlink:href="#blossom" transform="translate(339 264) rotate(14) scale(.91)"/>
+          <use xlink:href="#blossom" transform="translate(431 244) rotate(-15) scale(.84)"/>
+        </g>
+      </g>
+      <use xlink:href="#frame"/>
+    </g>
+    <rect x="34" y="325" width="128" height="52" rx="9" fill="#E2F29F"/>
+    <rect x="176" y="325" width="128" height="52" rx="9" fill="#95CD59"/>
+    <rect x="318" y="325" width="128" height="52" rx="9" fill="#21866B"/>
+    <rect x="514" y="325" width="128" height="52" rx="9" fill="#FFB28A"/>
+    <rect x="656" y="325" width="128" height="52" rx="9" fill="#F16C88"/>
+    <rect x="798" y="325" width="128" height="52" rx="9" fill="#972F69"/>
+  </g>
+</svg>

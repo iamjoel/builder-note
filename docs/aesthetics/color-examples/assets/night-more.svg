@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">One warm window in a sleeping neighborhood and a luminous mint jellyfish in the deep blue sea.</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g stroke="#25252a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M480 24 Q478 207 481 376" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <defs>
+      <path id="frame" d="M44 21 Q251 19 435 21 Q454 21 453 40 L454 273 Q454 292 435 292 Q232 290 45 292 Q26 292 26 273 L27 40 Q27 21 44 21Z"/>
+      <clipPath id="scene"><use xlink:href="#frame"/></clipPath>
+      <g id="window" stroke="#303753">
+        <path d="M-31 25 L-30 -25 H30 L31 25Z"/>
+        <path d="M0 -24 V23 M-37 26 H37"/>
+      </g>
+      <path id="coral" d="M0 0 Q15 -65 1 -105 M9 -45 Q-32 -46 -29 -85 M-27 -64 Q-47 -67 -45 -89 M8 -28 Q48 -33 44 -79 M37 -47 Q66 -52 67 -68 M9 -75 Q26 -78 26 -94" stroke="#245A78" stroke-width="12"/>
+    </defs>
+    <g clip-path="url(#scene)">
+      <path d="M24 17 H457 V295 H24Z" fill="#303753" stroke="none"/>
+      <path d="M46 61 h1 M152 56 h1 M254 45 h1 M375 72 h1 M434 42 h1 M182 78 h1 M326 58 h1" stroke="#fffaf0" stroke-width="4" opacity=".6"/>
+      <path d="M88 45 Q91 58 98 58 Q91 60 89 72 Q88 61 78 60 Q88 57 88 45Z" fill="#fffaf0" opacity=".7" stroke="none"/>
+      <path d="M17 86 Q182 163 466 69 M332 48 V115 M300 59 L355 44 M327 71 L354 64" stroke="#171D34" stroke-width="4.5"/>
+      <g fill="#171D34" stroke="none">
+        <path d="M16 165 L116 106 L116 84 H143 L144 130 L177 157 V301 H16Z"/>
+        <path d="M136 157 L250 66 L356 154 V306 H136Z"/>
+        <path d="M350 123 L392 85 L465 145 V309 H350Z"/>
+      </g>
+      <path d="M24 163 L101 116 L147 151 M128 163 L250 67 L369 163 M342 124 L391 82 L460 142" stroke="#171D34" stroke-width="12"/>
+      <path d="M126 175 L250 79 L374 176 M147 164 V294 M350 163 V298" stroke="#303753" stroke-width="5"/>
+      <use xlink:href="#window" transform="translate(79 186) scale(.82)"/>
+      <use xlink:href="#window" transform="translate(79 258) scale(.82)"/>
+      <use xlink:href="#window" transform="translate(402 184) scale(.86)"/>
+      <use xlink:href="#window" transform="translate(402 253) scale(.86)"/>
+      <use xlink:href="#window" x="195" y="253"/>
+      <use xlink:href="#window" x="298" y="253"/>
+      <path d="M187 128 H306 V212 H187Z" fill="#FFD17B" stroke="none" opacity=".08"/>
+      <path d="M199 136 Q248 135 296 136 L297 202 H199Z" fill="#FFD17B" stroke="none"/>
+      <g stroke="#171D34">
+        <path d="M248 136 V202 M200 151 H296"/>
+        <path d="M218 196 Q214 183 219 178 L217 168 L225 172 L233 172 L238 167 L238 178 Q243 186 236 190 L239 204 H215Z" fill="#171D34"/>
+        <path d="M221 201 Q205 202 210 188" stroke-width="6"/>
+        <path d="M267 202 V181 M255 181 L259 167 H276 L280 181Z" fill="#171D34"/>
+      </g>
+      <path d="M190 205 H307" stroke="#303753" stroke-width="7"/>
+    </g>
+    <use xlink:href="#frame"/>
+    <g transform="translate(480 0)">
+      <g clip-path="url(#scene)">
+        <path d="M22 16 H458 V297 H22Z" fill="#10254B" stroke="none"/>
+        <path d="M125 16 L207 16 L46 248 H8Z M238 16 L271 16 L104 263 L86 263Z M312 16 L443 16 L249 283 H162Z" fill="#245A78" stroke="none" opacity=".24"/>
+        <g stroke="#245A78" stroke-width="3">
+          <circle cx="107" cy="81" r="12"/>
+          <circle cx="128" cy="118" r="7"/>
+          <circle cx="117" cy="143" r="3"/>
+          <circle cx="368" cy="61" r="7"/>
+          <circle cx="350" cy="95" r="13"/>
+          <circle cx="369" cy="133" r="5"/>
+          <use xlink:href="#coral" transform="translate(68 299) rotate(5) scale(1.05)"/>
+          <use xlink:href="#coral" transform="translate(135 308) rotate(-17) scale(.65)"/>
+          <use xlink:href="#coral" transform="translate(406 304) rotate(-8) scale(1.11)"/>
+          <use xlink:href="#coral" transform="translate(338 296) rotate(12) scale(.68)"/>
+        </g>
+        <path d="M20 266 Q88 243 166 270 T304 276 Q389 244 471 258 V309 H22Z" fill="#245A78" stroke="none"/>
+        <g transform="translate(247 122) rotate(12)" stroke="#81F5E5">
+          <ellipse cy="-15" rx="96" ry="81" fill="#81F5E5" stroke="none" opacity=".06"/>
+          <ellipse cy="-14" rx="81" ry="68" fill="#81F5E5" stroke="none" opacity=".1"/>
+          <path d="M-53 5 C-81 37 -24 49 -52 81 Q-66 96 -55 111 M-28 8 C-5 32 -56 45 -26 72 Q-6 86 -32 120 M-5 5 C-28 33 17 42 -4 75 Q-18 100 1 119 M21 3 C-1 39 53 51 23 79 Q4 98 20 128 M46 4 C25 33 76 41 48 70 Q27 91 53 102" stroke-width="5"/>
+          <path d="M-72 4 C-73 -81 63 -100 72 4 Q54 23 35 5 Q20 25 0 8 Q-15 27 -36 6 Q-54 24 -72 4Z" fill="#81F5E5"/>
+          <path d="M-35 3 Q-31 -49 -3 -62 M35 2 Q31 -45 1 -62" stroke="#245A78" stroke-width="3" opacity=".65"/>
+          <path d="M-48 -30 Q-39 -43 -28 -45" stroke="#fffaf0" stroke-width="7"/>
+        </g>
+      </g>
+      <use xlink:href="#frame"/>
+    </g>
+    <rect x="34" y="325" width="128" height="52" rx="9" fill="#303753"/>
+    <rect x="176" y="325" width="128" height="52" rx="9" fill="#171D34"/>
+    <rect x="318" y="325" width="128" height="52" rx="9" fill="#FFD17B"/>
+    <rect x="514" y="325" width="128" height="52" rx="9" fill="#10254B"/>
+    <rect x="656" y="325" width="128" height="52" rx="9" fill="#245A78"/>
+    <rect x="798" y="325" width="128" height="52" rx="9" fill="#81F5E5"/>
+  </g>
+</svg>

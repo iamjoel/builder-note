@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">A timetable pairs blue, orange and purple with notes, brushes and balls. Three bins pair blue, green and yellow with paper, a bottle and a banana peel.</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <defs>
+      <path id="period" d="M-47 -33 Q0 -35 47 -33 Q59 -33 59 -21 L59 21 Q59 33 47 33 Q0 34 -47 33 Q-59 33 -59 21 L-59 -21 Q-59 -33 -47 -33Z"/>
+      <g id="music">
+        <use xlink:href="#period" fill="#65B9DD"/>
+        <path d="M-11 15 V-13 L19 -19 V9 M-11 -7 L19 -13" stroke-width="5.5"/>
+        <path d="M-18 16 L-16 15 M12 10 L14 9" stroke-width="13"/>
+      </g>
+      <g id="art">
+        <use xlink:href="#period" fill="#FFAA68"/>
+        <path d="M-8 1 C-1 -7 23 -24 26 -21 Q29 -18 1 10Z" fill="#fffaf0"/>
+        <path d="M-9 1 Q-23 0 -21 12 Q-20 18 -27 20 Q-5 24 0 10Z" fill="#25252a"/>
+        <path d="M-1 -5 L7 3"/>
+      </g>
+      <g id="sports">
+        <use xlink:href="#period" fill="#BA9CEB"/>
+        <circle r="22" fill="#fffaf0"/>
+        <path d="M-20 -8 Q-4 0 20 8 M7 -20 Q5 -1 -8 20 M-11 -18 Q-3 -5 -21 5 M22 -6 Q2 5 12 18" stroke-width="3.5"/>
+      </g>
+      <g id="bin" stroke-width="5">
+        <path d="M-55 -66 L55 -66 L47 85 Q46 98 34 98 Q2 100 -34 98 Q-46 98 -47 85Z"/>
+        <path d="M-20 -91 L-20 -102 Q-20 -110 -12 -110 H12 Q20 -110 20 -102 V-91Z"/>
+        <path d="M-51 -91 Q0 -93 51 -91 Q60 -91 60 -82 V-66 Q0 -64 -60 -66 V-82 Q-60 -91 -51 -91Z"/>
+        <path d="M-36 98 V106 H-20 V98 M20 98 V106 H36 V98" fill="#25252a"/>
+        <circle cy="9" r="41" fill="#fffaf0" stroke-width="3.5"/>
+      </g>
+    </defs>
+    <use xlink:href="#music" x="104" y="76"/>
+    <use xlink:href="#art" x="240" y="76"/>
+    <use xlink:href="#sports" x="376" y="76"/>
+    <use xlink:href="#sports" x="104" y="157"/>
+    <use xlink:href="#music" x="240" y="157"/>
+    <use xlink:href="#art" x="376" y="157"/>
+    <use xlink:href="#art" x="104" y="238"/>
+    <use xlink:href="#sports" x="240" y="238"/>
+    <use xlink:href="#music" x="376" y="238"/>
+    <g transform="translate(578 159)">
+      <use xlink:href="#bin" fill="#4688CC"/>
+      <path d="M-19 -17 L6 -17 L19 -4 V35 L-19 35Z M6 -16 V-4 H18 M-9 6 H9 M-9 16 H9 M-9 25 H3"/>
+    </g>
+    <g transform="translate(720 159)">
+      <use xlink:href="#bin" fill="#49AF91"/>
+      <path d="M-7 -18 L7 -18 V-6 Q7 -3 13 2 Q17 5 17 12 V31 Q17 37 11 37 H-11 Q-17 37 -17 31 V12 Q-17 5 -13 2 Q-7 -3 -7 -6Z M-9 -18 L9 -18 M-16 12 H16 M-16 26 H16"/>
+    </g>
+    <g transform="translate(862 159)">
+      <use xlink:href="#bin" fill="#F8C74E"/>
+      <path d="M-3 -3 L-2 -17 L6 -17 L5 -3 Q14 14 29 17 Q17 26 4 14 Q9 26 3 36 Q-7 31 -8 14 Q-18 27 -29 17 Q-11 13 -3 -3Z" fill="#F8C74E"/>
+      <path d="M-8 14 L-3 8 M4 14 L1 8" stroke-width="3"/>
+    </g>
+    <rect x="34" y="325" width="128" height="52" rx="9" fill="#65B9DD" stroke="#25252a" stroke-width="4"/>
+    <rect x="176" y="325" width="128" height="52" rx="9" fill="#FFAA68" stroke="#25252a" stroke-width="4"/>
+    <rect x="318" y="325" width="128" height="52" rx="9" fill="#BA9CEB" stroke="#25252a" stroke-width="4"/>
+    <rect x="514" y="325" width="128" height="52" rx="9" fill="#4688CC" stroke="#25252a" stroke-width="4"/>
+    <rect x="656" y="325" width="128" height="52" rx="9" fill="#49AF91" stroke="#25252a" stroke-width="4"/>
+    <rect x="798" y="325" width="128" height="52" rx="9" fill="#F8C74E" stroke="#25252a" stroke-width="4"/>
+  </g>
+</svg>

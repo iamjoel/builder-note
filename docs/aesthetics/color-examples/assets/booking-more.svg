@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">A yellow row and waveform identify the current song. A single coral seat with a check shows the booking selection.</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <defs>
+    <path id="panel" d="M52 21 Q245 19 429 21 Q453 21 453 45 L452 268 Q452 291 429 291 Q241 293 51 291 Q27 291 27 268 L28 46 Q28 21 52 21Z"/>
+    <g id="note" stroke-width="5">
+      <path d="M-8 11 L-8 -13 L13 -18 L13 5 M-8 -6 L13 -11"/>
+      <path d="M-8 10 C-10 2 -25 8 -19 15 C-15 20 -7 16 -8 10Z M13 5 C10 -2 -5 3 1 10 C5 15 14 11 13 5Z" fill="#483E60"/>
+    </g>
+    <path id="play" d="M-10 -14 L13 0 L-10 14Z" fill="#483E60"/>
+    <path id="seat" d="M-22 -30 Q0 -31 21 -30 Q30 -30 30 -20 L31 20 Q31 30 20 30 L-21 31 Q-31 30 -30 20 L-31 -21 Q-31 -30 -22 -30Z"/>
+    <g id="row">
+      <use xlink:href="#seat" x="-210"/>
+      <use xlink:href="#seat" x="-126"/>
+      <use xlink:href="#seat" x="-42"/>
+      <use xlink:href="#seat" x="42"/>
+      <use xlink:href="#seat" x="126"/>
+      <use xlink:href="#seat" x="210"/>
+    </g>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M480 24 Q478 156 481 290" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <g stroke="#483E60">
+      <use xlink:href="#panel" fill="#E7E2EF"/>
+      <path d="M61 117 Q239 115 419 117 Q438 117 438 135 L438 177 Q438 195 418 195 Q234 196 61 195 Q43 195 43 177 L43 135 Q43 117 61 117Z" fill="#FFD354"/>
+      <use xlink:href="#note" x="89" y="72"/>
+      <use xlink:href="#note" x="89" y="156"/>
+      <use xlink:href="#note" x="89" y="240"/>
+      <path d="M142 60 Q229 59 294 61 M142 145 Q217 143 315 145 M142 228 Q202 229 268 228" stroke-width="12"/>
+      <path d="M140 84 L230 84 M140 168 Q205 169 255 168 M140 253 L213 252" stroke-width="8" opacity=".65"/>
+      <use xlink:href="#play" x="390" y="72"/>
+      <use xlink:href="#play" x="390" y="240"/>
+      <path d="M364 151 L364 161 M377 142 L377 170 M390 133 L390 179 M403 144 L403 168 M416 151 L416 161" stroke-width="7"/>
+    </g>
+    <g stroke="#31584E">
+      <use xlink:href="#panel" x="480" fill="#E2EDE7"/>
+      <path d="M556 65 Q720 26 884 65" stroke-width="9"/>
+      <g transform="translate(720 179) scale(.74)" stroke-width="5.5">
+        <use xlink:href="#row" y="-86"/>
+        <use xlink:href="#row"/>
+        <use xlink:href="#row" y="86"/>
+        <use xlink:href="#seat" x="42" fill="#FF8966"/>
+        <path d="M27 0 L38 12 Q48 -2 58 -12" stroke-width="8.5"/>
+      </g>
+    </g>
+  </g>
+  <g stroke="#25252a" stroke-width="4">
+    <rect x="34" y="325" width="128" height="52" rx="9" fill="#E7E2EF"/>
+    <rect x="176" y="325" width="128" height="52" rx="9" fill="#483E60"/>
+    <rect x="318" y="325" width="128" height="52" rx="9" fill="#FFD354"/>
+    <rect x="514" y="325" width="128" height="52" rx="9" fill="#E2EDE7"/>
+    <rect x="656" y="325" width="128" height="52" rx="9" fill="#31584E"/>
+    <rect x="798" y="325" width="128" height="52" rx="9" fill="#FF8966"/>
+  </g>
+</svg>

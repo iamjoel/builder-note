@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">A red scarf stands out in a snowy blue landscape. A little blue oasis stands out among orange dunes.</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <defs>
+    <path id="panel" d="M52 21 Q245 19 429 21 Q453 21 453 45 L452 268 Q452 291 429 291 Q241 293 51 291 Q27 291 27 268 L28 46 Q28 21 52 21Z"/>
+    <clipPath id="view"><use xlink:href="#panel"/></clipPath>
+    <g id="bunny-head">
+      <path d="M-22 -11 C-37 -49 -15 -55 -9 -17 L6 -17 C11 -54 34 -53 21 -11 C39 2 33 29 1 29 C-30 30 -41 4 -22 -11Z" fill="#fff"/>
+      <path d="M-20 -30 l3 11 M17 -30 l-3 11 M-21 11 h4 M17 11 h4" stroke="#D8EFF8" stroke-width="5"/>
+    </g>
+    <g id="bunny-face">
+      <use xlink:href="#bunny-head"/>
+      <path d="M-11 2 v3 M11 2 v3" stroke-width="5"/>
+      <path d="M-3 8 l6 5 M3 8 l-6 5" stroke-width="2.8"/>
+    </g>
+    <g id="bunny-body" fill="#fff" stroke-width="3.6">
+      <path d="M-16 -58 Q-30 -40 -24 -19 C-30 1 -14 3 -6 -3 L-2 -10 Q1 -13 4 -8 C8 4 29 2 24 -15 Q31 -39 15 -58Z"/>
+    </g>
+    <g id="bunny-arm" fill="#fff" stroke-width="3.6">
+      <path d="M-15 -54 Q-31 -51 -33 -35 C-35 -19 -20 -22 -18 -35 L-13 -41"/>
+    </g>
+    <g id="bunny-standing">
+      <use xlink:href="#bunny-arm"/>
+      <use xlink:href="#bunny-arm" transform="scale(-1 1)"/>
+      <use xlink:href="#bunny-body"/>
+      <ellipse cx="0" cy="-28" rx="14" ry="15" fill="#D8EFF8" stroke="none"/>
+    </g>
+    <g id="bunny-front" fill="#fff" stroke-width="3.8">
+      <g transform="scale(.92 .95)">
+        <use xlink:href="#bunny-standing"/>
+      </g>
+      <use xlink:href="#bunny-face" transform="translate(0 -74)"/>
+    </g>
+    <path id="pine" d="M0 -107 L-25 -58 L-14 -60 L-37 -25 L-23 -28 L-44 2 L44 2 L22 -28 L37 -25 L15 -60 L25 -58Z" fill="#5985AC"/>
+    <g id="palm" fill="#DE874B" stroke="#25252a" stroke-width="3.5">
+      <path d="M-10 1 Q16 -53 1 -112 Q28 -60 4 0Z"/>
+      <path d="M2 -107 Q-44 -133 -56 -81 Q-38 -99 2 -107 Q-34 -100 -26 -68 Q-13 -95 2 -107 Q27 -99 34 -78 Q37 -102 2 -107 Q32 -120 58 -104 Q26 -144 2 -107 Q10 -133 29 -147 Q-2 -146 2 -107 Q-5 -138 -38 -137 Q-8 -122 2 -107Z"/>
+    </g>
+  </defs>
+  <g stroke="#25252a" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M480 24 Q478 156 481 290" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <g clip-path="url(#view)">
+      <use xlink:href="#panel" fill="#D8EFF8" stroke="none"/>
+      <path d="M12 184 Q117 142 191 191 Q310 215 462 154 L462 309 H12Z" fill="#5985AC" stroke="none" opacity=".45"/>
+      <g stroke="none">
+        <use xlink:href="#pine" transform="translate(66 206) scale(1.32)"/>
+        <use xlink:href="#pine" transform="translate(119 214) scale(.69)"/>
+        <use xlink:href="#pine" transform="translate(359 215) scale(.97)"/>
+        <use xlink:href="#pine" transform="translate(422 196) scale(1.44)"/>
+      </g>
+      <path d="M14 191 Q130 201 214 223 Q330 181 466 177 V306 H14Z" fill="#fff" stroke="#5985AC" stroke-width="3"/>
+      <path d="M12 231 Q91 209 169 230 M311 262 Q397 220 463 235" stroke="#D8EFF8" stroke-width="8"/>
+      <path d="M68 54 h.5 M121 91 h.5 M162 53 h.5 M161 122 h.5 M321 70 h.5 M345 102 h.5 M391 57 h.5 M413 137 h.5 M86 172 h.5 M304 155 h.5 M90 116 h.5" stroke="#fff" stroke-width="9"/>
+      <ellipse cx="249" cy="252" rx="80" ry="10" fill="#D8EFF8" stroke="none"/>
+      <path d="M241 171 C178 180 182 122 113 141 L119 167 C168 151 187 213 244 194Z" fill="#E94339"/>
+      <path d="M113 142 L102 145 M115 153 L105 156 M119 165 L109 169" stroke="#E94339" stroke-width="5"/>
+      <use xlink:href="#bunny-front" transform="translate(249 252) scale(1.55)"/>
+      <path d="M211 171 Q250 184 287 171 Q296 182 287 193 Q249 206 211 193 Q202 182 211 171Z" fill="#E94339"/>
+    </g>
+    <use xlink:href="#panel"/>
+    <g transform="translate(480 0)">
+      <g clip-path="url(#view)">
+        <use xlink:href="#panel" fill="#FFE2A5" stroke="none"/>
+        <circle cx="337" cy="88" r="35" fill="#fffaf0" stroke="none"/>
+        <path d="M17 139 C87 149 105 164 194 123 Q239 99 274 116 Q331 147 467 140 V300 H17Z" fill="#DE874B" opacity=".45" stroke="none"/>
+        <path d="M14 107 Q93 129 158 162 Q227 193 344 143 Q416 113 466 126 V306 H14Z" fill="#DE874B" stroke="none"/>
+        <path d="M462 126 Q360 143 301 191 L393 234 L466 222Z" fill="#FFE2A5" stroke="none" opacity=".76"/>
+        <path d="M13 152 Q112 170 209 205 Q340 170 465 212 V300 H13Z" fill="#FFE2A5" stroke="none"/>
+        <path d="M15 151 Q105 165 161 191 M277 190 Q386 167 464 210" stroke="#DE874B" stroke-width="3.5"/>
+        <path d="M142 217 Q158 202 249 203 C363 202 386 218 316 226 Q278 228 304 237 C324 250 200 246 168 242 Q129 234 191 227 Q122 228 142 217Z" fill="#188DC3" stroke-width="3.5"/>
+        <path d="M195 214 H245 M226 235 L267 234 M278 217 H294" stroke="#fffaf0" stroke-width="4"/>
+        <use xlink:href="#palm" transform="translate(129 212) rotate(-10)"/>
+        <use xlink:href="#palm" transform="translate(100 220) rotate(13) scale(-.67 .67)"/>
+        <path d="M72 222 Q109 206 158 214 M356 230 L398 223 M368 244 L386 240 M62 240 L83 237" stroke="#DE874B" stroke-width="4"/>
+        <path d="M17 257 Q161 271 263 289 Q404 235 465 245 V304 H17Z" fill="#DE874B" stroke="none"/>
+      </g>
+      <use xlink:href="#panel"/>
+    </g>
+  </g>
+  <g stroke="#25252a" stroke-width="4">
+    <rect x="34" y="325" width="128" height="52" rx="9" fill="#D8EFF8"/>
+    <rect x="176" y="325" width="128" height="52" rx="9" fill="#5985AC"/>
+    <rect x="318" y="325" width="128" height="52" rx="9" fill="#E94339"/>
+    <rect x="514" y="325" width="128" height="52" rx="9" fill="#FFE2A5"/>
+    <rect x="656" y="325" width="128" height="52" rx="9" fill="#DE874B"/>
+    <rect x="798" y="325" width="128" height="52" rx="9" fill="#188DC3"/>
+  </g>
+</svg>

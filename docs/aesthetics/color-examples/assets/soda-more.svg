@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">A pair of travel guides shares a navy spine. Two hand washes share a brown pump, with the label color indicating the scent.</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M480 24 Q478 200 481 376" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <defs>
+      <g id="guide">
+        <path d="M-81 -101 Q-81 -116 -64 -116 H80 L81 110 H-67 Q-81 110 -81 96Z" fill="#fffef9"/>
+        <path d="M-81 98 V-102 Q-81 -116 -66 -116 H83 L82 91 L-65 92 Q-79 93 -81 98Z"/>
+        <path d="M-81 98 V-102 Q-81 -116 -66 -116 H-52 V92 H-66 Q-78 92 -81 98Z" fill="#203A59"/>
+        <path d="M-72 -94 h11 M-72 -82 h11 M-72 70 h11" stroke="#fffaf0" stroke-width="5"/>
+        <path d="M-31 -83 H55 M-31 -62 H28" stroke="#203A59" stroke-width="10"/>
+      </g>
+      <g id="wash">
+        <path d="M-11 -64 V-107 L-60 -104 V-118 L21 -121 V-107 H9 V-64Z" fill="#5C382F"/>
+        <path d="M-28 -91 H28 V-64 H-28Z" fill="#5C382F"/>
+        <path d="M-67 -35 Q-66 -65 -31 -68 H31 Q67 -66 67 -35 V93 Q67 119 45 119 L-45 120 Q-67 120 -67 93Z" fill="#fffef9"/>
+        <path d="M-67 -24 Q0 -20 67 -24 V87 Q0 89 -67 87Z"/>
+        <path d="M-26 64 H26" stroke="#5C382F" stroke-width="7"/>
+      </g>
+    </defs>
+    <g transform="translate(136 162) rotate(-6)">
+      <use xlink:href="#guide" fill="#72C9AF"/>
+      <path d="M-50 64 L7 -25 L39 25 L55 5 L81 63Z" fill="#203A59"/>
+      <path d="M-15 10 L7 -25 L28 9 L13 5 L5 14 L-2 5Z" fill="#fffef9"/>
+    </g>
+    <g transform="translate(344 162) rotate(5)">
+      <use xlink:href="#guide" fill="#FFBE63"/>
+      <path d="M-32 32 H59 L46 52 H-15Z" fill="#203A59"/>
+      <path d="M10 -29 L-24 21 H10Z M19 -10 L46 20 H19Z" fill="#fffef9"/>
+      <path d="M-40 64 q11 10 21 0 q11 10 21 0 q11 10 21 0 q11 10 21 0 q11 10 21 0" stroke="#203A59"/>
+    </g>
+    <g transform="translate(614 157)">
+      <use xlink:href="#wash" fill="#F4A9C0"/>
+      <g transform="translate(0 16)" stroke="#5C382F" fill="#fffaf0">
+        <path d="M-12 -11 C-20 -46 23 -45 13 -11 C44 -31 54 8 21 9 C48 32 8 47 1 19 C-7 49 -46 34 -22 9 C-56 6 -44 -32 -12 -11Z"/>
+        <circle r="9" fill="#5C382F"/>
+      </g>
+    </g>
+    <g transform="translate(831 157)" stroke="#5C382F">
+      <use xlink:href="#wash" fill="#9FBD72" stroke="#25252a"/>
+      <path d="M-6 36 Q-14 -4 37 -11 Q44 35 -6 36 M-6 36 Q-48 30 -39 1 Q-13 2 -6 36" fill="#fffaf0"/>
+      <path d="M-18 48 L19 9 M-6 36 L-25 16"/>
+    </g>
+    <rect x="34" y="325" width="128" height="52" rx="9" fill="#203A59"/>
+    <rect x="176" y="325" width="128" height="52" rx="9" fill="#72C9AF"/>
+    <rect x="318" y="325" width="128" height="52" rx="9" fill="#FFBE63"/>
+    <rect x="514" y="325" width="128" height="52" rx="9" fill="#5C382F"/>
+    <rect x="656" y="325" width="128" height="52" rx="9" fill="#F4A9C0"/>
+    <rect x="798" y="325" width="128" height="52" rx="9" fill="#9FBD72"/>
+  </g>
+</svg>
