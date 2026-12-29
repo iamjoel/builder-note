@@ -32,22 +32,18 @@
         <use xlink:href="#bear-name" x="153" y="-21" stroke-width="9"/>
       </g>
       <path id="copy" d="M62 -12 Q177 -14 377 -12 M62 12 Q191 10 316 12" stroke="#66636a" stroke-width="10"/>
-      <path id="brace" d="M425 0 C404 0 424 44 397 49 C423 54 403 99 425 99" stroke-width="6"/>
     </defs>
     <g transform="translate(0 0)">
       <use xlink:href="#first" y="103"/>
       <use xlink:href="#copy" y="187"/>
       <use xlink:href="#second" y="271"/>
       <use xlink:href="#copy" y="355"/>
-      <path d="M425 75 C399 75 429 208 396 223 C429 238 398 372 425 372" stroke="#db4c3f" stroke-width="6"/>
     </g>
     <g transform="translate(480 0)">
       <use xlink:href="#first" y="103"/>
       <use xlink:href="#copy" y="157"/>
       <use xlink:href="#second" y="301"/>
       <use xlink:href="#copy" y="355"/>
-      <use xlink:href="#brace" y="75" stroke="#13835f"/>
-      <use xlink:href="#brace" y="273" stroke="#13835f"/>
     </g>
   </g>
 </svg>
