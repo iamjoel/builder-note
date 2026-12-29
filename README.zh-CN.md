@@ -5,6 +5,8 @@
 我的内容创作笔记，重点关注 AI 生成内容（AIGC）。
 
 - **创作原则** — 从选题到表达，我如何做取舍。
+  - **设计一个界面，要考虑什么？**
+    - [UI 设计的十个维度](docs/principles/ui-design-dimensions/README.zh-CN.md)
   - **排版时，文字和图片怎么摆？**
     - [设计四原则](docs/principles/design-principles/README.zh-CN.md)
   - **排好后，怎么检查效果？**

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Art direction — carry the sunset and piano keys from the poster to the ticket</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="poster">
+        <path d="M-169 -102 Q-4 -105 169 -102 L170 99 Q20 103 -169 100Z" fill="#cce8e8"/>
+        <circle cx="0" cy="-17" r="69" fill="#ff9872" stroke="none"/>
+        <path d="M-87 -41 H87 M-89 -26 H89 M-90 -8 H90" stroke="#cce8e8" stroke-width="5"/>
+        <path d="M-54 58 Q-49 14 -12 8 Q37 1 51 57Z" fill="#ffcc65"/>
+        <use xlink:href="#cat" transform="translate(-3 -23) rotate(-9) scale(1.36)"/>
+        <path d="M-18 19 L-3 26 L12 19 L13 36 L-4 30 L-17 38Z" fill="#25252a" stroke-width="3"/>
+        <path d="M-169 50 Q0 46 169 50 L170 99 Q20 103 -169 100Z" fill="#fffaf0"/>
+        <path d="M-130 50 V100 M-92 50 V100 M-54 50 V100 M-17 50 V100 M20 50 V100 M57 50 V100 M94 50 V100 M131 50 V100" stroke-width="3"/>
+        <path d="M-130 54 V73 M-92 54 V73 M-17 54 V73 M20 54 V73 M57 54 V73 M131 54 V73" stroke-width="14"/>
+        <path d="M-58 53 C-58 29 -26 30 -27 52 Q-44 61 -58 53Z M22 53 C21 33 53 29 53 53 Q37 60 22 53Z" fill="#ffe4a7"/>
+        <g transform="translate(-113 -10) rotate(-9)">
+          <path d="M0 0 V-45 L38 -51 V-8 M0 -35 L38 -41" stroke-width="6"/>
+          <ellipse cx="-9" cy="0" rx="10" ry="7" fill="#25252a"/>
+          <ellipse cx="29" cy="-8" rx="10" ry="7" fill="#25252a"/>
+        </g>
+        <path d="M110 -4 L112 -53 Q139 -43 132 -29" stroke-width="7"/>
+        <ellipse cx="101" cy="-4" rx="11" ry="7" fill="#25252a" transform="rotate(-17 101 -4)"/>
+        <path d="M-141 18 l13 7 M-94 10 l-4 14 M85 10 l-3 14 M130 13 l-10 11" stroke-width="5"/>
+      </g>
+      <path id="ticket" d="M65 255 Q173 253 291 255 C291 274 319 274 319 255 L414 255 Q427 255 427 268 L426 358 Q426 372 413 372 L319 372 C318 353 291 353 291 372 Q162 374 66 372 Q53 372 53 359 L53 268 Q53 255 65 255Z"/>
+      <g id="details">
+        <use xlink:href="#ticket"/>
+        <path d="M189 256 L190 371"/>
+        <path d="M305 276 V352" stroke="#8d8780" stroke-width="3.5" stroke-dasharray="6 9"/>
+        <path d="M211 338 L229 288 L246 338 M217 322 L240 321 M259 301 L274 289 L273 337 M260 338 L285 338" stroke-width="8"/>
+        <g stroke-linecap="butt">
+          <path d="M327 276 V351 M350 276 V351 M368 276 V351 M396 276 V351" stroke-width="7"/>
+          <path d="M335 276 V351 M343 276 V351 M357 276 V351 M362 276 V351 M376 276 V351 M389 276 V351 M407 276 V351" stroke-width="3"/>
+          <path d="M383 276 V351 M402 276 V351" stroke-width="4"/>
+        </g>
+      </g>
+      <g id="concert">
+        <use xlink:href="#poster" transform="translate(240 155) scale(.74)"/>
+        <use xlink:href="#ticket" fill="#fffef9" stroke="none"/>
+      </g>
+    </defs>
+    <g>
+      <use xlink:href="#concert"/>
+      <path d="M65 255 L189 255 L190 372 L66 372 Q53 372 53 359 L53 268 Q53 255 65 255Z" fill="#e2e1de" stroke="none"/>
+      <path d="M121 275 L132 299 L159 303 L139 322 L144 349 L121 336 L96 349 L101 322 L82 303 L109 300Z" fill="#939195" stroke="#777278"/>
+      <use xlink:href="#details"/>
+    </g>
+    <g transform="translate(480 0)">
+      <use xlink:href="#concert"/>
+      <path d="M65 255 L189 255 L190 335 L53 335 L53 268 Q53 255 65 255Z" fill="#cce8e8" stroke="none"/>
+      <circle cx="121" cy="306" r="40" fill="#ff9872" stroke="none"/>
+      <path d="M77 293 H165 M77 305 H165 M77 317 H165" stroke="#cce8e8" stroke-width="3"/>
+      <use xlink:href="#cat" transform="translate(124 310) rotate(-9) scale(.83)"/>
+      <path d="M53 335 Q114 334 189 335 L190 372 L66 372 Q53 372 53 359Z" fill="#fffaf0" stroke="none"/>
+      <path d="M53 335 Q114 334 189 335 M73 336 V371 M92 336 V371 M112 336 V371 M131 336 V371 M151 336 V371 M170 336 V371" stroke-width="3"/>
+      <path d="M73 339 V352 M92 339 V352 M131 339 V352 M151 339 V352 M170 339 V352" stroke-width="9"/>
+      <use xlink:href="#details"/>
+    </g>
+  </g>
+</svg>

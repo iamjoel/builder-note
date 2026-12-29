@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Color — reserve yellow for the selected seat and keep the check mark</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="seat" d="M-22 -30 Q0 -31 21 -30 Q30 -30 30 -20 L31 20 Q31 30 20 30 L-21 31 Q-31 30 -30 20 L-31 -21 Q-31 -30 -22 -30Z"/>
+      <g id="selected">
+        <use xlink:href="#seat" fill="#ffd354"/>
+        <path d="M-15 0 L-4 12 Q6 -2 16 -12" stroke-width="7.5"/>
+      </g>
+      <g id="taken">
+        <use xlink:href="#seat" fill="#ccc9c5"/>
+        <path d="M-12 13 L12 -13" stroke-width="6" stroke="#66636a"/>
+      </g>
+      <g id="loud" stroke="#25252a">
+        <use xlink:href="#seat" fill="#ff9872"/>
+        <path d="M-12 13 L12 -13" stroke-width="6"/>
+      </g>
+      <g id="a1">
+        <g transform="translate(-25 -14)">
+          <path transform="translate(0)" d="M0 28 L10 1 L21 28 M5 18 L17 18"/>
+          <path transform="translate(29)" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+        </g>
+      </g>
+      <g id="a2">
+        <g transform="translate(-25 -14)">
+          <path transform="translate(0)" d="M0 28 L10 1 L21 28 M5 18 L17 18"/>
+          <path transform="translate(29)" d="M1 7 C5 -5 26 1 19 12 Q15 18 1 28 L21 28"/>
+        </g>
+      </g>
+      <use id="bright" xlink:href="#seat" fill="#71d2df"/>
+    </defs>
+    <g transform="translate(0 0)">
+      <use xlink:href="#loud" transform="translate(84 131) scale(1.25)"/>
+      <use xlink:href="#selected" transform="translate(188 131) scale(1.25)"/>
+      <use xlink:href="#bright" transform="translate(292 131) scale(1.25)"/>
+      <use xlink:href="#loud" transform="translate(396 131) scale(1.25)"/>
+      <use xlink:href="#a1" transform="translate(188 201) scale(0.91)" stroke-width="5"/>
+      <use xlink:href="#a2" transform="translate(292 201) scale(0.91)" stroke-width="5"/>
+      <use xlink:href="#loud" transform="translate(84 307) scale(1.25)"/>
+      <use xlink:href="#loud" transform="translate(188 307) scale(1.25)"/>
+      <use xlink:href="#loud" transform="translate(292 307) scale(1.25)"/>
+      <use xlink:href="#bright" transform="translate(396 307) scale(1.25)"/>
+    </g>
+    <g transform="translate(480 0)">
+      <use xlink:href="#taken" transform="translate(84 131) scale(1.25)"/>
+      <use xlink:href="#selected" transform="translate(188 131) scale(1.25)"/>
+      <use xlink:href="#seat" transform="translate(292 131) scale(1.25)" fill="#fffef9"/>
+      <use xlink:href="#taken" transform="translate(396 131) scale(1.25)"/>
+      <use xlink:href="#a1" transform="translate(188 201) scale(0.91)" stroke-width="5"/>
+      <use xlink:href="#a2" transform="translate(292 201) scale(0.91)" stroke-width="5"/>
+      <use xlink:href="#taken" transform="translate(84 307) scale(1.25)"/>
+      <use xlink:href="#taken" transform="translate(188 307) scale(1.25)"/>
+      <use xlink:href="#taken" transform="translate(292 307) scale(1.25)"/>
+      <use xlink:href="#seat" transform="translate(396 307) scale(1.25)" fill="#fffef9"/>
+    </g>
+  </g>
+</svg>

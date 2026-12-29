@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Visual hierarchy — emphasize the total for two tickets</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="paper" d="M48 82 Q220 79 433 82 Q455 82 455 103 L455 206 Q425 224 455 242 L455 346 Q455 368 435 368 Q232 371 46 368 Q24 368 24 348 L25 242 Q54 224 25 206 L25 103 Q25 82 48 82Z" fill="#fffef9" stroke-width="4.5"/>
+      <g id="unit">
+        <g transform="translate(-95 -14)">
+          <path transform="translate(0)" d="M0 0 L11 13 L22 0 M2 13 H20 M2 20 H20 M11 13 V28"/>
+          <path transform="translate(29)" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+          <path transform="translate(58)" d="M11 14 C-4 10 0 0 11 0 C24 0 24 10 11 14 C-3 17 -3 29 11 29 C24 29 25 18 11 14Z"/>
+          <path transform="translate(87)" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+          <path transform="translate(128)" d="M3 6 L19 22 M3 22 L19 6"/>
+          <path transform="translate(169)" d="M1 7 C5 -5 26 1 19 12 Q15 18 1 28 L21 28"/>
+        </g>
+      </g>
+      <g id="total">
+        <g transform="translate(-54 -14)">
+          <path transform="translate(0)" d="M0 0 L11 13 L22 0 M2 13 H20 M2 20 H20 M11 13 V28"/>
+          <path transform="translate(29)" d="M1 4 C16 -5 29 11 9 14 C30 13 21 35 1 26"/>
+          <path transform="translate(58)" d="M16 1 C3 4 -5 29 10 29 C24 29 24 8 4 15"/>
+          <path transform="translate(87)" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+        </g>
+      </g>
+      <g id="equals">
+        <g transform="translate(-10.5 -14)">
+          <path transform="translate(0)" d="M1 10 H21 M1 20 H21"/>
+        </g>
+      </g>
+      <path id="marker" d="M-121 -3 L126 -11 L121 24 L-125 31 Z" fill="#ffd354" stroke="none"/>
+      <g id="receipt">
+      <use xlink:href="#paper"/>
+        <path d="M54 225 Q240 223 427 225" stroke="#c9bead" stroke-dasharray="8 10" stroke-width="3"/>
+      <use xlink:href="#equals" transform="translate(85 298) scale(1.35)" stroke-width="5"/>
+      </g>
+    </defs>
+    <g transform="translate(0 0)">
+      <use xlink:href="#receipt"/>
+      <use xlink:href="#marker" transform="translate(242 151) scale(1.35)"/>
+      <use xlink:href="#unit" transform="translate(240 151) scale(1.8)" stroke-width="5"/>
+      <use xlink:href="#total" transform="translate(268 298) scale(1.21)" stroke-width="4"/>
+    </g>
+    <g transform="translate(480 0)">
+      <use xlink:href="#receipt"/>
+      <use xlink:href="#unit" transform="translate(240 151) scale(1.21)" stroke-width="4"/>
+      <use xlink:href="#marker" transform="translate(266 298) scale(1.1)"/>
+      <use xlink:href="#total" transform="translate(268 298) scale(2.24)" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

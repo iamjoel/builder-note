@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Motion — jumping to a close-up versus zooming in around seats A1 and A2</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="seat" d="M-22 -30 Q0 -31 21 -30 Q30 -30 30 -20 L31 20 Q31 30 20 30 L-21 31 Q-31 30 -30 20 L-31 -21 Q-31 -30 -22 -30Z"/>
+      <g id="taken">
+        <use xlink:href="#seat" fill="#ccc9c5"/>
+        <path d="M-12 13 L12 -13" stroke-width="6" stroke="#66636a"/>
+      </g>
+      <g id="selected">
+        <use xlink:href="#seat" fill="#ffd354"/>
+        <path d="M-15 0 L-4 12 Q6 -2 16 -12" stroke-width="7.5"/>
+      </g>
+      <g id="pair">
+        <use xlink:href="#taken" x="-126"/>
+        <use xlink:href="#selected" x="-42"/>
+        <use xlink:href="#selected" x="42"/>
+        <use xlink:href="#taken" x="126"/>
+      </g>
+      <g id="middle">
+        <use xlink:href="#pair"/>
+        <use xlink:href="#taken" x="-210"/>
+        <use xlink:href="#taken" x="210"/>
+      </g>
+      <g id="wide" transform="translate(240 98) scale(.49)" stroke-width="6">
+        <use xlink:href="#middle"/>
+        <use xlink:href="#taken" x="-294"/>
+        <use xlink:href="#taken" x="294"/>
+        <use xlink:href="#taken" x="-378"/>
+        <use xlink:href="#taken" x="378"/>
+      </g>
+      <path id="letter-a" d="M0 27 L10 0 L21 27 M5 17 L17 17"/>
+      <g id="close">
+        <use xlink:href="#pair" transform="translate(240 292) scale(1.24)"/>
+        <g stroke-width="5.5" transform="translate(0 347)">
+          <use xlink:href="#letter-a" x="166"/>
+          <path d="M197 8 L206 1 L206 27 M198 27 H213"/>
+          <use xlink:href="#letter-a" x="267"/>
+          <path d="M298 6 C302 -4 320 0 315 11 Q311 18 298 27 L318 27"/>
+        </g>
+      </g>
+      <path id="advance" d="M0 0 Q1 12 0 25 M-12 14 L0 26 L12 14" stroke="#13835f" stroke-width="6.5"/>
+    </defs>
+    <g transform="translate(0 0)">
+      <use xlink:href="#wide"/>
+      <path d="M240 137 L221 180 L257 170 L240 231 M227 206 L240 231 L263 216" stroke="#db453c" stroke-width="8"/>
+      <use xlink:href="#close"/>
+    </g>
+    <g transform="translate(480 0)">
+      <use xlink:href="#wide"/>
+      <use xlink:href="#advance" x="240" y="124"/>
+      <use xlink:href="#middle" transform="translate(240 184) scale(.8)" stroke-width="4.8"/>
+      <use xlink:href="#advance" x="240" y="218"/>
+      <use xlink:href="#close"/>
+    </g>
+  </g>
+</svg>

@@ -5,6 +5,8 @@ English · [简体中文](README.zh-CN.md)
 My notes on content creation, with a focus on AI-generated content (AIGC).
 
 - **Principles** — How I choose what to say and how to say it.
+  - **What should I consider when designing an interface?**
+    - [Ten Dimensions of UI Design](docs/principles/ui-design-dimensions/README.md)
   - **How do I arrange text and images?**
     - [Four Principles of Design](docs/principles/design-principles/README.md)
   - **How do I check whether the layout works?**

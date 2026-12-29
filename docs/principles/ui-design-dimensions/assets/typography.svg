@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Typography — keep the hour and minutes on the same line</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="stub" d="M99 87 Q235 84 379 87 Q397 87 397 105 L397 251 Q365 268 397 286 L397 347 Q397 365 378 365 Q238 367 102 365 Q84 365 84 348 L84 286 Q115 269 84 251 L84 103 Q84 87 99 87Z" fill="#fffef9"/>
+      <path id="barcode" d="M-131 -16 V16 M-124 -16 V16 M-109 -16 V16 M-89 -16 V16 M-80 -16 V16 M-61 -16 V16 M-54 -16 V16 M-33 -16 V16 M-25 -16 V16 M-7 -16 V16 M6 -16 V16 M14 -16 V16 M34 -16 V16 M49 -16 V16 M57 -16 V16 M75 -16 V16 M92 -16 V16 M104 -16 V16 M112 -16 V16 M131 -16 V16" stroke-width="5" stroke-linecap="butt"/>
+      <path id="thick" d="M-97 -16 V16 M-70 -16 V16 M-43 -16 V16 M-15 -16 V16 M24 -16 V16 M65 -16 V16 M84 -16 V16 M121 -16 V16" stroke-width="10" stroke-linecap="butt"/>
+      <g id="date">
+        <g transform="translate(-54 -14)">
+          <path transform="translate(0)" d="M16 1 C3 4 -5 29 10 29 C24 29 24 8 4 15"/>
+          <path transform="translate(29)" d="M19 -2 L2 30"/>
+          <path transform="translate(58)" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+          <path transform="translate(87)" d="M1 4 C16 -5 29 11 9 14 C30 13 21 35 1 26"/>
+        </g>
+      </g>
+      <g id="time">
+        <g transform="translate(-68.5 -14)">
+          <path transform="translate(0)" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+          <path transform="translate(29)" d="M5 29 C17 25 26 0 11 0 C-3 0 -3 22 17 14"/>
+          <path transform="translate(58)" d="M10 6 v1 M10 21 v1"/>
+          <path transform="translate(87)" d="M1 4 C16 -5 29 11 9 14 C30 13 21 35 1 26"/>
+          <path transform="translate(116)" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+        </g>
+      </g>
+      <g id="late">
+        <g transform="translate(-39.5 -14)">
+          <path transform="translate(0)" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+          <path transform="translate(29)" d="M5 29 C17 25 26 0 11 0 C-3 0 -3 22 17 14"/>
+          <path transform="translate(58)" d="M10 6 v1 M10 21 v1"/>
+        </g>
+      </g>
+      <g id="mins">
+        <g transform="translate(-25 -14)">
+          <path transform="translate(0)" d="M1 4 C16 -5 29 11 9 14 C30 13 21 35 1 26"/>
+          <path transform="translate(29)" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+        </g>
+      </g>
+      <g id="ticket">
+      <use xlink:href="#stub"/>
+        <path d="M112 268 H368" stroke-dasharray="6 9" stroke="#c9bead" stroke-width="3"/>
+      <use xlink:href="#barcode" transform="translate(240 316) scale(0.94)"/>
+      <use xlink:href="#thick" transform="translate(240 316) scale(0.94)"/>
+      </g>
+    </defs>
+    <g transform="translate(0 0)">
+      <use xlink:href="#ticket"/>
+      <use xlink:href="#date" transform="translate(183 144) scale(1.19)" stroke-width="5"/>
+      <use xlink:href="#late" transform="translate(316 144) scale(1.19)" stroke-width="5"/>
+      <use xlink:href="#mins" transform="translate(240 214) scale(1.19)" stroke-width="5"/>
+    </g>
+    <g transform="translate(480 0)">
+      <use xlink:href="#ticket"/>
+      <use xlink:href="#date" transform="translate(240 144) scale(1.19)" stroke-width="5"/>
+      <use xlink:href="#time" transform="translate(240 214) scale(1.19)" stroke-width="5"/>
+    </g>
+  </g>
+</svg>
