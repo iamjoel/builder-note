@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Proximity — equal gaps versus two distinct heading and paragraph pairs</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="bear">
+        <path d="M-31 -6 C-53 -23 -25 -42 -16 -23 Q0 -29 15 -23 C29 -45 51 -19 31 -6 C42 19 20 29 0 29 C-24 29 -41 17 -31 -6Z" fill="#c6936e"/>
+        <ellipse cy="10" rx="15" ry="12" fill="#ffe2b4" stroke="none"/>
+        <path d="M-13 -3 v3 M13 -3 v3" stroke-width="5.5"/>
+        <path d="M-3 6 Q0 4 3 6 L0 8Z" fill="#25252a"/>
+        <path d="M0 10 L0 13 M-5 13 Q0 17 5 13" stroke-width="2.7"/>
+      </g>
+      <path id="cat-name" d="M24 5 C-1 -13 -8 50 24 34 M34 38 L47 1 L60 38 M40 26 L55 26 M65 2 L89 2 M77 3 L77 38"/>
+      <path id="bear-name" d="M2 38 L2 1 C27 -2 29 15 6 18 C33 16 32 41 2 38 M56 1 L36 1 V38 H57 M36 19 L53 19 M66 38 L79 1 L92 38 M71 26 H87 M104 38 V1 C132 -4 136 23 105 21 L128 39"/>
+      <g id="first">
+        <use xlink:href="#cat" transform="translate(95 0) scale(.92)"/>
+        <use xlink:href="#cat-name" x="153" y="-21" stroke-width="9"/>
+      </g>
+      <g id="second">
+        <use xlink:href="#bear" transform="translate(95 0) scale(.92)"/>
+        <use xlink:href="#bear-name" x="153" y="-21" stroke-width="9"/>
+      </g>
+      <path id="copy" d="M62 -12 Q177 -14 377 -12 M62 12 Q191 10 316 12" stroke="#66636a" stroke-width="10"/>
+      <path id="brace" d="M425 0 C404 0 424 44 397 49 C423 54 403 99 425 99" stroke-width="6"/>
+    </defs>
+    <g transform="translate(0 0)">
+      <use xlink:href="#first" y="103"/>
+      <use xlink:href="#copy" y="187"/>
+      <use xlink:href="#second" y="271"/>
+      <use xlink:href="#copy" y="355"/>
+      <path d="M425 75 C399 75 429 208 396 223 C429 238 398 372 425 372" stroke="#db4c3f" stroke-width="6"/>
+    </g>
+    <g transform="translate(480 0)">
+      <use xlink:href="#first" y="103"/>
+      <use xlink:href="#copy" y="157"/>
+      <use xlink:href="#second" y="301"/>
+      <use xlink:href="#copy" y="355"/>
+      <use xlink:href="#brace" y="75" stroke="#13835f"/>
+      <use xlink:href="#brace" y="273" stroke="#13835f"/>
+    </g>
+  </g>
+</svg>

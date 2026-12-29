@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Contrast — from small gray type to a bold headline</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <path id="meow" d="M0 48 L6 3 L18 34 L34 2 L38 48 M51 35 C82 32 71 13 60 19 C43 26 48 59 73 43 M101 17 C83 17 82 50 101 49 C118 48 117 17 101 17 Z M125 19 L131 48 L144 26 L151 48 L164 17 M184 1 L180 31 M178 46 l0 .5"/>
+      <g id="story">
+        <path d="M48 244 Q145 241 262 244 M48 279 Q139 281 239 278 M48 314 Q144 310 199 313" stroke="#66636a" stroke-width="10"/>
+        <g transform="translate(35 110) scale(.92)">
+          <path d="M307 250 Q354 247 433 250" stroke="#d5c9b2" stroke-width="7"/>
+          <path d="M361 232 C391 237 407 224 405 189 C400 160 438 166 428 207 Q418 249 369 245Z" fill="#ffcc65"/>
+          <path d="M405 193 l21 6 M403 209 l17 7" stroke="#bf7535" stroke-width="5"/>
+          <path d="M316 241 Q322 169 360 180 Q389 183 403 242 Q391 251 352 248 Q319 251 316 241Z" fill="#ffcc65"/>
+          <use xlink:href="#cat" transform="translate(352 155) rotate(8) scale(1.33)"/>
+          <path d="M348 220 L346 232 C325 224 327 249 341 248 L355 248 M375 220 L375 232 C356 225 353 249 368 248 L381 248" fill="#ffdc8c"/>
+        </g>
+      </g>
+    </defs>
+    <g transform="translate(0 0)">
+      <use xlink:href="#story"/>
+      <use xlink:href="#meow" transform="translate(48 170) scale(.64)" stroke="#66636a" stroke-width="7"/>
+    </g>
+    <g transform="translate(480 0)">
+      <use xlink:href="#story"/>
+      <path d="M34 156 Q179 159 359 140 L350 190 Q202 194 30 208Z" stroke="none" fill="#ffd354"/>
+      <use xlink:href="#meow" transform="translate(52 102) rotate(-3) scale(1.59)" stroke-width="9"/>
+      <path d="M389 105 l19 -18 M394 134 l29 -4 M363 86 l7 -20" stroke-width="8"/>
+    </g>
+  </g>
+</svg>

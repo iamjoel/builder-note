@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Alignment — staggered starting points versus one shared edge</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <path id="heading" d="M10 100 Q47 98 85 100 M113 100 L183 100" stroke-width="21"/>
+      <path id="paragraph" d="M5 308 Q104 306 247 308 M5 336 Q89 337 214 335 M5 364 H145" stroke="#67636a" stroke-width="10"/>
+      <g id="picture" transform="translate(0 10) scale(1.09 1.15)">
+        <path d="M1 109 Q140 106 283 109 L284 228 Q140 230 1 228Z" fill="#cce8e8"/>
+        <circle cx="234" cy="148" r="19" fill="#ffce65" stroke-width="3"/>
+        <path d="M24 157 Q18 144 34 144 C36 125 59 125 61 143 Q77 141 77 157Z" fill="white" stroke-width="3"/>
+        <path d="M1 209 Q49 134 151 209 Q199 148 284 187 L284 228 Q142 231 1 228Z" fill="#95c4ab"/>
+        <use xlink:href="#cat" transform="translate(135 177) rotate(-7) scale(1.08)"/>
+        <path d="M1 215 Q93 183 186 208 Q255 174 284 207 L284 228 Q117 230 1 228Z" fill="#c8d990"/>
+        <path d="M104 201 C103 183 126 184 125 201 Q114 206 104 201Z M148 203 C149 185 174 190 170 206Z" fill="#ffe4a7" stroke-width="3.5"/>
+        <path d="M35 217 l-5 -6 M40 216 l2 -7 M228 212 l-4 -7 M234 212 l3 -7" stroke-width="3"/>
+      </g>
+    </defs>
+    <g transform="translate(0 0)">
+      <g stroke="#dc4e3d" fill="#dc4e3d">
+        <path d="M218 100 L41 135 L41 269 L159 308 V367" stroke-width="6" stroke-dasharray="9 11" fill="none"/>
+        <circle cx="218" cy="100" r="7"/>
+        <circle cx="41" cy="211" r="7"/>
+        <circle cx="159" cy="308" r="7"/>
+      </g>
+      <use xlink:href="#heading" x="237"/>
+      <use xlink:href="#picture" x="60"/>
+      <use xlink:href="#paragraph" x="178"/>
+    </g>
+    <g transform="translate(480 0)">
+      <g stroke="#12805e" fill="#12805e">
+        <path d="M67 80 V369" stroke-width="6" stroke-dasharray="9 11" fill="none"/>
+        <circle cx="67" cy="100" r="7"/>
+        <circle cx="67" cy="211" r="7"/>
+        <circle cx="67" cy="308" r="7"/>
+      </g>
+      <use xlink:href="#heading" x="86"/>
+      <use xlink:href="#picture" x="86"/>
+      <use xlink:href="#paragraph" x="86"/>
+    </g>
+  </g>
+</svg>

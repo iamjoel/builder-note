@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Repetition — different heading treatments versus one shared style</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="bunny">
+        <path d="M-22 -11 C-37 -49 -15 -55 -9 -17 L6 -17 C11 -54 34 -53 21 -11 C39 2 33 29 1 29 C-30 30 -41 4 -22 -11Z" fill="#fff"/>
+        <path d="M-20 -30 l3 11 M17 -30 l-3 11 M-21 11 h4 M17 11 h4" stroke="#f09880" stroke-width="5"/>
+        <path d="M-11 2 v3 M11 2 v3" stroke-width="5"/>
+        <path d="M-3 8 l6 5 M3 8 l-6 5" stroke-width="2.8"/>
+      </g>
+      <g id="bear">
+        <path d="M-31 -6 C-53 -23 -25 -42 -16 -23 Q0 -29 15 -23 C29 -45 51 -19 31 -6 C42 19 20 29 0 29 C-24 29 -41 17 -31 -6Z" fill="#c6936e"/>
+        <ellipse cy="10" rx="15" ry="12" fill="#ffe2b4" stroke="none"/>
+        <path d="M-13 -3 v3 M13 -3 v3" stroke-width="5.5"/>
+        <path d="M-3 6 Q0 4 3 6 L0 8Z" fill="#25252a"/>
+        <path d="M0 10 L0 13 M-5 13 Q0 17 5 13" stroke-width="2.7"/>
+      </g>
+      <path id="cat-name" d="M24 5 C-1 -13 -8 50 24 34 M34 38 L47 1 L60 38 M40 26 L55 26 M65 2 L89 2 M77 3 L77 38"/>
+      <path id="bunny-name" d="M2 38 L2 1 C27 -2 29 15 6 18 C33 16 32 41 2 38 M36 1 V26 Q36 39 48 39 Q60 39 60 26 L60 1 M73 38 V1 L97 38 V1 M111 38 V1 L135 38 V1 M146 1 L160 21 L174 1 M160 21 L160 38"/>
+      <path id="bear-name" d="M2 38 L2 1 C27 -2 29 15 6 18 C33 16 32 41 2 38 M56 1 L36 1 V38 H57 M36 19 L53 19 M66 38 L79 1 L92 38 M71 26 H87 M104 38 V1 C132 -4 136 23 105 21 L128 39"/>
+      <g id="list">
+        <use xlink:href="#cat" transform="translate(94 121) scale(1.12)"/>
+        <use xlink:href="#bunny" transform="translate(94 235) scale(1.12)"/>
+        <use xlink:href="#bear" transform="translate(94 331) scale(1.12)"/>
+        <path d="M165 160 Q278 158 413 160 M165 264 Q288 267 383 264 M165 368 Q259 365 406 367" stroke="#777278" stroke-width="8"/>
+      </g>
+      <path id="marker" d="M156 9 L367 6 L360 57 L150 60Z" fill="#ffd354" stroke="none"/>
+    </defs>
+    <g transform="translate(0 0)">
+      <use xlink:href="#list"/>
+      <rect x="156" y="79" width="239" height="60" rx="28" fill="#272433" stroke="none"/>
+      <use xlink:href="#cat-name" transform="translate(215 89) scale(1.25 1)" stroke="white" stroke-width="8"/>
+      <use xlink:href="#bunny-name" transform="translate(170 199) skewX(-13) scale(.76)" stroke="#265bb3" stroke-width="5"/>
+      <path d="M160 237 L311 236 M160 246 L311 245" stroke="#265bb3" stroke-width="4"/>
+      <path d="M155 290 H414 V349 H155Z" fill="#ffc9ad" stroke="#ca4727" stroke-width="5"/>
+      <use xlink:href="#bear-name" transform="translate(173 300) scale(1.72 1)" stroke="#a43317" stroke-width="7"/>
+    </g>
+    <g transform="translate(480 0)">
+      <use xlink:href="#list"/>
+      <use xlink:href="#marker" y="77"/>
+      <use xlink:href="#marker" y="181"/>
+      <use xlink:href="#marker" y="285"/>
+      <g stroke-width="8">
+        <use xlink:href="#cat-name" x="167" y="86"/>
+        <use xlink:href="#bunny-name" x="167" y="190"/>
+        <use xlink:href="#bear-name" x="167" y="294"/>
+      </g>
+    </g>
+  </g>
+</svg>
