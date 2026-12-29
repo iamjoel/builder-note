@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title">
+  <title id="title">A cat album cover expands from a mini player. A map pin becomes the icon on a place card.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .cover { animation: open 4s cubic-bezier(.36,0,.18,1) infinite }
+      .pin { animation: locate 4s cubic-bezier(.36,0,.18,1) infinite }
+      .place { animation: unfold 4s cubic-bezier(.36,0,.18,1) infinite }
+      .large { animation: appear 4s ease-in-out infinite }
+      .small { animation: hide 4s ease-in-out infinite }
+      @keyframes open {
+        0%, 19%, 93%, 100% { transform: translate(116px,150px) scale(.88) }
+        41%, 71% { transform: translate(240px,116px) scale(2) }
+      }
+      @keyframes locate {
+        0%, 19%, 93%, 100% { transform: translate(720px,149px) }
+        41%, 71% { transform: translate(623px,149px) }
+      }
+      @keyframes unfold {
+        0%, 19%, 93%, 100% { transform: translate(720px,150px) scale(.1); opacity: 0 }
+        41%, 71% { transform: translate(720px,150px) scale(1); opacity: 1 }
+      }
+      @keyframes appear {
+        0%, 27%, 81%, 100% { opacity: 0 }
+        40%, 70% { opacity: 1 }
+      }
+      @keyframes hide {
+        0%, 19%, 93%, 100% { opacity: 1 }
+        29%, 80% { opacity: 0 }
+      }
+    }
+  </style>
+  <rect width="960" height="300" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M480 22 Q478 150 481 278" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="album">
+        <path d="M-38 -46 Q0 -47 38 -46 Q46 -46 46 -38 L46 38 Q46 46 38 46 Q0 47 -38 46 Q-46 46 -46 38 L-46 -38 Q-46 -46 -38 -46Z" fill="#ffe0c3" stroke-width="3.4"/>
+        <circle cy="-3" r="36" fill="#ffd354" stroke="none"/>
+        <use xlink:href="#cat" transform="translate(-3 10) rotate(-8) scale(.8)"/>
+        <path d="M11 -22 V-33 L27 -36 V-25" stroke-width="3.3"/>
+        <path d="M8 -22 h1 M24 -25 h1" stroke-width="7"/>
+      </g>
+      <path id="map" d="M-172 -113 Q0 -115 172 -113 Q190 -113 190 -96 L190 96 Q190 113 172 113 Q0 115 -172 113 Q-190 113 -190 96 L-190 -96 Q-190 -113 -172 -113Z"/>
+      <clipPath id="map-window"><use xlink:href="#map"/></clipPath>
+    </defs>
+    <g class="small" opacity="0">
+      <path d="M75 89 Q241 87 406 89 Q430 89 430 112 L430 188 Q430 211 406 211 L75 211 Q50 211 50 188 V112 Q50 89 75 89Z" fill="#fffef9" stroke-width="5"/>
+      <path d="M186 136 Q246 135 306 136" stroke-width="14"/>
+      <path d="M185 167 L273 167" stroke="#928e86" stroke-width="9"/>
+      <path d="M362 129 V171 M383 129 V171" stroke-width="12"/>
+    </g>
+    <g class="large">
+      <path d="M116 232 Q240 230 364 232" stroke="#c9bead" stroke-width="7"/>
+      <path d="M116 232 Q150 231 201 231" stroke-width="7"/>
+      <circle cx="201" cy="231" r="8" fill="#ffd354"/>
+      <path d="M233 254 V275 M247 254 V275" stroke-width="8"/>
+      <path d="M175 265 L192 255 L192 275Z M305 265 L288 255 L288 275Z" fill="#25252a"/>
+    </g>
+    <use class="cover" xlink:href="#album" transform="translate(240 116) scale(2)"/>
+    <g transform="translate(720 150)">
+      <g clip-path="url(#map-window)">
+        <use xlink:href="#map" fill="#d9ead0"/>
+        <path d="M-214 2 Q-131 29 -52 86 Q32 148 83 115" stroke="#94c9da" stroke-width="37"/>
+        <path d="M-201 -65 L-97 -64 L-15 15 L124 13 L188 77 M147 -143 L140 -69 L-57 122 M-115 128 L-113 -146 M-27 -121 L-29 11 M108 141 L106 13" stroke="#fffef9" stroke-width="16"/>
+      </g>
+      <use xlink:href="#map" stroke-width="5"/>
+    </g>
+    <g class="place" transform="translate(720 150)">
+      <path d="M-126 -56 L125 -56 Q144 -56 144 -37 L144 38 Q144 56 125 56 Q0 57 -126 56 Q-144 56 -144 38 L-144 -37 Q-144 -56 -126 -56Z" fill="#fffef9" stroke-width="5"/>
+      <path d="M-40 -14 L73 -15" stroke-width="15"/>
+      <path d="M-42 18 L110 18" stroke-width="9" stroke="#928e86"/>
+    </g>
+    <g class="pin" transform="translate(623 149)">
+      <path d="M0 39 C-4 33 -29 7 -29 -9 C-29 -48 29 -48 29 -9 Q29 9 0 39Z" fill="#ffd354" stroke-width="5"/>
+      <circle cy="-10" r="10" fill="#fffef9"/>
+    </g>
+  </g>
+</svg>

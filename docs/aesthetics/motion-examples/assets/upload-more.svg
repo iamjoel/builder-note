@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title">
+  <title id="title">A play triangle separates into two pause bars. Three menu lines become a close icon.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .left { animation: first-bar 4s ease-in-out infinite }
+      .right { animation: second-bar 4s ease-in-out infinite }
+      .top { animation: cross-down 4s ease-in-out infinite }
+      .bottom { animation: cross-up 4s ease-in-out infinite }
+      .middle { animation: fade 4s ease-in-out infinite }
+    }
+    @keyframes first-bar {
+      0%, 24%, 88%, 100% { clip-path: polygon(15px 0, 58px 25px, 58px 75px, 15px 100px) }
+      34%, 78% { clip-path: polygon(9px 0, 37px 0, 37px 100px, 9px 100px) }
+    }
+    @keyframes second-bar {
+      0%, 24%, 88%, 100% { clip-path: polygon(57px 25px, 100px 50px, 100px 50px, 57px 75px) }
+      34%, 78% { clip-path: polygon(63px 0, 91px 0, 91px 100px, 63px 100px) }
+    }
+    @keyframes cross-down {
+      0%, 24%, 88%, 100% { transform: translateY(-35px) rotate(0) }
+      34%, 78% { transform: translateY(0) rotate(45deg) }
+    }
+    @keyframes cross-up {
+      0%, 24%, 88%, 100% { transform: translateY(35px) rotate(0) }
+      34%, 78% { transform: translateY(0) rotate(-45deg) }
+    }
+    @keyframes fade {
+      0%, 24%, 88%, 100% { opacity: 1; transform: scaleX(1) }
+      30%, 82% { opacity: 0; transform: scaleX(.1) }
+    }
+  </style>
+  <rect width="960" height="300" rx="18" fill="#fffaf0"/>
+  <defs>
+    <clipPath id="bar-one"><rect x="9" width="28" height="100"/></clipPath>
+    <clipPath id="bar-two"><rect x="63" width="28" height="100"/></clipPath>
+    <path id="line" d="M-53 0 Q1 -1 53 0"/>
+  </defs>
+  <g fill="#ffd354" stroke="#25252a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M480 22 Q478 150 481 278" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <circle cx="240" cy="150" r="97"/>
+    <g transform="translate(190 100)" fill="#25252a" stroke="none">
+      <rect class="left" width="100" height="100" clip-path="url(#bar-one)"/>
+      <rect class="right" width="100" height="100" clip-path="url(#bar-two)"/>
+    </g>
+    <g transform="translate(720 150)">
+      <path d="M-59 -93 Q2 -95 59 -93 Q93 -93 93 -59 L94 59 Q94 93 59 93 Q-2 95 -59 93 Q-93 93 -93 59 L-94 -59 Q-94 -93 -59 -93Z" fill="#fffef9"/>
+      <g fill="none" stroke-width="13">
+        <use class="top" xlink:href="#line" transform="rotate(45)"/>
+        <use class="middle" xlink:href="#line" opacity="0"/>
+        <use class="bottom" xlink:href="#line" transform="rotate(-45)"/>
+      </g>
+    </g>
+  </g>
+</svg>

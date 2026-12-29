@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title">
+  <title id="title">An envelope arcs into an archive box. A snapshot takes the same route into a photo album.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .across { animation: move 4s linear infinite }
+      .item { animation: arc 4s linear infinite }
+      .picked { animation: picked 4s ease-out infinite }
+    }
+    @keyframes move {
+      0%, 19% { transform: translateX(100px); opacity: 0 }
+      20% { opacity: 1 }
+      47%, 88% { transform: translateX(355px); opacity: 1 }
+      96%, 100% { transform: translateX(355px); opacity: 0 }
+    }
+    @keyframes arc {
+      0%, 19% { transform: translateY(166px) scale(1); animation-timing-function: cubic-bezier(.33,.67,.67,1) }
+      32% { transform: translateY(74px) rotate(11deg) scale(.76); animation-timing-function: cubic-bezier(.33,0,.67,.33) }
+      47%, 100% { transform: translateY(161px) rotate(-6deg) scale(.62) }
+    }
+    @keyframes picked {
+      0%, 19%, 95%, 100% { opacity: 1 }
+      24%, 88% { opacity: .24 }
+    }
+  </style>
+  <rect width="960" height="300" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M480 24 Q478 150 481 276" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <defs>
+      <path id="route" d="M134 117 Q230 13 329 115" stroke="#b6a994" stroke-width="4" stroke-dasharray="3 12"/>
+      <g id="letter">
+        <path d="M-55 -40 Q0 -42 56 -40 Q65 -40 65 -30 L64 31 Q64 40 55 40 H-55 Q-65 40 -65 31 V-31 Q-65 -40 -55 -40Z" fill="#fff"/>
+        <path d="M-62 34 L-23 -1 M62 34 L23 -1M-62 -35 L-8 8 Q0 14 8 8 L63 -35"/>
+        <circle r="12" cy="7" fill="#ffd354"/>
+      </g>
+      <g id="photo">
+        <path d="M-54 -56 L54 -55 L55 58 H-55Z" fill="#fff"/>
+        <path d="M-42 -43 H42 V34 H-42Z" fill="#ffe3cf" stroke="none"/>
+        <circle cx="16" cy="-20" r="13" fill="#ffd354" stroke="none"/>
+        <path d="M-42 8 L-21 -12 L8 13 L23 1 L42 17 V34 H-42Z" fill="#50998c" stroke="none"/>
+        <path d="M-42 -43 H42 V34 H-42Z" stroke-width="3"/>
+      </g>
+    </defs>
+    <use xlink:href="#route"/>
+    <use xlink:href="#letter" class="picked" x="100" y="166"/>
+    <path d="M279 176 L302 136 H404 L432 176Z" fill="#c6913b"/>
+    <g class="across" transform="translate(355 0)">
+      <use xlink:href="#letter" class="item" transform="translate(0 161) rotate(-6) scale(.62)"/>
+    </g>
+    <path d="M279 176 H432 L427 246 Q357 248 284 246Z" fill="#ffd354"/>
+    <path d="M338 201 H374" stroke-width="9"/>
+    <g transform="translate(480 0)">
+      <use xlink:href="#route"/>
+      <use xlink:href="#photo" class="picked" x="100" y="166"/>
+      <path d="M295 113 Q286 113 286 124 V241 Q287 248 296 248 H421 V112Z" fill="#ffd354"/>
+      <path d="M307 116 V245 M277 143 H296 M277 179 H296 M277 215 H296"/>
+      <g class="across" transform="translate(355 0)">
+        <use xlink:href="#photo" class="item" transform="translate(0 161) rotate(-6) scale(.62)"/>
+      </g>
+      <path d="M317 191 Q366 213 412 185 V238 H317Z" fill="#ffdf89" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title">
+  <title id="title">Three list items appear from top to bottom. Four bars rise in order from left to right.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .row { animation: enter 4s ease-out infinite backwards }
+      .bar { animation: grow 4s ease-out infinite backwards }
+      .row, .bar { animation-delay: -3s }
+      .second { animation-delay: -2.8s }
+      .third { animation-delay: -2.6s }
+      .fourth { animation-delay: -2.4s }
+    }
+    @keyframes enter {
+      0%, 10%, 100% { opacity: 0; transform: translateY(18px) }
+      23%, 77% { opacity: 1; transform: translateY(0) }
+      85% { opacity: 0; transform: translateY(0) }
+    }
+    @keyframes grow {
+      0%, 10%, 87%, 100% { transform: scaleY(0) }
+      25%, 77% { transform: scaleY(1) }
+    }
+  </style>
+  <rect width="960" height="300" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M480 24 Q478 150 481 276" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <defs>
+      <g id="dot">
+        <circle r="20" fill="#ffd354"/>
+        <path d="M-9 0 L-2 7 L10 -7"/>
+      </g>
+    </defs>
+    <g transform="translate(102 83)">
+      <g class="row"><use xlink:href="#dot"/><path d="M54 0 Q172 -2 285 0" stroke="#67636a" stroke-width="15"/></g>
+      <g class="row second"><use xlink:href="#dot" y="67"/><path d="M54 67 Q138 68 228 67" stroke="#67636a" stroke-width="15"/></g>
+      <g class="row third"><use xlink:href="#dot" y="134"/><path d="M54 134 Q135 132 251 134" stroke="#67636a" stroke-width="15"/></g>
+    </g>
+    <g transform="translate(550 246)">
+      <path class="bar" d="M34 0 L35 -73 Q35 -81 43 -81 H80 Q88 -81 88 -73 V0Z" fill="#ffd354"/>
+      <path class="bar second" d="M112 0 L111 -136 Q111 -144 119 -144 H157 Q165 -144 165 -136 L166 0Z" fill="#ffd354"/>
+      <path class="bar third" d="M188 0 L189 -102 Q189 -110 197 -110 H234 Q242 -110 242 -102 V0Z" fill="#ffd354"/>
+      <path class="bar fourth" d="M267 0 V-183 Q267 -191 275 -191 H312 Q320 -191 320 -183 L321 0Z" fill="#ffd354"/>
+      <path d="M0 -202 Q-1 -101 0 0 Q182 2 348 0" stroke-width="6"/>
+    </g>
+  </g>
+</svg>

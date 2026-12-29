@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title">
+  <title id="title">A switch slides from day to night while a tab underline slides from grid view to list view.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .knob { animation: mode 4s ease-in-out infinite }
+      .track { animation: tint 4s linear infinite }
+      .marker { animation: tab 4s ease-in-out infinite }
+    }
+    @keyframes mode {
+      0%, 24%, 86%, 100% { transform: translateX(-64px) }
+      30%, 80% { transform: translateX(64px) }
+    }
+    @keyframes tint {
+      0%, 24%, 86%, 100% { fill: #fffef9 }
+      30%, 80% { fill: #34465b }
+    }
+    @keyframes tab {
+      0%, 24%, 86%, 100% { transform: translateX(-82px) }
+      30%, 80% { transform: translateX(82px) }
+    }
+  </style>
+  <rect width="960" height="300" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M480 22 Q478 150 481 278" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <g transform="translate(240 150)">
+      <path class="track" d="M-65 -69 Q0 -71 65 -69 C156 -69 157 69 65 69 Q0 70 -65 69 C-157 69 -157 -68 -65 -69Z" fill="#34465b"/>
+      <circle class="knob" transform="translate(64 0)" r="56" fill="#ffd354"/>
+      <g transform="translate(-64 0)">
+        <circle r="19" fill="#fffaf0"/>
+        <path d="M0 -39 V-31 M0 31 V39 M-39 0 H-31 M31 0 H39 M-28 -28 L-22 -22 M22 22 L28 28 M-28 28 L-22 22 M22 -22 L28 -28" stroke="#958268" stroke-width="5"/>
+      </g>
+      <path d="M68 -31 C48 -19 59 15 91 8 C80 41 34 34 34 0 C34 -16 47 -31 68 -31Z" fill="#fffaf0"/>
+    </g>
+    <g transform="translate(720 140)">
+      <path d="M-139 -76 Q-4 -78 139 -76 Q164 -76 164 -52 L164 62 Q164 86 139 86 L-139 86 Q-164 86 -164 62 L-164 -52 Q-164 -76 -139 -76Z" fill="#fffef9"/>
+      <path d="M-119 -37 H-90 V-8 H-119Z M-74 -37 H-45 V-8 H-74Z M-119 8 H-90 V37 H-119Z M-74 8 H-45 V37 H-74Z"/>
+      <path d="M43 -28 h1 M64 -28 Q87 -29 121 -28 M43 0 h1 M64 0 H121 M43 28 h1 M64 28 Q95 29 121 28" stroke-width="8"/>
+      <path class="marker" transform="translate(82 0)" d="M-43 62 Q0 60 43 62" stroke="#ffd354" stroke-width="14"/>
+    </g>
+  </g>
+</svg>

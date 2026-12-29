@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title">
+  <title id="title">A bottom sheet slides down and a sidebar slides left. Both uncover the same list underneath.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .sheet { animation: close-sheet 4s cubic-bezier(.38,0,.18,1) infinite }
+      .drawer { animation: close-drawer 4s cubic-bezier(.38,0,.18,1) infinite }
+      .veil { animation: lift 4s ease-in-out infinite }
+      @keyframes close-sheet {
+        0%, 18%, 90%, 100% { transform: translateY(-32px) }
+        40%, 68% { transform: translateY(138px) }
+      }
+      @keyframes close-drawer {
+        0%, 18%, 90%, 100% { transform: translateX(-187px) }
+        40%, 68% { transform: translateX(-405px) }
+      }
+      @keyframes lift {
+        0%, 18%, 90%, 100% { opacity: .23 }
+        40%, 68% { opacity: 0 }
+      }
+    }
+  </style>
+  <rect width="960" height="300" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M480 22 Q478 150 481 278" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="bunny">
+        <path d="M-22 -11 C-37 -49 -15 -55 -9 -17 L6 -17 C11 -54 34 -53 21 -11 C39 2 33 29 1 29 C-30 30 -41 4 -22 -11Z" fill="#fff"/>
+        <path d="M-20 -30 l3 11 M17 -30 l-3 11 M-21 11 h4 M17 11 h4" stroke="#f09880" stroke-width="5"/>
+        <path d="M-11 2 v3 M11 2 v3" stroke-width="5"/>
+        <path d="M-3 8 l6 5 M3 8 l-6 5" stroke-width="2.8"/>
+      </g>
+      <g id="bear">
+        <path d="M-31 -6 C-53 -23 -25 -42 -16 -23 Q0 -29 15 -23 C29 -45 51 -19 31 -6 C42 19 20 29 0 29 C-24 29 -41 17 -31 -6Z" fill="#c6936e"/>
+        <ellipse cy="10" rx="15" ry="12" fill="#ffe2b4" stroke="none"/>
+        <path d="M-13 -3 v3 M13 -3 v3" stroke-width="5.5"/>
+        <path d="M-3 6 Q0 4 3 6 L0 8Z" fill="#25252a"/>
+        <path d="M0 10 L0 13 M-5 13 Q0 17 5 13" stroke-width="2.7"/>
+      </g>
+      <path id="screen" d="M-170 -122 Q0 -124 170 -122 Q187 -122 187 -105 L187 105 Q187 122 170 122 Q0 124 -170 122 Q-187 122 -187 105 L-187 -105 Q-187 -122 -170 -122Z"/>
+      <clipPath id="window"><use xlink:href="#screen"/></clipPath>
+      <g id="page">
+        <use xlink:href="#screen" fill="#fffef9"/>
+        <use xlink:href="#cat" transform="translate(-120 -73) scale(.9)"/>
+        <use xlink:href="#bunny" transform="translate(-120 7) scale(.85)"/>
+        <use xlink:href="#bear" transform="translate(-120 76) scale(.9)"/>
+        <path d="M-58 -88 L52 -88 M-58 -15 L95 -15 M-58 62 L69 62" stroke-width="13"/>
+        <path d="M-60 -61 L138 -60 M-60 12 L109 13 M-60 89 L136 88" stroke="#928e86" stroke-width="9"/>
+      </g>
+      <g id="option">
+        <circle r="21" fill="#ffd354"/>
+        <path d="M-21 41 L21 41" stroke-width="9" stroke="#928e86"/>
+      </g>
+    </defs>
+    <g transform="translate(240 150)">
+      <use xlink:href="#page"/>
+      <g clip-path="url(#window)">
+        <use class="veil" xlink:href="#screen" fill="#25252a" opacity=".14"/>
+        <g class="sheet" transform="translate(0 -10)">
+          <path d="M-191 178 L-191 28 Q-191 0 -162 0 L163 0 Q191 0 191 28 L191 178Z" fill="#fffaf0" stroke-width="5"/>
+          <path d="M-35 20 Q0 19 35 20" stroke-width="8"/>
+          <use xlink:href="#option" x="-107" y="77"/>
+          <use xlink:href="#option" y="77"/>
+          <use xlink:href="#option" x="107" y="77"/>
+          <path d="M-117 77 L-97 77 M-107 67 V87 M-7 78 L-1 84 L9 71 M98 78 L107 69 L116 78 M107 69 V87" stroke-width="4.5"/>
+        </g>
+      </g>
+      <use xlink:href="#screen" stroke-width="5"/>
+    </g>
+    <g transform="translate(720 150)">
+      <use xlink:href="#page"/>
+      <g clip-path="url(#window)">
+        <use class="veil" xlink:href="#screen" fill="#25252a" opacity=".14"/>
+        <g class="drawer" transform="translate(-187 0)">
+          <path d="M-6 -130 H208 Q211 0 208 130 H-6Z" fill="#fffaf0" stroke-width="5"/>
+          <path d="M25 -28 L186 -28 L186 28 L25 28Z" fill="#ffd354" stroke="none"/>
+          <path d="M85 -68 H152 M85 0 H168 M85 68 H137" stroke-width="10"/>
+          <path d="M36 -70 L51 -84 L66 -70 M40 -73 V-55 H62 V-73 M38 -9 H64 M38 0 H64 M38 9 H64 M38 55 H64 V83 L51 74 L38 83Z" stroke-width="5"/>
+        </g>
+      </g>
+      <use xlink:href="#screen" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

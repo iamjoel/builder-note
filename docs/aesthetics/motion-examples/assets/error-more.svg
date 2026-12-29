@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title">
+  <title id="title">A locked padlock shakes after a wrong PIN. A folder shakes when deletion is blocked. Warning badges remain in view.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .object { animation: shake 4s ease-in-out infinite }
+      .warning { animation: warn 4s linear infinite }
+      .last { animation: digit 4s linear infinite }
+    }
+    @keyframes shake {
+      0%, 28%, 36%, 100% { transform: translateX(0) }
+      29% { transform: translateX(-15px) }
+      31% { transform: translateX(11px) }
+      33% { transform: translateX(-8px) }
+      35% { transform: translateX(4px) }
+    }
+    @keyframes warn {
+      0%, 28%, 93%, 100% { opacity: 0 }
+      32%, 88% { opacity: 1 }
+    }
+    @keyframes digit {
+      0%, 20%, 94%, 100% { fill: #fffaf0 }
+      22%, 90% { fill: #25252a }
+    }
+  </style>
+  <rect width="960" height="300" rx="18" fill="#fffaf0"/>
+  <defs>
+    <circle id="badge" r="31" fill="#c63b36" stroke="#fffaf0" stroke-width="5"/>
+  </defs>
+  <g stroke="#25252a" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="7">
+    <path d="M480 22 Q478 150 481 278" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <g transform="translate(240 144)">
+      <g class="object">
+        <path d="M-44 -30 L-44 -55 C-44 -115 44 -116 44 -55 L44 -30" stroke-width="13"/>
+        <path d="M-54 -36 Q0 -38 54 -36 Q74 -36 74 -16 L74 39 Q74 59 54 59 Q-1 61 -54 59 Q-74 59 -74 39 L-74 -16 Q-74 -36 -54 -36Z" fill="#ffd354"/>
+        <path d="M-7 15 C-28 -6 -1 -23 12 -8 Q22 3 7 15 L10 34 L-10 34Z" stroke-width="4" fill="#25252a"/>
+        <g class="warning" transform="translate(71 46)">
+          <use xlink:href="#badge"/>
+          <path d="M0 -14 L0 3 M0 14 v.5" stroke="#fffaf0"/>
+        </g>
+      </g>
+      <g fill="#25252a" stroke-width="4">
+        <circle cx="-54" cy="105" r="10"/>
+        <circle cx="-18" cy="105" r="10"/>
+        <circle cx="18" cy="105" r="10"/>
+        <circle class="last" cx="54" cy="105" r="10"/>
+      </g>
+    </g>
+    <g transform="translate(720 150)">
+      <g class="object">
+        <path d="M-108 -68 Q-107 -83 -92 -83 H-37 L-11 -58 H85 Q103 -58 103 -39 V63 H-108Z" fill="#ffd354"/>
+        <path d="M-85 -41 L83 -43 L83 39 L-85 40Z" fill="#fffef9" stroke-width="5"/>
+        <path d="M-108 -22 Q0 -25 109 -22 Q124 -22 122 -8 L110 60 Q108 74 93 74 Q0 76 -93 74 Q-108 74 -110 60 L-122 -8 Q-124 -22 -108 -22Z" fill="#ffd354"/>
+        <path d="M-23 10 L-20 48 H19 L23 10 M-30 10 L30 10 M-9 9 V1 H9 V9 M-7 20 V36 M7 20 V36" stroke-width="5"/>
+        <g class="warning" transform="translate(105 63)">
+          <use xlink:href="#badge"/>
+          <path d="M-13 13 L13 -13" stroke="#fffaf0" stroke-width="8"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

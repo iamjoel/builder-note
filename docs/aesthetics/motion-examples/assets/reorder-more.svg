@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title">
+  <title id="title">A yellow book and a starred tab move from first to third. Their two neighbors shift left in turn before the drop.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .items { animation: reset 4s linear infinite }
+      .book { animation: move-book 4s linear infinite }
+      .tab { animation: move-tab 4s linear infinite }
+      .next-book { animation: move-left 4s ease-in-out infinite; --offset: -68px }
+      .last-book { animation: follow 4s ease-in-out infinite; --offset: -68px }
+      .next-tab { animation: move-left 4s ease-in-out infinite; --offset: -120px }
+      .last-tab { animation: follow 4s ease-in-out infinite; --offset: -120px }
+      .pointer { animation: drag 4s ease-in-out infinite }
+      @keyframes reset {
+        0%, 81%, 100% { opacity: 1 }
+        88%, 90% { opacity: 0 }
+      }
+      @keyframes move-book {
+        0%, 14%, 90%, 100% { transform: translate(-102px,0) }
+        21% { transform: translate(-102px,-55px) }
+        61% { transform: translate(34px,-55px) }
+        69%, 88% { transform: translate(34px,0) }
+      }
+      @keyframes move-tab {
+        0%, 14%, 90%, 100% { transform: translate(-120px,0) }
+        21% { transform: translate(-120px,-44px) }
+        61% { transform: translate(120px,-44px) }
+        69%, 88% { transform: translate(120px,0) }
+      }
+      @keyframes move-left {
+        0%, 29%, 90%, 100% { transform: translateX(0) }
+        36%, 88% { transform: translateX(var(--offset)) }
+      }
+      @keyframes follow {
+        0%, 49%, 90%, 100% { transform: translateX(0) }
+        56%, 88% { transform: translateX(var(--offset)) }
+      }
+      @keyframes drag {
+        0%, 8%, 75%, 100% { opacity: 0 }
+        14%, 67% { opacity: 1 }
+      }
+    }
+  </style>
+  <rect width="960" height="300" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M480 22 Q478 150 481 278" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <defs>
+      <path id="pointer" d="M0 0 L11 62 L24 48 L41 74 L56 64 L39 38 L60 34Z" fill="#fffef9" stroke-width="5"/>
+      <path id="spine" d="M-27 0 Q-29 -61 -27 -135 Q-27 -145 -17 -145 L17 -145 Q27 -145 27 -135 L27 0Z" stroke-width="5"/>
+      <path id="tab" d="M-52 0 L-51 -69 Q-51 -83 -38 -83 L38 -83 Q52 -83 52 -69 L52 0Z" stroke-width="5"/>
+      <path id="star" d="M0 -23 L7 -7 L24 -6 L11 6 L15 23 L0 14 L-15 23 L-11 6 L-24 -6 L-7 -7Z" fill="#fffef9" stroke-width="4.4"/>
+    </defs>
+    <g class="items">
+      <g transform="translate(240 235)">
+        <path d="M-170 0 Q0 2 170 0 L170 20 L-170 20Z" fill="#e3b587" stroke-width="5"/>
+        <g class="next-book" transform="translate(-68 0)">
+          <use xlink:href="#spine" transform="translate(-34 0) scale(1 .85)" fill="#b8ddd8"/>
+          <path d="M-60 -100 L-8 -100 M-60 -27 L-8 -27" stroke-width="6"/>
+        </g>
+        <g class="last-book" transform="translate(-68 0)">
+          <use xlink:href="#spine" transform="translate(34 0) scale(1 1.17)" fill="#f5aa93"/>
+          <path d="M34 -130 L34 -49" stroke-width="8"/>
+        </g>
+        <use xlink:href="#spine" transform="translate(102 0) scale(1 .95)" fill="#bad8ef"/>
+        <path d="M76 -110 L128 -110 M76 -98 L128 -98 M76 -27 L128 -27"/>
+        <g class="book" transform="translate(34 0)">
+          <use xlink:href="#spine" fill="#ffd354"/>
+          <path d="M-26 -117 L26 -117 M-26 -25 L26 -25" stroke-width="5"/>
+          <use xlink:href="#star" transform="translate(0 -82) scale(.76)"/>
+          <use class="pointer" xlink:href="#pointer" x="4" y="-58" opacity="0"/>
+        </g>
+      </g>
+      <g transform="translate(720 175)">
+        <path d="M-193 0 H193 V71 Q193 86 176 86 H-176 Q-193 86 -193 71Z" fill="#fffef9" stroke-width="5"/>
+        <path d="M-160 30 H76 M-160 57 H126" stroke="#928e86" stroke-width="9"/>
+        <g class="next-tab" transform="translate(-120 0)">
+          <use xlink:href="#tab" fill="#b8ddd8"/>
+          <circle cy="-42" r="19" fill="#fffef9" stroke-width="5"/>
+        </g>
+        <g class="last-tab" transform="translate(-120 0)">
+          <use xlink:href="#tab" x="120" fill="#f5aa93"/>
+          <path d="M102 -59 L138 -60 L138 -25 L102 -25Z" fill="#fffef9" stroke-width="5"/>
+        </g>
+        <g class="tab" transform="translate(120 0)">
+          <use xlink:href="#tab" fill="#ffd354"/>
+          <use xlink:href="#star" y="-42"/>
+          <use class="pointer" xlink:href="#pointer" x="20" y="-19" opacity="0"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title">
+  <title id="title">A favorite star scatters tiny stars. Colorful particles burst around a newly unlocked medal.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .reward { animation: light 4s ease-in-out infinite }
+      .burst { animation: scatter 4s ease-out infinite }
+      .confetti { animation: confetti 4s ease-out infinite }
+    }
+    @keyframes light {
+      0%, 20%, 100% { fill: #fffef9; transform: scale(1) }
+      24% { fill: #fffef9; transform: scale(.84) }
+      31% { fill: #ffd354; transform: scale(1.16) }
+      39%, 88% { fill: #ffd354; transform: scale(1) }
+    }
+    @keyframes scatter {
+      0%, 23% { opacity: 0; transform: scale(.4) rotate(-19deg) }
+      28% { opacity: 1 }
+      39% { opacity: 1; transform: scale(1) rotate(0deg) }
+      49%, 100% { opacity: 0; transform: scale(1.12) rotate(5deg) }
+    }
+    @keyframes confetti {
+      0%, 24% { opacity: 0; transform: scale(.3) }
+      28% { opacity: 1 }
+      39% { opacity: 1; transform: scale(1) }
+      53%, 100% { opacity: 0; transform: translateY(26px) scale(1.12) }
+    }
+  </style>
+  <rect width="960" height="300" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M480 24 Q478 150 481 276" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <defs>
+      <path id="star" d="M-5 -77 Q0 -89 6 -77 L27 -32 L78 -26 Q89 -24 81 -15 L43 21 L53 70 Q55 82 44 76 L0 52 L-45 76 Q-56 81 -53 68 L-44 20 L-81 -16 Q-89 -24 -78 -26 L-27 -32Z"/>
+      <path id="spark" d="M0 -17 Q2 -4 14 0 Q2 4 0 17 Q-2 4 -14 0 Q-2 -4 0 -17Z" fill="#ffd354" stroke-width="3.5"/>
+    </defs>
+    <g transform="translate(240 150)">
+      <g class="burst">
+        <use xlink:href="#spark" transform="translate(-110 -78) rotate(-10)"/>
+        <use xlink:href="#spark" transform="translate(103 -86) rotate(11)"/>
+        <use xlink:href="#spark" transform="translate(122 55) rotate(-6)"/>
+        <use xlink:href="#spark" transform="translate(-136 48) rotate(14)"/>
+        <circle cx="-57" cy="-108" r="5" fill="#f36b61" stroke="none"/>
+        <circle cx="135" cy="-11" r="7" fill="#f36b61" stroke="none"/>
+        <circle cx="-86" cy="96" r="6" fill="#f36b61" stroke="none"/>
+      </g>
+      <use class="reward" xlink:href="#star" fill="#ffd354" stroke-width="7"/>
+    </g>
+    <g transform="translate(720 134)">
+      <g class="confetti" stroke-width="4">
+        <circle cx="-113" cy="-58" r="9" fill="#ee8655"/>
+        <circle cx="122" cy="26" r="8" fill="#ffd354"/>
+        <circle cx="85" cy="-82" r="7" fill="#ee8655"/>
+        <circle cx="-86" cy="83" r="9" fill="#ffd354"/>
+        <path d="M-137 19 l-16 9 M89 78 l12 18 M-42 -89 l-3 -15 M115 -37 l17 -7" stroke="#13835f" stroke-width="8"/>
+        <path d="M-105 39 l-16 13 M-79 -66 l-10 -13 M147 62 l12 8" stroke="#ee8655" stroke-width="7"/>
+      </g>
+      <path d="M-49 30 L-60 123 L-30 104 L-11 126 L0 52 L16 126 L36 103 L64 119 L49 31Z" fill="#f36b61"/>
+      <g class="reward" fill="#ffd354">
+        <circle r="69" stroke-width="7"/>
+        <circle r="54" stroke-width="3.5"/>
+        <use xlink:href="#star" transform="scale(.47)" fill="#fffaf0" stroke-width="10"/>
+      </g>
+    </g>
+  </g>
+</svg>
