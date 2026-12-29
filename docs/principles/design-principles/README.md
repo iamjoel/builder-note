@@ -1,6 +1,6 @@
 # Four Principles of Design
 
-Good layouts make it easy to see **what matters most and which details belong together**.
+**A good layout makes it easy to see what matters most and which details belong together.**
 
 ## Contrast
 

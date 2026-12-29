@@ -1,8 +1,10 @@
 # What Do Colors Convey?
 
-**Picture a scene, then pick two colors that capture its mood.** When you say “warm,” do you picture a packed music festival or a little bar at sunset?
+**How a color feels depends on how light or dark it is, the colors around it, and where it appears.**
 
-Reds, oranges, and yellows are often called warm colors. Blues and cyans are cool. Lightness, surrounding colors, and context also shape the impression. Red on a Lunar New Year envelope suggests celebration. A red border around a form field suggests an error.
+Red on a Lunar New Year envelope suggests celebration. The same red around a form field suggests an error.
+
+Reds, oranges, and yellows are often called warm colors. Blues and cyans are cool. Picture a scene before picking your colors. Do you want warm colors to convey the energy of a packed music festival or the coziness of a little bar at sunset?
 
 A [review of 132 studies on color and emotion](https://pmc.ncbi.nlm.nih.gov/articles/PMC12325498/) found that people often associate yellow and orange with energy, and blue and green with calm. Those associations are useful starting points. Individual reactions vary.
 

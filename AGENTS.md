@@ -4,7 +4,7 @@
 
 Apply these guidelines to both English and Chinese notes.
 
-- **Lead with the conclusion.** Open with the main point.
+- **State the note’s main point in the first sentence.** Put it in bold on its own line immediately after the title. Read it in isolation. It should tell readers the one idea to take away from the whole note. Save background, examples, and the first practical step for later.
 - **Highlight what matters.** Use subheadings to organize ideas and reserve bold text for key information.
 - **Be concise.** Express one idea per sentence. Cut unnecessary introductions and repetition.
 

@@ -1,6 +1,6 @@
 # Five Principles of Visual Design
 
-Start a layout review by asking **what readers came to do**. Use that task to decide what to emphasize and which details to group together.
+**Good visual design guides readers through information in the order they need it to make a decision.**
 
 Sunset Jazz has two shows. Someone buying tickets for Saturday needs to find the date, check availability, then choose seats.
 

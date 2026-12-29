@@ -1,6 +1,8 @@
 # How 37signals Writes
 
-What I like about *Rework* and *Getting Real* is how directly the authors speak to you. A few paragraphs in, you know **what they recommend, why, and what to try next**.
+**The writers at 37signals lead with one clear idea, then use concrete examples to show why it matters and how to put it into practice.**
+
+I like how directly the authors of *Rework* and *Getting Real* speak to you. A few paragraphs in, you know what to try next.
 
 ## Put the argument in the title
 
