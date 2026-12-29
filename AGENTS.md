@@ -2,7 +2,7 @@
 
 每次在 `docs/` 下新增文档，都必须在同一次提交中更新对应语言的首页。将链接放在相应分类下，用文档标题作为链接文字，使用相对路径。
 
-- 在 `README.md` 中引用英文文档（如 `composition.md`）。
-- 在 `README.zh-CN.md` 中引用中文文档（如 `composition.zh-CN.md`）。
+- 在 `README.md` 中引用英文文档（如 `tools.md`）。
+- 在 `README.zh-CN.md` 中引用中文文档（如 `tools.zh-CN.md`）。
 
 同时新增中英文版时，两份首页都要更新。提交前检查每个链接是否能打开对应语言的文档。
