@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">The A2 ticket slides left. Halfway through, it has covered a quarter of the distance on the left and three quarters on the right.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .frames { display: none }
+      .demo { display: inline }
+      .slide { animation: slide 4s linear infinite, reset 4s linear infinite }
+      /* With linear time on the x axis, the two curves trace t² and 1 − (1 − t)². */
+      .accelerate { animation-timing-function: cubic-bezier(.333333, 0, .666667, .333333), linear }
+      .decelerate { animation-timing-function: cubic-bezier(.333333, .666667, .666667, 1), linear }
+    }
+    @keyframes slide {
+      0%, 20%, 94%, 100% { transform: translateX(360px) }
+      68%, 92% { transform: translateX(120px) }
+    }
+    @keyframes reset {
+      0%, 86%, 100% { opacity: 1 }
+      92%, 94% { opacity: 0 }
+    }
+  </style>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="a2">
+        <g transform="translate(-25 -14)">
+          <path transform="translate(0)" d="M0 28 L10 1 L21 28 M5 18 L17 18"/>
+          <path transform="translate(29)" d="M1 7 C5 -5 26 1 19 12 Q15 18 1 28 L21 28"/>
+        </g>
+      </g>
+      <g id="barcode" transform="translate(38 0) scale(.56 1.12) translate(-362 -306.5)">
+        <g stroke-linecap="butt">
+          <path d="M300 291 V322 M318 291 V322 M345 291 V322 M355 291 V322 M384 291 V322 M404 291 V322 M424 291 V322" stroke-width="7"/>
+          <path d="M309 291 V322 M327 291 V322 M332 291 V322 M337 291 V322 M364 291 V322 M370 291 V322 M376 291 V322 M394 291 V322 M413 291 V322 M418 291 V322" stroke-width="3"/>
+        </g>
+      </g>
+      <g id="pass">
+        <rect x="-76" y="-32" width="152" height="64" fill="#fffaf0" stroke="none"/>
+        <path d="M-77 -34 Q-86 -34 -86 -24 L-85 24 Q-85 34 -75 34 L-5 34 L-5 -34Z" fill="#ffd354" stroke="none"/>
+        <path d="M-75 -34 Q-10 -35 75 -34 Q86 -34 86 -23 L86 -8 C75 -8 75 8 86 8 L86 24 Q86 34 75 34 Q0 35 -75 34 Q-86 34 -86 23 L-86 8 C-75 8 -75 -8 -86 -8 L-86 -24 Q-86 -34 -75 -34Z"/>
+        <path d="M-5 -33 Q-4 0 -5 34" stroke-dasharray="5 7" stroke-width="3"/>
+        <use xlink:href="#a2" x="-42" stroke-width="5.5"/>
+        <use xlink:href="#barcode"/>
+      </g>
+      <g id="track" stroke="#b9b2a7">
+        <path d="M120 0 Q240 -2 360 0" stroke-dasharray="5 10"/>
+        <path d="M134 -13 L120 0 L134 13 M360 -10 L360 10" stroke-width="5"/>
+      </g>
+      <g id="positions" stroke="#858078" stroke-width="3" fill="#858078">
+        <path d="M120 0 Q235 -1 360 0" fill="none"/>
+        <circle cx="360" r="4"/>
+        <circle cx="345" r="4"/>
+        <circle cx="300" r="4"/>
+        <circle cx="225" r="4"/>
+        <circle cx="120" r="4"/>
+      </g>
+      <g id="moving-ticket">
+        <use xlink:href="#pass" transform="translate(0 189) scale(1.18)"/>
+        <path d="M0 246 Q1 261 0 277" stroke-dasharray="3 8" stroke-width="3"/>
+        <circle cy="288" r="9" fill="#ffd354"/>
+      </g>
+      <path id="next" d="M0 0 Q1 13 0 25 M-12 14 L0 26 L12 14" stroke="#858078" stroke-width="6"/>
+      <g id="sequence">
+        <use xlink:href="#track" y="111"/>
+        <use xlink:href="#pass" x="360" y="111"/>
+        <use xlink:href="#next" x="240" y="154"/>
+        <use xlink:href="#track" y="222"/>
+        <use xlink:href="#next" x="240" y="265"/>
+        <use xlink:href="#track" y="333"/>
+        <use xlink:href="#pass" x="120" y="333"/>
+      </g>
+    </defs>
+    <g class="demo" display="none">
+      <use xlink:href="#positions" y="288"/>
+      <use class="slide accelerate" xlink:href="#moving-ticket"/>
+      <g transform="translate(480 0)">
+        <use xlink:href="#positions" transform="translate(480 288) scale(-1 1)"/>
+        <use class="slide decelerate" xlink:href="#moving-ticket"/>
+      </g>
+    </g>
+    <g class="frames">
+      <g id="before">
+        <use xlink:href="#sequence"/>
+        <use xlink:href="#pass" x="300" y="222"/>
+      </g>
+      <g id="after" transform="translate(480 0)">
+        <use xlink:href="#sequence"/>
+        <use xlink:href="#pass" x="180" y="222"/>
+      </g>
+    </g>
+  </g>
+</svg>

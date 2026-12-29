@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Zooming in from the left pushes the checked seats out of view. Zooming around the pair keeps both seats in sight.</title>
+  <style>
+    @media screen and (prefers-reduced-motion: no-preference) {
+      .frames { display: none }
+      .demo { display: inline }
+      .zoom { animation: zoom 4s ease-in-out infinite }
+      .left { --end: 540px }
+      .center { --end: 240px }
+    }
+    @keyframes zoom {
+      0%, 20%, 100% { transform: translateX(240px) scale(.44) }
+      68%, 80% { transform: translateX(var(--end)) scale(1.16) }
+    }
+  </style>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="seat" d="M-22 -30 Q0 -31 21 -30 Q30 -30 30 -20 L31 20 Q31 30 20 30 L-21 31 Q-31 30 -30 20 L-31 -21 Q-31 -30 -22 -30Z"/>
+      <g id="selected">
+        <use xlink:href="#seat" fill="#ffd354"/>
+        <path d="M-15 0 L-4 12 Q6 -2 16 -12" stroke-width="7.5"/>
+      </g>
+      <g id="taken">
+        <use xlink:href="#seat" fill="#ccc9c5"/>
+        <path d="M-12 13 L12 -13" stroke-width="6" stroke="#66636a"/>
+      </g>
+      <g id="row">
+        <use xlink:href="#taken" x="-378"/>
+        <use xlink:href="#taken" x="-294"/>
+        <use xlink:href="#taken" x="-210"/>
+        <use xlink:href="#taken" x="-126"/>
+        <use xlink:href="#selected" x="-42"/>
+        <use xlink:href="#selected" x="42"/>
+        <use xlink:href="#taken" x="126"/>
+        <use xlink:href="#taken" x="210"/>
+        <use xlink:href="#taken" x="294"/>
+        <use xlink:href="#taken" x="378"/>
+      </g>
+      <clipPath id="viewport">
+        <rect x="40" y="-42" width="400" height="84"/>
+      </clipPath>
+      <clipPath id="map-window">
+        <rect x="40" y="-145" width="400" height="290" rx="18"/>
+      </clipPath>
+      <path id="border" d="M61 -145 Q40 -146 40 -124 L40 125 Q40 146 61 145 M419 -145 Q440 -146 440 -124 L440 125 Q440 146 419 145" stroke="#858078"/>
+      <g id="empty-row" fill="#fffef9" stroke="#ada79d">
+        <use xlink:href="#seat" x="-378"/>
+        <use xlink:href="#seat" x="-294"/>
+        <use xlink:href="#seat" x="-210"/>
+        <use xlink:href="#seat" x="-126"/>
+        <use xlink:href="#seat" x="-42"/>
+        <use xlink:href="#seat" x="42"/>
+        <use xlink:href="#seat" x="126"/>
+        <use xlink:href="#seat" x="210"/>
+        <use xlink:href="#seat" x="294"/>
+        <use xlink:href="#seat" x="378"/>
+      </g>
+      <g id="map" stroke-width="5">
+        <use xlink:href="#empty-row" y="-168"/>
+        <use xlink:href="#empty-row" y="-84"/>
+        <use xlink:href="#row"/>
+        <use xlink:href="#empty-row" y="84"/>
+        <use xlink:href="#empty-row" y="168"/>
+      </g>
+      <path id="edges" d="M56 -40 Q40 -41 40 -27 L40 27 Q40 41 56 40 M424 -40 Q440 -41 440 -27 L440 27 Q440 41 424 40" stroke="#858078"/>
+      <path id="next" d="M0 0 Q1 13 0 25 M-12 14 L0 26 L12 14" stroke="#858078" stroke-width="6"/>
+      <g id="sequence">
+        <use xlink:href="#row" transform="translate(240 111) scale(.44)" stroke-width="6"/>
+        <use xlink:href="#edges" y="111"/>
+        <use xlink:href="#next" x="240" y="154"/>
+        <use xlink:href="#edges" y="222"/>
+        <use xlink:href="#next" x="240" y="265"/>
+        <use xlink:href="#edges" y="333"/>
+      </g>
+    </defs>
+    <g class="demo" display="none" transform="translate(0 224)">
+      <g clip-path="url(#map-window)">
+        <use class="zoom left" xlink:href="#map"/>
+      </g>
+      <use xlink:href="#border"/>
+      <g transform="translate(480 0)">
+        <g clip-path="url(#map-window)">
+          <use class="zoom center" xlink:href="#map"/>
+        </g>
+        <use xlink:href="#border"/>
+      </g>
+    </g>
+    <g class="frames">
+      <g id="before">
+        <g transform="translate(0 222)" clip-path="url(#viewport)">
+          <use xlink:href="#row" transform="translate(390 0) scale(.8)" stroke-width="4.8"/>
+        </g>
+        <g transform="translate(0 333)" clip-path="url(#viewport)">
+          <use xlink:href="#row" transform="translate(540 0) scale(1.16)"/>
+        </g>
+        <use xlink:href="#sequence"/>
+      </g>
+      <g id="after" transform="translate(480 0)">
+        <g transform="translate(0 222)" clip-path="url(#viewport)">
+          <use xlink:href="#row" transform="translate(240 0) scale(.8)" stroke-width="4.8"/>
+        </g>
+        <g transform="translate(0 333)" clip-path="url(#viewport)">
+          <use xlink:href="#row" transform="translate(240 0) scale(1.16)"/>
+        </g>
+        <use xlink:href="#sequence"/>
+      </g>
+    </g>
+  </g>
+</svg>

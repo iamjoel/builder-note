@@ -12,6 +12,8 @@ My notes on content creation, with a focus on AI-generated content (AIGC).
   - **Which colors should I use, and where?**
     - [How to Choose a Color Palette](docs/principles/color-principles/README.md)
     - [What Do Colors Convey?](docs/principles/color-and-mood/README.md)
+  - **How can people follow changes on screen?**
+    - [Motion](docs/principles/motion/README.md)
   - **How do I check whether the layout works?**
     - [Five Principles of Visual Design](docs/principles/visual-design-principles/README.md)
 - **Aesthetics** — Creative work that stays with me and why.
