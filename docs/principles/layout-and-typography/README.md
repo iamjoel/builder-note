@@ -8,6 +8,8 @@ Lay out the show listings, seat map, and tickets for Sunset Jazz on screens of d
 
 When choosing seats on a desktop, can you see both the gaps between seats and the order total? Start with [composition](../composition/README.md) to decide how wide each panel needs to be.
 
+Narrow the window. At what point does it become easier to [read the summary below the map](../composition/README.md#stack-the-panels-on-narrow-screens)?
+
 ## Which details belong in a row?
 
 Go back to the show listings. Do your eyes jump sideways as you scan the dates for Saturday? Check [alignment](../alignment/README.md). Then follow Saturday’s row across. Can you tell [which show has three tickets left](../proximity/README.md#shows-and-availability)?

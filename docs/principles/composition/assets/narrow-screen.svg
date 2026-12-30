@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Stack the same seating map and order summary on a narrow phone</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="seat" d="M-22 -30 Q0 -31 21 -30 Q30 -30 30 -20 L31 20 Q31 30 20 30 L-21 31 Q-31 30 -30 20 L-31 -21 Q-31 -30 -22 -30Z"/>
+      <g id="selected">
+        <use xlink:href="#seat" fill="#ffd354"/>
+        <path d="M-15 0 L-4 12 Q6 -2 16 -12" stroke-width="7.5"/>
+      </g>
+      <g id="taken">
+        <use xlink:href="#seat" fill="#ccc9c5"/>
+        <path d="M-12 13 L12 -13" stroke-width="6" stroke="#66636a"/>
+      </g>
+      <g id="map">
+        <path d="M-146 -83 Q0 -101 146 -83 L134 -66 Q0 -78 -134 -66Z" fill="#cce8e8" stroke-width="4"/>
+        <use xlink:href="#taken" x="-123" y="-14"/>
+        <use xlink:href="#selected" x="-41" y="-14"/>
+        <use xlink:href="#selected" x="41" y="-14"/>
+        <use xlink:href="#taken" x="123" y="-14"/>
+        <use xlink:href="#taken" x="-123" y="70"/>
+        <use xlink:href="#taken" x="-41" y="70"/>
+        <use xlink:href="#taken" x="41" y="70"/>
+        <use xlink:href="#seat" x="123" y="70" fill="#fffef9"/>
+      </g>
+      <g id="a1">
+        <g transform="translate(-25 -14)">
+          <path transform="translate(0)" d="M0 28 L10 1 L21 28 M5 18 L17 18"/>
+          <path transform="translate(29)" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+        </g>
+      </g>
+      <g id="a2">
+        <g transform="translate(-25 -14)">
+          <path transform="translate(0)" d="M0 28 L10 1 L21 28 M5 18 L17 18"/>
+          <path transform="translate(29)" d="M1 7 C5 -5 26 1 19 12 Q15 18 1 28 L21 28"/>
+        </g>
+      </g>
+      <g id="total">
+        <g transform="translate(-54 -14)">
+          <path transform="translate(0)" d="M0 0 L11 13 L22 0 M2 13 H20 M2 20 H20 M11 13 V28"/>
+          <path transform="translate(29)" d="M1 4 C16 -5 29 11 9 14 C30 13 21 35 1 26"/>
+          <path transform="translate(58)" d="M16 1 C3 4 -5 29 10 29 C24 29 24 8 4 15"/>
+          <path transform="translate(87)" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+        </g>
+      </g>
+
+      <g id="phone">
+        <path d="M150 80 Q236 78 330 80 Q355 80 355 105 L354 351 Q354 376 330 376 Q239 378 150 376 Q125 376 125 351 L126 104 Q126 80 150 80Z" fill="#fffef9" stroke-width="5"/>
+        <path d="M222 95 Q240 94 258 95 M212 361 Q240 362 268 361" stroke-width="6"/>
+      </g>
+      <g id="seats" stroke-width="5">
+        <use xlink:href="#a1" y="-22"/>
+        <use xlink:href="#a2" y="22"/>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#phone"/>
+      <path d="M238 112 Q237 226 239 345" stroke="#c9bead" stroke-width="3"/>
+      <use xlink:href="#map" transform="translate(182 225) scale(.31)"/>
+      <use xlink:href="#seats" transform="translate(296 194) scale(.84)"/>
+      <path d="M256 245 H336" stroke-dasharray="4 8" stroke-width="3" stroke="#999189"/>
+      <use xlink:href="#total" transform="translate(296 284) scale(.81)" stroke-width="5"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#phone"/>
+      <use xlink:href="#map" transform="translate(240 175) scale(.64)"/>
+      <path d="M140 256 Q238 255 340 257" stroke="#c9bead" stroke-width="3"/>
+      <use xlink:href="#seats" transform="translate(180 303) scale(.84)"/>
+      <path d="M223 275 V332" stroke-dasharray="4 8" stroke-width="3" stroke="#999189"/>
+      <use xlink:href="#total" transform="translate(288 303) scale(.81)" stroke-width="5"/>
+    </g>
+  </g>
+</svg>
