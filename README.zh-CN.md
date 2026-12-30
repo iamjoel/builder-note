@@ -2,11 +2,11 @@
 
 # Builder Note
 
-我把设计和写作中的实用方法整理成笔记，从而**更高效地创作优质内容**。
+我在这里记录怎样发现需求、策划和创作内容、把它送到读者面前，再用数据判断**它有没有帮上忙**。
 
 [English](README.md) · 简体中文
 
-[原则](#01-原则) · [实践](#02-设计与写作实践) · [审美](#03-审美) · [资源与工具](#04-资源与工具)
+[原则](#01-原则) · [实践](#02-实践) · [审美](#03-审美) · [案例](#04-案例) · [资源与工具](#05-资源与工具)
 
 ## 01 原则
 
@@ -90,14 +90,20 @@
   </tr>
 </table>
 
-## 02 设计与写作实践
+<a name="02-设计与写作实践"></a>
 
-### 从零开始
+## 02 实践
+
+### 设计与写作
+
+#### 从零开始
 
 1. [如何从零设计一个界面](docs/practice/first-interface/README.zh-CN.md) · 用几张草图，请朋友试着选两张连座票。
 2. [如何建立一套界面样式](docs/practice/interface-styles/README.zh-CN.md) · 沿用场次列表和订单摘要的样式，做一张电子票。
 
-### 主题
+<a name="主题"></a>
+
+#### 按主题学习
 
 <table align="left">
   <tr>
@@ -163,7 +169,7 @@
 
 <a name="经典框架"></a>
 
-### 设计检查
+#### 设计检查
 
 - **走完一个流程** · 用 [UI 设计的十个维度](docs/principles/ui-design-dimensions/README.zh-CN.md)检查从选座到入场的每一步。
 - **检查一屏界面** · 用[视觉设计五原则](docs/principles/visual-design-principles/README.zh-CN.md)看读者能否从场次列表找到选座入口。
@@ -199,25 +205,27 @@
     </td>
   </tr>
 </table>
-<table align="left">
-  <tr>
-    <td align="center" valign="top">
-      <a href="docs/aesthetics/37signals-writing.zh-CN.md" title="37signals 的写作风格">
-        <img src="docs/aesthetics/assets/37signals-writing.svg" width="148" alt=""><br>
-        37signals 写作风格
-      </a>
-    </td>
-  </tr>
-</table>
 <br clear="all">
 
 ### 设计拆解与练习
 
-[一步步改造购票确认页](docs/aesthetics/checkout-redesign/README.zh-CN.md) · 比较电子票和纸质票的总价，再换个预算试一次。
+- 把[海边灯塔](docs/aesthetics/color-examples/README.zh-CN.md#2-突出重点)的橙红色塔顶和条纹换成蓝色，视线还会先落在灯塔上吗？
+- 看看[发送按钮](docs/aesthetics/motion-examples/README.zh-CN.md#1-操作反馈)按下时的变化。要让人知道消息已经送达，还缺什么反馈？
 
-## 04 资源与工具
+## 04 案例
 
-合适的素材和工具能**减少重复劳动**。
+<img align="right" src="docs/aesthetics/assets/37signals-writing.svg" width="94" alt="">
+
+- **优秀案例** · 读[37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md)，看作者如何用一个取舍讲清一个观点。
+- **改造案例** · [一步步改造购票确认页](docs/aesthetics/checkout-redesign/README.zh-CN.md)，换一个预算，试着画出选中纸质票的页面。
+
+<br clear="all">
+
+<a name="04-资源与工具"></a>
+
+## 05 资源与工具
+
+[插图素材库](assets/illustrations/README.md) · [创作工具](docs/resources/tools.zh-CN.md)
 
 ## 全部内容
 
@@ -225,20 +233,11 @@
   - [吸引注意](#吸引注意) · [易于查找](#易于查找)
   - [易于理解](#易于理解) · [易于决策](#易于决策)
   - [建立信任](#建立信任) · [易于纠错](#易于纠错)
-- **02 设计与写作实践**
-  - [从零开始](#从零开始)
-  - 主题
-    - [视觉设计](docs/principles/visual-design/README.zh-CN.md) · [布局与排版](docs/principles/layout-and-typography/README.zh-CN.md) · [如何配色](docs/principles/color-principles/README.zh-CN.md) · [数据可视化](docs/principles/data-visualization/README.zh-CN.md)
-    - [交互设计](docs/principles/interaction-design/README.zh-CN.md) · [动效](docs/principles/motion/README.zh-CN.md) · [图片与图标](docs/practice/images-and-icons/README.zh-CN.md) · [文案写作](docs/principles/copywriting/README.zh-CN.md)
-  - [设计检查](#设计检查)
+- **02 实践**
+  - [从零开始](#从零开始) · [按主题学习](#按主题学习) · [设计检查](#设计检查)
 - **03 审美**
-  - [色彩与风格](#色彩与风格)
-  - 设计赏析
-    - [优秀配色赏析](docs/aesthetics/color-examples/README.zh-CN.md)
-    - [优秀动效赏析](docs/aesthetics/motion-examples/README.zh-CN.md)
-  - 写作
-    - [37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md)
-  - [设计拆解与练习](#设计拆解与练习)
-- **04 资源与工具**
-  - [插图素材库](assets/illustrations/README.md)
-  - [创作工具](docs/resources/tools.zh-CN.md)
+  - [色彩与风格](#色彩与风格) · [作品赏析](#作品赏析) · [设计拆解与练习](#设计拆解与练习)
+- **04 案例**
+  - [37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md) · [一步步改造购票确认页](docs/aesthetics/checkout-redesign/README.zh-CN.md)
+- **05 资源与工具**
+  - [插图素材库](assets/illustrations/README.md) · [创作工具](docs/resources/tools.zh-CN.md)

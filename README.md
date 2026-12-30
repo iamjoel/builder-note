@@ -2,11 +2,11 @@
 
 # Builder Note
 
-I collect practical design and writing techniques here so I can **create better content more efficiently**.
+I collect practical ways to discover what people need, create and distribute content, and **find out whether it helps**.
 
 English · [简体中文](README.zh-CN.md)
 
-[Principles](#01-principles) · [Practice](#02-design-and-writing-in-practice) · [Aesthetics](#03-aesthetics) · [Resources](#04-resources-and-tools)
+[Principles](#01-principles) · [Practice](#02-practice) · [Aesthetics](#03-aesthetics) · [Cases](#04-cases) · [Resources](#05-resources-and-tools)
 
 ## 01 Principles
 
@@ -86,14 +86,20 @@ English · [简体中文](README.zh-CN.md)
   </tr>
 </table>
 
-## 02 Design and Writing in Practice
+<a name="02-design-and-writing-in-practice"></a>
 
-### Getting started
+## 02 Practice
+
+### Design and writing
+
+#### Getting started
 
 1. [Designing an Interface from Scratch](docs/practice/first-interface/README.md) · Sketch a seat picker and let a friend try it.
 2. [Building a Set of UI Styles](docs/practice/interface-styles/README.md) · Reuse the styles from the show list and order summary on a ticket.
 
-### Topics
+<a name="topics"></a>
+
+#### Browse by topic
 
 <table align="left">
   <tr>
@@ -159,7 +165,7 @@ English · [简体中文](README.zh-CN.md)
 
 <a name="classic-frameworks"></a>
 
-### Design reviews
+#### Design reviews
 
 - **A full task** · [Ten Dimensions of UI Design](docs/principles/ui-design-dimensions/README.md) follows a buyer from seat selection to the theater door.
 - **One screen** · [Five Principles of Visual Design](docs/principles/visual-design-principles/README.md) checks whether the show list leads buyers to an available seat.
@@ -195,25 +201,27 @@ Which colors and motifs connect a ticket to its concert poster?
     </td>
   </tr>
 </table>
-<table align="left">
-  <tr>
-    <td align="center" valign="top">
-      <a href="docs/aesthetics/37signals-writing.md" title="How 37signals Writes">
-        <img src="docs/aesthetics/assets/37signals-writing.svg" width="148" alt=""><br>
-        37signals Writing
-      </a>
-    </td>
-  </tr>
-</table>
 <br clear="all">
 
 ### Design exercises
 
-[Redesigning a Ticket Checkout](docs/aesthetics/checkout-redesign/README.md) · Compare the totals for digital and paper tickets, then try the same task with a different budget.
+- Imagine the orange-red roof and stripes on the [lighthouse](docs/aesthetics/color-examples/README.md#2-drawing-attention) in blue. Would your eye still go there first?
+- Watch what happens when someone [presses Send](docs/aesthetics/motion-examples/README.md#1-feedback). What else would tell you the message arrived?
 
-## 04 Resources and Tools
+## 04 Cases
 
-The right assets and tools **cut down on repetitive work**.
+<img align="right" src="docs/aesthetics/assets/37signals-writing.svg" width="94" alt="">
+
+- **Close reading** · [How 37signals Writes](docs/aesthetics/37signals-writing.md) shows how a single trade-off can carry an argument.
+- **Redesign** · [Redesigning a Ticket Checkout](docs/aesthetics/checkout-redesign/README.md) asks you to change the budget and sketch the screen with paper tickets selected.
+
+<br clear="all">
+
+<a name="04-resources-and-tools"></a>
+
+## 05 Resources and Tools
+
+[Illustration catalog](assets/illustrations/README.md) · [Creative Tools](docs/resources/tools.md)
 
 ## All notes and resources
 
@@ -221,20 +229,11 @@ The right assets and tools **cut down on repetitive work**.
   - [Attract Attention](#attract-attention) · [Easy to Find](#easy-to-find)
   - [Easy to Understand](#easy-to-understand) · [Easy to Decide](#easy-to-decide)
   - [Build Trust](#build-trust) · [Easy to Correct](#easy-to-correct)
-- **02 Design and Writing in Practice**
-  - [Getting started](#getting-started)
-  - Topics
-    - [Visual Design](docs/principles/visual-design/README.md) · [Layout and Typography](docs/principles/layout-and-typography/README.md) · [How to Choose a Color Palette](docs/principles/color-principles/README.md) · [Data Visualization](docs/principles/data-visualization/README.md)
-    - [Interaction Design](docs/principles/interaction-design/README.md) · [Motion](docs/principles/motion/README.md) · [Images and Icons](docs/practice/images-and-icons/README.md) · [Copywriting](docs/principles/copywriting/README.md)
-  - [Design reviews](#design-reviews)
+- **02 Practice**
+  - [Getting started](#getting-started) · [Browse by topic](#browse-by-topic) · [Design reviews](#design-reviews)
 - **03 Aesthetics**
-  - [Color and Style](#color-and-style)
-  - Design
-    - [Color Palettes in Practice](docs/aesthetics/color-examples/README.md)
-    - [Motion Design in Practice](docs/aesthetics/motion-examples/README.md)
-  - Writing
-    - [How 37signals Writes](docs/aesthetics/37signals-writing.md)
-  - [Design exercises](#design-exercises)
-- **04 Resources and Tools**
-  - [Illustration catalog](assets/illustrations/README.md)
-  - [Creative Tools](docs/resources/tools.md)
+  - [Color and Style](#color-and-style) · [Examples in Practice](#examples-in-practice) · [Design exercises](#design-exercises)
+- **04 Cases**
+  - [How 37signals Writes](docs/aesthetics/37signals-writing.md) · [Redesigning a Ticket Checkout](docs/aesthetics/checkout-redesign/README.md)
+- **05 Resources and Tools**
+  - [Illustration catalog](assets/illustrations/README.md) · [Creative Tools](docs/resources/tools.md)
