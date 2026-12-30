@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">A charcoal strip keeps all three white letters in SAT legible across the dark sky and bright sun</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="poster">
+        <path d="M86 85 Q242 82 394 85 Q410 85 410 102 L409 348 Q409 366 393 366 L85 366 Q70 366 70 350 L69 102 Q69 85 86 85Z" fill="#424363" stroke-width="5"/>
+        <circle cx="312" cy="203" r="91" fill="#ffde70"/>
+        <path d="M89 251 Q143 237 208 249 M300 274 Q342 267 386 272 M343 240 H394" stroke="#ff9e69" stroke-width="9"/>
+        <path d="M98 118 H111 M105 111 V125 M378 110 H390 M384 104 V116" stroke="#fffaf0"/>
+        <use xlink:href="#cat" transform="translate(181 280) scale(1.43)"/>
+        <path d="M69 308 Q239 305 409 308 L409 348 Q409 366 393 366 H85 Q70 366 70 350Z" fill="#fffef9"/>
+        <path d="M112 309 V365 M155 309 V365 M197 309 V365 M239 309 V365 M281 309 V365 M323 309 V365 M365 309 V365" stroke-width="3"/>
+        <path d="M112 313 V334 M155 313 V334 M239 313 V334 M281 313 V334 M323 313 V334" stroke-width="17" stroke-linecap="square"/>
+        <path d="M295 283 L296 254 L326 246 L325 275" stroke-width="5"/>
+        <ellipse cx="288" cy="285" rx="8" ry="5" fill="#25252a" transform="rotate(-22 288 285)"/>
+        <ellipse cx="318" cy="277" rx="8" ry="5" fill="#25252a" transform="rotate(-22 318 277)"/>
+      </g>
+      <path id="sat" d="M20 4 C6 -6 -7 9 8 14 C31 19 19 37 1 27 M30 31 L41 1 L52 31 M34 21 H48 M57 2 H80 M68 2 V31" transform="translate(104 143) scale(2.12)" stroke-width="5.6" stroke="#fff"/>
+    </defs>
+    <g id="before">
+      <use xlink:href="#poster"/>
+      <use xlink:href="#sat"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#poster"/>
+      <path d="M87 127 Q187 124 295 127 L293 221 Q195 224 86 221Z" stroke="none" fill="#25252a"/>
+      <use xlink:href="#sat"/>
+    </g>
+  </g>
+</svg>

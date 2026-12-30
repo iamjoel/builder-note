@@ -162,6 +162,12 @@ English · [简体中文](README.zh-CN.md)
   </tr>
   <tr>
     <td align="center" valign="top">
+      <a href="docs/practice/images-and-icons/README.md" title="Images and Icons">
+        <img src="docs/practice/images-and-icons/assets/cover.svg" width="148" alt=""><br>
+        Images and Icons
+      </a>
+    </td>
+    <td align="center" valign="top">
       <a href="docs/principles/copywriting/README.md" title="Copywriting">
         <img src="docs/principles/copywriting/assets/cover.svg" width="148" alt=""><br>
         Copywriting
@@ -234,7 +240,7 @@ The right assets and tools **cut down on repetitive work**.
   - [Getting started](#getting-started)
   - Topics
     - [Visual Design](docs/principles/visual-design/README.md) · [Layout and Typography](docs/principles/layout-and-typography/README.md) · [How to Choose a Color Palette](docs/principles/color-principles/README.md) · [Data Visualization](docs/principles/data-visualization/README.md)
-    - [Interaction Design](docs/principles/interaction-design/README.md) · [Motion](docs/principles/motion/README.md) · [Copywriting](docs/principles/copywriting/README.md)
+    - [Interaction Design](docs/principles/interaction-design/README.md) · [Motion](docs/principles/motion/README.md) · [Images and Icons](docs/practice/images-and-icons/README.md) · [Copywriting](docs/principles/copywriting/README.md)
   - [Design reviews](#design-reviews)
 - **03 Aesthetics**
   - [Color and Style](#color-and-style)

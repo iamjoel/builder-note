@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">Images and icons — a jazz poster and a small icon of the same pianist</title>
+  <rect width="200" height="128" rx="14" fill="#ffebce"/>
+  <defs>
+    <g id="cat">
+      <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+      <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+      <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+      <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+      <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+      <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+    </g>
+    <g id="poster">
+      <path d="M-169 -102 Q-4 -105 169 -102 L170 99 Q20 103 -169 100Z" fill="#cce8e8"/>
+      <circle cx="0" cy="-17" r="69" fill="#ff9872" stroke="none"/>
+      <path d="M-87 -41 H87 M-89 -26 H89 M-90 -8 H90" stroke="#cce8e8" stroke-width="5"/>
+      <path d="M-54 58 Q-49 14 -12 8 Q37 1 51 57Z" fill="#ffcc65"/>
+      <use xlink:href="#cat" transform="translate(-3 -23) rotate(-9) scale(1.36)"/>
+      <path d="M-18 19 L-3 26 L12 19 L13 36 L-4 30 L-17 38Z" fill="#25252a" stroke-width="3"/>
+      <path d="M-169 50 Q0 46 169 50 L170 99 Q20 103 -169 100Z" fill="#fffaf0"/>
+      <path d="M-130 50 V100 M-92 50 V100 M-54 50 V100 M-17 50 V100 M20 50 V100 M57 50 V100 M94 50 V100 M131 50 V100" stroke-width="3"/>
+      <path d="M-130 54 V73 M-92 54 V73 M-17 54 V73 M20 54 V73 M57 54 V73 M131 54 V73" stroke-width="14"/>
+      <path d="M-58 53 C-58 29 -26 30 -27 52 Q-44 61 -58 53Z M22 53 C21 33 53 29 53 53 Q37 60 22 53Z" fill="#ffe4a7"/>
+      <g transform="translate(-113 -10) rotate(-9)">
+        <path d="M0 0 V-45 L38 -51 V-8 M0 -35 L38 -41" stroke-width="6"/>
+        <ellipse cx="-9" cy="0" rx="10" ry="7" fill="#25252a"/>
+        <ellipse cx="29" cy="-8" rx="10" ry="7" fill="#25252a"/>
+      </g>
+      <path d="M110 -4 L112 -53 Q139 -43 132 -29" stroke-width="7"/>
+      <ellipse cx="101" cy="-4" rx="11" ry="7" fill="#25252a" transform="rotate(-17 101 -4)"/>
+      <path d="M-141 18 l13 7 M-94 10 l-4 14 M85 10 l-3 14 M130 13 l-10 11" stroke-width="5"/>
+    </g>
+    <g id="icon">
+      <path d="M-96 -96 H96 V96 H-96Z" fill="#cce8e8"/>
+      <g transform="translate(0 -22) scale(1.9)" stroke-width="3.8">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+      </g>
+      <path d="M-96 40 Q-14 38 96 40 V96 H-96Z" fill="#fffaf0" stroke-width="6"/>
+      <path d="M-32 42 V96 M32 42 V96" stroke-width="5"/>
+      <path d="M-32 48 V60 M32 48 V60" stroke-width="20"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#25252a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#poster" transform="translate(90 58) rotate(-4) scale(.43)"/>
+    <use xlink:href="#icon" transform="translate(159 86) rotate(6) scale(.304)" stroke-width="8"/>
+  </g>
+</svg>

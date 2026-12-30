@@ -162,6 +162,12 @@
   </tr>
   <tr>
     <td align="center" valign="top">
+      <a href="docs/practice/images-and-icons/README.zh-CN.md" title="图片与图标">
+        <img src="docs/practice/images-and-icons/assets/cover.svg" width="148" alt=""><br>
+        图片与图标
+      </a>
+    </td>
+    <td align="center" valign="top">
       <a href="docs/principles/copywriting/README.zh-CN.md" title="文案写作">
         <img src="docs/principles/copywriting/assets/cover.svg" width="148" alt=""><br>
         文案写作
@@ -234,7 +240,7 @@
   - [从零开始](#从零开始)
   - 主题
     - [视觉设计](docs/principles/visual-design/README.zh-CN.md) · [布局与排版](docs/principles/layout-and-typography/README.zh-CN.md) · [如何配色](docs/principles/color-principles/README.zh-CN.md) · [数据可视化](docs/principles/data-visualization/README.zh-CN.md)
-    - [交互设计](docs/principles/interaction-design/README.zh-CN.md) · [动效](docs/principles/motion/README.zh-CN.md) · [文案写作](docs/principles/copywriting/README.zh-CN.md)
+    - [交互设计](docs/principles/interaction-design/README.zh-CN.md) · [动效](docs/principles/motion/README.zh-CN.md) · [图片与图标](docs/practice/images-and-icons/README.zh-CN.md) · [文案写作](docs/principles/copywriting/README.zh-CN.md)
   - [设计检查](#设计检查)
 - **03 审美**
   - [色彩与风格](#色彩与风格)
