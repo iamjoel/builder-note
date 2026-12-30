@@ -8,7 +8,9 @@
 
 翻到小猫的故事，怎样[拉开标题和正文的差别](../contrast/README.zh-CN.md#让标题先被看见)，让人一眼看到「Meow!」？
 
-## 重复
+<a name="重复"></a>
+
+## 重复（视觉样式）
 
 读完猫这一节，读者能靠[反复出现的标题样式](../consistency/README.zh-CN.md#同级标题)找到兔子和熊吗？[相似律](../similarity/README.zh-CN.md)解释了读者为什么会把这些标题看作同一类信息。
 

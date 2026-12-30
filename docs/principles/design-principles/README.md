@@ -8,7 +8,9 @@ Try them on a page from an animal guide. A reader wants to find the cat’s stor
 
 When you turn to the cat’s story, can you spot “Meow!” at a glance? Compare [two ways to set the headline](../contrast/README.md#make-the-headline-stand-out).
 
-## Repetition
+<a name="repetition"></a>
+
+## Repetition (visual styles)
 
 After reading about the cat, can you find the bunny and bear by scanning for [the same heading style](../consistency/README.md#headings-at-the-same-level)? [Similarity](../similarity/README.md) explains why readers see the headings as a group.
 
