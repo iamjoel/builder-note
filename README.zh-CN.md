@@ -10,11 +10,54 @@
 
 ## 01 原则
 
-[认知与表达](#认知与表达) · [研究与判断](#研究与判断) · [价值与增长](#价值与增长)
+![调研发现需求，创作把想法变成作品，增长让更多人受益。用户的反馈又为下一轮调研提供线索。](assets/index/flywheel.svg)
 
-### 认知与表达
+<a name="研究与判断"></a>
 
-让用户以**最小的心智成本**完成任务。
+### 调研
+
+理解用户，找到**值得解决的问题**。
+
+<table width="100%">
+  <tr>
+    <td width="600" align="left" valign="top">
+      <a name="界定问题"></a>
+      <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
+      <strong>界定问题</strong>
+      <p>谁想做成什么事，现在靠什么办法？</p>
+      <a href="docs/principles/user-tasks/README.zh-CN.md">用户任务</a> · <a href="docs/principles/audience-segmentation/README.zh-CN.md">用户分群</a> · <a href="docs/principles/alternatives/README.zh-CN.md">替代方案</a>
+    </td>
+    <td width="600" align="left" valign="top">
+      <a name="收集证据"></a>
+      <img src="docs/principles/behavioral-interviews/assets/cover.svg" width="104" alt=""><br>
+      <strong>收集证据</strong>
+      <p>听人讲上次的经历，再看他实际怎么做。</p>
+      <a href="docs/principles/behavioral-interviews/README.zh-CN.md">行为访谈</a> · <a href="docs/principles/task-observation/README.zh-CN.md">任务观察</a> · <a href="docs/principles/sampling-bias/README.zh-CN.md">抽样偏差</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a name="核实证据"></a>
+      <img src="docs/principles/cross-checking/assets/cover.svg" width="104" alt=""><br>
+      <strong>核实证据</strong>
+      <p>不同来源说法一致吗？还有什么解释？</p>
+      <a href="docs/principles/cross-checking/README.zh-CN.md">交叉验证</a> · <a href="docs/principles/counterexamples/README.zh-CN.md">反例</a> · <a href="docs/principles/alternative-explanations/README.zh-CN.md">其他解释</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a name="验证判断"></a>
+      <img src="docs/principles/testable-hypotheses/assets/cover.svg" width="104" alt=""><br>
+      <strong>验证判断</strong>
+      <p>什么结果会让你改变原来的决定？</p>
+      <a href="docs/principles/testable-hypotheses/README.zh-CN.md">可检验的假设</a> · <a href="docs/principles/control-groups/README.zh-CN.md">对照组</a> · <a href="docs/principles/decision-thresholds/README.zh-CN.md">决策门槛</a>
+    </td>
+  </tr>
+</table>
+
+<a name="认知与表达"></a>
+
+### 创作
+
+把想法变成用户**容易理解和使用**的作品。
 
 <!-- 首行用相同的宽度提示，让按内容定宽的渲染器展开表格。其余各行保持两栏各占 50%。 -->
 <!-- 首行标题用不换行的空格为每栏留出 23 个汉字的宽度。链接从标签后半个汉字处开始，续行缩进两个半汉字。 -->
@@ -85,48 +128,11 @@
   </tr>
 </table>
 
-### 研究与判断
+<a name="价值与增长"></a>
 
-**先弄清谁遇到了什么问题，再用证据检验自己的判断。**
+### 增长
 
-<table width="100%">
-  <tr>
-    <td width="600" align="left" valign="top">
-      <a name="界定问题"></a>
-      <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
-      <strong>界定问题</strong>
-      <p>谁想做成什么事，现在靠什么办法？</p>
-      <a href="docs/principles/user-tasks/README.zh-CN.md">用户任务</a> · <a href="docs/principles/audience-segmentation/README.zh-CN.md">用户分群</a> · <a href="docs/principles/alternatives/README.zh-CN.md">替代方案</a>
-    </td>
-    <td width="600" align="left" valign="top">
-      <a name="收集证据"></a>
-      <img src="docs/principles/behavioral-interviews/assets/cover.svg" width="104" alt=""><br>
-      <strong>收集证据</strong>
-      <p>听人讲上次的经历，再看他实际怎么做。</p>
-      <a href="docs/principles/behavioral-interviews/README.zh-CN.md">行为访谈</a> · <a href="docs/principles/task-observation/README.zh-CN.md">任务观察</a> · <a href="docs/principles/sampling-bias/README.zh-CN.md">抽样偏差</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="left" valign="top">
-      <a name="核实证据"></a>
-      <img src="docs/principles/cross-checking/assets/cover.svg" width="104" alt=""><br>
-      <strong>核实证据</strong>
-      <p>不同来源说法一致吗？还有什么解释？</p>
-      <a href="docs/principles/cross-checking/README.zh-CN.md">交叉验证</a> · <a href="docs/principles/counterexamples/README.zh-CN.md">反例</a> · <a href="docs/principles/alternative-explanations/README.zh-CN.md">其他解释</a>
-    </td>
-    <td width="50%" align="left" valign="top">
-      <a name="验证判断"></a>
-      <img src="docs/principles/testable-hypotheses/assets/cover.svg" width="104" alt=""><br>
-      <strong>验证判断</strong>
-      <p>什么结果会让你改变原来的决定？</p>
-      <a href="docs/principles/testable-hypotheses/README.zh-CN.md">可检验的假设</a> · <a href="docs/principles/control-groups/README.zh-CN.md">对照组</a> · <a href="docs/principles/decision-thresholds/README.zh-CN.md">决策门槛</a>
-    </td>
-  </tr>
-</table>
-
-### 价值与增长
-
-**看有多少人真正受益，以及下次遇到同样的问题时，他们还愿不愿意用。**
+让**更多人**发现并使用你的作品，从中**持续受益**。
 
 <table width="100%">
   <tr>
@@ -385,9 +391,9 @@
 ## 全部内容
 
 - **01 原则**
-  - **[认知与表达](#认知与表达)** [吸引注意](#吸引注意) · [易于查找](#易于查找) · [易于理解](#易于理解) · [易于行动](#易于行动)
-  - **[研究与判断](#研究与判断)** [界定问题](#界定问题) · [收集证据](#收集证据) · [核实证据](#核实证据) · [验证判断](#验证判断)
-  - **[价值与增长](#价值与增长)** [明确价值](#明确价值) · [触达用户](#触达用户) · [改善转化](#改善转化) · [持续受益](#持续受益)
+  - **[调研](#调研)** [界定问题](#界定问题) · [收集证据](#收集证据) · [核实证据](#核实证据) · [验证判断](#验证判断)
+  - **[创作](#创作)** [吸引注意](#吸引注意) · [易于查找](#易于查找) · [易于理解](#易于理解) · [易于行动](#易于行动)
+  - **[增长](#增长)** [明确价值](#明确价值) · [触达用户](#触达用户) · [改善转化](#改善转化) · [持续受益](#持续受益)
 - **02 实践**
   - [市场调研](docs/practice/research/README.zh-CN.md) · [内容策划](docs/practice/planning/README.zh-CN.md) · [内容创作](docs/practice/creation/README.zh-CN.md) · [分发与运营](docs/practice/operations/README.zh-CN.md) · [数据分析与迭代](docs/practice/analytics/README.zh-CN.md)
   - [从零开始](#从零开始) · [按主题学习](#按主题学习) · [设计检查](#设计检查)

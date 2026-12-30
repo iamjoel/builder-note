@@ -10,11 +10,54 @@ English · [简体中文](README.zh-CN.md)
 
 ## 01 Principles
 
-[Cognition and Communication](#cognition-and-communication) · [Research and Judgment](#research-and-judgment) · [Value and Growth](#value-and-growth)
+![Research reveals needs. Creation turns ideas into work people can use. Growth helps more people benefit, and their feedback guides the next round of research.](assets/index/flywheel.svg)
 
-### Cognition and Communication
+<a name="research-and-judgment"></a>
 
-Help people do what they came to do with **as little mental effort as possible**.
+### Research
+
+Understand what people need and find **a problem worth solving**.
+
+<table width="100%">
+  <tr>
+    <td width="600" align="left" valign="top">
+      <a name="define-the-problem"></a>
+      <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
+      <strong>Define the Problem</strong>
+      <p>Who needs to do what, and how do they manage today?</p>
+      <a href="docs/principles/user-tasks/README.md">User Tasks</a> · <a href="docs/principles/audience-segmentation/README.md">Audience Segmentation</a> · <a href="docs/principles/alternatives/README.md">Alternatives</a>
+    </td>
+    <td width="600" align="left" valign="top">
+      <a name="gather-evidence"></a>
+      <img src="docs/principles/behavioral-interviews/assets/cover.svg" width="104" alt=""><br>
+      <strong>Gather Evidence</strong>
+      <p>Ask about the last attempt and watch how the person does it.</p>
+      <a href="docs/principles/behavioral-interviews/README.md">Behavioral Interviews</a> · <a href="docs/principles/task-observation/README.md">Task Observation</a> · <a href="docs/principles/sampling-bias/README.md">Sampling Bias</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a name="check-the-evidence"></a>
+      <img src="docs/principles/cross-checking/assets/cover.svg" width="104" alt=""><br>
+      <strong>Check the Evidence</strong>
+      <p>Do the sources agree? What else could explain the result?</p>
+      <a href="docs/principles/cross-checking/README.md">Cross-Checking Sources</a> · <a href="docs/principles/counterexamples/README.md">Counterexamples</a> · <a href="docs/principles/alternative-explanations/README.md">Alternative Explanations</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a name="test-a-hypothesis"></a>
+      <img src="docs/principles/testable-hypotheses/assets/cover.svg" width="104" alt=""><br>
+      <strong>Test a Hypothesis</strong>
+      <p>What result would change your decision?</p>
+      <a href="docs/principles/testable-hypotheses/README.md">Testable Hypotheses</a> · <a href="docs/principles/control-groups/README.md">Control Groups</a> · <a href="docs/principles/decision-thresholds/README.md">Decision Thresholds</a>
+    </td>
+  </tr>
+</table>
+
+<a name="cognition-and-communication"></a>
+
+### Creation
+
+Turn ideas into work people can **understand and use with ease**.
 
 <!-- The first row gives both columns room to grow in Markdown renderers that size tables to their content. The remaining rows keep the split at 50%. -->
 <!-- Float each label beside the links. List indentation keeps wrapped lines aligned without adding cell borders. -->
@@ -89,48 +132,11 @@ Help people do what they came to do with **as little mental effort as possible**
 </table>
 </ul>
 
-### Research and Judgment
+<a name="value-and-growth"></a>
 
-**Find out who has a problem and test your explanation against the evidence.**
+### Growth
 
-<table width="100%">
-  <tr>
-    <td width="600" align="left" valign="top">
-      <a name="define-the-problem"></a>
-      <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
-      <strong>Define the Problem</strong>
-      <p>Who needs to do what, and how do they manage today?</p>
-      <a href="docs/principles/user-tasks/README.md">User Tasks</a> · <a href="docs/principles/audience-segmentation/README.md">Audience Segmentation</a> · <a href="docs/principles/alternatives/README.md">Alternatives</a>
-    </td>
-    <td width="600" align="left" valign="top">
-      <a name="gather-evidence"></a>
-      <img src="docs/principles/behavioral-interviews/assets/cover.svg" width="104" alt=""><br>
-      <strong>Gather Evidence</strong>
-      <p>Ask about the last attempt and watch how the person does it.</p>
-      <a href="docs/principles/behavioral-interviews/README.md">Behavioral Interviews</a> · <a href="docs/principles/task-observation/README.md">Task Observation</a> · <a href="docs/principles/sampling-bias/README.md">Sampling Bias</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="left" valign="top">
-      <a name="check-the-evidence"></a>
-      <img src="docs/principles/cross-checking/assets/cover.svg" width="104" alt=""><br>
-      <strong>Check the Evidence</strong>
-      <p>Do the sources agree? What else could explain the result?</p>
-      <a href="docs/principles/cross-checking/README.md">Cross-Checking Sources</a> · <a href="docs/principles/counterexamples/README.md">Counterexamples</a> · <a href="docs/principles/alternative-explanations/README.md">Alternative Explanations</a>
-    </td>
-    <td width="50%" align="left" valign="top">
-      <a name="test-a-hypothesis"></a>
-      <img src="docs/principles/testable-hypotheses/assets/cover.svg" width="104" alt=""><br>
-      <strong>Test a Hypothesis</strong>
-      <p>What result would change your decision?</p>
-      <a href="docs/principles/testable-hypotheses/README.md">Testable Hypotheses</a> · <a href="docs/principles/control-groups/README.md">Control Groups</a> · <a href="docs/principles/decision-thresholds/README.md">Decision Thresholds</a>
-    </td>
-  </tr>
-</table>
-
-### Value and Growth
-
-**Check how many people benefit and whether they come back when the need returns.**
+Help **more people** discover your work, use it, and **keep benefiting from it**.
 
 <table width="100%">
   <tr>
@@ -389,9 +395,9 @@ Predict what will change, then compare your prediction with the simulated result
 ## All notes and resources
 
 - **01 Principles**
-  - **[Cognition and Communication](#cognition-and-communication)** [Attract Attention](#attract-attention) · [Easy to Find](#easy-to-find) · [Easy to Understand](#easy-to-understand) · [Easy to Act](#easy-to-act)
-  - **[Research and Judgment](#research-and-judgment)** [Define the Problem](#define-the-problem) · [Gather Evidence](#gather-evidence) · [Check the Evidence](#check-the-evidence) · [Test a Hypothesis](#test-a-hypothesis)
-  - **[Value and Growth](#value-and-growth)** [Define the Benefit](#define-the-benefit) · [Reach the Audience](#reach-the-audience) · [Improve Conversion](#improve-conversion) · [Check Lasting Value](#check-lasting-value)
+  - **[Research](#research)** [Define the Problem](#define-the-problem) · [Gather Evidence](#gather-evidence) · [Check the Evidence](#check-the-evidence) · [Test a Hypothesis](#test-a-hypothesis)
+  - **[Creation](#creation)** [Attract Attention](#attract-attention) · [Easy to Find](#easy-to-find) · [Easy to Understand](#easy-to-understand) · [Easy to Act](#easy-to-act)
+  - **[Growth](#growth)** [Define the Benefit](#define-the-benefit) · [Reach the Audience](#reach-the-audience) · [Improve Conversion](#improve-conversion) · [Check Lasting Value](#check-lasting-value)
 - **02 Practice**
   - [Market Research](docs/practice/research/README.md) · [Content Planning](docs/practice/planning/README.md) · [Content Creation](docs/practice/creation/README.md) · [Distribution and Operations](docs/practice/operations/README.md) · [Analysis and Iteration](docs/practice/analytics/README.md)
   - [Getting started](#getting-started) · [Browse by topic](#browse-by-topic) · [Design reviews](#design-reviews)
