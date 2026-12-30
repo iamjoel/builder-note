@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">A poster of mountains and a golden sun taped to the wall</title>
+  <rect width="200" height="128" rx="14" fill="#e8e3fa"/>
+  <g fill="none" stroke="#25252a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(4 100 64)">
+      <path d="M36 15 Q99 14 164 15 L163 114 Q100 115 37 114Z" fill="#fffef9"/>
+      <path d="M48 28 L152 27 L152 101 L49 101Z" fill="#a7daff"/>
+      <path d="M123 36 C142 36 142 64 123 64 C104 64 104 36 123 36Z" fill="#ffd354" stroke-width="4"/>
+      <path d="M49 83 Q64 64 82 43 Q104 65 128 101 H49Z" fill="#84cbb3"/>
+      <path d="M66 62 L82 43 L100 63 L89 61 L82 69 L75 61Z" fill="#fffef9" stroke-width="4"/>
+      <path d="M91 101 Q111 85 130 70 L152 85 V101Z" fill="#408e80"/>
+    </g>
+    <path d="M79 8 L120 6 L121 21 L80 23Z" fill="#ffd354" stroke-width="3.5"/>
+  </g>
+</svg>

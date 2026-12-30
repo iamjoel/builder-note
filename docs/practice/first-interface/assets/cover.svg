@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">A browser wireframe with an image placeholder, text and a button</title>
+  <rect width="200" height="128" rx="14" fill="#fff2cf"/>
+  <g fill="none" stroke="#25252a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M38 16 Q104 15 163 17 Q172 17 172 26 L171 103 Q171 112 162 112 Q100 113 38 111 Q28 111 28 102 L29 25 Q29 16 38 16Z" fill="#fffef9"/>
+    <path d="M29 38 L29 25 Q29 16 38 16 Q104 15 163 17 Q172 17 172 26 L172 39Z" fill="#97cdf6"/>
+    <path d="M42 27 H43 M53 27 H54 M64 27 H65" stroke-width="5.5"/>
+    <path d="M44 53 L91 52 L92 97 Q66 96 44 97Z" fill="#e4edf4" stroke-width="4"/>
+    <path d="M45 54 L91 96 M90 53 L45 96" stroke-width="3.5"/>
+    <path d="M108 55 L154 54" stroke-width="6"/>
+    <path d="M108 69 Q131 68 148 69" stroke="#878787"/>
+    <path d="M113 82 L138 82 Q144 82 144 89 Q144 96 138 96 L113 96 Q107 96 107 89 Q107 82 113 82Z" fill="#ffd354" stroke-width="4"/>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">A ruler and three color swatches with a green check mark</title>
+  <rect width="200" height="128" rx="14" fill="#ffe5e1"/>
+  <g fill="none" stroke="#25252a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-5 91 58) translate(0 -3)">
+      <path d="M47 20 Q89 19 132 20 Q139 20 139 27 L138 89 L40 89 L40 27 Q40 20 47 20Z" fill="#fffef9"/>
+      <g stroke-width="3.5">
+        <path d="M52 33 L72 32 L72 65 L52 65Z" fill="#ff896f"/>
+        <path d="M80 33 L100 33 L100 65 L80 65Z" fill="#bda3f0"/>
+        <path d="M108 33 L128 33 L127 65 L108 65Z" fill="#82c6ef"/>
+      </g>
+    </g>
+    <g transform="rotate(5 97 94)">
+      <path d="M29 77 Q98 76 164 77 L163 110 Q94 109 29 110Z" fill="#ffd354"/>
+      <path d="M42 78 V94 M55 78 V87 M68 78 V94 M81 78 V87 M94 78 V94 M107 78 V87 M120 78 V94 M133 78 V87 M146 78 V94" stroke-width="4"/>
+    </g>
+    <path d="M150 21 C165 20 177 32 177 47 C177 62 166 74 150 74 C135 74 123 63 123 48 C122 33 134 21 150 21Z" fill="#77d6ad"/>
+    <path d="M137 47 L147 57 L164 37" stroke-width="6"/>
+  </g>
+</svg>

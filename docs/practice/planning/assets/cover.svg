@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">A checklist on a clipboard with a yellow pencil</title>
+  <rect width="200" height="128" rx="14" fill="#ffe4ce"/>
+  <g fill="none" stroke="#25252a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-4 84 66)">
+      <path d="M43 18 Q83 16 125 18 Q132 18 132 25 L131 109 Q131 117 124 117 Q84 118 43 116 Q36 116 36 109 L35 26 Q35 18 43 18Z" fill="#fffef9"/>
+      <path d="M62 28 L62 18 Q62 13 67 13 H75 C76 3 91 3 92 13 H101 Q106 13 106 18 L106 29Z" fill="#88c8f5"/>
+      <path d="M51 48 L57 54 L68 41 M51 70 L57 76 L68 63" stroke="#13835f" stroke-width="5.5"/>
+      <path d="M52 87 L65 87 L65 99 L52 99Z" stroke-width="3.5"/>
+      <path d="M79 48 Q97 47 115 48 M79 70 L106 69 M79 93 L94 93"/>
+    </g>
+    <g transform="rotate(35 141 71)">
+      <path d="M130 30 Q130 24 136 24 H146 Q152 24 152 30 L151 98 L141 118 L130 98Z" fill="#ffd354"/>
+      <path d="M130 42 V30 Q130 24 136 24 H146 Q152 24 152 30 V42Z" fill="#ff896f"/>
+      <path d="M130 98 Q141 96 151 98 L141 118Z" fill="#fffaf0"/>
+      <path d="M138 112 L144 112 L141 118Z" fill="#25252a"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">A wrench ready to adjust an interface</title>
+  <rect width="200" height="128" rx="14" fill="#e8e3fc"/>
+  <g fill="none" stroke="#25252a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M38 26 Q38 18 46 18 H147 Q155 18 155 26 V96 Q155 104 147 104 H46 Q38 104 38 96Z" fill="#fffef9"/>
+    <path d="M38 40 H155 V26 Q155 18 147 18 H46 Q38 18 38 26Z" fill="#bfacf9"/>
+    <path d="M51 29 H52 M64 29 H65 M77 29 H78" stroke-width="5"/>
+    <path d="M55 57 H99 M55 73 H83" stroke="#817a92" stroke-width="6"/>
+    <path d="M125 75 C119 58 134 41 152 46 L137 61 L150 74 L166 58 C172 79 154 94 139 89 L111 116 C101 125 85 111 97 100Z" fill="#ffd354"/>
+    <circle cx="105" cy="108" r="3" fill="#25252a" stroke="none"/>
+  </g>
+</svg>

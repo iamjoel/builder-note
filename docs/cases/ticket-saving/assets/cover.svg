@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">A checked ticket with a perforated stub</title>
+  <rect width="200" height="128" rx="14" fill="#dcf3e8"/>
+  <g fill="none" stroke="#25252a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-12 100 64)">
+      <path d="M132 105 Q83 106 35 104 Q28 104 28 97 V77 C45 77 45 51 28 51 L29 30 Q29 23 36 23 Q82 22 132 24" fill="#ffd354"/>
+      <path d="M132 24 H165 Q172 24 172 31 V51 C155 51 155 77 172 77 L171 98 Q171 105 164 105 H132" fill="#fffaf0"/>
+      <path d="M132 25 Q131 63 132 104" stroke-dasharray="6 8"/>
+      <path d="M83 37 C99 37 111 48 111 64 C111 79 100 92 83 92 C67 92 55 80 55 64 C55 48 67 37 83 37Z" fill="#fffef9"/>
+      <path d="M69 63 L80 74 L98 54" stroke="#13835f" stroke-width="7"/>
+    </g>
+  </g>
+</svg>

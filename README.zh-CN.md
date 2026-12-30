@@ -157,151 +157,220 @@
 
 ## 02 实践
 
-地下剧场信号弱，观众到了门口才发现打不开条码。以虚构演出「落日爵士夜」为例，从调研到复盘，试着做一条存票提醒。
+**跟着一条存票提醒，从发现问题走到验证效果。**
 
-| 阶段 | 要解决的问题 | 产出 |
-| --- | --- | --- |
-| [市场调研](docs/practice/research/README.zh-CN.md) | 观众以为已经存好票，还是应用出了问题？ | 需求判断 |
-| [内容策划](docs/practice/planning/README.zh-CN.md) | 提醒要写给谁，怎样才算有用？ | 选题简报 |
-| [内容创作](docs/practice/creation/README.zh-CN.md) | 票旁写哪一句，哪些说明可以展开？ | 提醒文案 |
-| [分发与运营](docs/practice/operations/README.zh-CN.md) | 什么时候显示，什么时候撤下？ | 投放规则 |
-| [数据分析与迭代](docs/practice/analytics/README.zh-CN.md) | 有多少人存好了票，下一次改哪里？ | 验证结果与下一步 |
+在虚构演出「落日爵士夜」的地下剧场，观众到了门口才发现没信号，打不开条码。怎样帮他们提前做好准备？
 
-先写下你预计会发生的变化，再看[存票提醒复盘](docs/cases/ticket-saving/README.zh-CN.md)里的模拟数据。
+<table width="100%">
+  <tr>
+    <td width="600" align="left" valign="top">
+      <img src="docs/practice/research/assets/cover.svg" width="104" alt=""><br>
+      <strong>发现需求</strong>
+      <p>观众以为票已经存好，还是应用出了问题？</p>
+      <strong>方法</strong> <a href="docs/practice/research/README.zh-CN.md">市场调研</a><br>
+      <strong>产出</strong> <a href="docs/practice/research/README.zh-CN.md#给策划留下什么">需求判断</a>
+    </td>
+    <td width="600" align="left" valign="top">
+      <img src="docs/practice/planning/assets/cover.svg" width="104" alt=""><br>
+      <strong>写出提醒</strong>
+      <p>票旁写哪一句，哪些说明可以展开？</p>
+      <strong>方法</strong> <a href="docs/practice/planning/README.zh-CN.md">内容策划</a> · <a href="docs/practice/creation/README.zh-CN.md">内容创作</a><br>
+      <strong>产出</strong> <a href="docs/practice/planning/README.zh-CN.md#选题简报">选题简报</a> · <a href="docs/practice/creation/README.zh-CN.md#票旁边留哪一句">提醒文案</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/practice/operations/assets/cover.svg" width="104" alt=""><br>
+      <strong>安排分发</strong>
+      <p>提醒给谁看，什么时候撤下？</p>
+      <strong>方法</strong> <a href="docs/practice/operations/README.zh-CN.md">分发与运营</a><br>
+      <strong>产出</strong> <a href="docs/practice/operations/README.zh-CN.md#谁会看到提醒">展示条件</a> · <a href="docs/practice/operations/README.zh-CN.md#什么时候停止">停止规则</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/practice/analytics/assets/cover.svg" width="104" alt=""><br>
+      <strong>评估效果</strong>
+      <p>有多少人存好了票，下一次改哪里？</p>
+      <strong>方法</strong> <a href="docs/practice/analytics/README.zh-CN.md">数据分析与迭代</a><br>
+      <strong>产出</strong> <a href="docs/practice/analytics/README.zh-CN.md#24-小时存票成功率怎么算">存票成功率</a> · <a href="docs/practice/analytics/README.zh-CN.md#看到差异下一次改什么">下一步试验</a>
+    </td>
+  </tr>
+</table>
+
+先写下你预计会发生的变化，再对照[存票提醒复盘](docs/cases/ticket-saving/README.zh-CN.md)中的模拟结果。
 
 ### 设计与写作
 
-#### 从零开始
-
-1. [如何从零设计一个界面](docs/practice/first-interface/README.zh-CN.md) · 用几张草图，请朋友试着选两张连座票。
-2. [如何建立一套界面样式](docs/practice/interface-styles/README.zh-CN.md) · 沿用场次列表和订单摘要的样式，做一张电子票。
-
-<a name="主题"></a>
-
-#### 按主题学习
-
-<table align="left">
+<table width="100%">
   <tr>
-    <td align="center" valign="top">
-      <a href="docs/principles/visual-design/README.zh-CN.md" title="视觉设计">
-        <img src="docs/principles/visual-design/assets/cover.svg" width="148" alt=""><br>
-        视觉设计
-      </a>
+    <td width="600" align="left" valign="top">
+      <a name="从零开始"></a>
+      <img src="docs/practice/first-interface/assets/cover.svg" width="104" alt=""><br>
+      <strong>从零开始</strong>
+      <p>先画出选座流程，再把样式用到电子票上。</p>
+      <strong>原型</strong> <a href="docs/practice/first-interface/README.zh-CN.md">如何从零设计一个界面</a><br>
+      <strong>样式</strong> <a href="docs/practice/interface-styles/README.zh-CN.md">如何建立一套界面样式</a>
     </td>
-    <td align="center" valign="top">
-      <a href="docs/principles/layout-and-typography/README.zh-CN.md" title="布局与排版">
-        <img src="docs/principles/layout-and-typography/assets/cover.svg" width="148" alt=""><br>
-        布局与排版
-      </a>
+    <td width="600" align="left" valign="top">
+      <a name="经典框架"></a>
+      <a name="设计检查"></a>
+      <img src="docs/practice/interface-styles/assets/cover.svg" width="104" alt=""><br>
+      <strong>设计检查</strong>
+      <p>从一页图文到整个购票流程，逐项检查。</p>
+      <strong>页面</strong> <a href="docs/principles/design-principles/README.zh-CN.md">设计四原则</a> · <a href="docs/principles/visual-design-principles/README.zh-CN.md">视觉设计五原则</a><br>
+      <strong>流程</strong> <a href="docs/principles/ui-design-dimensions/README.zh-CN.md">UI 设计的十个维度</a>
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top">
-      <a href="docs/principles/color-principles/README.zh-CN.md" title="如何配色">
-        <img src="docs/principles/color-principles/assets/cover.svg" width="148" alt=""><br>
-        配色
-      </a>
+    <td width="50%" align="left" valign="top">
+      <a name="主题"></a>
+      <a name="按主题学习"></a>
+      <img src="docs/principles/visual-design/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/visual-design/README.zh-CN.md">视觉设计</a></strong>
+      <p>从海报到订单，读者每一步先看哪里？</p>
+      <a href="docs/principles/visual-design/README.zh-CN.md#选演出">选演出</a> · <a href="docs/principles/visual-design/README.zh-CN.md#挑座位核对总价">核对总价</a>
     </td>
-    <td align="center" valign="top">
-      <a href="docs/principles/data-visualization/README.zh-CN.md" title="数据可视化">
-        <img src="docs/principles/data-visualization/assets/cover.svg" width="148" alt=""><br>
-        数据可视化
-      </a>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/layout-and-typography/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/layout-and-typography/README.zh-CN.md">布局与排版</a></strong>
+      <p>同一份场次列表，在手机上还能读清吗？</p>
+      <a href="docs/principles/layout-and-typography/README.zh-CN.md#一行里的信息能配对吗">行内对齐</a> · <a href="docs/principles/layout-and-typography/README.zh-CN.md#换到手机上还读得清吗">手机排版</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/color-principles/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/color-principles/README.zh-CN.md">如何配色</a></strong>
+      <p>怎样让人认出周六场，分清哪些座位能选？</p>
+      <a href="docs/principles/color-principles/README.zh-CN.md#能一眼挑出周六的票吗">区分场次</a> · <a href="docs/principles/color-principles/README.zh-CN.md#能找到朋友旁边的空座吗">识别空座</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/data-visualization/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/data-visualization/README.zh-CN.md">数据可视化</a></strong>
+      <p>周六多卖了票，能说周六更受欢迎吗？</p>
+      <a href="docs/principles/data-visualization/README.zh-CN.md#先给这张图起个标题">写图表标题</a> · <a href="docs/principles/data-visualization/README.zh-CN.md#遮住数字图形讲的是同一件事吗">核对比例</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/interaction-design/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/interaction-design/README.zh-CN.md">交互设计</a></strong>
+      <p>试着选两张票，再单独退掉其中一张。</p>
+      <a href="docs/principles/interaction-design/README.zh-CN.md#核对和改选">核对和改选</a> · <a href="docs/principles/interaction-design/README.zh-CN.md#如果行程有变">退票</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/motion/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/motion/README.zh-CN.md">动效</a></strong>
+      <p>从点中座位到切换门票，怎样让人跟得上？</p>
+      <a href="docs/principles/motion/README.zh-CN.md#什么时候开始动">反馈时机</a> · <a href="docs/principles/motion/README.zh-CN.md#围绕哪里放大">缩放中心</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/practice/images-and-icons/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/practice/images-and-icons/README.zh-CN.md">图片与图标</a></strong>
+      <p>把海报缩成图标，还能认出是哪场演出吗？</p>
+      <a href="docs/practice/images-and-icons/README.zh-CN.md#在列表里认得出演出吗">列表缩略图</a> · <a href="docs/practice/images-and-icons/README.zh-CN.md#到了检票口能找到票吗">票夹图标</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/copywriting/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/copywriting/README.zh-CN.md">文案写作</a></strong>
+      <p>演出临时改期，能来和不能来的人分别要做什么？</p>
+      <a href="docs/principles/copywriting/README.zh-CN.md#读者能从收件箱看出变化吗">邮件标题</a> · <a href="docs/principles/copywriting/README.zh-CN.md#打开邮件多久能找到自己的情况">分情况说明</a>
     </td>
   </tr>
 </table>
-<table align="left">
-  <tr>
-    <td align="center" valign="top">
-      <a href="docs/principles/interaction-design/README.zh-CN.md" title="交互设计">
-        <img src="docs/principles/interaction-design/assets/cover.svg" width="148" alt=""><br>
-        交互设计
-      </a>
-    </td>
-    <td align="center" valign="top">
-      <a href="docs/principles/motion/README.zh-CN.md" title="动效">
-        <img src="docs/principles/motion/assets/cover.svg" width="148" alt=""><br>
-        动效设计
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top">
-      <a href="docs/practice/images-and-icons/README.zh-CN.md" title="图片与图标">
-        <img src="docs/practice/images-and-icons/assets/cover.svg" width="148" alt=""><br>
-        图片与图标
-      </a>
-    </td>
-    <td align="center" valign="top">
-      <a href="docs/principles/copywriting/README.zh-CN.md" title="文案写作">
-        <img src="docs/principles/copywriting/assets/cover.svg" width="148" alt=""><br>
-        文案写作
-      </a>
-    </td>
-  </tr>
-</table>
-<br clear="all">
-
-<a name="经典框架"></a>
-
-#### 设计检查
-
-- **走完一个流程** · 用 [UI 设计的十个维度](docs/principles/ui-design-dimensions/README.zh-CN.md)检查从选座到入场的每一步。
-- **检查一屏界面** · 用[视觉设计五原则](docs/principles/visual-design-principles/README.zh-CN.md)看读者能否从场次列表找到选座入口。
-- **检查一页图文** · 用[设计四原则](docs/principles/design-principles/README.zh-CN.md)看标题、插图和正文怎样配合。
 
 ## 03 审美
 
-审美是**看出作品好在哪里**的能力。
+**看清作品好在哪里，试着改变一个细节，判断效果为什么不同。**
 
-<img align="right" src="docs/principles/color-and-mood/assets/cover.svg" width="94" alt="">
-
-### 色彩与风格
-
-从一张海报到一张票，哪些颜色和图案能让人认出同一场演出？
-
-[颜色的三属性](docs/principles/color-properties/README.zh-CN.md) · [色彩搭配](docs/principles/color-schemes/README.zh-CN.md) · [从图片中取色](docs/principles/palette-extraction/README.zh-CN.md) · [颜色给人什么感觉？](docs/principles/color-and-mood/README.zh-CN.md) · [艺术指导](docs/principles/art-direction/README.zh-CN.md)
-
-### 作品赏析
-
-<table align="left">
+<table width="100%">
   <tr>
-    <td align="center" valign="top">
-      <a href="docs/aesthetics/color-examples/README.zh-CN.md" title="优秀配色赏析">
-        <img src="docs/aesthetics/color-examples/assets/cover.svg" width="148" alt=""><br>
-        优秀配色赏析
-      </a>
+    <td width="600" align="left" valign="top">
+      <a name="色彩与风格"></a>
+      <img src="docs/principles/color-and-mood/assets/cover.svg" width="104" alt=""><br>
+      <strong>色彩与风格</strong>
+      <p>同一张海报换一组颜色，气氛会怎样变？</p>
+      <strong>基础</strong> <a href="docs/principles/color-properties/README.zh-CN.md">颜色的三属性</a> · <a href="docs/principles/color-schemes/README.zh-CN.md">色彩搭配</a><br>
+      <strong>感受</strong> <a href="docs/principles/color-and-mood/README.zh-CN.md">颜色给人什么感觉？</a>
     </td>
-    <td align="center" valign="top">
-      <a href="docs/aesthetics/motion-examples/README.zh-CN.md" title="优秀动效赏析">
-        <img src="docs/aesthetics/motion-examples/assets/cover.svg" width="148" alt=""><br>
-        优秀动效赏析
-      </a>
+    <td width="600" align="left" valign="top">
+      <img src="docs/principles/art-direction/assets/cover.svg" width="104" alt=""><br>
+      <strong>保持辨识度</strong>
+      <p>从海报到票面，哪些颜色和图案值得保留？</p>
+      <strong>颜色</strong> <a href="docs/principles/palette-extraction/README.zh-CN.md">从图片中取色</a><br>
+      <strong>图案</strong> <a href="docs/principles/art-direction/README.zh-CN.md">艺术指导</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a name="作品赏析"></a>
+      <a name="设计拆解与练习"></a>
+      <img src="docs/aesthetics/color-examples/assets/cover.svg" width="104" alt=""><br>
+      <strong>配色赏析</strong>
+      <p>把灯塔的橙红色换成蓝色，视线还会先落在那里吗？</p>
+      <strong>作品</strong> <a href="docs/aesthetics/color-examples/README.zh-CN.md">优秀配色赏析</a><br>
+      <strong>练习</strong> <a href="docs/aesthetics/color-examples/README.zh-CN.md#2-突出重点">海边灯塔</a> · <a href="docs/aesthetics/color-examples/README.zh-CN.md#3-区分信息">地铁换乘图</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/aesthetics/motion-examples/assets/cover.svg" width="104" alt=""><br>
+      <strong>动效赏析</strong>
+      <p>按钮按下了，怎样才能知道消息已经送达？</p>
+      <strong>作品</strong> <a href="docs/aesthetics/motion-examples/README.zh-CN.md">优秀动效赏析</a><br>
+      <strong>练习</strong> <a href="docs/aesthetics/motion-examples/README.zh-CN.md#1-操作反馈">发送按钮</a> · <a href="docs/aesthetics/motion-examples/README.zh-CN.md#2-状态变化">上传完成</a>
     </td>
   </tr>
 </table>
-<br clear="all">
-
-### 设计拆解与练习
-
-- 把[海边灯塔](docs/aesthetics/color-examples/README.zh-CN.md#2-突出重点)的橙红色塔顶和条纹换成蓝色，视线还会先落在灯塔上吗？
-- 看看[发送按钮](docs/aesthetics/motion-examples/README.zh-CN.md#1-操作反馈)按下时的变化。要让人知道消息已经送达，还缺什么反馈？
 
 ## 04 案例
 
-<img align="right" src="docs/aesthetics/assets/37signals-writing.svg" width="94" alt="">
+**跟着具体的取舍，看看作者为什么这样改，又怎样检验结果。**
 
-- **优秀案例** · 读[37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md)，看作者如何用一个取舍讲清一个观点。
-- **改造案例** · [一步步改造购票确认页](docs/aesthetics/checkout-redesign/README.zh-CN.md)，换一个预算，试着画出选中纸质票的页面。
-- **实践复盘** · [存票提醒复盘](docs/cases/ticket-saving/README.zh-CN.md)中，更多人开始保存，为什么还要再查一步？
-
-<br clear="all">
+<table width="100%">
+  <tr>
+    <td width="600" align="left" valign="top">
+      <img src="docs/aesthetics/assets/37signals-writing.svg" width="104" alt=""><br>
+      <strong>作品拆解</strong>
+      <p>作者怎样突出一个观点？设计师怎样让人看清总价？</p>
+      <strong>写作</strong> <a href="docs/aesthetics/37signals-writing.zh-CN.md">37signals 的写作风格</a><br>
+      <strong>改造</strong> <a href="docs/aesthetics/checkout-redesign/README.zh-CN.md">一步步改造购票确认页</a><br>
+      <strong>练习</strong> <a href="docs/aesthetics/checkout-redesign/README.zh-CN.md#换个预算自己画一遍">换个预算，自己画一遍</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/cases/ticket-saving/assets/cover.svg" width="104" alt=""><br>
+      <strong>实践复盘</strong>
+      <p>更多人开始存票，为什么还要查一查没存成的人？</p>
+      <strong>案例</strong> <a href="docs/cases/ticket-saving/README.zh-CN.md">存票提醒复盘</a><br>
+      <strong>分析</strong> <a href="docs/cases/ticket-saving/README.zh-CN.md#哪个结果出乎意料">核对人数</a> · <a href="docs/cases/ticket-saving/README.zh-CN.md#是提醒让下载更容易失败吗">排查原因</a><br>
+      <strong>决策</strong> <a href="docs/cases/ticket-saving/README.zh-CN.md#下一场怎么决定">下一场怎么做</a>
+    </td>
+  </tr>
+</table>
 
 <a name="04-资源与工具"></a>
 
 ## 05 资源与工具
 
-[插图素材库](assets/illustrations/README.md) · [创作工具](docs/resources/tools.zh-CN.md) · [用 Impeccable 评审和改进界面](docs/resources/impeccable.zh-CN.md)
+**复用已有素材和方法，把时间留给需要判断的地方。**
+
+<table width="100%">
+  <tr>
+    <td width="600" align="left" valign="top">
+      <img src="assets/illustrations/cover.svg" width="104" alt=""><br>
+      <strong>插图素材</strong>
+      <p>选一个角色，搭配现成的元素和对比模板。</p>
+      <strong>素材库</strong> <a href="assets/illustrations/README.md">插图素材库</a><br>
+      <strong>分类</strong> <a href="assets/illustrations/README.md#characters">角色</a> · <a href="assets/illustrations/README.md#elements">元素</a> · <a href="assets/illustrations/README.md#templates">模板</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/resources/assets/tools.svg" width="104" alt=""><br>
+      <strong>界面评审</strong>
+      <p>挑出最影响用户任务的一处，试着用工具改进。</p>
+      <strong>工具</strong> <a href="docs/resources/tools.zh-CN.md">创作工具</a><br>
+      <strong>用法</strong> <a href="docs/resources/impeccable.zh-CN.md">用 Impeccable 评审和改进界面</a>
+    </td>
+  </tr>
+</table>
 
 ## 全部内容
 

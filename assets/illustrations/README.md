@@ -4,6 +4,10 @@
 
 Keep scenes, props and labels tied to a specific example in the note’s own `assets/` folder.
 
+[<img src="./cover.svg" width="104" alt="Illustration cards">](./cover.svg)
+
+To reuse the stack of cards, copy `#illustration-cards` and the `#cat` group it references.
+
 ## Characters
 
 ### Faces

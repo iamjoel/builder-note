@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">A paw print under a magnifying glass</title>
+  <rect width="200" height="128" rx="14" fill="#dcf3e8"/>
+  <g fill="none" stroke="#25252a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M109 84 L119 72 Q140 86 161 102 Q168 108 161 116 Q155 123 147 117 Z" fill="#ffd354"/>
+    <path d="M124 95 L135 83"/>
+    <path d="M81 10 C107 9 128 28 127 55 C127 81 107 101 81 100 C54 100 35 81 36 54 C36 29 56 10 81 10Z" fill="#82c6ef"/>
+    <path d="M81 20 C102 19 117 35 117 55 C117 75 101 91 81 90 C61 90 45 75 46 54 C46 35 62 20 81 20Z" fill="#fffef9" stroke-width="3.5"/>
+    <g transform="rotate(-15 81 55)" stroke="none" fill="#25252a">
+      <ellipse cx="60" cy="51" rx="5" ry="7.5" transform="rotate(-23 60 51)"/>
+      <ellipse cx="73" cy="40" rx="5.5" ry="8"/>
+      <ellipse cx="89" cy="40" rx="5.5" ry="8"/>
+      <ellipse cx="102" cy="51" rx="5" ry="7.5" transform="rotate(23 102 51)"/>
+      <path d="M63 69 C63 63 70 61 73 55 Q81 45 89 55 C92 60 100 63 99 70 C98 81 87 75 81 75 C75 75 63 81 63 69Z"/>
+    </g>
+    <path d="M130 26 L140 15 M139 39 L156 35"/>
+  </g>
+</svg>

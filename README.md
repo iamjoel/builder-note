@@ -152,151 +152,220 @@ English · [简体中文](README.zh-CN.md)
 
 ## 02 Practice
 
-Reception drops at the underground theater. Some people discover at the door that they can’t open their barcodes. Follow a reminder for the fictional Sunset Jazz show from the first question to the decision after launch.
+**Follow a ticket reminder from the first sign of trouble to a test of its impact.**
 
-| Stage | Decision | Output |
-| --- | --- | --- |
-| [Market Research](docs/practice/research/README.md) | Did people think the ticket was saved, or did the app fail? | A finding to test |
-| [Content Planning](docs/practice/planning/README.md) | Who needs the reminder? What counts as success? | A brief |
-| [Content Creation](docs/practice/creation/README.md) | What belongs on the ticket? What can wait? | Copy to test |
-| [Distribution and Operations](docs/practice/operations/README.md) | When should the reminder appear and stop? | Delivery rules |
-| [Analysis and Iteration](docs/practice/analytics/README.md) | Who saved a ticket? What should change next? | Results and next steps |
+At the fictional Sunset Jazz show, some guests discover at the door that their barcodes won’t load without a signal. How can you help them prepare?
 
-Write down what you expect to change, then check the simulated results in [Reviewing a Ticket Reminder](docs/cases/ticket-saving/README.md).
+<table width="100%">
+  <tr>
+    <td width="600" align="left" valign="top">
+      <img src="docs/practice/research/assets/cover.svg" width="104" alt=""><br>
+      <strong>Identify a Need</strong>
+      <p>Did people think the ticket was saved, or did the app fail?</p>
+      <strong>Methods</strong> <a href="docs/practice/research/README.md">Market Research</a><br>
+      <strong>Output</strong> <a href="docs/practice/research/README.md#what-goes-into-the-research-summary">A finding to test</a>
+    </td>
+    <td width="600" align="left" valign="top">
+      <img src="docs/practice/planning/assets/cover.svg" width="104" alt=""><br>
+      <strong>Draft the Reminder</strong>
+      <p>What goes beside the ticket? What can wait?</p>
+      <strong>Methods</strong> <a href="docs/practice/planning/README.md">Content Planning</a> · <a href="docs/practice/creation/README.md">Content Creation</a><br>
+      <strong>Output</strong> <a href="docs/practice/planning/README.md#content-brief">Content brief</a> · <a href="docs/practice/creation/README.md#what-belongs-beside-the-ticket">Copy to test</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/practice/operations/assets/cover.svg" width="104" alt=""><br>
+      <strong>Plan Delivery</strong>
+      <p>Who should see the reminder and when should it stop?</p>
+      <strong>Methods</strong> <a href="docs/practice/operations/README.md">Distribution and Operations</a><br>
+      <strong>Output</strong> <a href="docs/practice/operations/README.md#who-sees-the-reminder">Eligibility</a> · <a href="docs/practice/operations/README.md#when-should-the-reminder-stop">Stopping rules</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/practice/analytics/assets/cover.svg" width="104" alt=""><br>
+      <strong>Evaluate Results</strong>
+      <p>How many people saved a ticket? What should change next?</p>
+      <strong>Methods</strong> <a href="docs/practice/analytics/README.md">Analysis and Iteration</a><br>
+      <strong>Output</strong> <a href="docs/practice/analytics/README.md#how-do-we-calculate-the-24-hour-save-rate">Save rate</a> · <a href="docs/practice/analytics/README.md#what-should-we-change-next">Next test</a>
+    </td>
+  </tr>
+</table>
+
+Predict what will change, then compare your prediction with the simulated results in [Reviewing a Ticket Reminder](docs/cases/ticket-saving/README.md).
 
 ### Design and writing
 
-#### Getting started
-
-1. [Designing an Interface from Scratch](docs/practice/first-interface/README.md) · Sketch a seat picker and let a friend try it.
-2. [Building a Set of UI Styles](docs/practice/interface-styles/README.md) · Reuse the styles from the show list and order summary on a ticket.
-
-<a name="topics"></a>
-
-#### Browse by topic
-
-<table align="left">
+<table width="100%">
   <tr>
-    <td align="center" valign="top">
-      <a href="docs/principles/visual-design/README.md" title="Visual Design">
-        <img src="docs/principles/visual-design/assets/cover.svg" width="148" alt=""><br>
-        Visual Design
-      </a>
+    <td width="600" align="left" valign="top">
+      <a name="getting-started"></a>
+      <img src="docs/practice/first-interface/assets/cover.svg" width="104" alt=""><br>
+      <strong>Getting started</strong>
+      <p>Sketch seat selection, then reuse its styles on a ticket.</p>
+      <strong>Prototype</strong> <a href="docs/practice/first-interface/README.md">Designing an Interface from Scratch</a><br>
+      <strong>Styles</strong> <a href="docs/practice/interface-styles/README.md">Building a Set of UI Styles</a>
     </td>
-    <td align="center" valign="top">
-      <a href="docs/principles/layout-and-typography/README.md" title="Layout and Typography">
-        <img src="docs/principles/layout-and-typography/assets/cover.svg" width="148" alt=""><br>
-        Layout &amp; Typography
-      </a>
+    <td width="600" align="left" valign="top">
+      <a name="classic-frameworks"></a>
+      <a name="design-reviews"></a>
+      <img src="docs/practice/interface-styles/assets/cover.svg" width="104" alt=""><br>
+      <strong>Design reviews</strong>
+      <p>Review a page, a screen, or the whole purchase.</p>
+      <strong>Page</strong> <a href="docs/principles/design-principles/README.md">Four Principles of Design</a> · <a href="docs/principles/visual-design-principles/README.md">Five Principles of Visual Design</a><br>
+      <strong>Flow</strong> <a href="docs/principles/ui-design-dimensions/README.md">Ten Dimensions of UI Design</a>
     </td>
   </tr>
   <tr>
-    <td align="center" valign="top">
-      <a href="docs/principles/color-principles/README.md" title="How to Choose a Color Palette">
-        <img src="docs/principles/color-principles/assets/cover.svg" width="148" alt=""><br>
-        Color
-      </a>
+    <td width="50%" align="left" valign="top">
+      <a name="topics"></a>
+      <a name="browse-by-topic"></a>
+      <img src="docs/principles/visual-design/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/visual-design/README.md">Visual Design</a></strong>
+      <p>What draws the eye as someone moves from poster to order?</p>
+      <a href="docs/principles/visual-design/README.md#pick-a-concert">Pick a concert</a> · <a href="docs/principles/visual-design/README.md#pick-seats-and-check-the-price">Check the total</a>
     </td>
-    <td align="center" valign="top">
-      <a href="docs/principles/data-visualization/README.md" title="Data Visualization">
-        <img src="docs/principles/data-visualization/assets/cover.svg" width="148" alt=""><br>
-        Data Visualization
-      </a>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/layout-and-typography/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/layout-and-typography/README.md">Layout and Typography</a></strong>
+      <p>Does the show list still read well on a phone?</p>
+      <a href="docs/principles/layout-and-typography/README.md#which-details-belong-in-a-row">Arrange a row</a> · <a href="docs/principles/layout-and-typography/README.md#what-happens-on-a-phone">Mobile layout</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/color-principles/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/color-principles/README.md">How to Choose a Color Palette</a></strong>
+      <p>How can people spot Saturday’s show and find a free seat?</p>
+      <a href="docs/principles/color-principles/README.md#can-you-pick-out-saturdays-ticket-at-a-glance">Distinguish shows</a> · <a href="docs/principles/color-principles/README.md#can-you-find-an-open-seat-next-to-a-friend">Find open seats</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/data-visualization/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/data-visualization/README.md">Data Visualization</a></strong>
+      <p>Does selling more tickets mean Saturday was more popular?</p>
+      <a href="docs/principles/data-visualization/README.md#give-the-chart-a-headline">Write a headline</a> · <a href="docs/principles/data-visualization/README.md#cover-the-numbers-do-the-bars-tell-the-same-story">Check proportions</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/interaction-design/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/interaction-design/README.md">Interaction Design</a></strong>
+      <p>Choose two seats, then try to return just one ticket.</p>
+      <a href="docs/principles/interaction-design/README.md#review-and-change-the-selection">Review seats</a> · <a href="docs/principles/interaction-design/README.md#what-if-plans-change">Refunds</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/motion/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/motion/README.md">Motion</a></strong>
+      <p>Can people follow a seat selection or a swipe to the next ticket?</p>
+      <a href="docs/principles/motion/README.md#when-should-feedback-start">Time feedback</a> · <a href="docs/principles/motion/README.md#where-should-you-zoom-in">Choose a zoom point</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/practice/images-and-icons/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/practice/images-and-icons/README.md">Images and Icons</a></strong>
+      <p>Can someone recognize the show from a tiny icon?</p>
+      <a href="docs/practice/images-and-icons/README.md#can-they-recognize-the-show-in-the-list">Thumbnails</a> · <a href="docs/practice/images-and-icons/README.md#can-they-find-the-ticket-at-the-door">Ticket icons</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/copywriting/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/copywriting/README.md">Copywriting</a></strong>
+      <p>The show has moved. What should each ticket holder do?</p>
+      <a href="docs/principles/copywriting/README.md#can-people-spot-the-change-in-their-inbox">Subject line</a> · <a href="docs/principles/copywriting/README.md#how-quickly-can-readers-find-their-options">Separate the options</a>
     </td>
   </tr>
 </table>
-<table align="left">
-  <tr>
-    <td align="center" valign="top">
-      <a href="docs/principles/interaction-design/README.md" title="Interaction Design">
-        <img src="docs/principles/interaction-design/assets/cover.svg" width="148" alt=""><br>
-        Interaction Design
-      </a>
-    </td>
-    <td align="center" valign="top">
-      <a href="docs/principles/motion/README.md" title="Motion">
-        <img src="docs/principles/motion/assets/cover.svg" width="148" alt=""><br>
-        Motion Design
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top">
-      <a href="docs/practice/images-and-icons/README.md" title="Images and Icons">
-        <img src="docs/practice/images-and-icons/assets/cover.svg" width="148" alt=""><br>
-        Images and Icons
-      </a>
-    </td>
-    <td align="center" valign="top">
-      <a href="docs/principles/copywriting/README.md" title="Copywriting">
-        <img src="docs/principles/copywriting/assets/cover.svg" width="148" alt=""><br>
-        Copywriting
-      </a>
-    </td>
-  </tr>
-</table>
-<br clear="all">
-
-<a name="classic-frameworks"></a>
-
-#### Design reviews
-
-- **A full task** · [Ten Dimensions of UI Design](docs/principles/ui-design-dimensions/README.md) follows a buyer from seat selection to the theater door.
-- **One screen** · [Five Principles of Visual Design](docs/principles/visual-design-principles/README.md) checks whether the show list leads buyers to an available seat.
-- **An illustrated page** · [Four Principles of Design](docs/principles/design-principles/README.md) examines how headings, pictures, and text fit together.
 
 ## 03 Aesthetics
 
-A good eye helps you **see what makes a piece of work effective**.
+**Identify what makes a piece work, then change one detail to see what it contributes.**
 
-<img align="right" src="docs/principles/color-and-mood/assets/cover.svg" width="94" alt="">
-
-### Color and Style
-
-Which colors and motifs connect a ticket to its concert poster?
-
-[Color Properties](docs/principles/color-properties/README.md) · [Color Schemes](docs/principles/color-schemes/README.md) · [Sampling Colors from an Image](docs/principles/palette-extraction/README.md) · [What Do Colors Convey?](docs/principles/color-and-mood/README.md) · [Art Direction](docs/principles/art-direction/README.md)
-
-### Examples in Practice
-
-<table align="left">
+<table width="100%">
   <tr>
-    <td align="center" valign="top">
-      <a href="docs/aesthetics/color-examples/README.md" title="Color Palettes in Practice">
-        <img src="docs/aesthetics/color-examples/assets/cover.svg" width="148" alt=""><br>
-        Color in Practice
-      </a>
+    <td width="600" align="left" valign="top">
+      <a name="color-and-style"></a>
+      <img src="docs/principles/color-and-mood/assets/cover.svg" width="104" alt=""><br>
+      <strong>Color and Style</strong>
+      <p>How does a different palette change the mood of a poster?</p>
+      <strong>Basics</strong> <a href="docs/principles/color-properties/README.md">Color Properties</a> · <a href="docs/principles/color-schemes/README.md">Color Schemes</a><br>
+      <strong>Mood</strong> <a href="docs/principles/color-and-mood/README.md">What Do Colors Convey?</a>
     </td>
-    <td align="center" valign="top">
-      <a href="docs/aesthetics/motion-examples/README.md" title="Motion Design in Practice">
-        <img src="docs/aesthetics/motion-examples/assets/cover.svg" width="148" alt=""><br>
-        Motion in Practice
-      </a>
+    <td width="600" align="left" valign="top">
+      <img src="docs/principles/art-direction/assets/cover.svg" width="104" alt=""><br>
+      <strong>Stay Recognizable</strong>
+      <p>Which colors and motifs connect a ticket to its poster?</p>
+      <strong>Color</strong> <a href="docs/principles/palette-extraction/README.md">Sampling Colors from an Image</a><br>
+      <strong>Motif</strong> <a href="docs/principles/art-direction/README.md">Art Direction</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a name="examples-in-practice"></a>
+      <a name="design-exercises"></a>
+      <img src="docs/aesthetics/color-examples/assets/cover.svg" width="104" alt=""><br>
+      <strong>Studying Color</strong>
+      <p>Would a blue lighthouse draw the eye as quickly as an orange one?</p>
+      <strong>Gallery</strong> <a href="docs/aesthetics/color-examples/README.md">Color Palettes in Practice</a><br>
+      <strong>Exercise</strong> <a href="docs/aesthetics/color-examples/README.md#2-drawing-attention">Coastal lighthouse</a> · <a href="docs/aesthetics/color-examples/README.md#3-telling-things-apart">Transit map</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/aesthetics/motion-examples/assets/cover.svg" width="104" alt=""><br>
+      <strong>Studying Motion</strong>
+      <p>You pressed Send. What would tell you the message arrived?</p>
+      <strong>Gallery</strong> <a href="docs/aesthetics/motion-examples/README.md">Motion Design in Practice</a><br>
+      <strong>Exercise</strong> <a href="docs/aesthetics/motion-examples/README.md#1-feedback">Send button</a> · <a href="docs/aesthetics/motion-examples/README.md#2-state-changes">Upload complete</a>
     </td>
   </tr>
 </table>
-<br clear="all">
-
-### Design exercises
-
-- Imagine the orange-red roof and stripes on the [lighthouse](docs/aesthetics/color-examples/README.md#2-drawing-attention) in blue. Would your eye still go there first?
-- Watch what happens when someone [presses Send](docs/aesthetics/motion-examples/README.md#1-feedback). What else would tell you the message arrived?
 
 ## 04 Cases
 
-<img align="right" src="docs/aesthetics/assets/37signals-writing.svg" width="94" alt="">
+**Trace a choice, the reason behind it, and the evidence for keeping it.**
 
-- **Close reading** · [How 37signals Writes](docs/aesthetics/37signals-writing.md) shows how a single trade-off can carry an argument.
-- **Redesign** · [Redesigning a Ticket Checkout](docs/aesthetics/checkout-redesign/README.md) asks you to change the budget and sketch the screen with paper tickets selected.
-- **Retrospective** · [Reviewing a Ticket Reminder](docs/cases/ticket-saving/README.md) asks what else to check when more people start saving tickets.
-
-<br clear="all">
+<table width="100%">
+  <tr>
+    <td width="600" align="left" valign="top">
+      <img src="docs/aesthetics/assets/37signals-writing.svg" width="104" alt=""><br>
+      <strong>Study the Work</strong>
+      <p>How do writers foreground one idea and designers make a total easy to check?</p>
+      <strong>Writing</strong> <a href="docs/aesthetics/37signals-writing.md">How 37signals Writes</a><br>
+      <strong>Redesign</strong> <a href="docs/aesthetics/checkout-redesign/README.md">Redesigning a Ticket Checkout</a><br>
+      <strong>Exercise</strong> <a href="docs/aesthetics/checkout-redesign/README.md#draw-it-again-with-a-different-budget">Sketch for a different budget</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/cases/ticket-saving/assets/cover.svg" width="104" alt=""><br>
+      <strong>Review an Experiment</strong>
+      <p>More people tried to save a ticket. Why examine the attempts that failed?</p>
+      <strong>Case</strong> <a href="docs/cases/ticket-saving/README.md">Reviewing a Ticket Reminder</a><br>
+      <strong>Analysis</strong> <a href="docs/cases/ticket-saving/README.md#what-surprised-us">Check counts</a> · <a href="docs/cases/ticket-saving/README.md#did-the-reminder-make-downloads-less-reliable">Test explanations</a><br>
+      <strong>Decision</strong> <a href="docs/cases/ticket-saving/README.md#what-will-we-do-at-the-next-show">Plan the next show</a>
+    </td>
+  </tr>
+</table>
 
 <a name="04-resources-and-tools"></a>
 
 ## 05 Resources and Tools
 
-[Illustration catalog](assets/illustrations/README.md) · [Creative Tools](docs/resources/tools.md) · [Reviewing and Improving Interfaces with Impeccable](docs/resources/impeccable.md)
+**Reuse artwork and tools to save time for decisions that need judgment.**
+
+<table width="100%">
+  <tr>
+    <td width="600" align="left" valign="top">
+      <img src="assets/illustrations/cover.svg" width="104" alt=""><br>
+      <strong>Illustration Assets</strong>
+      <p>Choose a character, then add elements and a comparison layout.</p>
+      <strong>Library</strong> <a href="assets/illustrations/README.md">Illustration catalog</a><br>
+      <strong>Browse</strong> <a href="assets/illustrations/README.md#characters">Characters</a> · <a href="assets/illustrations/README.md#elements">Elements</a> · <a href="assets/illustrations/README.md#templates">Templates</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/resources/assets/tools.svg" width="104" alt=""><br>
+      <strong>Interface Review</strong>
+      <p>Find the biggest obstacle to a task and try one targeted edit.</p>
+      <strong>Tools</strong> <a href="docs/resources/tools.md">Creative Tools</a><br>
+      <strong>Guide</strong> <a href="docs/resources/impeccable.md">Reviewing and Improving Interfaces with Impeccable</a>
+    </td>
+  </tr>
+</table>
 
 ## All notes and resources
 
