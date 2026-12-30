@@ -72,11 +72,81 @@ English · [简体中文](README.zh-CN.md)
 
 ### Research and Judgment
 
-Who shares the same problem? Use [Audience Segmentation](docs/principles/audience-segmentation/README.md) to distinguish people who need help from those who have finished the task.
+**Find out who has a problem and test your explanation against the evidence.**
+
+<table width="100%">
+  <tr>
+    <td width="600" align="left" valign="top">
+      <a name="define-the-problem"></a>
+      <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
+      <strong>Define the Problem</strong>
+      <p>Who needs to do what, and how do they manage today?</p>
+      <a href="docs/principles/user-tasks/README.md">User Tasks</a> · <a href="docs/principles/audience-segmentation/README.md">Audience Segmentation</a> · <a href="docs/principles/alternatives/README.md">Alternatives</a>
+    </td>
+    <td width="600" align="left" valign="top">
+      <a name="gather-evidence"></a>
+      <img src="docs/principles/behavioral-interviews/assets/cover.svg" width="104" alt=""><br>
+      <strong>Gather Evidence</strong>
+      <p>Ask about the last attempt and watch how the person does it.</p>
+      <a href="docs/principles/behavioral-interviews/README.md">Behavioral Interviews</a> · <a href="docs/principles/task-observation/README.md">Task Observation</a> · <a href="docs/principles/sampling-bias/README.md">Sampling Bias</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a name="check-the-evidence"></a>
+      <img src="docs/principles/cross-checking/assets/cover.svg" width="104" alt=""><br>
+      <strong>Check the Evidence</strong>
+      <p>Do the sources agree? What else could explain the result?</p>
+      <a href="docs/principles/cross-checking/README.md">Cross-Checking Sources</a> · <a href="docs/principles/counterexamples/README.md">Counterexamples</a> · <a href="docs/principles/alternative-explanations/README.md">Alternative Explanations</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a name="test-a-hypothesis"></a>
+      <img src="docs/principles/testable-hypotheses/assets/cover.svg" width="104" alt=""><br>
+      <strong>Test a Hypothesis</strong>
+      <p>What result would change your decision?</p>
+      <a href="docs/principles/testable-hypotheses/README.md">Testable Hypotheses</a> · <a href="docs/principles/control-groups/README.md">Control Groups</a> · <a href="docs/principles/decision-thresholds/README.md">Decision Thresholds</a>
+    </td>
+  </tr>
+</table>
 
 ### Value and Growth
 
-If more people open a reminder, has it helped? [Meaningful Outcomes](docs/principles/meaningful-outcomes/README.md) separates reading the instructions, saving a ticket, and getting through the door.
+**Check how many people benefit and whether they come back when the need returns.**
+
+<table width="100%">
+  <tr>
+    <td width="600" align="left" valign="top">
+      <a name="define-the-benefit"></a>
+      <img src="docs/principles/meaningful-outcomes/assets/cover.svg" width="104" alt=""><br>
+      <strong>Define the Benefit</strong>
+      <p>What would people gain by switching?</p>
+      <a href="docs/principles/value-proposition/README.md">Value Proposition</a> · <a href="docs/principles/user-costs/README.md">Costs to the User</a> · <a href="docs/principles/meaningful-outcomes/README.md">Meaningful Outcomes</a>
+    </td>
+    <td width="600" align="left" valign="top">
+      <a name="reach-the-audience"></a>
+      <img src="docs/principles/channel-fit/assets/cover.svg" width="104" alt=""><br>
+      <strong>Reach the Audience</strong>
+      <p>Where can you reach people in time without interrupting them repeatedly?</p>
+      <a href="docs/principles/channel-fit/README.md">Choosing a Channel</a> · <a href="docs/principles/reach/README.md">Reach Rate</a> · <a href="docs/principles/frequency-capping/README.md">Frequency Capping</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a name="improve-conversion"></a>
+      <img src="docs/principles/funnel-analysis/assets/cover.svg" width="104" alt=""><br>
+      <strong>Improve Conversion</strong>
+      <p>Where do people stop, and what might a change make worse?</p>
+      <a href="docs/principles/conversion-rates/README.md">Conversion Rate</a> · <a href="docs/principles/funnel-analysis/README.md">Funnel Analysis</a> · <a href="docs/principles/guardrail-metrics/README.md">Guardrail Metrics</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a name="check-lasting-value"></a>
+      <img src="docs/principles/retention/assets/cover.svg" width="104" alt=""><br>
+      <strong>Check Lasting Value</strong>
+      <p>Who returns when the same need arises again?</p>
+      <a href="docs/principles/repeat-use/README.md">Opportunities for Repeat Use</a> · <a href="docs/principles/retention/README.md">Retention Rate</a> · <a href="docs/principles/cohort-analysis/README.md">Cohort Analysis</a>
+    </td>
+  </tr>
+</table>
 
 <a name="02-design-and-writing-in-practice"></a>
 
@@ -231,9 +301,9 @@ Which colors and motifs connect a ticket to its concert poster?
 ## All notes and resources
 
 - **01 Principles**
-  - [Cognition and Communication](#cognition-and-communication) · [Research and Judgment](#research-and-judgment) · [Value and Growth](#value-and-growth)
-  - [Attract Attention](#attract-attention) · [Easy to Find](#easy-to-find)
-  - [Easy to Understand](#easy-to-understand) · [Easy to Act](#easy-to-act)
+  - **[Cognition and Communication](#cognition-and-communication)** [Attract Attention](#attract-attention) · [Easy to Find](#easy-to-find) · [Easy to Understand](#easy-to-understand) · [Easy to Act](#easy-to-act)
+  - **[Research and Judgment](#research-and-judgment)** [Define the Problem](#define-the-problem) · [Gather Evidence](#gather-evidence) · [Check the Evidence](#check-the-evidence) · [Test a Hypothesis](#test-a-hypothesis)
+  - **[Value and Growth](#value-and-growth)** [Define the Benefit](#define-the-benefit) · [Reach the Audience](#reach-the-audience) · [Improve Conversion](#improve-conversion) · [Check Lasting Value](#check-lasting-value)
 - **02 Practice**
   - [Market Research](docs/practice/research/README.md) · [Content Planning](docs/practice/planning/README.md) · [Content Creation](docs/practice/creation/README.md) · [Distribution and Operations](docs/practice/operations/README.md) · [Analysis and Iteration](docs/practice/analytics/README.md)
   - [Getting started](#getting-started) · [Browse by topic](#browse-by-topic) · [Design reviews](#design-reviews)

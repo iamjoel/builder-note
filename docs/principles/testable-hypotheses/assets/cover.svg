@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">Two test tubes labeled A and B hold different solutions</title>
+  <rect width="200" height="128" rx="14" fill="#e8e3fc"/>
+  <g fill="none" stroke="#25252a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-9 65 67)">
+      <path d="M46 26 L84 26 L84 94 C84 121 46 120 46 94Z" fill="#fffef9"/>
+      <path d="M46 56 Q55 50 65 54 Q75 58 84 52 L84 94 C84 121 46 120 46 94Z" fill="#ffd354"/>
+      <path d="M45 15 Q65 14 85 15 C93 15 93 27 85 27 H45 C37 27 37 15 45 15Z" fill="#fffef9"/>
+      <path d="M55 95 L64 70 Q65 68 66 70 L75 95 M59 86 H71"/>
+    </g>
+    <g transform="rotate(9 135 67)">
+      <path d="M116 26 H154 L154 94 C154 120 116 121 116 94Z" fill="#fffef9"/>
+      <path d="M116 52 Q125 58 135 54 Q145 50 154 56 L154 94 C154 120 116 121 116 94Z" fill="#83d9bc"/>
+      <path d="M115 15 Q135 14 155 15 C163 15 163 27 155 27 H115 C107 27 107 15 115 15Z" fill="#fffef9"/>
+      <path d="M127 70 L127 95 C150 98 149 81 135 82 H127 M127 70 C149 67 148 82 135 82"/>
+    </g>
+    <path d="M100 26 V14 M92 33 L88 25 M108 33 L112 25" stroke-width="4"/>
+  </g>
+</svg>

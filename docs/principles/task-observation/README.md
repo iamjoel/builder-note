@@ -1,0 +1,19 @@
+# Task Observation
+
+**Watch someone try a task independently and record when they stop or need help to pinpoint what to improve.**
+
+Describe the situation and the goal. Let the participant choose how to proceed. Decide in advance what counts as success. If you give a hint, record the words you used and keep the results before and after it separate.
+
+## Did the attendee find the button independently?
+
+Suppose you have two test tickets. Ask an attendee, “You’re about to leave for a show at the underground theater. Get ready to go in and tell me when you’re ready.” Here’s a simulated observation log.
+
+| Stage | What you saw or heard |
+| --- | --- |
+| Independent attempt | Opened the wallet, saw A2 and said “Ready.” The barcode was missing after reopening offline. |
+| Hint | On a fresh ticket, you asked, “Could you try ‘Save to phone’?” |
+| After the hint | Tapped the button and waited for “Saved.” The barcode appeared after reopening offline. |
+
+The attendee could save a ticket offline with a hint. To check whether people can discover the button on their own, try the task with someone who hasn’t heard the hint.
+
+In [Market Research](../../practice/research/README.md), compare the observation log with the participant’s own words from [Behavioral Interviews](../behavioral-interviews/README.md). What still needs checking?

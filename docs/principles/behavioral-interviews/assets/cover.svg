@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">A question in one speech bubble and a reply in another</title>
+  <rect width="200" height="128" rx="14" fill="#fff1cd"/>
+  <g fill="none" stroke="#25252a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 50 C24 27 45 15 75 15 C104 14 125 28 125 50 C125 73 103 86 69 84 Q59 94 39 98 Q45 88 45 78 Q24 69 24 50Z" fill="#fffef9"/>
+    <path d="M60 41 C61 26 88 25 87 41 C87 51 73 49 73 59" stroke-width="6"/>
+    <circle cx="73" cy="70" r="3.5" fill="#25252a" stroke="none"/>
+    <path d="M89 75 C89 56 108 45 133 45 C160 44 178 56 178 75 Q178 91 161 99 Q161 107 169 116 Q152 115 140 105 C110 108 89 97 89 75Z" fill="#83d9bc"/>
+    <g fill="#25252a" stroke="none">
+      <circle cx="114" cy="76" r="5"/>
+      <circle cx="133" cy="75" r="5"/>
+      <circle cx="152" cy="76" r="5"/>
+    </g>
+    <path d="M138 30 L142 18 M151 34 L161 26" stroke-width="4"/>
+  </g>
+</svg>

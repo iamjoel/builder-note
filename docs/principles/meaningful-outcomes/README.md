@@ -10,9 +10,9 @@ Reception is poor at the underground theater hosting Sunset Jazz. People want to
 
 Assume each person holds one ticket for this show. Follow one person through the process and check what each observation tells you.
 
-| Observation | Tempting conclusion | What you can verify |
+| What you see | What you might assume | What you can verify |
 | --- | --- | --- |
-| They expand the instructions | The guide helped them save a ticket | They expanded the instructions. Check whether a save followed. |
+| They open the guide | The guide helped them save a ticket | They opened the guide. Check whether a save followed. |
 | They tap “Save to phone” and the download fails | The ticket is saved | They tried and still need to retry. |
 | The device confirms the barcode opens offline and the wallet says “Saved” | Entry will go smoothly | The save succeeded. Check entry separately. |
 | Their ticket passes the check at the door | They used the offline ticket | The ticket passed. They may have opened it online. |

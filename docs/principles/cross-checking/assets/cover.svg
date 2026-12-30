@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">A magnifying glass reveals a check mark on a record</title>
+  <rect width="200" height="128" rx="14" fill="#dcf3e8"/>
+  <g fill="none" stroke="#25252a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 18 Q85 17 124 19 Q131 19 131 26 L130 105 Q130 113 123 113 Q82 115 43 113 Q36 113 36 105 L37 26 Q37 18 44 18Z" fill="#fffef9"/>
+    <path d="M66 11 Q82 10 100 11 Q104 11 104 16 L104 25 Q104 29 99 29 L67 29 Q62 29 62 25 L62 16 Q62 11 66 11Z" fill="#ffd354"/>
+    <path d="M53 47 Q64 46 75 47 M53 66 L70 66 M53 85 L77 85" stroke="#878787" stroke-width="5"/>
+    <path d="M141 78 L169 102 C177 110 166 121 158 114 L130 89Z" fill="#ffd354"/>
+    <path d="M114 31 C133 30 148 45 148 64 C148 83 134 97 114 97 C95 97 81 83 81 64 C80 45 95 31 114 31Z" fill="#80bafa"/>
+    <path d="M114 40 C128 40 139 50 139 64 C139 78 128 88 114 88 C100 88 90 77 90 64 C90 50 101 40 114 40Z" fill="#fffef9" stroke-width="3"/>
+    <path d="M101 64 L111 73 L128 54" stroke="#13835f" stroke-width="6.5"/>
+    <path d="M150 30 L157 20 M159 41 L171 37" stroke-width="4"/>
+  </g>
+</svg>

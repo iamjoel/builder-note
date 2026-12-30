@@ -77,11 +77,81 @@
 
 ### 研究与判断
 
-哪些人遇到了同一个问题？用[用户分群](docs/principles/audience-segmentation/README.zh-CN.md)判断谁需要帮助，谁已经完成了任务。
+**先弄清谁遇到了什么问题，再用证据检验自己的判断。**
+
+<table width="100%">
+  <tr>
+    <td width="600" align="left" valign="top">
+      <a name="界定问题"></a>
+      <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
+      <strong>界定问题</strong>
+      <p>谁想做成什么事，现在靠什么办法？</p>
+      <a href="docs/principles/user-tasks/README.zh-CN.md">用户任务</a> · <a href="docs/principles/audience-segmentation/README.zh-CN.md">用户分群</a> · <a href="docs/principles/alternatives/README.zh-CN.md">替代方案</a>
+    </td>
+    <td width="600" align="left" valign="top">
+      <a name="收集证据"></a>
+      <img src="docs/principles/behavioral-interviews/assets/cover.svg" width="104" alt=""><br>
+      <strong>收集证据</strong>
+      <p>听人讲上次的经历，再看他实际怎么做。</p>
+      <a href="docs/principles/behavioral-interviews/README.zh-CN.md">行为访谈</a> · <a href="docs/principles/task-observation/README.zh-CN.md">任务观察</a> · <a href="docs/principles/sampling-bias/README.zh-CN.md">抽样偏差</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a name="核实证据"></a>
+      <img src="docs/principles/cross-checking/assets/cover.svg" width="104" alt=""><br>
+      <strong>核实证据</strong>
+      <p>不同来源说法一致吗？还有什么解释？</p>
+      <a href="docs/principles/cross-checking/README.zh-CN.md">交叉验证</a> · <a href="docs/principles/counterexamples/README.zh-CN.md">反例</a> · <a href="docs/principles/alternative-explanations/README.zh-CN.md">其他解释</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a name="验证判断"></a>
+      <img src="docs/principles/testable-hypotheses/assets/cover.svg" width="104" alt=""><br>
+      <strong>验证判断</strong>
+      <p>什么结果会让你改变原来的决定？</p>
+      <a href="docs/principles/testable-hypotheses/README.zh-CN.md">可检验的假设</a> · <a href="docs/principles/control-groups/README.zh-CN.md">对照组</a> · <a href="docs/principles/decision-thresholds/README.zh-CN.md">决策门槛</a>
+    </td>
+  </tr>
+</table>
 
 ### 价值与增长
 
-更多人点开提醒，就说明提醒有用吗？用[有效行动](docs/principles/meaningful-outcomes/README.zh-CN.md)区分看过说明、存好票和顺利入场。
+**看有多少人真正受益，以及下次遇到同样的问题时，他们还愿不愿意用。**
+
+<table width="100%">
+  <tr>
+    <td width="600" align="left" valign="top">
+      <a name="明确价值"></a>
+      <img src="docs/principles/meaningful-outcomes/assets/cover.svg" width="104" alt=""><br>
+      <strong>明确价值</strong>
+      <p>换一种做法，读者能多解决什么问题？</p>
+      <a href="docs/principles/value-proposition/README.zh-CN.md">价值主张</a> · <a href="docs/principles/user-costs/README.zh-CN.md">使用成本</a> · <a href="docs/principles/meaningful-outcomes/README.zh-CN.md">有效行动</a>
+    </td>
+    <td width="600" align="left" valign="top">
+      <a name="触达用户"></a>
+      <img src="docs/principles/channel-fit/assets/cover.svg" width="104" alt=""><br>
+      <strong>触达用户</strong>
+      <p>在哪里提醒才来得及，又不会反复打扰？</p>
+      <a href="docs/principles/channel-fit/README.zh-CN.md">渠道选择</a> · <a href="docs/principles/reach/README.zh-CN.md">触达率</a> · <a href="docs/principles/frequency-capping/README.zh-CN.md">频次控制</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a name="改善转化"></a>
+      <img src="docs/principles/funnel-analysis/assets/cover.svg" width="104" alt=""><br>
+      <strong>改善转化</strong>
+      <p>人们在哪一步停下？改动有没有副作用？</p>
+      <a href="docs/principles/conversion-rates/README.zh-CN.md">转化率</a> · <a href="docs/principles/funnel-analysis/README.zh-CN.md">漏斗分析</a> · <a href="docs/principles/guardrail-metrics/README.zh-CN.md">护栏指标</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a name="持续受益"></a>
+      <img src="docs/principles/retention/assets/cover.svg" width="104" alt=""><br>
+      <strong>持续受益</strong>
+      <p>下次有同样的需求，哪些人还会回来？</p>
+      <a href="docs/principles/repeat-use/README.zh-CN.md">复用场景</a> · <a href="docs/principles/retention/README.zh-CN.md">留存率</a> · <a href="docs/principles/cohort-analysis/README.zh-CN.md">同期群分析</a>
+    </td>
+  </tr>
+</table>
 
 <a name="02-设计与写作实践"></a>
 
@@ -236,9 +306,9 @@
 ## 全部内容
 
 - **01 原则**
-  - [认知与表达](#认知与表达) · [研究与判断](#研究与判断) · [价值与增长](#价值与增长)
-  - [吸引注意](#吸引注意) · [易于查找](#易于查找)
-  - [易于理解](#易于理解) · [易于行动](#易于行动)
+  - **[认知与表达](#认知与表达)** [吸引注意](#吸引注意) · [易于查找](#易于查找) · [易于理解](#易于理解) · [易于行动](#易于行动)
+  - **[研究与判断](#研究与判断)** [界定问题](#界定问题) · [收集证据](#收集证据) · [核实证据](#核实证据) · [验证判断](#验证判断)
+  - **[价值与增长](#价值与增长)** [明确价值](#明确价值) · [触达用户](#触达用户) · [改善转化](#改善转化) · [持续受益](#持续受益)
 - **02 实践**
   - [市场调研](docs/practice/research/README.zh-CN.md) · [内容策划](docs/practice/planning/README.zh-CN.md) · [内容创作](docs/practice/creation/README.zh-CN.md) · [分发与运营](docs/practice/operations/README.zh-CN.md) · [数据分析与迭代](docs/practice/analytics/README.zh-CN.md)
   - [从零开始](#从零开始) · [按主题学习](#按主题学习) · [设计检查](#设计检查)

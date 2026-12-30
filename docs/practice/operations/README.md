@@ -6,6 +6,8 @@ Imagine that Sunset Jazz takes place in an underground theater with poor recepti
 
 ## Which channel fits the task?
 
+To [choose a channel](../../principles/channel-fit/README.md), picture someone who first opens the wallet at the gate. Which channel could reach them before they head underground?
+
 | Channel | What can the reader do here? | Decision for this trial |
 | --- | --- | --- |
 | Show page | Check the venue and decide whether to buy a ticket. | Leave the guide off this page. Many visitors have no ticket to save yet. |
@@ -18,9 +20,9 @@ Try saving a ticket with one hand. Can someone who knows the steps skip the guid
 
 Assume each person holds one ticket for this performance. Use [Audience Segmentation](../../principles/audience-segmentation/README.md) to choose who enters the trial. At their first wallet visit, people must hold a ticket for this show, have yet to save it offline and have at least 24 hours before showtime.
 
-Randomly assign eligible people to two groups. One keeps the original save button. The other sees a reminder beside the same button. Hide the reminder if the ticket is absent, already saved or its status is unknown. Everyone outside the trial can still save tickets as usual.
+Randomly assign eligible people to two groups. The [control group](../../principles/control-groups/README.md) keeps the original save button. The other sees a reminder beside the same button. Hide the reminder if the ticket is absent, already saved or its status is unknown. Everyone outside the trial can still save tickets as usual.
 
-Keep each person in their original group on later visits. Check the ticket and its save status again before each display. Keep a single reminder in place while it applies. Leave it collapsed and send no extra notifications.
+Keep each person in their original group on later visits. Check the ticket and its save status again before each display. To [limit repeated reminders](../../principles/frequency-capping/README.md), keep a single reminder in place while it applies. Leave it collapsed and send no extra notifications.
 
 ## When should the reminder stop?
 
@@ -34,4 +36,6 @@ Before launch, use a test ticket to check each of these situations.
 | The ticket was refunded or transferred away. | Remove the reminder for that ticket. |
 | The first visit was 24 hours ago. | End this reminder even if the ticket is still unsaved. Send no follow-up email. |
 
-Pause the launch if a saved barcode fails to open offline during testing. Once the trial starts, record the first visit, group assignment, reminder display, [save attempts and results](../../principles/meaningful-outcomes/README.md#which-step-counts-as-success) for each person and performance. Use these records in [Analysis and Iteration](../analytics/README.md) to decide whether to continue.
+Pause the launch if a saved barcode fails to open offline during testing. For each person and performance, log the group assignment and the time of each wallet visit. Record when the reminder appeared on screen, when it was dismissed, and [save attempts and results](../../principles/meaningful-outcomes/README.md#which-step-counts-as-success) for that ticket.
+
+To check [reach](../../principles/reach/README.md), count how many people in the reminder group actually had the reminder on screen. Add a [guardrail metric](../../principles/guardrail-metrics/README.md) for unwanted repeats. Among people who dismissed the reminder and reopened the wallet, what share saw it again? Use these records in [Analysis and Iteration](../analytics/README.md) to decide whether to continue.

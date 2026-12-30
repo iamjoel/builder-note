@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">A megaphone sends out three sound waves</title>
+  <rect width="200" height="128" rx="14" fill="#e1efff"/>
+  <g fill="none" stroke="#25252a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-12 96 63)">
+      <path d="M49 77 L71 77 L78 103 Q79 109 73 110 L62 110 Q57 110 56 105Z" fill="#80bafa"/>
+      <path d="M43 49 C22 48 22 79 43 79Z" fill="#fffef9"/>
+      <path d="M50 42 Q64 41 81 42 L81 85 Q65 86 50 85 Q41 85 41 76 L41 51 Q41 42 50 42Z" fill="#ffd354"/>
+      <path d="M78 42 Q107 37 133 20 L133 106 Q108 90 78 85Z" fill="#fffef9"/>
+      <path d="M130 22 C130 12 144 12 144 22 Q145 63 144 105 C144 115 130 115 130 105 Q129 64 130 22Z" fill="#f98271"/>
+      <path d="M54 54 H65" stroke="#fff6cb" stroke-width="5"/>
+      <path d="M158 44 L173 33 M161 63 L181 62 M158 82 L173 92" stroke-width="5.5"/>
+    </g>
+  </g>
+</svg>

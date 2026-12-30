@@ -17,19 +17,19 @@ Using [the same counting rules](../../practice/analytics/README.md#how-do-we-cal
 | After 24 hours | Original | Reminder | Gap |
 | --- | ---: | ---: | ---: |
 | Never started | 100 | 60 | −40 |
-| Started, unfinished | 20 | 50 | +30 |
+| Started but didn’t finish | 20 | 50 | +30 |
 | Saved | 80 | 90 | +10 |
 
 The reminder group had 40 more people tap the button. Of the 140 who tapped, 90 finished and 50 did not. We decided to check what happened after the tap before making the reminder more prominent.
 
 ## Did the reminder make downloads less reliable?
 
-The people who chose to tap the button could differ across groups. The reminder may have prompted some people to try saving with a weak connection when they would otherwise have waited. Others may have succeeded before their devices could send back a record. The table alone cannot distinguish those explanations.
+The people who chose to tap the button could differ across groups. The reminder may have prompted some people to try saving with a weak connection when they would otherwise have waited. Others may have succeeded before their devices could send back a record. The table alone cannot [distinguish those explanations](../../principles/alternative-explanations/README.md).
 
 Even with random assignment, a difference of 10 people at one show could reflect chance. We also lack records from the door to tell us how easily people with saved tickets got in.
 
 ## What will we do at the next show?
 
 1. Check incomplete attempts in both groups against save times on the devices and network errors. If successful saves arrived late, recalculate both rates first.
-2. If lost connections interrupted downloads, keep the reminder the same for everyone at the next show. Randomly assign one group to resume downloads automatically on reconnection. The other keeps manual retries. Before the trial, agree on the smallest worthwhile improvement and how many people to observe. If the results are too uncertain to tell, keep manual retries while gathering more evidence.
+2. If lost connections interrupted downloads, keep the reminder the same for everyone at the next show. Randomly assign one group to resume downloads automatically on reconnection. The other keeps manual retries. Before the trial, agree on [the smallest worthwhile improvement](../../principles/decision-thresholds/README.md) and how many people to observe. If the results are too uncertain to tell, keep manual retries while gathering more evidence.
 3. Return to [Market Research](../../practice/research/README.md) and look for reports of barcodes that failed to open at the door despite a “Saved” label. If we can reproduce the problem, fix offline access first. Once both groups have the same save process, test the reminder again. Consider expanding only if the save rate improves again and offline tickets pass a test at the gate.

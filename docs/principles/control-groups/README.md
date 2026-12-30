@@ -1,0 +1,19 @@
+# Control Groups
+
+**Keeping one group on the original experience helps estimate what would have happened without a change.**
+
+Start with a [testable hypothesis](../testable-hypotheses/README.md) and name the one change you want to test. Randomly assign people from the same eligible population before they see the change. Measure both groups by the same rules.
+
+## Who can stand in for people without a reminder?
+
+Suppose we want to know whether a reminder beside a Sunset Jazz ticket improves the save rate. What else could differ in these comparisons?
+
+| Groups to compare | What to check |
+| --- | --- |
+| Last show without a reminder and this show with one | Both the performance and the audience changed. |
+| People who opened the guide and those who skipped it | People who opened it may already have worried about losing reception. |
+| Two random groups at the same show, one with a reminder | Check that the button, download process, and time window match. |
+
+In [Distribution and Operations](../../practice/operations/README.md), people keep their original assignment when they return to the wallet. Count anyone who dismisses the reminder in the reminder group. Regrouping people by whether they opened the guide would bring personal choice back into the comparison.
+
+Chance can still affect the difference at a single show. Before deciding on a rollout, agree on [how much improvement would be worthwhile](../decision-thresholds/README.md).

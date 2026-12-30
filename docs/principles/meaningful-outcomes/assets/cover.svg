@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">A yellow gift box tied with a coral bow</title>
+  <rect width="200" height="128" rx="14" fill="#ffecde"/>
+  <g fill="none" stroke="#25252a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M99 40 C84 5 54 4 59 26 C61 37 81 41 99 40Z" fill="#f98271"/>
+    <path d="M101 40 C115 5 146 4 141 26 C139 37 119 41 101 40Z" fill="#f98271"/>
+    <path d="M76 28 Q86 31 93 39 M124 28 Q114 32 108 39" stroke-width="3.5"/>
+    <path d="M90 40 Q88 28 100 28 Q112 28 110 40Z" fill="#f98271"/>
+    <path d="M48 56 L152 56 L151 106 Q151 114 144 114 Q100 115 56 114 Q49 114 49 107Z" fill="#ffd354"/>
+    <path d="M88 57 H112 L111 114 H89Z" fill="#f98271"/>
+    <path d="M47 40 Q100 39 153 40 Q159 40 159 46 L159 58 Q159 64 153 64 Q101 63 47 64 Q41 64 41 58 V46 Q41 40 47 40Z" fill="#ffd354"/>
+    <path d="M87 40 H113 L112 63 H88Z" fill="#f98271"/>
+    <path d="M40 29 L32 20 M29 40 L18 37 M160 29 L168 19 M171 40 L182 37" stroke-width="4"/>
+    <path d="M61 76 V91" stroke="#fff6cb" stroke-width="5"/>
+  </g>
+</svg>

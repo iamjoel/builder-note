@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">Two looping arrows surround a coral heart</title>
+  <rect width="200" height="128" rx="14" fill="#ffe5eb"/>
+  <g fill="none" stroke="#25252a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 67 C29 21 98 -6 152 27 L162 14 L169 54 L133 52 L143 40 C102 15 47 34 48 67Z" fill="#ffd354"/>
+    <path d="M168 61 C171 107 102 134 48 101 L38 114 L31 74 L67 76 L57 88 C98 113 153 94 152 61Z" fill="#ffd354"/>
+    <path d="M100 88 C92 82 73 69 73 56 C73 40 92 37 100 51 C108 37 127 40 127 56 C127 69 109 82 100 88Z" fill="#f98271"/>
+    <path d="M82 57 Q82 51 88 51" stroke="#fffef9" stroke-width="4"/>
+  </g>
+</svg>
