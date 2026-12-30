@@ -2,7 +2,7 @@
 
 # Builder Note
 
-**How to start with user needs, create great content, and sustain growth.**
+How to **start with user needs, create great content, and sustain growth.**
 
 English · [简体中文](README.zh-CN.md)
 
