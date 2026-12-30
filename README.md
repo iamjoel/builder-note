@@ -6,7 +6,7 @@
 
 English · [简体中文](README.zh-CN.md)
 
-[Principles](#01-principles) · [Practice](#02-practice) · [Cases](#03-cases) · [Resources](#04-resources-and-tools)
+[Principles](#01-principles) · [Practice](#02-practice) · [Resources](#03-resources)
 
 ## 01 Principles
 
@@ -330,11 +330,17 @@ Predict what will change, then compare your prediction with the simulated result
   </tr>
 </table>
 
+<a name="05-resources-and-tools"></a>
+<a name="04-resources-and-tools"></a>
+
+## 03 Resources
+
+**Explore [cases](#cases) to see how creators weigh trade-offs, then use the [assets](#assets) and [tools](#tools) in your own work.**
+
 <a name="04-cases"></a>
+<a name="03-cases"></a>
 
-## 03 Cases
-
-**Trace a choice, the reason behind it, and the evidence for keeping it.**
+### Cases
 
 <table width="100%">
   <tr>
@@ -357,24 +363,29 @@ Predict what will change, then compare your prediction with the simulated result
   </tr>
 </table>
 
-<a name="05-resources-and-tools"></a>
-
-## 04 Resources and Tools
-
-**Reuse artwork and tools to save time for decisions that need judgment.**
+### Assets
 
 <table width="100%">
   <tr>
-    <td width="600" align="left" valign="top">
-      <img src="assets/illustrations/cover.svg" width="104" alt=""><br>
-      <strong>Illustration Assets</strong>
+    <td width="128" align="center" valign="middle">
+      <img src="assets/illustrations/cover.svg" width="104" alt="">
+    </td>
+    <td width="1072" align="left" valign="top">
       <p>Choose a character, then add elements and a comparison layout.</p>
       <strong>Library</strong> <a href="assets/illustrations/README.md">Illustration catalog</a><br>
       <strong>Browse</strong> <a href="assets/illustrations/README.md#characters">Characters</a> · <a href="assets/illustrations/README.md#elements">Elements</a> · <a href="assets/illustrations/README.md#templates">Templates</a>
     </td>
-    <td width="50%" align="left" valign="top">
-      <img src="docs/resources/assets/tools.svg" width="104" alt=""><br>
-      <strong>Interface Review</strong>
+  </tr>
+</table>
+
+### Tools
+
+<table width="100%">
+  <tr>
+    <td width="128" align="center" valign="middle">
+      <img src="docs/resources/assets/tools.svg" width="104" alt="">
+    </td>
+    <td width="1072" align="left" valign="top">
       <p>Find the biggest obstacle to a task and try one targeted edit.</p>
       <strong>Tools</strong> <a href="docs/resources/tools.md">Creative Tools</a><br>
       <strong>Guide</strong> <a href="docs/resources/impeccable.md">Reviewing and Improving Interfaces with Impeccable</a>
@@ -391,7 +402,7 @@ Predict what will change, then compare your prediction with the simulated result
 - **02 Practice**
   - [Market Research](docs/practice/research/README.md) · [Content Planning](docs/practice/planning/README.md) · [Content Creation](docs/practice/creation/README.md) · [Distribution and Operations](docs/practice/operations/README.md) · [Analysis and Iteration](docs/practice/analytics/README.md)
   - [Getting started](#getting-started) · [Browse by topic](#browse-by-topic) · [Design reviews](#design-reviews)
-- **03 Cases**
-  - [How 37signals Writes](docs/aesthetics/37signals-writing.md) · [Redesigning a Ticket Checkout](docs/aesthetics/checkout-redesign/README.md) · [Reviewing a Ticket Reminder](docs/cases/ticket-saving/README.md)
-- **04 Resources and Tools**
-  - [Illustration catalog](assets/illustrations/README.md) · [Creative Tools](docs/resources/tools.md) · [Reviewing and Improving Interfaces with Impeccable](docs/resources/impeccable.md)
+- **03 Resources**
+  - **[Cases](#cases)** [How 37signals Writes](docs/aesthetics/37signals-writing.md) · [Redesigning a Ticket Checkout](docs/aesthetics/checkout-redesign/README.md) · [Reviewing a Ticket Reminder](docs/cases/ticket-saving/README.md)
+  - **[Assets](#assets)** [Illustration catalog](assets/illustrations/README.md)
+  - **[Tools](#tools)** [Creative Tools](docs/resources/tools.md) · [Reviewing and Improving Interfaces with Impeccable](docs/resources/impeccable.md)

@@ -6,7 +6,7 @@
 
 [English](README.md) · 简体中文
 
-[原则](#01-原则) · [实践](#02-实践) · [案例](#03-案例) · [资源与工具](#04-资源与工具)
+[原则](#01-原则) · [实践](#02-实践) · [资源](#03-资源)
 
 ## 01 原则
 
@@ -329,11 +329,17 @@
   </tr>
 </table>
 
+<a name="05-资源与工具"></a>
+<a name="04-资源与工具"></a>
+
+## 03 资源
+
+**从[案例](#案例)中学习如何取舍，用现成的[素材](#素材)和[工具](#工具)完成自己的作品。**
+
 <a name="04-案例"></a>
+<a name="03-案例"></a>
 
-## 03 案例
-
-**跟着具体的取舍，看看作者为什么这样改，又怎样检验结果。**
+### 案例
 
 <table width="100%">
   <tr>
@@ -356,24 +362,29 @@
   </tr>
 </table>
 
-<a name="05-资源与工具"></a>
-
-## 04 资源与工具
-
-**复用已有素材和方法，把时间留给需要判断的地方。**
+### 素材
 
 <table width="100%">
   <tr>
-    <td width="600" align="left" valign="top">
-      <img src="assets/illustrations/cover.svg" width="104" alt=""><br>
-      <strong>插图素材</strong>
+    <td width="128" align="center" valign="middle">
+      <img src="assets/illustrations/cover.svg" width="104" alt="">
+    </td>
+    <td width="1072" align="left" valign="top">
       <p>选一个角色，搭配现成的元素和对比模板。</p>
       <strong>素材库</strong> <a href="assets/illustrations/README.md">插图素材库</a><br>
       <strong>分类</strong> <a href="assets/illustrations/README.md#characters">角色</a> · <a href="assets/illustrations/README.md#elements">元素</a> · <a href="assets/illustrations/README.md#templates">模板</a>
     </td>
-    <td width="50%" align="left" valign="top">
-      <img src="docs/resources/assets/tools.svg" width="104" alt=""><br>
-      <strong>界面评审</strong>
+  </tr>
+</table>
+
+### 工具
+
+<table width="100%">
+  <tr>
+    <td width="128" align="center" valign="middle">
+      <img src="docs/resources/assets/tools.svg" width="104" alt="">
+    </td>
+    <td width="1072" align="left" valign="top">
       <p>挑出最影响用户任务的一处，试着用工具改进。</p>
       <strong>工具</strong> <a href="docs/resources/tools.zh-CN.md">创作工具</a><br>
       <strong>用法</strong> <a href="docs/resources/impeccable.zh-CN.md">用 Impeccable 评审和改进界面</a>
@@ -390,7 +401,7 @@
 - **02 实践**
   - [市场调研](docs/practice/research/README.zh-CN.md) · [内容策划](docs/practice/planning/README.zh-CN.md) · [内容创作](docs/practice/creation/README.zh-CN.md) · [分发与运营](docs/practice/operations/README.zh-CN.md) · [数据分析与迭代](docs/practice/analytics/README.zh-CN.md)
   - [从零开始](#从零开始) · [按主题学习](#按主题学习) · [设计检查](#设计检查)
-- **03 案例**
-  - [37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md) · [一步步改造购票确认页](docs/aesthetics/checkout-redesign/README.zh-CN.md) · [存票提醒复盘](docs/cases/ticket-saving/README.zh-CN.md)
-- **04 资源与工具**
-  - [插图素材库](assets/illustrations/README.md) · [创作工具](docs/resources/tools.zh-CN.md) · [用 Impeccable 评审和改进界面](docs/resources/impeccable.zh-CN.md)
+- **03 资源**
+  - **[案例](#案例)** [37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md) · [一步步改造购票确认页](docs/aesthetics/checkout-redesign/README.zh-CN.md) · [存票提醒复盘](docs/cases/ticket-saving/README.zh-CN.md)
+  - **[素材](#素材)** [插图素材库](assets/illustrations/README.md)
+  - **[工具](#工具)** [创作工具](docs/resources/tools.zh-CN.md) · [用 Impeccable 评审和改进界面](docs/resources/impeccable.zh-CN.md)
