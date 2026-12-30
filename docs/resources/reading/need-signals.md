@@ -62,4 +62,4 @@ Read the fieldwork section. Watch how participants use their own equipment and m
 
 ## Related content
 
-[Clues to User Needs](../../principles/need-signals/README.md) · [Reading Guide Index](README.md#uncover-user-needs)
+[Clues to User Needs](../../principles/need-signals/README.md) · [Reading Guide Index](README.md#gather-evidence)

@@ -1,0 +1,34 @@
+# Market Size
+
+**Compare the number of potential buyers in a segment with the minimum number of customers you need to decide whether to investigate further.**
+
+## How to apply it
+
+### 1. Count independent buyers
+
+Set the location, time period and eligibility criteria. Combine records that refer to the same buyer.
+
+Suppose you’re considering an offline ticket verification service for theaters. Start with last month’s public event listings in your city. Ask venues who buys their ticketing tools. The figures below are simulated.
+
+| Filter | Count |
+| --- | ---: |
+| Shows with ticket sales in the city last month | 40 shows |
+| Count each theater once | 24 theaters |
+| Keep theaters that lack a fixed internet connection at the entrance and can buy their own verification tools | 16 theaters |
+
+A theater that hosted six shows counts as one potential buyer. You still don’t know how many theaters the listings missed.
+
+### 2. Calculate the share of buyers you need to win
+
+Set the minimum number of paying customers you need to launch. Divide it by the number of potential buyers on your list.
+
+Suppose you need eight paying theaters. With 16 on the list, you need to win 8 ÷ 16 = 50%. Next, check how many can afford the price.
+
+## How to check
+
+If only six can afford it, signing all six would still leave you two short. Check for missing venues before revisiting the price or scope of the service.
+
+## Related content
+
+- Use [Audience Segmentation](../audience-segmentation/README.md) to check your criteria. Would you recommend the same service to a venue with reliable internet at the door?
+- Check the 16 theaters’ budgets in [Purchasing Power](../purchasing-power/README.md). Return to [Market Research](../../practice/research/README.md#which-theaters-should-you-approach-first) to decide whom to approach first.

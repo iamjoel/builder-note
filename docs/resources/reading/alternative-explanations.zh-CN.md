@@ -12,4 +12,4 @@
 
 ## 相关内容
 
-[其他解释](../../principles/alternative-explanations/README.zh-CN.md) · [精读文章导航](README.zh-CN.md#分析需求)
+[其他解释](../../principles/alternative-explanations/README.zh-CN.md) · [精读文章导航](README.zh-CN.md#验证判断)

@@ -12,4 +12,4 @@ Propose two explanations for a save attempt with no success record. Predict a di
 
 ## Related content
 
-[Alternative Explanations](../../principles/alternative-explanations/README.md) · [Reading Guide Index](README.md#analyze-user-needs)
+[Alternative Explanations](../../principles/alternative-explanations/README.md) · [Reading Guide Index](README.md#test-a-hypothesis)

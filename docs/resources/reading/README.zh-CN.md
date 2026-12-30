@@ -14,16 +14,13 @@
 
 | 精读主题 | 带着什么问题读 | 原文 |
 | --- | --- | --- |
-| [需求线索](need-signals.zh-CN.md) | 没有自己的用户，去哪里找第一条线索？ | [6 篇选文](need-signals.zh-CN.md#按线索来源选读) |
-| [用户任务](user-tasks.zh-CN.md) | 买到票和顺利入场，哪个才算完成任务？ | [Office for National Statistics](https://service-manual.ons.gov.uk/content/writing-for-users/user-needs) |
 | [用户分群](audience-segmentation.zh-CN.md) | 哪种分组会改变提醒的发送对象？ | [Mailchimp](https://mailchimp.com/resources/customer-segmentation-analysis/) |
-| [痛点](pain-points.zh-CN.md) | 都进了场，谁多排了一次队？ | [GOV.UK](https://www.gov.uk/service-manual/user-research/creating-an-experience-map) |
-| [未满足的需求](unmet-needs.zh-CN.md) | 想要转发按钮的人究竟想办成什么？ | [Product Talk](https://www.producttalk.org/glossary-discovery-opportunity/) |
 
 ### 收集证据
 
 | 精读主题 | 带着什么问题读 | 原文 |
 | --- | --- | --- |
+| [需求线索](need-signals.zh-CN.md) | 没有自己的用户，去哪里找第一条线索？ | [6 篇选文](need-signals.zh-CN.md#按线索来源选读) |
 | [行为访谈](behavioral-interviews.zh-CN.md) | 怎样让对方讲清上次出门前做了什么？ | [Product Talk](https://www.producttalk.org/story-based-customer-interviews/) |
 | [任务观察](task-observation.zh-CN.md) | 哪一步是用户听到提示后才完成的？ | [GOV.UK](https://userresearch.blog.gov.uk/2019/08/05/advice-for-better-moderated-usability-testing/) |
 | [问卷调查](surveys.zh-CN.md) | 只看过票却没保存的人能准确作答吗？ | [Pew Research Center](https://www.pewresearch.org/writing-survey-questions/) |
@@ -33,17 +30,20 @@
 
 | 精读主题 | 带着什么问题读 | 原文 |
 | --- | --- | --- |
+| [用户任务](user-tasks.zh-CN.md) | 买到票和顺利入场，哪个才算完成任务？ | [Office for National Statistics](https://service-manual.ons.gov.uk/content/writing-for-users/user-needs) |
+| [痛点](pain-points.zh-CN.md) | 都进了场，谁多排了一次队？ | [GOV.UK](https://www.gov.uk/service-manual/user-research/creating-an-experience-map) |
+| [未满足的需求](unmet-needs.zh-CN.md) | 想要转发按钮的人究竟想办成什么？ | [Product Talk](https://www.producttalk.org/glossary-discovery-opportunity/) |
 | [替代方案](alternatives.zh-CN.md) | 没有离线票，观众上次是怎么进场的？ | [April Dunford](https://www.aprildunford.com/post/positioning-and-competition) |
 | [竞品分析](competitive-analysis.zh-CN.md) | 自动存票要在哪一步之后才生效？ | [Nielsen Norman Group](https://www.nngroup.com/articles/competitive-usability-evaluations/) |
 | [交叉验证](cross-checking.zh-CN.md) | 三处写着同一门号，算几条独立证据？ | [First Draft](https://firstdraftnews.org/long-form-article/verifying-online-information/) |
-| [反例](counterexamples.zh-CN.md) | 换一部手机，原来的承诺还成立吗？ | [SAGE Research Methods](https://methods.sagepub.com/ency/edvol/embed/encyclopedia-of-evaluation/chpt/negative-cases) |
-| [其他解释](alternative-explanations.zh-CN.md) | 下载中断和记录迟到，怎样区分？ | [Microsoft Research](https://www.microsoft.com/en-us/research/publication/a-dirty-dozen-twelve-common-metric-interpretation-pitfalls-in-online-controlled-experiments/) |
 
 ### 验证判断
 
 | 精读主题 | 带着什么问题读 | 原文 |
 | --- | --- | --- |
 | [可检验的假设](testable-hypotheses.zh-CN.md) | 什么结果会让你放弃原先的预测？ | [Strategyzer](https://www.strategyzer.com/library/mastering-business-testing-formulating-strong-hypotheses) |
+| [反例](counterexamples.zh-CN.md) | 换一部手机，原来的承诺还成立吗？ | [SAGE Research Methods](https://methods.sagepub.com/ency/edvol/embed/encyclopedia-of-evaluation/chpt/negative-cases) |
+| [其他解释](alternative-explanations.zh-CN.md) | 下载中断和记录迟到，怎样区分？ | [Microsoft Research](https://www.microsoft.com/en-us/research/publication/a-dirty-dozen-twelve-common-metric-interpretation-pitfalls-in-online-controlled-experiments/) |
 | [对照组](control-groups.zh-CN.md) | 主动展开指南的人能当对照组吗？ | [GOV.UK](https://www.gov.uk/guidance/ab-testing-comparative-studies) |
 | [决策门槛](decision-thresholds.zh-CN.md) | 少几次求助才值得多安排人手？ | [Statsig](https://www.statsig.com/glossary/minimum-detectable-effect) |
 

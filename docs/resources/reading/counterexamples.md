@@ -12,4 +12,4 @@ Try the saved ticket offline on another phone under the same account. If it fail
 
 ## Related content
 
-[Counterexamples](../../principles/counterexamples/README.md) · [Reading Guide Index](README.md#analyze-user-needs)
+[Counterexamples](../../principles/counterexamples/README.md) · [Reading Guide Index](README.md#test-a-hypothesis)

@@ -12,4 +12,4 @@ Describe what happens after saving a ticket, right up to the scan. Substitute a 
 
 ## Related content
 
-[User Tasks](../../principles/user-tasks/README.md) · [Reading Guide Index](README.md#uncover-user-needs)
+[User Tasks](../../principles/user-tasks/README.md) · [Reading Guide Index](README.md#analyze-user-needs)

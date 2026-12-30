@@ -37,6 +37,8 @@ Change one person’s status from unsaved to saved and reopen the wallet. The re
 
 ## Related content
 
+If you plan to offer offline ticket verification, look for theaters that lack a fixed internet connection at the door and can buy their own tools. The first condition tells you who might benefit. The second tells you who can place an order. Use [Market Size](../market-size/README.md) to estimate how many qualify.
+
 In [Market Research](../../practice/research/README.md), ask people who saved tickets and people who didn’t how they got in last time. In [Distribution and Operations](../../practice/operations/README.md), check the current status to decide who still needs the guide.
 
 [Reading Guide · Audience Segmentation](../../resources/reading/audience-segmentation.md) Which distinction changes who gets a reminder?

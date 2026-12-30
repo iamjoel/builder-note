@@ -37,6 +37,8 @@
 
 ## 相关内容
 
+如果想给剧场提供离线验票服务，先找入口没有固定网络、能自行采购工具的剧场。前一个条件影响谁用得上，后一个影响谁能下单。再用[市场规模](../market-size/README.zh-CN.md)估算有多少家符合条件。
+
 在[市场调研](../../practice/research/README.zh-CN.md)中，分别问存过票和没存票的人上次如何入场。做[分发与运营](../../practice/operations/README.zh-CN.md)时，再用当前状态判断谁还需要指南。
 
 [精读 · 用户分群](../../resources/reading/audience-segmentation.zh-CN.md) 哪种分组会改变提醒的发送对象？

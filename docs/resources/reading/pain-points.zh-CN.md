@@ -12,4 +12,4 @@
 
 ## 相关内容
 
-[痛点](../../principles/pain-points/README.zh-CN.md) · [精读文章导航](README.zh-CN.md#挖掘需求)
+[痛点](../../principles/pain-points/README.zh-CN.md) · [精读文章导航](README.zh-CN.md#分析需求)

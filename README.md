@@ -18,15 +18,15 @@ Understand what people need and find **a problem worth solving**.
       <a name="uncover-user-needs"></a>
       <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
       <strong>Uncover User Needs</strong>
-      <p>Where do people ask for help? What have they tried? What extra steps do they take?</p>
-      <a href="docs/principles/need-signals/README.md">Clues to User Needs</a> · <a href="docs/principles/user-tasks/README.md">User Tasks</a> · <a href="docs/principles/audience-segmentation/README.md">Audience Segmentation</a> · <a href="docs/principles/pain-points/README.md">Pain Points</a> · <a href="docs/principles/unmet-needs/README.md">Unmet Needs</a>
+      <p>Find a sizable niche audience with purchasing power and focus on essential needs, especially recurring ones.</p>
+      <a href="docs/principles/audience-segmentation/README.md">Audience Segmentation</a> · <a href="docs/principles/market-size/README.md">Market Size</a> · <a href="docs/principles/purchasing-power/README.md">Purchasing Power</a> · <a href="docs/principles/essential-needs/README.md">Essential Needs</a> · <a href="docs/principles/need-frequency/README.md">Need Frequency</a>
     </td>
     <td width="600" align="left" valign="top">
       <a name="gather-evidence"></a>
       <img src="docs/principles/behavioral-interviews/assets/cover.svg" width="104" alt=""><br>
       <strong>Gather Evidence</strong>
       <p>What do people say and do? Whose experiences are missing?</p>
-      <a href="docs/principles/behavioral-interviews/README.md">Behavioral Interviews</a> · <a href="docs/principles/task-observation/README.md">Task Observation</a> · <a href="docs/principles/surveys/README.md">Surveys</a> · <a href="docs/principles/sampling-bias/README.md">Sampling Bias</a>
+      <a href="docs/principles/need-signals/README.md">Clues to User Needs</a> · <a href="docs/principles/behavioral-interviews/README.md">Behavioral Interviews</a> · <a href="docs/principles/task-observation/README.md">Task Observation</a> · <a href="docs/principles/surveys/README.md">Surveys</a> · <a href="docs/principles/sampling-bias/README.md">Sampling Bias</a>
     </td>
   </tr>
   <tr>
@@ -35,14 +35,14 @@ Understand what people need and find **a problem worth solving**.
       <img src="docs/principles/cross-checking/assets/cover.svg" width="104" alt=""><br>
       <strong>Analyze User Needs</strong>
       <p>Why do people struggle? Where do current options fall short?</p>
-      <a href="docs/principles/alternatives/README.md">Alternatives</a> · <a href="docs/principles/competitive-analysis/README.md">Competitive Analysis</a> · <a href="docs/principles/cross-checking/README.md">Cross-Checking Sources</a> · <a href="docs/principles/counterexamples/README.md">Counterexamples</a> · <a href="docs/principles/alternative-explanations/README.md">Alternative Explanations</a>
+      <a href="docs/principles/user-tasks/README.md">User Tasks</a> · <a href="docs/principles/pain-points/README.md">Pain Points</a> · <a href="docs/principles/unmet-needs/README.md">Unmet Needs</a> · <a href="docs/principles/alternatives/README.md">Alternatives</a> · <a href="docs/principles/competitive-analysis/README.md">Competitive Analysis</a> · <a href="docs/principles/cross-checking/README.md">Cross-Checking Sources</a>
     </td>
     <td width="50%" align="left" valign="top">
       <a name="test-a-hypothesis"></a>
       <img src="docs/principles/testable-hypotheses/assets/cover.svg" width="104" alt=""><br>
       <strong>Test a Hypothesis</strong>
       <p>Is the need real and worth addressing? What would change your mind?</p>
-      <a href="docs/principles/testable-hypotheses/README.md">Testable Hypotheses</a> · <a href="docs/principles/control-groups/README.md">Control Groups</a> · <a href="docs/principles/decision-thresholds/README.md">Decision Thresholds</a>
+      <a href="docs/principles/testable-hypotheses/README.md">Testable Hypotheses</a> · <a href="docs/principles/counterexamples/README.md">Counterexamples</a> · <a href="docs/principles/alternative-explanations/README.md">Alternative Explanations</a> · <a href="docs/principles/control-groups/README.md">Control Groups</a> · <a href="docs/principles/decision-thresholds/README.md">Decision Thresholds</a>
     </td>
   </tr>
 </table>
@@ -320,13 +320,13 @@ Start with [Reading Guide · Clues to User Needs](docs/resources/reading/need-si
 
 **Research**
 
-[Reading Guide · Clues to User Needs](docs/resources/reading/need-signals.md) · [Reading Guide · User Tasks](docs/resources/reading/user-tasks.md) · [Reading Guide · Audience Segmentation](docs/resources/reading/audience-segmentation.md) · [Reading Guide · Pain Points](docs/resources/reading/pain-points.md) · [Reading Guide · Unmet Needs](docs/resources/reading/unmet-needs.md)
+[Reading Guide · Audience Segmentation](docs/resources/reading/audience-segmentation.md)
 
-[Reading Guide · Behavioral Interviews](docs/resources/reading/behavioral-interviews.md) · [Reading Guide · Task Observation](docs/resources/reading/task-observation.md) · [Reading Guide · Surveys](docs/resources/reading/surveys.md) · [Reading Guide · Sampling Bias](docs/resources/reading/sampling-bias.md)
+[Reading Guide · Clues to User Needs](docs/resources/reading/need-signals.md) · [Reading Guide · Behavioral Interviews](docs/resources/reading/behavioral-interviews.md) · [Reading Guide · Task Observation](docs/resources/reading/task-observation.md) · [Reading Guide · Surveys](docs/resources/reading/surveys.md) · [Reading Guide · Sampling Bias](docs/resources/reading/sampling-bias.md)
 
-[Reading Guide · Alternatives](docs/resources/reading/alternatives.md) · [Reading Guide · Competitive Analysis](docs/resources/reading/competitive-analysis.md) · [Reading Guide · Cross-Checking Sources](docs/resources/reading/cross-checking.md) · [Reading Guide · Counterexamples](docs/resources/reading/counterexamples.md) · [Reading Guide · Alternative Explanations](docs/resources/reading/alternative-explanations.md)
+[Reading Guide · User Tasks](docs/resources/reading/user-tasks.md) · [Reading Guide · Pain Points](docs/resources/reading/pain-points.md) · [Reading Guide · Unmet Needs](docs/resources/reading/unmet-needs.md) · [Reading Guide · Alternatives](docs/resources/reading/alternatives.md) · [Reading Guide · Competitive Analysis](docs/resources/reading/competitive-analysis.md) · [Reading Guide · Cross-Checking Sources](docs/resources/reading/cross-checking.md)
 
-[Reading Guide · Testable Hypotheses](docs/resources/reading/testable-hypotheses.md) · [Reading Guide · Control Groups](docs/resources/reading/control-groups.md) · [Reading Guide · Decision Thresholds](docs/resources/reading/decision-thresholds.md)
+[Reading Guide · Testable Hypotheses](docs/resources/reading/testable-hypotheses.md) · [Reading Guide · Counterexamples](docs/resources/reading/counterexamples.md) · [Reading Guide · Alternative Explanations](docs/resources/reading/alternative-explanations.md) · [Reading Guide · Control Groups](docs/resources/reading/control-groups.md) · [Reading Guide · Decision Thresholds](docs/resources/reading/decision-thresholds.md)
 
 [Reading Guide · Market Research](docs/resources/reading/research.md)
 

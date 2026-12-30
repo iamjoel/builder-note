@@ -12,4 +12,4 @@
 
 ## 相关内容
 
-[未满足的需求](../../principles/unmet-needs/README.zh-CN.md) · [精读文章导航](README.zh-CN.md#挖掘需求)
+[未满足的需求](../../principles/unmet-needs/README.zh-CN.md) · [精读文章导航](README.zh-CN.md#分析需求)

@@ -12,4 +12,4 @@ Rewrite “add a forward button” as a goal for friends arriving separately. Ch
 
 ## Related content
 
-[Unmet Needs](../../principles/unmet-needs/README.md) · [Reading Guide Index](README.md#uncover-user-needs)
+[Unmet Needs](../../principles/unmet-needs/README.md) · [Reading Guide Index](README.md#analyze-user-needs)

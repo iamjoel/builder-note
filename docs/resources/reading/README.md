@@ -14,16 +14,13 @@ Choose a topic for a reading guide and exercise, or select a publisher to open t
 
 | Reading guide | Question to explore | Source |
 | --- | --- | --- |
-| [Clues to User Needs](need-signals.md) | Where can you look before you have an audience? | [6 readings](need-signals.md#choose-a-source) |
-| [User Tasks](user-tasks.md) | Does the task end at purchase or admission? | [Office for National Statistics](https://service-manual.ons.gov.uk/content/writing-for-users/user-needs) |
 | [Audience Segmentation](audience-segmentation.md) | Which distinction changes who gets a reminder? | [Mailchimp](https://mailchimp.com/resources/customer-segmentation-analysis/) |
-| [Pain Points](pain-points.md) | Who got in but had to queue twice? | [GOV.UK](https://www.gov.uk/service-manual/user-research/creating-an-experience-map) |
-| [Unmet Needs](unmet-needs.md) | What would forwarding a ticket let someone do? | [Product Talk](https://www.producttalk.org/glossary-discovery-opportunity/) |
 
 ### Gather Evidence
 
 | Reading guide | Question to explore | Source |
 | --- | --- | --- |
+| [Clues to User Needs](need-signals.md) | Where can you look before you have an audience? | [6 readings](need-signals.md#choose-a-source) |
 | [Behavioral Interviews](behavioral-interviews.md) | How can you reconstruct the last trip to the venue? | [Product Talk](https://www.producttalk.org/story-based-customer-interviews/) |
 | [Task Observation](task-observation.md) | Which step required a hint? | [GOV.UK](https://userresearch.blog.gov.uk/2019/08/05/advice-for-better-moderated-usability-testing/) |
 | [Surveys](surveys.md) | Can someone who only viewed a ticket answer accurately? | [Pew Research Center](https://www.pewresearch.org/writing-survey-questions/) |
@@ -33,17 +30,20 @@ Choose a topic for a reading guide and exercise, or select a publisher to open t
 
 | Reading guide | Question to explore | Source |
 | --- | --- | --- |
+| [User Tasks](user-tasks.md) | Does the task end at purchase or admission? | [Office for National Statistics](https://service-manual.ons.gov.uk/content/writing-for-users/user-needs) |
+| [Pain Points](pain-points.md) | Who got in but had to queue twice? | [GOV.UK](https://www.gov.uk/service-manual/user-research/creating-an-experience-map) |
+| [Unmet Needs](unmet-needs.md) | What would forwarding a ticket let someone do? | [Product Talk](https://www.producttalk.org/glossary-discovery-opportunity/) |
 | [Alternatives](alternatives.md) | How did guests get in without offline tickets? | [April Dunford](https://www.aprildunford.com/post/positioning-and-competition) |
 | [Competitive Analysis](competitive-analysis.md) | What triggers automatic ticket saving? | [Nielsen Norman Group](https://www.nngroup.com/articles/competitive-usability-evaluations/) |
 | [Cross-Checking Sources](cross-checking.md) | How many independent sources confirm the gate number? | [First Draft](https://firstdraftnews.org/long-form-article/verifying-online-information/) |
-| [Counterexamples](counterexamples.md) | Does the promise hold on a different phone? | [SAGE Research Methods](https://methods.sagepub.com/ency/edvol/embed/encyclopedia-of-evaluation/chpt/negative-cases) |
-| [Alternative Explanations](alternative-explanations.md) | Did the download stop or did the record arrive late? | [Microsoft Research](https://www.microsoft.com/en-us/research/publication/a-dirty-dozen-twelve-common-metric-interpretation-pitfalls-in-online-controlled-experiments/) |
 
 ### Test a Hypothesis
 
 | Reading guide | Question to explore | Source |
 | --- | --- | --- |
 | [Testable Hypotheses](testable-hypotheses.md) | What result would contradict your prediction? | [Strategyzer](https://www.strategyzer.com/library/mastering-business-testing-formulating-strong-hypotheses) |
+| [Counterexamples](counterexamples.md) | Does the promise hold on a different phone? | [SAGE Research Methods](https://methods.sagepub.com/ency/edvol/embed/encyclopedia-of-evaluation/chpt/negative-cases) |
+| [Alternative Explanations](alternative-explanations.md) | Did the download stop or did the record arrive late? | [Microsoft Research](https://www.microsoft.com/en-us/research/publication/a-dirty-dozen-twelve-common-metric-interpretation-pitfalls-in-online-controlled-experiments/) |
 | [Control Groups](control-groups.md) | Can readers who opened the guide serve as controls? | [GOV.UK](https://www.gov.uk/guidance/ab-testing-comparative-studies) |
 | [Decision Thresholds](decision-thresholds.md) | How many fewer requests would justify extra staff? | [Statsig](https://www.statsig.com/glossary/minimum-detectable-effect) |
 

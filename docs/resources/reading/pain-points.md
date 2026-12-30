@@ -12,4 +12,4 @@ Map the queue, the trip upstairs for reception, and the return to the line. Circ
 
 ## Related content
 
-[Pain Points](../../principles/pain-points/README.md) · [Reading Guide Index](README.md#uncover-user-needs)
+[Pain Points](../../principles/pain-points/README.md) · [Reading Guide Index](README.md#analyze-user-needs)

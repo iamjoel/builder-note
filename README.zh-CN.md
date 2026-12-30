@@ -18,15 +18,15 @@
       <a name="挖掘需求"></a>
       <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
       <strong>挖掘需求</strong>
-      <p>用户在哪里提问？试过哪些办法？还得自己多做哪一步？</p>
-      <a href="docs/principles/need-signals/README.zh-CN.md">需求线索</a> · <a href="docs/principles/user-tasks/README.zh-CN.md">用户任务</a> · <a href="docs/principles/audience-segmentation/README.zh-CN.md">用户分群</a> · <a href="docs/principles/pain-points/README.zh-CN.md">痛点</a> · <a href="docs/principles/unmet-needs/README.zh-CN.md">未满足的需求</a>
+      <p>找到有一定规模和购买力的细分人群，优先解决他们的刚需，高频更好。</p>
+      <a href="docs/principles/audience-segmentation/README.zh-CN.md">用户分群</a> · <a href="docs/principles/market-size/README.zh-CN.md">市场规模</a> · <a href="docs/principles/purchasing-power/README.zh-CN.md">购买力</a> · <a href="docs/principles/essential-needs/README.zh-CN.md">刚需</a> · <a href="docs/principles/need-frequency/README.zh-CN.md">需求频率</a>
     </td>
     <td width="600" align="left" valign="top">
       <a name="收集证据"></a>
       <img src="docs/principles/behavioral-interviews/assets/cover.svg" width="104" alt=""><br>
       <strong>收集证据</strong>
       <p>用户怎么说？实际怎么做？还有谁没被问到？</p>
-      <a href="docs/principles/behavioral-interviews/README.zh-CN.md">行为访谈</a> · <a href="docs/principles/task-observation/README.zh-CN.md">任务观察</a> · <a href="docs/principles/surveys/README.zh-CN.md">问卷调查</a> · <a href="docs/principles/sampling-bias/README.zh-CN.md">抽样偏差</a>
+      <a href="docs/principles/need-signals/README.zh-CN.md">需求线索</a> · <a href="docs/principles/behavioral-interviews/README.zh-CN.md">行为访谈</a> · <a href="docs/principles/task-observation/README.zh-CN.md">任务观察</a> · <a href="docs/principles/surveys/README.zh-CN.md">问卷调查</a> · <a href="docs/principles/sampling-bias/README.zh-CN.md">抽样偏差</a>
     </td>
   </tr>
   <tr>
@@ -35,14 +35,14 @@
       <img src="docs/principles/cross-checking/assets/cover.svg" width="104" alt=""><br>
       <strong>分析需求</strong>
       <p>用户为什么会遇到困难？现有办法还差在哪里？</p>
-      <a href="docs/principles/alternatives/README.zh-CN.md">替代方案</a> · <a href="docs/principles/competitive-analysis/README.zh-CN.md">竞品分析</a> · <a href="docs/principles/cross-checking/README.zh-CN.md">交叉验证</a> · <a href="docs/principles/counterexamples/README.zh-CN.md">反例</a> · <a href="docs/principles/alternative-explanations/README.zh-CN.md">其他解释</a>
+      <a href="docs/principles/user-tasks/README.zh-CN.md">用户任务</a> · <a href="docs/principles/pain-points/README.zh-CN.md">痛点</a> · <a href="docs/principles/unmet-needs/README.zh-CN.md">未满足的需求</a> · <a href="docs/principles/alternatives/README.zh-CN.md">替代方案</a> · <a href="docs/principles/competitive-analysis/README.zh-CN.md">竞品分析</a> · <a href="docs/principles/cross-checking/README.zh-CN.md">交叉验证</a>
     </td>
     <td width="50%" align="left" valign="top">
       <a name="验证判断"></a>
       <img src="docs/principles/testable-hypotheses/assets/cover.svg" width="104" alt=""><br>
       <strong>验证判断</strong>
       <p>这个需求确实存在吗？值得投入吗？什么结果会让你改变判断？</p>
-      <a href="docs/principles/testable-hypotheses/README.zh-CN.md">可检验的假设</a> · <a href="docs/principles/control-groups/README.zh-CN.md">对照组</a> · <a href="docs/principles/decision-thresholds/README.zh-CN.md">决策门槛</a>
+      <a href="docs/principles/testable-hypotheses/README.zh-CN.md">可检验的假设</a> · <a href="docs/principles/counterexamples/README.zh-CN.md">反例</a> · <a href="docs/principles/alternative-explanations/README.zh-CN.md">其他解释</a> · <a href="docs/principles/control-groups/README.zh-CN.md">对照组</a> · <a href="docs/principles/decision-thresholds/README.zh-CN.md">决策门槛</a>
     </td>
   </tr>
 </table>
@@ -314,13 +314,13 @@
 
 **调研**
 
-[精读 · 需求线索](docs/resources/reading/need-signals.zh-CN.md) · [精读 · 用户任务](docs/resources/reading/user-tasks.zh-CN.md) · [精读 · 用户分群](docs/resources/reading/audience-segmentation.zh-CN.md) · [精读 · 痛点](docs/resources/reading/pain-points.zh-CN.md) · [精读 · 未满足的需求](docs/resources/reading/unmet-needs.zh-CN.md)
+[精读 · 用户分群](docs/resources/reading/audience-segmentation.zh-CN.md)
 
-[精读 · 行为访谈](docs/resources/reading/behavioral-interviews.zh-CN.md) · [精读 · 任务观察](docs/resources/reading/task-observation.zh-CN.md) · [精读 · 问卷调查](docs/resources/reading/surveys.zh-CN.md) · [精读 · 抽样偏差](docs/resources/reading/sampling-bias.zh-CN.md)
+[精读 · 需求线索](docs/resources/reading/need-signals.zh-CN.md) · [精读 · 行为访谈](docs/resources/reading/behavioral-interviews.zh-CN.md) · [精读 · 任务观察](docs/resources/reading/task-observation.zh-CN.md) · [精读 · 问卷调查](docs/resources/reading/surveys.zh-CN.md) · [精读 · 抽样偏差](docs/resources/reading/sampling-bias.zh-CN.md)
 
-[精读 · 替代方案](docs/resources/reading/alternatives.zh-CN.md) · [精读 · 竞品分析](docs/resources/reading/competitive-analysis.zh-CN.md) · [精读 · 交叉验证](docs/resources/reading/cross-checking.zh-CN.md) · [精读 · 反例](docs/resources/reading/counterexamples.zh-CN.md) · [精读 · 其他解释](docs/resources/reading/alternative-explanations.zh-CN.md)
+[精读 · 用户任务](docs/resources/reading/user-tasks.zh-CN.md) · [精读 · 痛点](docs/resources/reading/pain-points.zh-CN.md) · [精读 · 未满足的需求](docs/resources/reading/unmet-needs.zh-CN.md) · [精读 · 替代方案](docs/resources/reading/alternatives.zh-CN.md) · [精读 · 竞品分析](docs/resources/reading/competitive-analysis.zh-CN.md) · [精读 · 交叉验证](docs/resources/reading/cross-checking.zh-CN.md)
 
-[精读 · 可检验的假设](docs/resources/reading/testable-hypotheses.zh-CN.md) · [精读 · 对照组](docs/resources/reading/control-groups.zh-CN.md) · [精读 · 决策门槛](docs/resources/reading/decision-thresholds.zh-CN.md)
+[精读 · 可检验的假设](docs/resources/reading/testable-hypotheses.zh-CN.md) · [精读 · 反例](docs/resources/reading/counterexamples.zh-CN.md) · [精读 · 其他解释](docs/resources/reading/alternative-explanations.zh-CN.md) · [精读 · 对照组](docs/resources/reading/control-groups.zh-CN.md) · [精读 · 决策门槛](docs/resources/reading/decision-thresholds.zh-CN.md)
 
 [精读 · 市场调研](docs/resources/reading/research.zh-CN.md)
 

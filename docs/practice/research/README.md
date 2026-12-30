@@ -48,4 +48,16 @@ Separate what you saw from what you recommend and what remains uncertain. If the
 
 To find out whether attendees save tickets on their own next time, first check for an [opportunity to use the feature again](../../principles/repeat-use/README.md). Have they bought another digital ticket they needed to show offline?
 
+## Which theaters should you approach first?
+
+Suppose guests can show their barcodes, but the theater’s scanners can’t verify them offline. Should you offer theaters a paid offline verification service?
+
+In this simulated study, use last month’s local show listings to reach ushers. Ask each theater’s front desk to forward the invitation to the ushers on duty. Ask ushers about internet access at the entrance and managers about who buys ticketing tools.
+
+Use [Audience Segmentation](../../principles/audience-segmentation/README.md) to identify theaters that lack a fixed internet connection at the entrance and can buy their own tools. The [Market Size](../../principles/market-size/README.md) estimate gives you 16 theaters. A check of [Purchasing Power](../../principles/purchasing-power/README.md) confirms that ten can afford ¥300 a month.
+
+Review shift logs with ushers at those ten theaters. Can they admit everyone on time using a printed list during an outage? Use [Essential Needs](../../principles/essential-needs/README.md) to assess the consequences of delays. Where the stakes are similar, compare [Need Frequency](../../principles/need-frequency/README.md) and check next month’s schedules.
+
+> Theater A needed offline checks at six shows in the past 30 days. If the printed list delayed entry and A has several shows next month, invite A to try the service first. If the list always worked in time, investigate other venues first. Launch the paid service once at least eight theaters accept the price.
+
 [Reading Guide · Market Research](../../resources/reading/research.md) Who else can you learn from beyond support requests?

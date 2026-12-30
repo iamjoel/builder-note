@@ -62,4 +62,4 @@
 
 ## 相关内容
 
-[需求线索](../../principles/need-signals/README.zh-CN.md) · [精读文章导航](README.zh-CN.md#挖掘需求)
+[需求线索](../../principles/need-signals/README.zh-CN.md) · [精读文章导航](README.zh-CN.md#收集证据)
