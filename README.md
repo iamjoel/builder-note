@@ -68,7 +68,7 @@ Turn ideas into work people can **understand and use with ease**.
       <a name="attract-attention"></a>
       <img src="docs/principles/relevance/assets/cover.svg" width="104" alt=""><br>
       <strong>Attract Attention</strong>
-      <div>Show people why this matters to them.</div>
+      <p>Show people why this matters to them.</p>
       <img align="left" src="assets/index/general.en.svg" alt="General" width="76" height="24">
       <ul><ul><ul><a href="docs/principles/relevance/README.md">Relevance</a>&nbsp;· <a href="docs/principles/curiosity/README.md">Curiosity</a></ul></ul></ul>
       <img align="left" src="assets/index/visual.en.svg" alt="Visual" width="76" height="24">
@@ -82,7 +82,7 @@ Turn ideas into work people can **understand and use with ease**.
       <a name="easy-to-find"></a>
       <img src="docs/principles/contrast/assets/cover.svg" width="104" alt=""><br>
       <strong>Easy to Find</strong>
-      <div>Help people find what they need at a glance.</div>
+      <p>Help people find what they need at a glance.</p>
       <img align="left" src="assets/index/general.en.svg" alt="General" width="76" height="24">
       <ul><ul><ul><a href="docs/principles/information-architecture/README.md">Information Architecture</a>&nbsp;· <a href="docs/principles/information-grouping/README.md">Information Grouping</a>&nbsp;· <a href="docs/principles/contrast/README.md">Contrast</a></ul></ul></ul>
       <img align="left" src="assets/index/visual.en.svg" alt="Visual" width="76" height="24">
@@ -101,7 +101,7 @@ Turn ideas into work people can **understand and use with ease**.
       <a name="build-trust"></a>
       <img src="docs/principles/proximity/assets/cover.svg" width="104" alt=""><br>
       <strong>Easy to Understand</strong>
-      <div>Help people understand how ideas connect and remember what matters.</div>
+      <p>Help people understand how ideas connect and remember what matters.</p>
       <img align="left" src="assets/index/general.en.svg" alt="General" width="76" height="24">
       <ul><ul><ul><a href="docs/principles/concision/README.md">Concision</a>&nbsp;· <a href="docs/principles/specificity/README.md">Specificity</a>&nbsp;· <a href="docs/principles/consistency/README.md">Consistency</a>&nbsp;· <a href="docs/principles/repetition/README.md">Repetition</a>&nbsp;· <a href="docs/principles/evidence/README.md">Facts and Evidence</a>&nbsp;· <a href="docs/principles/transparency/README.md">Transparency</a></ul></ul></ul>
       <img align="left" src="assets/index/visual.en.svg" alt="Visual" width="76" height="24">
@@ -118,7 +118,7 @@ Turn ideas into work people can **understand and use with ease**.
       <a name="easy-to-correct"></a>
       <img src="docs/principles/consistency/assets/cover.svg" width="104" alt=""><br>
       <strong>Easy to Act</strong>
-      <div>Help people compare options, make a choice, and take the next step with ease.</div>
+      <p>Help people compare options, make a choice, and take the next step with ease.</p>
       <img align="left" src="assets/index/general.en.svg" alt="General" width="76" height="24">
       <ul><ul><ul><a href="docs/principles/progressive-disclosure/README.md">Progressive Disclosure</a>&nbsp;· <a href="docs/principles/recognition-over-recall/README.md">Recognition over Recall</a>&nbsp;· <a href="docs/principles/fewer-options/README.md">Fewer Options</a>&nbsp;· <a href="docs/principles/next-step/README.md">The Next Step</a>&nbsp;· <a href="docs/principles/fewer-steps/README.md">Fewer Steps</a>&nbsp;· <a href="docs/principles/error-prevention/README.md">Error Prevention</a></ul></ul></ul>
       <img align="left" src="assets/index/visual.en.svg" alt="Visual" width="76" height="24">

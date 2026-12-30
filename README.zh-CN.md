@@ -67,7 +67,7 @@
       <a name="吸引注意"></a>
       <img src="docs/principles/relevance/assets/cover.svg" width="104" alt=""><br>
       <strong>吸&#8288;引&#8288;注&#8288;意</strong>&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;
-      <div>让人一眼看出这件事和自己有什么关系。</div>
+      <p>让人一眼看出这件事和自己有什么关系。</p>
       <strong>通用</strong>&ensp;<a href="docs/principles/relevance/README.zh-CN.md">相关性</a> · <a href="docs/principles/curiosity/README.zh-CN.md">好奇心</a><br>
       <strong>视觉</strong>&ensp;<a href="docs/principles/scale/README.zh-CN.md">尺度</a> · <a href="docs/principles/visual-hierarchy/README.zh-CN.md">视觉层级</a><br>
       <strong>交互</strong>&ensp;<a href="docs/principles/prompt-timing/README.zh-CN.md">提示时机</a><br>
@@ -78,7 +78,7 @@
       <a name="易于查找"></a>
       <img src="docs/principles/contrast/assets/cover.svg" width="104" alt=""><br>
       <strong>易&#8288;于&#8288;查&#8288;找</strong>&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;
-      <div>快速找到眼下需要的信息。</div>
+      <p>快速找到眼下需要的信息。</p>
       <strong>通用</strong>&ensp;<a href="docs/principles/information-architecture/README.zh-CN.md">信息架构</a> · <a href="docs/principles/information-grouping/README.zh-CN.md">信息分组</a> · <a href="docs/principles/contrast/README.zh-CN.md">对比</a><br>
       <strong>视觉</strong>&ensp;<a href="docs/principles/similarity/README.zh-CN.md">相似律</a> · <a href="docs/principles/alignment/README.zh-CN.md">对齐</a> · <a href="docs/principles/balance/README.zh-CN.md">平衡</a> · <a href="docs/principles/whitespace/README.zh-CN.md">留白</a><br>
       &emsp;&emsp;&ensp;<a href="docs/principles/size-scales/README.zh-CN.md">间距与字号体系</a> · <a href="docs/principles/error-location/README.zh-CN.md">错误定位</a><br>
@@ -95,7 +95,7 @@
       <a name="建立信任"></a>
       <img src="docs/principles/proximity/assets/cover.svg" width="104" alt=""><br>
       <strong>易于理解</strong>
-      <div>看懂信息之间的关系，记住关键内容。</div>
+      <p>看懂信息之间的关系，记住关键内容。</p>
       <strong>通用</strong>&ensp;<a href="docs/principles/concision/README.zh-CN.md">简洁</a> · <a href="docs/principles/specificity/README.zh-CN.md">具体化</a> · <a href="docs/principles/consistency/README.zh-CN.md">一致性</a> · <a href="docs/principles/repetition/README.zh-CN.md">重复</a><br>
       &emsp;&emsp;&ensp;<a href="docs/principles/evidence/README.zh-CN.md">事实与证据</a> · <a href="docs/principles/transparency/README.zh-CN.md">透明度</a><br>
       <strong>视觉</strong>&ensp;<a href="docs/principles/proximity/README.zh-CN.md">接近律</a> · <a href="docs/principles/depth/README.zh-CN.md">空间层次</a> · <a href="docs/principles/typography/README.zh-CN.md">字体排印</a> · <a href="docs/principles/text-contrast/README.zh-CN.md">文字对比度</a><br>
@@ -116,7 +116,7 @@
       <a name="易于纠错"></a>
       <img src="docs/principles/consistency/assets/cover.svg" width="104" alt=""><br>
       <strong>易于行动</strong>
-      <div>看清选项的差别，做出选择，轻松完成下一步。</div>
+      <p>看清选项的差别，做出选择，轻松完成下一步。</p>
       <strong>通用</strong>&ensp;<a href="docs/principles/progressive-disclosure/README.zh-CN.md">渐进披露</a> · <a href="docs/principles/recognition-over-recall/README.zh-CN.md">识别优于回忆</a> · <a href="docs/principles/fewer-options/README.zh-CN.md">减少选项</a><br>
       &emsp;&emsp;&ensp;<a href="docs/principles/next-step/README.zh-CN.md">明确下一步</a> · <a href="docs/principles/fewer-steps/README.zh-CN.md">减少步骤</a> · <a href="docs/principles/error-prevention/README.zh-CN.md">错误预防</a><br>
       <strong>视觉</strong>&ensp;<a href="docs/principles/side-by-side-comparison/README.zh-CN.md">并排比较</a> · <a href="docs/principles/composition/README.zh-CN.md">构图</a><br>
