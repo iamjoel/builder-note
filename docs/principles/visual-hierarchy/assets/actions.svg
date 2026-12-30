@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Give Pay more weight while keeping Edit available</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="paper" d="M48 82 Q220 79 433 82 Q455 82 455 103 L455 206 Q425 224 455 242 L455 346 Q455 368 435 368 Q232 371 46 368 Q24 368 24 348 L25 242 Q54 224 25 206 L25 103 Q25 82 48 82Z" fill="#fffef9" stroke-width="4.5"/>
+      <g id="a1">
+        <g transform="translate(-25 -14)">
+          <path transform="translate(0)" d="M0 28 L10 1 L21 28 M5 18 L17 18"/>
+          <path transform="translate(29)" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+        </g>
+      </g>
+      <g id="a2">
+        <g transform="translate(-25 -14)">
+          <path transform="translate(0)" d="M0 28 L10 1 L21 28 M5 18 L17 18"/>
+          <path transform="translate(29)" d="M1 7 C5 -5 26 1 19 12 Q15 18 1 28 L21 28"/>
+        </g>
+      </g>
+      <g id="total">
+        <g transform="translate(-54 -14)">
+          <path transform="translate(0)" d="M0 0 L11 13 L22 0 M2 13 H20 M2 20 H20 M11 13 V28"/>
+          <path transform="translate(29)" d="M1 4 C16 -5 29 11 9 14 C30 13 21 35 1 26"/>
+          <path transform="translate(58)" d="M16 1 C3 4 -5 29 10 29 C24 29 24 8 4 15"/>
+          <path transform="translate(87)" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+        </g>
+      </g>
+
+      <path id="button" d="M-67 -44 Q0 -45 67 -44 Q80 -44 80 -30 L81 30 Q80 44 67 44 Q0 45 -67 44 Q-80 44 -80 30 L-80 -30 Q-80 -44 -67 -44Z"/>
+      <g id="edit">
+        <g transform="translate(-44 -31) scale(.85)" stroke-width="4.4">
+          <path d="M3 7 H19 V23 H5 L5 41 L21 34 M30 3 Q28 14 21 22 M27 13 H46 M41 14 Q38 34 20 44 M25 21 Q30 36 46 44"/>
+          <path transform="translate(56)" d="M22 3 L27 8 M45 9 L7 10 Q8 34 2 44 M18 15 Q16 25 11 29 M17 21 L22 27 M37 15 Q35 23 31 27 M36 21 L43 28 M27 15 L27 43 M14 34 H41 M10 43 L46 42"/>
+        </g>
+        <path transform="translate(-32 15) scale(.61)" stroke-width="5" d="M19 1 H2 V29 H19 M2 15 H16 M30 1 V29 C57 31 57 0 30 1Z M59 1 H75 M67 1 V29 M59 29 H75 M84 1 H106 M95 1 V29"/>
+      </g>
+      <g id="pay">
+        <g transform="translate(-44 -31) scale(.85)" stroke-width="4.4">
+          <path d="M17 3 Q12 15 2 24 M11 16 V44 M18 16 H46 M37 3 V40 Q37 46 29 43 M22 24 L28 32"/>
+          <path transform="translate(56)" d="M3 8 H22 M13 3 V15 M5 15 H21 M6 22 H19 M2 29 H23 M13 29 V41 Q13 46 7 43 M6 34 L2 40 M19 34 L23 39 M32 3 Q31 13 24 22 M29 13 H46 L42 21 M35 19 Q35 35 23 44 M35 24 Q37 37 46 44"/>
+        </g>
+        <path transform="translate(-24 15) scale(.61)" stroke-width="5" d="M2 29 V1 C25 -2 27 19 3 17 M28 29 L38 1 L49 29 M32 19 H45 M55 1 L66 15 L77 1 M66 15 V29"/>
+      </g>
+      <g id="checkout">
+        <use xlink:href="#paper"/>
+        <path d="M54 222 Q239 221 426 223" stroke="#c9bead" stroke-dasharray="8 10" stroke-width="3"/>
+        <use xlink:href="#a1" x="97" y="153"/>
+        <use xlink:href="#a2" x="173" y="153"/>
+        <use xlink:href="#total" transform="translate(328 153) scale(1.42)" stroke-width="5"/>
+        <use xlink:href="#button" x="335" y="296" fill="#25252a"/>
+        <use xlink:href="#pay" x="335" y="296" stroke="#fffaf0"/>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#checkout"/>
+      <use xlink:href="#button" x="145" y="296" fill="#25252a"/>
+      <use xlink:href="#edit" x="145" y="296" stroke="#fffaf0"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#checkout"/>
+      <use xlink:href="#button" x="145" y="296"/>
+      <use xlink:href="#edit" x="145" y="296"/>
+    </g>
+  </g>
+</svg>

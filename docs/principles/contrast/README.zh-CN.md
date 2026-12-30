@@ -51,6 +51,7 @@
 | 视觉 | [尺度](../scale/README.zh-CN.md) | 选场次时缩小海报，放大旁边的演出日期。 |
 | 视觉 | [留白](../whitespace/README.zh-CN.md) | 把音符移向海报四周，给猫脸腾出一圈空白。 |
 | 视觉 | [文字对比度](../text-contrast/README.zh-CN.md) | 保留票面金黄底色，把白色日期改成炭黑色。 |
+| 视觉 | [视觉层级](../visual-hierarchy/README.zh-CN.md) | 确认订单时，「付款」用实心按钮，「改座」保留描边。 |
 | 交互 | [即时反馈](../immediate-feedback/README.zh-CN.md) | 点选 A2 时，立刻给座位加上勾号。 |
 | 文字 | [关键词突出](../keywords/README.zh-CN.md) | 只突出入场时间，让开演时间保持原来的字重。 |
 | 文字 | [量化表达](../quantification/README.zh-CN.md) | 并列写出步行所需的 8 分钟和开演前剩下的 10 分钟。 |

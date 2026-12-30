@@ -20,6 +20,15 @@ Do two tickets fit your ¥400 budget? Move the emphasis from “¥180 × 2” to
 
 ![The left highlights the unit price and quantity. The right gives the same emphasis to the ¥360 total.](./assets/total.svg)
 
+## Distinguish primary and secondary actions
+
+Decide what people are ready to do at this point. Give that button a solid fill. Keep an outline and a legible label on the alternative so people can still find it.
+
+You’ve checked A1, A2, and the ¥360 total. If Edit and Pay both have a dark fill, they compete for attention. Leave only Pay filled. If you spot a wrong seat, the outlined Edit button still gives you a way back.
+
+![Both Edit and Pay have dark fills on the left. On the right, Edit has an outline and Pay keeps its dark fill. Both buttons stay the same size.](./assets/actions.svg)
+
 ## Related principles
 
 - **[Information Architecture](../information-architecture/README.md)** · Showing availability on the list lets buyers compare shows in one pass.
+- **[Contrast](../contrast/README.md)** · Can buyers spot Pay first and still tell that Edit is clickable?
