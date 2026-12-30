@@ -29,7 +29,7 @@
       <strong>容易找到</strong>
       <p>快速找到眼下需要的信息。</p>
       <strong>通用</strong> <a href="docs/principles/information-architecture/README.zh-CN.md">信息架构</a> · <a href="docs/principles/information-grouping/README.zh-CN.md">信息分组</a> · <a href="docs/principles/contrast/README.zh-CN.md">对比</a><br>
-      <strong>视觉</strong> <a href="docs/principles/similarity/README.zh-CN.md">相似律</a> · <a href="docs/principles/alignment/README.zh-CN.md">对齐</a> · <a href="docs/principles/balance/README.zh-CN.md">平衡</a> · <a href="docs/principles/whitespace/README.zh-CN.md">留白</a><br>
+      <strong>视觉</strong> <a href="docs/principles/similarity/README.zh-CN.md">相似律</a> · <a href="docs/principles/alignment/README.zh-CN.md">对齐</a> · <a href="docs/principles/balance/README.zh-CN.md">平衡</a> · <a href="docs/principles/whitespace/README.zh-CN.md">留白</a> · <a href="docs/principles/size-scales/README.zh-CN.md">间距与字号体系</a><br>
       <strong>交互</strong> <a href="docs/principles/filtering/README.zh-CN.md">筛选</a><br>
       <strong>文字</strong> <a href="docs/principles/lead-with-the-point/README.zh-CN.md">结论先行</a> · <a href="docs/principles/subheadings/README.zh-CN.md">小标题</a> · <a href="docs/principles/keywords/README.zh-CN.md">关键词突出</a>
     </td>

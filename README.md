@@ -29,7 +29,7 @@ English · [简体中文](README.zh-CN.md)
       <strong>Easy to Find</strong>
       <p>Help people find what they need at a glance.</p>
       <strong>General</strong> <a href="docs/principles/information-architecture/README.md">Information Architecture</a> · <a href="docs/principles/information-grouping/README.md">Information Grouping</a> · <a href="docs/principles/contrast/README.md">Contrast</a><br>
-      <strong>Visual</strong> <a href="docs/principles/similarity/README.md">Similarity</a> · <a href="docs/principles/alignment/README.md">Alignment</a> · <a href="docs/principles/balance/README.md">Balance</a> · <a href="docs/principles/whitespace/README.md">Whitespace</a><br>
+      <strong>Visual</strong> <a href="docs/principles/similarity/README.md">Similarity</a> · <a href="docs/principles/alignment/README.md">Alignment</a> · <a href="docs/principles/balance/README.md">Balance</a> · <a href="docs/principles/whitespace/README.md">Whitespace</a> · <a href="docs/principles/size-scales/README.md">Spacing and Type Scales</a><br>
       <strong>Interaction</strong> <a href="docs/principles/filtering/README.md">Filtering</a><br>
       <strong>Writing</strong> <a href="docs/principles/lead-with-the-point/README.md">Lead with the Point</a> · <a href="docs/principles/subheadings/README.md">Subheadings</a> · <a href="docs/principles/keywords/README.md">Highlighting Keywords</a>
     </td>

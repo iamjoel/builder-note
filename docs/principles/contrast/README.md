@@ -52,6 +52,7 @@ Give Friday and Saturday a [consistent style](../consistency/README.md) so peopl
 | Visual | [Whitespace](../whitespace/README.md) | Move the musical notes toward the edges to leave clear space around the cat. |
 | Visual | [Text Contrast](../text-contrast/README.md) | Keep the gold background and switch the day label from white to charcoal. |
 | Visual | [Visual Hierarchy](../visual-hierarchy/README.md) | Give Pay a solid fill and leave an outline around Edit. |
+| Visual | [Spacing and Type Scales](../size-scales/README.md) | Set dates at 24 px and times at 16 px so the days stand out. |
 | Visual | [Depth](../depth/README.md) | Dim the seat map behind the refund dialog. |
 | Interaction | [Immediate Feedback](../immediate-feedback/README.md) | Show a check mark on A2 as soon as someone selects the seat. |
 | Writing | [Highlighting Keywords](../keywords/README.md) | Highlight the opening time and leave the show’s start time in regular type. |
