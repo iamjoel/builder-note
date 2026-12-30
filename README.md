@@ -226,7 +226,7 @@ Which colors and motifs connect a ticket to its concert poster?
 
 ## 05 Resources and Tools
 
-[Illustration catalog](assets/illustrations/README.md) · [Creative Tools](docs/resources/tools.md)
+[Illustration catalog](assets/illustrations/README.md) · [Creative Tools](docs/resources/tools.md) · [Reviewing and Improving Interfaces with Impeccable](docs/resources/impeccable.md)
 
 ## All notes and resources
 
@@ -242,4 +242,4 @@ Which colors and motifs connect a ticket to its concert poster?
 - **04 Cases**
   - [How 37signals Writes](docs/aesthetics/37signals-writing.md) · [Redesigning a Ticket Checkout](docs/aesthetics/checkout-redesign/README.md) · [Reviewing a Ticket Reminder](docs/cases/ticket-saving/README.md)
 - **05 Resources and Tools**
-  - [Illustration catalog](assets/illustrations/README.md) · [Creative Tools](docs/resources/tools.md)
+  - [Illustration catalog](assets/illustrations/README.md) · [Creative Tools](docs/resources/tools.md) · [Reviewing and Improving Interfaces with Impeccable](docs/resources/impeccable.md)

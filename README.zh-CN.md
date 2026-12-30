@@ -231,7 +231,7 @@
 
 ## 05 资源与工具
 
-[插图素材库](assets/illustrations/README.md) · [创作工具](docs/resources/tools.zh-CN.md)
+[插图素材库](assets/illustrations/README.md) · [创作工具](docs/resources/tools.zh-CN.md) · [用 Impeccable 评审和改进界面](docs/resources/impeccable.zh-CN.md)
 
 ## 全部内容
 
@@ -247,4 +247,4 @@
 - **04 案例**
   - [37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md) · [一步步改造购票确认页](docs/aesthetics/checkout-redesign/README.zh-CN.md) · [存票提醒复盘](docs/cases/ticket-saving/README.zh-CN.md)
 - **05 资源与工具**
-  - [插图素材库](assets/illustrations/README.md) · [创作工具](docs/resources/tools.zh-CN.md)
+  - [插图素材库](assets/illustrations/README.md) · [创作工具](docs/resources/tools.zh-CN.md) · [用 Impeccable 评审和改进界面](docs/resources/impeccable.zh-CN.md)
