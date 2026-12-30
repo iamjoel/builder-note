@@ -19,7 +19,7 @@ Understand what people need and find **a problem worth solving**.
       <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
       <strong>Uncover User Needs</strong>
       <p>Find a sizable niche audience with purchasing power and focus on essential needs, especially recurring ones.</p>
-      <a href="docs/principles/audience-segmentation/README.md">Audience Segmentation</a> · <a href="docs/principles/market-size/README.md">Market Size</a> · <a href="docs/principles/purchasing-power/README.md">Purchasing Power</a> · <a href="docs/principles/essential-needs/README.md">Essential Needs</a> · <a href="docs/principles/need-frequency/README.md">Need Frequency</a>
+      <a href="docs/principles/finding-users/README.md">Finding Users</a> · <a href="docs/principles/audience-segmentation/README.md">Audience Segmentation</a> · <a href="docs/principles/market-size/README.md">Market Size</a> · <a href="docs/principles/purchasing-power/README.md">Purchasing Power</a> · <a href="docs/principles/essential-needs/README.md">Essential Needs</a> · <a href="docs/principles/need-frequency/README.md">Need Frequency</a>
     </td>
     <td width="600" align="left" valign="top">
       <a name="gather-evidence"></a>

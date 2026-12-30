@@ -19,7 +19,7 @@
       <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
       <strong>挖掘需求</strong>
       <p>找到有一定规模和购买力的细分人群，优先解决他们的刚需，高频更好。</p>
-      <a href="docs/principles/audience-segmentation/README.zh-CN.md">用户分群</a> · <a href="docs/principles/market-size/README.zh-CN.md">市场规模</a> · <a href="docs/principles/purchasing-power/README.zh-CN.md">购买力</a> · <a href="docs/principles/essential-needs/README.zh-CN.md">刚需</a> · <a href="docs/principles/need-frequency/README.zh-CN.md">需求频率</a>
+      <a href="docs/principles/finding-users/README.zh-CN.md">寻找用户</a> · <a href="docs/principles/audience-segmentation/README.zh-CN.md">用户分群</a> · <a href="docs/principles/market-size/README.zh-CN.md">市场规模</a> · <a href="docs/principles/purchasing-power/README.zh-CN.md">购买力</a> · <a href="docs/principles/essential-needs/README.zh-CN.md">刚需</a> · <a href="docs/principles/need-frequency/README.zh-CN.md">需求频率</a>
     </td>
     <td width="600" align="left" valign="top">
       <a name="收集证据"></a>

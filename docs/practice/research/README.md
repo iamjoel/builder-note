@@ -52,7 +52,7 @@ To find out whether attendees save tickets on their own next time, first check f
 
 Suppose guests can show their barcodes, but the theater’s scanners can’t verify them offline. Should you offer theaters a paid offline verification service?
 
-In this simulated study, use last month’s local show listings to reach ushers. Ask each theater’s front desk to forward the invitation to the ushers on duty. Ask ushers about internet access at the entrance and managers about who buys ticketing tools.
+In this simulated study, follow [Finding Users](../../principles/finding-users/README.md) to reach ushers through last month’s local show listings. Ask each theater’s front desk to forward the invitation to the ushers on duty. Ask ushers about internet access at the entrance and managers about who buys ticketing tools.
 
 Use [Audience Segmentation](../../principles/audience-segmentation/README.md) to identify theaters that lack a fixed internet connection at the entrance and can buy their own tools. The [Market Size](../../principles/market-size/README.md) estimate gives you 16 theaters. A check of [Purchasing Power](../../principles/purchasing-power/README.md) confirms that ten can afford ¥300 a month.
 
