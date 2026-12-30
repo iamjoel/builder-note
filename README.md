@@ -10,9 +10,10 @@ English · [简体中文](README.zh-CN.md)
 
 **Help people do what they came to do with as little mental effort as possible.**
 
-<table>
+<!-- The first row gives both columns room to grow in Markdown renderers that size tables to their content. The remaining rows keep the split at 50%. -->
+<table width="100%">
   <tr>
-    <td width="50%" align="left" valign="top">
+    <td width="600" align="left" valign="top">
       <a name="attract-attention"></a>
       <img src="docs/principles/relevance/assets/cover.svg" width="104" alt=""><br>
       <strong>Attract Attention</strong>
@@ -22,7 +23,7 @@ English · [简体中文](README.zh-CN.md)
       <strong>Interaction</strong> <a href="docs/principles/prompt-timing/README.md">Timing a Prompt</a><br>
       <strong>Writing</strong> <a href="docs/principles/headlines/README.md">Headlines</a> · <a href="docs/principles/benefits/README.md">Benefits</a>
     </td>
-    <td width="50%" align="left" valign="top">
+    <td width="600" align="left" valign="top">
       <a name="easy-to-find"></a>
       <img src="docs/principles/contrast/assets/cover.svg" width="104" alt=""><br>
       <strong>Easy to Find</strong>

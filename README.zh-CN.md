@@ -10,9 +10,10 @@
 
 **让用户以最小的心智成本完成任务。**
 
-<table>
+<!-- 首行用相同的宽度提示，让按内容定宽的渲染器展开表格。其余各行保持两栏各占 50%。 -->
+<table width="100%">
   <tr>
-    <td width="50%" align="left" valign="top">
+    <td width="600" align="left" valign="top">
       <a name="吸引注意"></a>
       <img src="docs/principles/relevance/assets/cover.svg" width="104" alt=""><br>
       <strong>吸引注意</strong>
@@ -22,7 +23,7 @@
       <strong>交互</strong> <a href="docs/principles/prompt-timing/README.zh-CN.md">提示时机</a><br>
       <strong>文字</strong> <a href="docs/principles/headlines/README.zh-CN.md">标题</a> · <a href="docs/principles/benefits/README.zh-CN.md">利益点</a>
     </td>
-    <td width="50%" align="left" valign="top">
+    <td width="600" align="left" valign="top">
       <a name="容易找到"></a>
       <img src="docs/principles/contrast/assets/cover.svg" width="104" alt=""><br>
       <strong>容易找到</strong>
