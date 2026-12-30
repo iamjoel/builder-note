@@ -26,6 +26,6 @@ Ask [Distribution and Operations](../operations/README.md) to keep the existing 
 
 ## How will you decide whether to keep the guide?
 
-Use [Meaningful Outcomes](../../principles/meaningful-outcomes/README.md) to choose the primary measure. Compare the 24-hour save rate across groups. If only taps increase, check for failed downloads.
+Use [Meaningful Outcomes](../../principles/meaningful-outcomes/README.md) to choose the primary measure. Compare the [24-hour save rate](../analytics/README.md#how-do-we-calculate-the-24-hour-save-rate) across groups. If only taps increase, check for failed downloads.
 
-During Analysis and Iteration, check for delays at the door too. If people see “Saved” but can’t open the barcode at the door, investigate before expanding the test, even if the save rate rises.
+During [Analysis and Iteration](../analytics/README.md), check for delays at the door too. If people see “Saved” but can’t open the barcode at the door, investigate before expanding the test, even if the save rate rises.

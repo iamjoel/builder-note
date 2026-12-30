@@ -25,4 +25,4 @@
 
 再挑一张显示「已保存」的票，[断网后重新打开条码](../benefits/README.zh-CN.md#承诺能兑现吗)。如果条码打不开，先修复离线出示的问题。要判断入场是否更顺利，还要到现场确认观众有没有因为信号差而耽误验票。
 
-用[分发与运营](../../practice/operations/README.zh-CN.md)检查指南出现在哪一步，再用数据分析与迭代比较两组结果。
+用[分发与运营](../../practice/operations/README.zh-CN.md)检查指南出现在哪一步，再用[数据分析与迭代](../../practice/analytics/README.zh-CN.md)比较两组结果。

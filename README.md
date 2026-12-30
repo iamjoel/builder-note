@@ -110,6 +110,7 @@ Reception drops at the underground theater. Some people discover at the door tha
 | [Content Planning](docs/practice/planning/README.md) | Who needs the reminder? What counts as success? | A brief |
 | [Content Creation](docs/practice/creation/README.md) | What belongs on the ticket? What can wait? | Copy to test |
 | [Distribution and Operations](docs/practice/operations/README.md) | When should the reminder appear and stop? | Delivery rules |
+| [Analysis and Iteration](docs/practice/analytics/README.md) | Who saved a ticket? What should change next? | Results and next steps |
 
 ### Design and writing
 
@@ -252,7 +253,7 @@ Which colors and motifs connect a ticket to its concert poster?
   - [Easy to Understand](#easy-to-understand) · [Easy to Decide](#easy-to-decide)
   - [Build Trust](#build-trust) · [Easy to Correct](#easy-to-correct)
 - **02 Practice**
-  - [Market Research](docs/practice/research/README.md) · [Content Planning](docs/practice/planning/README.md) · [Content Creation](docs/practice/creation/README.md) · [Distribution and Operations](docs/practice/operations/README.md)
+  - [Market Research](docs/practice/research/README.md) · [Content Planning](docs/practice/planning/README.md) · [Content Creation](docs/practice/creation/README.md) · [Distribution and Operations](docs/practice/operations/README.md) · [Analysis and Iteration](docs/practice/analytics/README.md)
   - [Getting started](#getting-started) · [Browse by topic](#browse-by-topic) · [Design reviews](#design-reviews)
 - **03 Aesthetics**
   - [Color and Style](#color-and-style) · [Examples in Practice](#examples-in-practice) · [Design exercises](#design-exercises)

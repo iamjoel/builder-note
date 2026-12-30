@@ -34,4 +34,4 @@ Before launch, use a test ticket to check each of these situations.
 | The ticket was refunded or transferred away. | Remove the reminder for that ticket. |
 | The first visit was 24 hours ago. | End this reminder even if the ticket is still unsaved. Send no follow-up email. |
 
-Pause the launch if a saved barcode fails to open offline during testing. Once the trial starts, record the first visit, group assignment, reminder display, [save attempts and results](../../principles/meaningful-outcomes/README.md#which-step-counts-as-success) for each person and performance. Use these records in Analysis and Iteration to decide whether to continue.
+Pause the launch if a saved barcode fails to open offline during testing. Once the trial starts, record the first visit, group assignment, reminder display, [save attempts and results](../../principles/meaningful-outcomes/README.md#which-step-counts-as-success) for each person and performance. Use these records in [Analysis and Iteration](../analytics/README.md) to decide whether to continue.

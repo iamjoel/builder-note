@@ -25,4 +25,4 @@ Suppose a new headline gets more people to expand the instructions, but the shar
 
 Pick a ticket marked “Saved” and [reopen its barcode offline](../benefits/README.md#can-you-keep-the-promise). If the barcode won’t load, fix offline access first. To find out whether entry got easier, check at the theater for delays caused by poor reception.
 
-Use [Distribution and Operations](../../practice/operations/README.md) to check where the guide appears. Follow Analysis and Iteration to compare the two groups.
+Use [Distribution and Operations](../../practice/operations/README.md) to check where the guide appears. Follow [Analysis and Iteration](../../practice/analytics/README.md) to compare the two groups.
