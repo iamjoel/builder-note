@@ -22,32 +22,34 @@ Understand what people need and find **a problem worth solving**.
   <tr>
     <td width="600" align="left" valign="top">
       <a name="define-the-problem"></a>
+      <a name="discover-user-needs"></a>
       <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
-      <strong>Define the Problem</strong>
-      <p>Who needs to do what, and how do they manage today?</p>
-      <a href="docs/principles/user-tasks/README.md">User Tasks</a> · <a href="docs/principles/audience-segmentation/README.md">Audience Segmentation</a> · <a href="docs/principles/alternatives/README.md">Alternatives</a>
+      <strong>Discover User Needs</strong>
+      <p>What are people trying to do? Where do they struggle? What else do they want?</p>
+      <a href="docs/principles/user-tasks/README.md">User Tasks</a> · <a href="docs/principles/audience-segmentation/README.md">Audience Segmentation</a> · <a href="docs/principles/pain-points/README.md">Pain Points</a> · <a href="docs/principles/unmet-needs/README.md">Unmet Needs</a>
     </td>
     <td width="600" align="left" valign="top">
       <a name="gather-evidence"></a>
       <img src="docs/principles/behavioral-interviews/assets/cover.svg" width="104" alt=""><br>
       <strong>Gather Evidence</strong>
-      <p>Ask about the last attempt and watch how the person does it.</p>
-      <a href="docs/principles/behavioral-interviews/README.md">Behavioral Interviews</a> · <a href="docs/principles/task-observation/README.md">Task Observation</a> · <a href="docs/principles/sampling-bias/README.md">Sampling Bias</a>
+      <p>What do people say and do? Whose experiences are missing?</p>
+      <a href="docs/principles/behavioral-interviews/README.md">Behavioral Interviews</a> · <a href="docs/principles/task-observation/README.md">Task Observation</a> · <a href="docs/principles/surveys/README.md">Surveys</a> · <a href="docs/principles/sampling-bias/README.md">Sampling Bias</a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="left" valign="top">
       <a name="check-the-evidence"></a>
+      <a name="analyze-user-needs"></a>
       <img src="docs/principles/cross-checking/assets/cover.svg" width="104" alt=""><br>
-      <strong>Check the Evidence</strong>
-      <p>Do the sources agree? What else could explain the result?</p>
-      <a href="docs/principles/cross-checking/README.md">Cross-Checking Sources</a> · <a href="docs/principles/counterexamples/README.md">Counterexamples</a> · <a href="docs/principles/alternative-explanations/README.md">Alternative Explanations</a>
+      <strong>Analyze User Needs</strong>
+      <p>Why do people struggle? Where do current options fall short?</p>
+      <a href="docs/principles/alternatives/README.md">Alternatives</a> · <a href="docs/principles/competitive-analysis/README.md">Competitive Analysis</a> · <a href="docs/principles/cross-checking/README.md">Cross-Checking Sources</a> · <a href="docs/principles/counterexamples/README.md">Counterexamples</a> · <a href="docs/principles/alternative-explanations/README.md">Alternative Explanations</a>
     </td>
     <td width="50%" align="left" valign="top">
       <a name="test-a-hypothesis"></a>
       <img src="docs/principles/testable-hypotheses/assets/cover.svg" width="104" alt=""><br>
       <strong>Test a Hypothesis</strong>
-      <p>What result would change your decision?</p>
+      <p>Is the need real and worth addressing? What would change your mind?</p>
       <a href="docs/principles/testable-hypotheses/README.md">Testable Hypotheses</a> · <a href="docs/principles/control-groups/README.md">Control Groups</a> · <a href="docs/principles/decision-thresholds/README.md">Decision Thresholds</a>
     </td>
   </tr>
@@ -395,7 +397,7 @@ Predict what will change, then compare your prediction with the simulated result
 ## All notes and resources
 
 - **01 Principles**
-  - **[Research](#research)** [Define the Problem](#define-the-problem) · [Gather Evidence](#gather-evidence) · [Check the Evidence](#check-the-evidence) · [Test a Hypothesis](#test-a-hypothesis)
+  - **[Research](#research)** [Discover User Needs](#discover-user-needs) · [Gather Evidence](#gather-evidence) · [Analyze User Needs](#analyze-user-needs) · [Test a Hypothesis](#test-a-hypothesis)
   - **[Creation](#creation)** [Attract Attention](#attract-attention) · [Easy to Find](#easy-to-find) · [Easy to Understand](#easy-to-understand) · [Easy to Act](#easy-to-act)
   - **[Growth](#growth)** [Define the Benefit](#define-the-benefit) · [Reach the Audience](#reach-the-audience) · [Improve Conversion](#improve-conversion) · [Check Lasting Value](#check-lasting-value)
 - **02 Practice**

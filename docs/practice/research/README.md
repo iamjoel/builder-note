@@ -10,11 +10,13 @@ Review requests for help at the last show in the same theater. Separate “My ba
 
 What share of digital ticket holders at the door asked for help because of poor reception? Recruiting only from the help log introduces [sampling bias](../../principles/sampling-bias/README.md). Some people may have struggled without asking for help.
 
-Invite people at different entrances. Use [Audience Segmentation](../../principles/audience-segmentation/README.md) to recruit both people who saved tickets in advance and people who didn’t.
+Invite people at different entrances. Use [Surveys](../../principles/surveys/README.md) to ask whether they opened the wallet before leaving home. Ask separately whether they saved a ticket in advance. Use [Audience Segmentation](../../principles/audience-segmentation/README.md) to recruit both people who saved tickets in advance and people who didn’t.
+
+Ask attendees to walk you through what happened between arriving at the door and scanning their tickets. Look for [pain points](../../principles/pain-points/README.md) a help log might miss, like a trip upstairs for a signal. If someone waited for a friend, ask why they went in together. They may have [unmet needs](../../principles/unmet-needs/README.md) a saving guide can’t address, such as entering separately.
 
 ## What else could they do?
 
-Give each [alternative](../../principles/alternatives/README.md) the same test. Start online at home, go offline at the door, then close and reopen the app. Can you bring up a barcode the scanner accepts? The two competitors below are fictional. In a real comparison, check each result with a test ticket.
+Give each [alternative](../../principles/alternatives/README.md) the same test. Start online at home, go offline at the door, then close and reopen the app. Can you bring up a barcode the scanner accepts? The two competitors below are fictional. In [Competitive Analysis](../../principles/competitive-analysis/README.md), use test tickets to check which steps each app requires in advance.
 
 | Option | What the attendee needs to do in advance | What they might miss |
 | --- | --- | --- |

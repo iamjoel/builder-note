@@ -10,11 +10,13 @@
 
 用当场持电子票到场的人数作参照，看看有多少人因断网求助。只从求助名单里找人访谈，会有[抽样偏差](../../principles/sampling-bias/README.zh-CN.md)。没求助的人也可能遇到困难。
 
-在不同入口邀请观众，再按[用户分群](../../principles/audience-segmentation/README.zh-CN.md)挑两组人访谈，既找提前存过票的，也找没存过的。
+在不同入口邀请观众，用[问卷调查](../../principles/surveys/README.zh-CN.md)了解他们是否在出门前打开过票夹。另问他们有没有提前存票。按[用户分群](../../principles/audience-segmentation/README.zh-CN.md)挑两组人访谈，既找提前存过票的，也找没存过的。
+
+也请进了场的观众讲讲从到门口到扫码的经过。有人可能上楼找过信号，求助记录里看不到这个[痛点](../../principles/pain-points/README.zh-CN.md)。如果有人在门口等朋友，问问他们为什么要一起进场。想分开验票却做不到，属于另一种[未满足的需求](../../principles/unmet-needs/README.zh-CN.md)，存票指南帮不上忙。
 
 ## 观众还有什么办法？
 
-拿同一项任务比较几种[替代方案](../../principles/alternatives/README.zh-CN.md)。出门前有网，到门口断网，关掉应用再打开，还能调出可验的条码吗？下面两款竞品是假设的，实际调研时要用测试票核对结果。
+拿同一项任务比较几种[替代方案](../../principles/alternatives/README.zh-CN.md)。出门前有网，到门口断网，关掉应用再打开，还能调出可验的条码吗？下面两款竞品都是虚构的。做[竞品分析](../../principles/competitive-analysis/README.zh-CN.md)时，用测试票核对每种方案需要提前做哪些准备。
 
 | 方案 | 观众提前要做什么 | 容易漏掉什么 |
 | --- | --- | --- |

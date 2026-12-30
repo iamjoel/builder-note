@@ -22,32 +22,34 @@
   <tr>
     <td width="600" align="left" valign="top">
       <a name="界定问题"></a>
+      <a name="发现需求"></a>
       <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
-      <strong>界定问题</strong>
-      <p>谁想做成什么事，现在靠什么办法？</p>
-      <a href="docs/principles/user-tasks/README.zh-CN.md">用户任务</a> · <a href="docs/principles/audience-segmentation/README.zh-CN.md">用户分群</a> · <a href="docs/principles/alternatives/README.zh-CN.md">替代方案</a>
+      <strong>发现需求</strong>
+      <p>谁想做成什么事？遇到了什么困难？还有哪些期望？</p>
+      <a href="docs/principles/user-tasks/README.zh-CN.md">用户任务</a> · <a href="docs/principles/audience-segmentation/README.zh-CN.md">用户分群</a> · <a href="docs/principles/pain-points/README.zh-CN.md">痛点</a> · <a href="docs/principles/unmet-needs/README.zh-CN.md">未满足的需求</a>
     </td>
     <td width="600" align="left" valign="top">
       <a name="收集证据"></a>
       <img src="docs/principles/behavioral-interviews/assets/cover.svg" width="104" alt=""><br>
       <strong>收集证据</strong>
-      <p>听人讲上次的经历，再看他实际怎么做。</p>
-      <a href="docs/principles/behavioral-interviews/README.zh-CN.md">行为访谈</a> · <a href="docs/principles/task-observation/README.zh-CN.md">任务观察</a> · <a href="docs/principles/sampling-bias/README.zh-CN.md">抽样偏差</a>
+      <p>用户怎么说？实际怎么做？还有谁没被问到？</p>
+      <a href="docs/principles/behavioral-interviews/README.zh-CN.md">行为访谈</a> · <a href="docs/principles/task-observation/README.zh-CN.md">任务观察</a> · <a href="docs/principles/surveys/README.zh-CN.md">问卷调查</a> · <a href="docs/principles/sampling-bias/README.zh-CN.md">抽样偏差</a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="left" valign="top">
       <a name="核实证据"></a>
+      <a name="分析需求"></a>
       <img src="docs/principles/cross-checking/assets/cover.svg" width="104" alt=""><br>
-      <strong>核实证据</strong>
-      <p>不同来源说法一致吗？还有什么解释？</p>
-      <a href="docs/principles/cross-checking/README.zh-CN.md">交叉验证</a> · <a href="docs/principles/counterexamples/README.zh-CN.md">反例</a> · <a href="docs/principles/alternative-explanations/README.zh-CN.md">其他解释</a>
+      <strong>分析需求</strong>
+      <p>用户为什么会遇到困难？现有办法还差在哪里？</p>
+      <a href="docs/principles/alternatives/README.zh-CN.md">替代方案</a> · <a href="docs/principles/competitive-analysis/README.zh-CN.md">竞品分析</a> · <a href="docs/principles/cross-checking/README.zh-CN.md">交叉验证</a> · <a href="docs/principles/counterexamples/README.zh-CN.md">反例</a> · <a href="docs/principles/alternative-explanations/README.zh-CN.md">其他解释</a>
     </td>
     <td width="50%" align="left" valign="top">
       <a name="验证判断"></a>
       <img src="docs/principles/testable-hypotheses/assets/cover.svg" width="104" alt=""><br>
       <strong>验证判断</strong>
-      <p>什么结果会让你改变原来的决定？</p>
+      <p>这个需求确实存在吗？值得投入吗？什么结果会让你改变判断？</p>
       <a href="docs/principles/testable-hypotheses/README.zh-CN.md">可检验的假设</a> · <a href="docs/principles/control-groups/README.zh-CN.md">对照组</a> · <a href="docs/principles/decision-thresholds/README.zh-CN.md">决策门槛</a>
     </td>
   </tr>
@@ -391,7 +393,7 @@
 ## 全部内容
 
 - **01 原则**
-  - **[调研](#调研)** [界定问题](#界定问题) · [收集证据](#收集证据) · [核实证据](#核实证据) · [验证判断](#验证判断)
+  - **[调研](#调研)** [发现需求](#发现需求) · [收集证据](#收集证据) · [分析需求](#分析需求) · [验证判断](#验证判断)
   - **[创作](#创作)** [吸引注意](#吸引注意) · [易于查找](#易于查找) · [易于理解](#易于理解) · [易于行动](#易于行动)
   - **[增长](#增长)** [明确价值](#明确价值) · [触达用户](#触达用户) · [改善转化](#改善转化) · [持续受益](#持续受益)
 - **02 实践**
