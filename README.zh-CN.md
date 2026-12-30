@@ -41,7 +41,7 @@
       <strong>容易理解</strong>
       <p>看懂含义，分清信息之间的关系。</p>
       <strong>通用</strong> <a href="docs/principles/concision/README.zh-CN.md">简洁</a> · <a href="docs/principles/specificity/README.zh-CN.md">具体化</a> · <a href="docs/principles/consistency/README.zh-CN.md">一致性</a><br>
-      <strong>视觉</strong> <a href="docs/principles/proximity/README.zh-CN.md">接近律</a> · <a href="docs/principles/typography/README.zh-CN.md">字体排印</a> · <a href="docs/principles/text-contrast/README.zh-CN.md">文字对比度</a> · <a href="docs/principles/non-color-cues/README.zh-CN.md">颜色以外的提示</a><br>
+      <strong>视觉</strong> <a href="docs/principles/proximity/README.zh-CN.md">接近律</a> · <a href="docs/principles/depth/README.zh-CN.md">空间层次</a> · <a href="docs/principles/typography/README.zh-CN.md">字体排印</a> · <a href="docs/principles/text-contrast/README.zh-CN.md">文字对比度</a> · <a href="docs/principles/non-color-cues/README.zh-CN.md">颜色以外的提示</a><br>
       <strong>交互</strong> <a href="docs/principles/spatial-continuity/README.zh-CN.md">空间连续性</a> · <a href="docs/principles/easing/README.zh-CN.md">缓动</a><br>
       <strong>文字</strong> <a href="docs/principles/conversational-writing/README.zh-CN.md">口语化</a> · <a href="docs/principles/short-sentences/README.zh-CN.md">短句</a> · <a href="docs/principles/analogy/README.zh-CN.md">类比</a> · <a href="docs/principles/plain-language/README.zh-CN.md">避免术语</a>
     </td>

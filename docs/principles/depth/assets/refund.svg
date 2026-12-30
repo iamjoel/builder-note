@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">A dimmed seat map puts the refund dialog for seat A2 in front</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="frame" d="M54 81 Q237 79 426 81 Q448 80 448 103 L447 349 Q447 369 426 369 Q247 371 54 369 Q33 369 33 348 L32 102 Q32 81 54 81Z"/>
+      <g id="seat">
+        <path d="M-19 8 L-20 -9 Q-21 -18 -13 -19 Q0 -20 13 -19 Q20 -19 20 -12 L19 8" fill="#fffef9"/>
+        <path d="M-23 3 L-23 11 Q-23 19 -16 19 L16 19 Q23 19 23 11 V3 M-17 8 Q0 6 17 8"/>
+      </g>
+      <g id="row">
+        <use xlink:href="#seat" x="79"/>
+        <use xlink:href="#seat" x="143"/>
+        <use xlink:href="#seat" x="207"/>
+        <use xlink:href="#seat" x="272"/>
+        <use xlink:href="#seat" x="337"/>
+        <use xlink:href="#seat" x="401"/>
+      </g>
+      <g id="map">
+        <use xlink:href="#frame" fill="#fffef9"/>
+        <use xlink:href="#row" y="121"/>
+        <use xlink:href="#row" y="190"/>
+        <use xlink:href="#row" y="260"/>
+        <use xlink:href="#row" y="329"/>
+      </g>
+      <g id="dialog">
+        <path d="M133 124 Q239 122 347 124 Q362 124 362 141 L361 308 Q362 326 345 326 Q240 327 134 326 Q118 326 118 309 L117 140 Q117 124 133 124Z" fill="#fffef9" stroke-width="5"/>
+        <path d="M161 204 H190 C230 204 229 169 194 169 H160 M175 154 L159 169 L175 184" stroke-width="7"/>
+        <path d="M241 204 L257 159 L274 204 M247 189 H268 M287 169 C294 150 325 160 315 176 Q309 188 287 204 H319" stroke-width="7"/>
+        <path d="M120 229 Q240 228 359 229" stroke="#dfd6c9"/>
+        <path d="M153 248 Q185 247 215 248 Q225 248 225 258 V296 Q225 306 215 306 H152 Q143 306 143 296 V258 Q143 248 153 248Z"/>
+        <path d="M264 248 Q294 247 326 248 Q336 248 336 258 V296 Q336 306 326 306 H264 Q254 306 254 296 V258 Q254 248 264 248Z" fill="#ffd354"/>
+        <path d="M172 266 L195 289 M195 266 L172 289 M278 277 L290 289 L312 264" stroke-width="7"/>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#map"/>
+      <use xlink:href="#dialog"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#map"/>
+      <use xlink:href="#frame" fill="#25252a" fill-opacity=".62"/>
+      <use xlink:href="#dialog"/>
+    </g>
+  </g>
+</svg>

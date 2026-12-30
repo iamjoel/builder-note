@@ -41,7 +41,7 @@ English · [简体中文](README.zh-CN.md)
       <strong>Easy to Understand</strong>
       <p>Make the meaning and connections clear.</p>
       <strong>General</strong> <a href="docs/principles/concision/README.md">Concision</a> · <a href="docs/principles/specificity/README.md">Specificity</a> · <a href="docs/principles/consistency/README.md">Consistency</a><br>
-      <strong>Visual</strong> <a href="docs/principles/proximity/README.md">Proximity</a> · <a href="docs/principles/typography/README.md">Typography</a> · <a href="docs/principles/text-contrast/README.md">Text Contrast</a> · <a href="docs/principles/non-color-cues/README.md">Non-Color Cues</a><br>
+      <strong>Visual</strong> <a href="docs/principles/proximity/README.md">Proximity</a> · <a href="docs/principles/depth/README.md">Depth</a> · <a href="docs/principles/typography/README.md">Typography</a> · <a href="docs/principles/text-contrast/README.md">Text Contrast</a> · <a href="docs/principles/non-color-cues/README.md">Non-Color Cues</a><br>
       <strong>Interaction</strong> <a href="docs/principles/spatial-continuity/README.md">Spatial Continuity</a> · <a href="docs/principles/easing/README.md">Easing</a><br>
       <strong>Writing</strong> <a href="docs/principles/conversational-writing/README.md">Conversational Writing</a> · <a href="docs/principles/short-sentences/README.md">Short Sentences</a> · <a href="docs/principles/analogy/README.md">Analogy</a> · <a href="docs/principles/plain-language/README.md">Plain Language</a>
     </td>

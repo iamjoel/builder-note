@@ -18,7 +18,7 @@
 
 每张票的预算是 180 元。怎样认出[分散在几排里的同价座位](../similarity/README.zh-CN.md)？选完两张，再看订单。现在最想确认的是[一共要付多少钱](../visual-hierarchy/README.zh-CN.md#核对总价)。
 
-能一眼看到[付款入口，也能找到改座按钮](../visual-hierarchy/README.zh-CN.md#区分主次操作)吗？
+能一眼看到[付款入口，也能找到改座按钮](../visual-hierarchy/README.zh-CN.md#区分主次操作)吗？买完票后再试一次退票。确认框弹出时，看得出[现在能在哪一层操作](../depth/README.zh-CN.md#退票确认框)吗？
 
 ## 试给别人看
 

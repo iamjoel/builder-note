@@ -18,7 +18,7 @@ You recognize the cat at the piano on the poster. Once you’ve decided to go, t
 
 You can spend ¥180 per ticket. Can you pick out [seats at that price across several rows](../similarity/README.md)? Once you’ve chosen two, look at the order. Now you want to know [how much you’ll pay in total](../visual-hierarchy/README.md#check-the-total).
 
-Can you spot [Pay and still find Edit](../visual-hierarchy/README.md#distinguish-primary-and-secondary-actions)?
+Can you spot [Pay and still find Edit](../visual-hierarchy/README.md#distinguish-primary-and-secondary-actions)? Later, if you request a refund, can you tell [which layer takes input](../depth/README.md#the-refund-dialog) when the confirmation opens?
 
 ## Try it with someone else
 
