@@ -2,9 +2,7 @@
 
 # Builder Note
 
-**我写这些笔记，是为了在用 AI 创作时，更准确地判断作品好在哪里、还能怎么改。**
-
-我用设计和写作中的实际问题串起一个个知识点，再对照优秀作品，琢磨每个选择为什么有效。
+**我写这些笔记，**&#x662F;为了总结一些方法，高效的产生高质量的内容。
 
 [English](README.md) · 简体中文 · [全部内容](#全部内容)
 
@@ -12,53 +10,79 @@
 
 **让用户以最小的心智成本完成任务。**
 
-<img align="right" src="docs/principles/contrast/assets/cover.svg" width="94" alt="">
-
-### 容易找到
-
-一眼找到当前需要的信息。
-
-[信息架构](docs/principles/information-architecture/README.zh-CN.md) · [视觉层级](docs/principles/visual-hierarchy/README.zh-CN.md) · [尺度](docs/principles/scale/README.zh-CN.md) · [对比](docs/principles/contrast/README.zh-CN.md) · [平衡](docs/principles/balance/README.zh-CN.md)
-
-<img align="right" src="docs/principles/proximity/assets/cover.svg" width="94" alt="">
-
-### 容易理解
-
-看懂含义，分清信息的关系。
-
-[接近律](docs/principles/proximity/README.zh-CN.md) · [相似律](docs/principles/similarity/README.zh-CN.md) · [对齐](docs/principles/alignment/README.zh-CN.md) · [字体排印](docs/principles/typography/README.zh-CN.md) · [文字对比度](docs/principles/text-contrast/README.zh-CN.md) · [颜色以外的提示](docs/principles/non-color-cues/README.zh-CN.md)
-
-<img align="right" src="docs/principles/information-grouping/assets/cover.svg" width="94" alt="">
-
-### 容易决策
-
-减少比较、记忆和计算的负担。
-
-[信息分组](docs/principles/information-grouping/README.zh-CN.md) · [渐进披露](docs/principles/progressive-disclosure/README.zh-CN.md) · [合理默认值](docs/principles/defaults/README.zh-CN.md) · [识别优于回忆](docs/principles/recognition-over-recall/README.zh-CN.md)
-
-<img align="right" src="docs/principles/consistency/assets/cover.svg" width="94" alt="">
-
-### 容易操作
-
-看得出怎么做，也能轻松上手。
-
-[一致性](docs/principles/consistency/README.zh-CN.md) · [构图](docs/principles/composition/README.zh-CN.md) · [可供性](docs/principles/affordances/README.zh-CN.md) · [操作目标](docs/principles/target-size/README.zh-CN.md) · [直接操作](docs/principles/direct-manipulation/README.zh-CN.md)
-
-<img align="right" src="docs/principles/progress-indicators/assets/cover.svg" width="94" alt="">
-
-### 结果明确
-
-知道操作结果和当前进度。
-
-[即时反馈](docs/principles/immediate-feedback/README.zh-CN.md) · [空间连续性](docs/principles/spatial-continuity/README.zh-CN.md) · [缓动](docs/principles/easing/README.zh-CN.md) · [状态可见性](docs/principles/system-status/README.zh-CN.md) · [进度提示](docs/principles/progress-indicators/README.zh-CN.md)
-
-<img align="right" src="docs/principles/reversible-actions/assets/cover.svg" width="94" alt="">
-
-### 容易纠正
-
-提前发现疏忽，出错后也能继续。
-
-[可逆操作](docs/principles/reversible-actions/README.zh-CN.md) · [错误预防](docs/principles/error-prevention/README.zh-CN.md) · [输入约束](docs/principles/input-constraints/README.zh-CN.md) · [错误提示](docs/principles/error-messages/README.zh-CN.md)
+<table>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a name="容易找到"></a>
+      <img src="docs/principles/contrast/assets/cover.svg" width="104" alt=""><br>
+      <strong>容易找到</strong>
+      <p>一眼找到当前需要的信息。</p>
+      <a href="docs/principles/information-architecture/README.zh-CN.md">信息架构</a> ·
+      <a href="docs/principles/visual-hierarchy/README.zh-CN.md">视觉层级</a> ·
+      <a href="docs/principles/scale/README.zh-CN.md">尺度</a> ·
+      <a href="docs/principles/contrast/README.zh-CN.md">对比</a> ·
+      <a href="docs/principles/balance/README.zh-CN.md">平衡</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a name="容易理解"></a>
+      <img src="docs/principles/proximity/assets/cover.svg" width="104" alt=""><br>
+      <strong>容易理解</strong>
+      <p>看懂含义，分清信息的关系。</p>
+      <a href="docs/principles/proximity/README.zh-CN.md">接近律</a> ·
+      <a href="docs/principles/similarity/README.zh-CN.md">相似律</a> ·
+      <a href="docs/principles/alignment/README.zh-CN.md">对齐</a> ·
+      <a href="docs/principles/typography/README.zh-CN.md">字体排印</a> ·
+      <a href="docs/principles/text-contrast/README.zh-CN.md">文字对比度</a> ·
+      <a href="docs/principles/non-color-cues/README.zh-CN.md">颜色以外的提示</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a name="容易决策"></a>
+      <img src="docs/principles/information-grouping/assets/cover.svg" width="104" alt=""><br>
+      <strong>容易决策</strong>
+      <p>减少比较、记忆和计算的负担。</p>
+      <a href="docs/principles/information-grouping/README.zh-CN.md">信息分组</a> ·
+      <a href="docs/principles/progressive-disclosure/README.zh-CN.md">渐进披露</a> ·
+      <a href="docs/principles/defaults/README.zh-CN.md">合理默认值</a> ·
+      <a href="docs/principles/recognition-over-recall/README.zh-CN.md">识别优于回忆</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a name="容易操作"></a>
+      <img src="docs/principles/consistency/assets/cover.svg" width="104" alt=""><br>
+      <strong>容易操作</strong>
+      <p>看得出怎么做，也能轻松上手。</p>
+      <a href="docs/principles/consistency/README.zh-CN.md">一致性</a> ·
+      <a href="docs/principles/composition/README.zh-CN.md">构图</a> ·
+      <a href="docs/principles/affordances/README.zh-CN.md">可供性</a> ·
+      <a href="docs/principles/target-size/README.zh-CN.md">操作目标</a> ·
+      <a href="docs/principles/direct-manipulation/README.zh-CN.md">直接操作</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a name="结果明确"></a>
+      <img src="docs/principles/progress-indicators/assets/cover.svg" width="104" alt=""><br>
+      <strong>结果明确</strong>
+      <p>知道操作结果和当前进度。</p>
+      <a href="docs/principles/immediate-feedback/README.zh-CN.md">即时反馈</a> ·
+      <a href="docs/principles/spatial-continuity/README.zh-CN.md">空间连续性</a> ·
+      <a href="docs/principles/easing/README.zh-CN.md">缓动</a> ·
+      <a href="docs/principles/system-status/README.zh-CN.md">状态可见性</a> ·
+      <a href="docs/principles/progress-indicators/README.zh-CN.md">进度提示</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a name="容易纠正"></a>
+      <img src="docs/principles/reversible-actions/assets/cover.svg" width="104" alt=""><br>
+      <strong>容易纠正</strong>
+      <p>提前发现疏忽，出错后也能继续。</p>
+      <a href="docs/principles/reversible-actions/README.zh-CN.md">可逆操作</a> ·
+      <a href="docs/principles/error-prevention/README.zh-CN.md">错误预防</a> ·
+      <a href="docs/principles/input-constraints/README.zh-CN.md">输入约束</a> ·
+      <a href="docs/principles/error-messages/README.zh-CN.md">错误提示</a>
+    </td>
+  </tr>
+</table>
 
 ### 主题
 

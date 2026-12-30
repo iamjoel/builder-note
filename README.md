@@ -2,9 +2,7 @@
 
 # Builder Note
 
-**I write these notes to get better at judging what works and what to improve when I create with AI.**
-
-I use practical questions about design and writing to connect individual concepts, then study examples I admire to understand why particular choices work.
+**I write these notes** to collect practical ways to create high-quality content efficiently.
 
 English · [简体中文](README.zh-CN.md) · [Browse all](#all-notes-and-resources)
 
@@ -12,53 +10,79 @@ English · [简体中文](README.zh-CN.md) · [Browse all](#all-notes-and-resour
 
 **Help people do what they came to do with as little mental effort as possible.**
 
-<img align="right" src="docs/principles/contrast/assets/cover.svg" width="94" alt="">
-
-### Easy to Find
-
-Help people spot the information they need for the task at hand.
-
-[Information Architecture](docs/principles/information-architecture/README.md) · [Visual Hierarchy](docs/principles/visual-hierarchy/README.md) · [Scale](docs/principles/scale/README.md) · [Contrast](docs/principles/contrast/README.md) · [Balance](docs/principles/balance/README.md)
-
-<img align="right" src="docs/principles/proximity/assets/cover.svg" width="94" alt="">
-
-### Easy to Understand
-
-Make each detail legible and show which details belong together.
-
-[Proximity](docs/principles/proximity/README.md) · [Similarity](docs/principles/similarity/README.md) · [Alignment](docs/principles/alignment/README.md) · [Typography](docs/principles/typography/README.md) · [Text Contrast](docs/principles/text-contrast/README.md) · [Non-Color Cues](docs/principles/non-color-cues/README.md)
-
-<img align="right" src="docs/principles/information-grouping/assets/cover.svg" width="94" alt="">
-
-### Easy to Decide
-
-Put the options side by side so people have less to remember and calculate.
-
-[Information Grouping](docs/principles/information-grouping/README.md) · [Progressive Disclosure](docs/principles/progressive-disclosure/README.md) · [Sensible Defaults](docs/principles/defaults/README.md) · [Recognition over Recall](docs/principles/recognition-over-recall/README.md)
-
-<img align="right" src="docs/principles/consistency/assets/cover.svg" width="94" alt="">
-
-### Easy to Use
-
-Make the next action easy to discover and carry out.
-
-[Consistency](docs/principles/consistency/README.md) · [Composition](docs/principles/composition/README.md) · [Affordances](docs/principles/affordances/README.md) · [Interaction Targets](docs/principles/target-size/README.md) · [Direct Manipulation](docs/principles/direct-manipulation/README.md)
-
-<img align="right" src="docs/principles/progress-indicators/assets/cover.svg" width="94" alt="">
-
-### Clear Results
-
-Show what changed after each action and how far the task has progressed.
-
-[Immediate Feedback](docs/principles/immediate-feedback/README.md) · [Spatial Continuity](docs/principles/spatial-continuity/README.md) · [Easing](docs/principles/easing/README.md) · [Visibility of System Status](docs/principles/system-status/README.md) · [Progress Indicators](docs/principles/progress-indicators/README.md)
-
-<img align="right" src="docs/principles/reversible-actions/assets/cover.svg" width="94" alt="">
-
-### Easy to Correct
-
-Help people catch mistakes early and recover without starting over.
-
-[Reversible Actions](docs/principles/reversible-actions/README.md) · [Error Prevention](docs/principles/error-prevention/README.md) · [Input Constraints](docs/principles/input-constraints/README.md) · [Error Messages](docs/principles/error-messages/README.md)
+<table>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a name="easy-to-find"></a>
+      <img src="docs/principles/contrast/assets/cover.svg" width="104" alt=""><br>
+      <strong>Easy to Find</strong>
+      <p>Help people spot the information they need for the task at hand.</p>
+      <a href="docs/principles/information-architecture/README.md">Information Architecture</a> ·
+      <a href="docs/principles/visual-hierarchy/README.md">Visual Hierarchy</a> ·
+      <a href="docs/principles/scale/README.md">Scale</a> ·
+      <a href="docs/principles/contrast/README.md">Contrast</a> ·
+      <a href="docs/principles/balance/README.md">Balance</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a name="easy-to-understand"></a>
+      <img src="docs/principles/proximity/assets/cover.svg" width="104" alt=""><br>
+      <strong>Easy to Understand</strong>
+      <p>Make each detail legible and show which details belong together.</p>
+      <a href="docs/principles/proximity/README.md">Proximity</a> ·
+      <a href="docs/principles/similarity/README.md">Similarity</a> ·
+      <a href="docs/principles/alignment/README.md">Alignment</a> ·
+      <a href="docs/principles/typography/README.md">Typography</a> ·
+      <a href="docs/principles/text-contrast/README.md">Text Contrast</a> ·
+      <a href="docs/principles/non-color-cues/README.md">Non-Color Cues</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a name="easy-to-decide"></a>
+      <img src="docs/principles/information-grouping/assets/cover.svg" width="104" alt=""><br>
+      <strong>Easy to Decide</strong>
+      <p>Put the options side by side so people have less to remember and calculate.</p>
+      <a href="docs/principles/information-grouping/README.md">Information Grouping</a> ·
+      <a href="docs/principles/progressive-disclosure/README.md">Progressive Disclosure</a> ·
+      <a href="docs/principles/defaults/README.md">Sensible Defaults</a> ·
+      <a href="docs/principles/recognition-over-recall/README.md">Recognition over Recall</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a name="easy-to-use"></a>
+      <img src="docs/principles/consistency/assets/cover.svg" width="104" alt=""><br>
+      <strong>Easy to Use</strong>
+      <p>Make the next action easy to discover and carry out.</p>
+      <a href="docs/principles/consistency/README.md">Consistency</a> ·
+      <a href="docs/principles/composition/README.md">Composition</a> ·
+      <a href="docs/principles/affordances/README.md">Affordances</a> ·
+      <a href="docs/principles/target-size/README.md">Interaction Targets</a> ·
+      <a href="docs/principles/direct-manipulation/README.md">Direct Manipulation</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a name="clear-results"></a>
+      <img src="docs/principles/progress-indicators/assets/cover.svg" width="104" alt=""><br>
+      <strong>Clear Results</strong>
+      <p>Show what changed after each action and how far the task has progressed.</p>
+      <a href="docs/principles/immediate-feedback/README.md">Immediate Feedback</a> ·
+      <a href="docs/principles/spatial-continuity/README.md">Spatial Continuity</a> ·
+      <a href="docs/principles/easing/README.md">Easing</a> ·
+      <a href="docs/principles/system-status/README.md">Visibility of System Status</a> ·
+      <a href="docs/principles/progress-indicators/README.md">Progress Indicators</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a name="easy-to-correct"></a>
+      <img src="docs/principles/reversible-actions/assets/cover.svg" width="104" alt=""><br>
+      <strong>Easy to Correct</strong>
+      <p>Help people catch mistakes early and recover without starting over.</p>
+      <a href="docs/principles/reversible-actions/README.md">Reversible Actions</a> ·
+      <a href="docs/principles/error-prevention/README.md">Error Prevention</a> ·
+      <a href="docs/principles/input-constraints/README.md">Input Constraints</a> ·
+      <a href="docs/principles/error-messages/README.md">Error Messages</a>
+    </td>
+  </tr>
+</table>
 
 ### Topics
 
