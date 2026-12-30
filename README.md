@@ -14,7 +14,7 @@ English · [简体中文](README.zh-CN.md)
 
 ### Cognition and Communication
 
-**Help people do what they came to do with as little mental effort as possible.**
+Help people do what they came to do with **as little mental effort as possible**.
 
 <!-- The first row gives both columns room to grow in Markdown renderers that size tables to their content. The remaining rows keep the split at 50%. -->
 <table width="100%">
