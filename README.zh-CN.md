@@ -9,7 +9,7 @@
 
 关于如何[**从用户需求出发**](#01-调研)，[**创作好内容**](#02-创作)，[**实现持续增长**](#03-增长)。
 
-![调研发现需求，创作把想法变成作品，增长让更多人受益。用户的反馈又为下一轮调研提供线索。](assets/index/flywheel.svg)
+![通过调研挖掘需求，创作把想法变成作品，增长让更多人受益。用户的反馈又为下一轮调研提供线索。](assets/index/flywheel.svg)
 
 ## 01 调研
 
@@ -20,10 +20,10 @@
 <table width="100%">
   <tr>
     <td width="600" align="left" valign="top">
-      <a name="发现需求"></a>
+      <a name="挖掘需求"></a>
       <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
-      <strong>发现需求</strong>
-      <p>谁想做成什么事？遇到了什么困难？还有哪些期望？</p>
+      <strong>挖掘需求</strong>
+      <p>翻看求助记录和用户评论。用户想做成什么事？常卡在哪一步？</p>
       <a href="docs/principles/user-tasks/README.zh-CN.md">用户任务</a> · <a href="docs/principles/audience-segmentation/README.zh-CN.md">用户分群</a> · <a href="docs/principles/pain-points/README.zh-CN.md">痛点</a> · <a href="docs/principles/unmet-needs/README.zh-CN.md">未满足的需求</a>
     </td>
     <td width="600" align="left" valign="top">
@@ -382,7 +382,7 @@
 ## 全部内容
 
 - **[01 调研](#01-调研)**
-  - **原则** [发现需求](#发现需求) · [收集证据](#收集证据) · [分析需求](#分析需求) · [验证判断](#验证判断)
+  - **原则** [挖掘需求](#挖掘需求) · [收集证据](#收集证据) · [分析需求](#分析需求) · [验证判断](#验证判断)
   - **[实践](#调研实践)** [市场调研](docs/practice/research/README.zh-CN.md)
 - **[02 创作](#02-创作)**
   - **原则** [吸引注意](#吸引注意) · [易于查找](#易于查找) · [易于理解](#易于理解) · [易于行动](#易于行动)

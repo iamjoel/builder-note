@@ -9,7 +9,7 @@
 
 How to [**start with user needs**](#01-research), [**create great content**](#02-creation), and [**sustain growth**](#03-growth).
 
-![Research reveals needs. Creation turns ideas into work people can use. Growth helps more people benefit, and their feedback guides the next round of research.](assets/index/flywheel.svg)
+![Research uncovers user needs. Creation turns ideas into work people can use. Growth helps more people benefit, and their feedback guides the next round of research.](assets/index/flywheel.svg)
 
 ## 01 Research
 
@@ -20,10 +20,10 @@ Understand what people need and find **a problem worth solving**.
 <table width="100%">
   <tr>
     <td width="600" align="left" valign="top">
-      <a name="discover-user-needs"></a>
+      <a name="uncover-user-needs"></a>
       <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
-      <strong>Discover User Needs</strong>
-      <p>What are people trying to do? Where do they struggle? What else do they want?</p>
+      <strong>Uncover User Needs</strong>
+      <p>Look through support requests and user reviews. What are people trying to do? Where do they keep getting stuck?</p>
       <a href="docs/principles/user-tasks/README.md">User Tasks</a> · <a href="docs/principles/audience-segmentation/README.md">Audience Segmentation</a> · <a href="docs/principles/pain-points/README.md">Pain Points</a> · <a href="docs/principles/unmet-needs/README.md">Unmet Needs</a>
     </td>
     <td width="600" align="left" valign="top">
@@ -388,7 +388,7 @@ Explore [galleries](#galleries) and [cases](#cases) to see how creators make dec
 ## All notes and resources
 
 - **[01 Research](#01-research)**
-  - **Principles** [Discover User Needs](#discover-user-needs) · [Gather Evidence](#gather-evidence) · [Analyze User Needs](#analyze-user-needs) · [Test a Hypothesis](#test-a-hypothesis)
+  - **Principles** [Uncover User Needs](#uncover-user-needs) · [Gather Evidence](#gather-evidence) · [Analyze User Needs](#analyze-user-needs) · [Test a Hypothesis](#test-a-hypothesis)
   - **[Practice](#research-practice)** [Market Research](docs/practice/research/README.md)
 - **[02 Creation](#02-creation)**
   - **Principles** [Attract Attention](#attract-attention) · [Easy to Find](#easy-to-find) · [Easy to Understand](#easy-to-understand) · [Easy to Act](#easy-to-act)
