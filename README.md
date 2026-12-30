@@ -6,7 +6,7 @@
 
 English · [简体中文](README.zh-CN.md)
 
-[Principles](#01-principles) · [Practice](#02-practice) · [Aesthetics](#03-aesthetics) · [Cases](#04-cases) · [Resources](#05-resources-and-tools)
+[Principles](#01-principles) · [Practice](#02-practice) · [Cases](#03-cases) · [Resources](#04-resources-and-tools)
 
 ## 01 Principles
 
@@ -68,13 +68,14 @@ Turn ideas into work people can **understand and use with ease**.
   <tr>
     <td width="600" align="left" valign="top">
       <a name="attract-attention"></a>
+      <a name="color-and-style"></a>
       <img src="docs/principles/relevance/assets/cover.svg" width="104" alt=""><br>
       <strong>Attract Attention</strong>
       <p>Show people why this matters to them.</p>
       <img align="left" src="assets/index/general.en.svg" alt="General" width="76" height="24">
       <ul><ul><ul><a href="docs/principles/relevance/README.md">Relevance</a>&nbsp;· <a href="docs/principles/curiosity/README.md">Curiosity</a></ul></ul></ul>
       <img align="left" src="assets/index/visual.en.svg" alt="Visual" width="76" height="24">
-      <ul><ul><ul><a href="docs/principles/scale/README.md">Scale</a>&nbsp;· <a href="docs/principles/visual-hierarchy/README.md">Visual Hierarchy</a></ul></ul></ul>
+      <ul><ul><ul><a href="docs/principles/scale/README.md">Scale</a>&nbsp;· <a href="docs/principles/visual-hierarchy/README.md">Visual Hierarchy</a>&nbsp;· <a href="docs/principles/color-properties/README.md">Color Properties</a>&nbsp;· <a href="docs/principles/color-schemes/README.md">Color Schemes</a>&nbsp;· <a href="docs/principles/color-and-mood/README.md">What Do Colors Convey?</a>&nbsp;· <a href="docs/principles/palette-extraction/README.md">Sampling Colors from an Image</a>&nbsp;· <a href="docs/principles/art-direction/README.md">Art Direction</a></ul></ul></ul>
       <img align="left" src="assets/index/interaction.en.svg" alt="Interaction" width="76" height="24">
       <ul><ul><ul><a href="docs/principles/prompt-timing/README.md">Timing a Prompt</a></ul></ul></ul>
       <img align="left" src="assets/index/writing.en.svg" alt="Writing" width="76" height="24">
@@ -133,6 +134,33 @@ Turn ideas into work people can **understand and use with ease**.
   </tr>
 </table>
 </ul>
+
+<a name="03-aesthetics"></a>
+<a name="examples-in-practice"></a>
+<a name="design-exercises"></a>
+
+#### Examples and Exercises
+
+Predict what will change when you adjust one detail, then compare the examples to test your judgment.
+
+<table width="100%">
+  <tr>
+    <td width="600" align="left" valign="top">
+      <img src="docs/aesthetics/color-examples/assets/cover.svg" width="104" alt=""><br>
+      <strong>Visual</strong>
+      <p>Would a blue lighthouse draw the eye as quickly as an orange one?</p>
+      <strong>Gallery</strong> <a href="docs/aesthetics/color-examples/README.md">Color Palettes in Practice</a><br>
+      <strong>Exercises</strong> <a href="docs/aesthetics/color-examples/README.md#2-drawing-attention">Coastal lighthouse</a> · <a href="docs/aesthetics/color-examples/README.md#3-telling-things-apart">Transit map</a>
+    </td>
+    <td width="600" align="left" valign="top">
+      <img src="docs/aesthetics/motion-examples/assets/cover.svg" width="104" alt=""><br>
+      <strong>Interaction</strong>
+      <p>You pressed Send. What would tell you the message arrived?</p>
+      <strong>Gallery</strong> <a href="docs/aesthetics/motion-examples/README.md">Motion Design in Practice</a><br>
+      <strong>Exercises</strong> <a href="docs/aesthetics/motion-examples/README.md#1-feedback">Send button</a> · <a href="docs/aesthetics/motion-examples/README.md#2-state-changes">Upload complete</a>
+    </td>
+  </tr>
+</table>
 
 <a name="value-and-growth"></a>
 
@@ -302,49 +330,9 @@ Predict what will change, then compare your prediction with the simulated result
   </tr>
 </table>
 
-## 03 Aesthetics
+<a name="04-cases"></a>
 
-**Identify what makes a piece work, then change one detail to see what it contributes.**
-
-<table width="100%">
-  <tr>
-    <td width="600" align="left" valign="top">
-      <a name="color-and-style"></a>
-      <img src="docs/principles/color-and-mood/assets/cover.svg" width="104" alt=""><br>
-      <strong>Color and Style</strong>
-      <p>How does a different palette change the mood of a poster?</p>
-      <strong>Basics</strong> <a href="docs/principles/color-properties/README.md">Color Properties</a> · <a href="docs/principles/color-schemes/README.md">Color Schemes</a><br>
-      <strong>Mood</strong> <a href="docs/principles/color-and-mood/README.md">What Do Colors Convey?</a>
-    </td>
-    <td width="600" align="left" valign="top">
-      <img src="docs/principles/art-direction/assets/cover.svg" width="104" alt=""><br>
-      <strong>Stay Recognizable</strong>
-      <p>Which colors and motifs connect a ticket to its poster?</p>
-      <strong>Color</strong> <a href="docs/principles/palette-extraction/README.md">Sampling Colors from an Image</a><br>
-      <strong>Motif</strong> <a href="docs/principles/art-direction/README.md">Art Direction</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="left" valign="top">
-      <a name="examples-in-practice"></a>
-      <a name="design-exercises"></a>
-      <img src="docs/aesthetics/color-examples/assets/cover.svg" width="104" alt=""><br>
-      <strong>Studying Color</strong>
-      <p>Would a blue lighthouse draw the eye as quickly as an orange one?</p>
-      <strong>Gallery</strong> <a href="docs/aesthetics/color-examples/README.md">Color Palettes in Practice</a><br>
-      <strong>Exercise</strong> <a href="docs/aesthetics/color-examples/README.md#2-drawing-attention">Coastal lighthouse</a> · <a href="docs/aesthetics/color-examples/README.md#3-telling-things-apart">Transit map</a>
-    </td>
-    <td width="50%" align="left" valign="top">
-      <img src="docs/aesthetics/motion-examples/assets/cover.svg" width="104" alt=""><br>
-      <strong>Studying Motion</strong>
-      <p>You pressed Send. What would tell you the message arrived?</p>
-      <strong>Gallery</strong> <a href="docs/aesthetics/motion-examples/README.md">Motion Design in Practice</a><br>
-      <strong>Exercise</strong> <a href="docs/aesthetics/motion-examples/README.md#1-feedback">Send button</a> · <a href="docs/aesthetics/motion-examples/README.md#2-state-changes">Upload complete</a>
-    </td>
-  </tr>
-</table>
-
-## 04 Cases
+## 03 Cases
 
 **Trace a choice, the reason behind it, and the evidence for keeping it.**
 
@@ -369,9 +357,9 @@ Predict what will change, then compare your prediction with the simulated result
   </tr>
 </table>
 
-<a name="04-resources-and-tools"></a>
+<a name="05-resources-and-tools"></a>
 
-## 05 Resources and Tools
+## 04 Resources and Tools
 
 **Reuse artwork and tools to save time for decisions that need judgment.**
 
@@ -398,14 +386,12 @@ Predict what will change, then compare your prediction with the simulated result
 
 - **01 Principles**
   - **[Research](#research)** [Discover User Needs](#discover-user-needs) · [Gather Evidence](#gather-evidence) · [Analyze User Needs](#analyze-user-needs) · [Test a Hypothesis](#test-a-hypothesis)
-  - **[Creation](#creation)** [Attract Attention](#attract-attention) · [Easy to Find](#easy-to-find) · [Easy to Understand](#easy-to-understand) · [Easy to Act](#easy-to-act)
+  - **[Creation](#creation)** [Attract Attention](#attract-attention) · [Easy to Find](#easy-to-find) · [Easy to Understand](#easy-to-understand) · [Easy to Act](#easy-to-act) · [Examples and Exercises](#examples-and-exercises)
   - **[Growth](#growth)** [Define the Benefit](#define-the-benefit) · [Reach the Audience](#reach-the-audience) · [Improve Conversion](#improve-conversion) · [Check Lasting Value](#check-lasting-value)
 - **02 Practice**
   - [Market Research](docs/practice/research/README.md) · [Content Planning](docs/practice/planning/README.md) · [Content Creation](docs/practice/creation/README.md) · [Distribution and Operations](docs/practice/operations/README.md) · [Analysis and Iteration](docs/practice/analytics/README.md)
   - [Getting started](#getting-started) · [Browse by topic](#browse-by-topic) · [Design reviews](#design-reviews)
-- **03 Aesthetics**
-  - [Color and Style](#color-and-style) · [Examples in Practice](#examples-in-practice) · [Design exercises](#design-exercises)
-- **04 Cases**
+- **03 Cases**
   - [How 37signals Writes](docs/aesthetics/37signals-writing.md) · [Redesigning a Ticket Checkout](docs/aesthetics/checkout-redesign/README.md) · [Reviewing a Ticket Reminder](docs/cases/ticket-saving/README.md)
-- **05 Resources and Tools**
+- **04 Resources and Tools**
   - [Illustration catalog](assets/illustrations/README.md) · [Creative Tools](docs/resources/tools.md) · [Reviewing and Improving Interfaces with Impeccable](docs/resources/impeccable.md)

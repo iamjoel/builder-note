@@ -6,7 +6,7 @@
 
 [English](README.md) · 简体中文
 
-[原则](#01-原则) · [实践](#02-实践) · [审美](#03-审美) · [案例](#04-案例) · [资源与工具](#05-资源与工具)
+[原则](#01-原则) · [实践](#02-实践) · [案例](#03-案例) · [资源与工具](#04-资源与工具)
 
 ## 01 原则
 
@@ -67,11 +67,15 @@
   <tr>
     <td width="600" align="left" valign="top">
       <a name="吸引注意"></a>
+      <a name="色彩与风格"></a>
       <img src="docs/principles/relevance/assets/cover.svg" width="104" alt=""><br>
       <strong>吸&#8288;引&#8288;注&#8288;意</strong>&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;&#8288;&emsp;
       <p>让人一眼看出这件事和自己有什么关系。</p>
       <strong>通用</strong>&ensp;<a href="docs/principles/relevance/README.zh-CN.md">相关性</a> · <a href="docs/principles/curiosity/README.zh-CN.md">好奇心</a><br>
       <strong>视觉</strong>&ensp;<a href="docs/principles/scale/README.zh-CN.md">尺度</a> · <a href="docs/principles/visual-hierarchy/README.zh-CN.md">视觉层级</a><br>
+      &emsp;&emsp;&ensp;<a href="docs/principles/color-properties/README.zh-CN.md">颜色的三属性</a> · <a href="docs/principles/color-schemes/README.zh-CN.md">色彩搭配</a><br>
+      &emsp;&emsp;&ensp;<a href="docs/principles/color-and-mood/README.zh-CN.md">颜色给人什么感觉？</a><br>
+      &emsp;&emsp;&ensp;<a href="docs/principles/palette-extraction/README.zh-CN.md">从图片中取色</a> · <a href="docs/principles/art-direction/README.zh-CN.md">艺术指导</a><br>
       <strong>交互</strong>&ensp;<a href="docs/principles/prompt-timing/README.zh-CN.md">提示时机</a><br>
       <strong>文字</strong>&ensp;<a href="docs/principles/headlines/README.zh-CN.md">标题</a> · <a href="docs/principles/benefits/README.zh-CN.md">利益点</a>
     </td>
@@ -126,6 +130,33 @@
       &emsp;&emsp;&ensp;<a href="docs/principles/immediate-feedback/README.zh-CN.md">即时反馈</a> · <a href="docs/principles/reversible-actions/README.zh-CN.md">可逆操作</a> · <a href="docs/principles/input-constraints/README.zh-CN.md">输入约束</a><br>
       <strong>文字</strong>&ensp;<a href="docs/principles/quantification/README.zh-CN.md">量化表达</a> · <a href="docs/principles/addressing-concerns/README.zh-CN.md">消除顾虑</a> · <a href="docs/principles/call-to-action/README.zh-CN.md">行动号召</a><br>
       &emsp;&emsp;&ensp;<a href="docs/principles/verb-first/README.zh-CN.md">动词优先</a> · <a href="docs/principles/instructions/README.zh-CN.md">明确指令</a> · <a href="docs/principles/error-messages/README.zh-CN.md">错误提示</a>
+    </td>
+  </tr>
+</table>
+
+<a name="03-审美"></a>
+<a name="作品赏析"></a>
+<a name="设计拆解与练习"></a>
+
+#### 赏析与练习
+
+改动一个细节会带来什么变化？先做预测，再对照作品检验自己的判断。
+
+<table width="100%">
+  <tr>
+    <td width="600" align="left" valign="top">
+      <img src="docs/aesthetics/color-examples/assets/cover.svg" width="104" alt=""><br>
+      <strong>视觉</strong>
+      <p>把灯塔的橙红色换成蓝色，视线还会先落在那里吗？</p>
+      <strong>赏析</strong> <a href="docs/aesthetics/color-examples/README.zh-CN.md">优秀配色赏析</a><br>
+      <strong>练习</strong> <a href="docs/aesthetics/color-examples/README.zh-CN.md#2-突出重点">海边灯塔</a> · <a href="docs/aesthetics/color-examples/README.zh-CN.md#3-区分信息">地铁换乘图</a>
+    </td>
+    <td width="600" align="left" valign="top">
+      <img src="docs/aesthetics/motion-examples/assets/cover.svg" width="104" alt=""><br>
+      <strong>交互</strong>
+      <p>按钮按下了，怎样才能知道消息已经送达？</p>
+      <strong>赏析</strong> <a href="docs/aesthetics/motion-examples/README.zh-CN.md">优秀动效赏析</a><br>
+      <strong>练习</strong> <a href="docs/aesthetics/motion-examples/README.zh-CN.md#1-操作反馈">发送按钮</a> · <a href="docs/aesthetics/motion-examples/README.zh-CN.md#2-状态变化">上传完成</a>
     </td>
   </tr>
 </table>
@@ -298,49 +329,9 @@
   </tr>
 </table>
 
-## 03 审美
+<a name="04-案例"></a>
 
-**看清作品好在哪里，试着改变一个细节，判断效果为什么不同。**
-
-<table width="100%">
-  <tr>
-    <td width="600" align="left" valign="top">
-      <a name="色彩与风格"></a>
-      <img src="docs/principles/color-and-mood/assets/cover.svg" width="104" alt=""><br>
-      <strong>色彩与风格</strong>
-      <p>同一张海报换一组颜色，气氛会怎样变？</p>
-      <strong>基础</strong> <a href="docs/principles/color-properties/README.zh-CN.md">颜色的三属性</a> · <a href="docs/principles/color-schemes/README.zh-CN.md">色彩搭配</a><br>
-      <strong>感受</strong> <a href="docs/principles/color-and-mood/README.zh-CN.md">颜色给人什么感觉？</a>
-    </td>
-    <td width="600" align="left" valign="top">
-      <img src="docs/principles/art-direction/assets/cover.svg" width="104" alt=""><br>
-      <strong>保持辨识度</strong>
-      <p>从海报到票面，哪些颜色和图案值得保留？</p>
-      <strong>颜色</strong> <a href="docs/principles/palette-extraction/README.zh-CN.md">从图片中取色</a><br>
-      <strong>图案</strong> <a href="docs/principles/art-direction/README.zh-CN.md">艺术指导</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="left" valign="top">
-      <a name="作品赏析"></a>
-      <a name="设计拆解与练习"></a>
-      <img src="docs/aesthetics/color-examples/assets/cover.svg" width="104" alt=""><br>
-      <strong>配色赏析</strong>
-      <p>把灯塔的橙红色换成蓝色，视线还会先落在那里吗？</p>
-      <strong>作品</strong> <a href="docs/aesthetics/color-examples/README.zh-CN.md">优秀配色赏析</a><br>
-      <strong>练习</strong> <a href="docs/aesthetics/color-examples/README.zh-CN.md#2-突出重点">海边灯塔</a> · <a href="docs/aesthetics/color-examples/README.zh-CN.md#3-区分信息">地铁换乘图</a>
-    </td>
-    <td width="50%" align="left" valign="top">
-      <img src="docs/aesthetics/motion-examples/assets/cover.svg" width="104" alt=""><br>
-      <strong>动效赏析</strong>
-      <p>按钮按下了，怎样才能知道消息已经送达？</p>
-      <strong>作品</strong> <a href="docs/aesthetics/motion-examples/README.zh-CN.md">优秀动效赏析</a><br>
-      <strong>练习</strong> <a href="docs/aesthetics/motion-examples/README.zh-CN.md#1-操作反馈">发送按钮</a> · <a href="docs/aesthetics/motion-examples/README.zh-CN.md#2-状态变化">上传完成</a>
-    </td>
-  </tr>
-</table>
-
-## 04 案例
+## 03 案例
 
 **跟着具体的取舍，看看作者为什么这样改，又怎样检验结果。**
 
@@ -365,9 +356,9 @@
   </tr>
 </table>
 
-<a name="04-资源与工具"></a>
+<a name="05-资源与工具"></a>
 
-## 05 资源与工具
+## 04 资源与工具
 
 **复用已有素材和方法，把时间留给需要判断的地方。**
 
@@ -394,14 +385,12 @@
 
 - **01 原则**
   - **[调研](#调研)** [发现需求](#发现需求) · [收集证据](#收集证据) · [分析需求](#分析需求) · [验证判断](#验证判断)
-  - **[创作](#创作)** [吸引注意](#吸引注意) · [易于查找](#易于查找) · [易于理解](#易于理解) · [易于行动](#易于行动)
+  - **[创作](#创作)** [吸引注意](#吸引注意) · [易于查找](#易于查找) · [易于理解](#易于理解) · [易于行动](#易于行动) · [赏析与练习](#赏析与练习)
   - **[增长](#增长)** [明确价值](#明确价值) · [触达用户](#触达用户) · [改善转化](#改善转化) · [持续受益](#持续受益)
 - **02 实践**
   - [市场调研](docs/practice/research/README.zh-CN.md) · [内容策划](docs/practice/planning/README.zh-CN.md) · [内容创作](docs/practice/creation/README.zh-CN.md) · [分发与运营](docs/practice/operations/README.zh-CN.md) · [数据分析与迭代](docs/practice/analytics/README.zh-CN.md)
   - [从零开始](#从零开始) · [按主题学习](#按主题学习) · [设计检查](#设计检查)
-- **03 审美**
-  - [色彩与风格](#色彩与风格) · [作品赏析](#作品赏析) · [设计拆解与练习](#设计拆解与练习)
-- **04 案例**
+- **03 案例**
   - [37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md) · [一步步改造购票确认页](docs/aesthetics/checkout-redesign/README.zh-CN.md) · [存票提醒复盘](docs/cases/ticket-saving/README.zh-CN.md)
-- **05 资源与工具**
+- **04 资源与工具**
   - [插图素材库](assets/illustrations/README.md) · [创作工具](docs/resources/tools.zh-CN.md) · [用 Impeccable 评审和改进界面](docs/resources/impeccable.zh-CN.md)
