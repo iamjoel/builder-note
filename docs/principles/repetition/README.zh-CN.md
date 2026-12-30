@@ -23,8 +23,16 @@
 
 ## 具体应用
 
-| 领域 | 知识点 | 具体做法 |
-| --- | --- | --- |
-| 视觉 | [联想](../association/README.zh-CN.md) | 存外套时把 8 比作雪人，取外套时再提雪人。 |
-| 交互 | [回忆练习](../retrieval-practice/README.zh-CN.md) | 学过接近律后，用一道标题间距题让读者再想一次。 |
-| 文字 | [行动号召](../call-to-action/README.zh-CN.md) | 邮件里说周日还有票，选座链接上再写一次「周日」。 |
+![「重复」的知识地图按视觉、交互、文字分支，图下列出全部 3 种做法。](./assets/applications.svg)
+
+### 视觉
+
+- **[联想](../association/README.zh-CN.md)** · 存外套时把 8 比作雪人，取外套时再提雪人。
+
+### 交互
+
+- **[回忆练习](../retrieval-practice/README.zh-CN.md)** · 学过接近律后，用一道标题间距题让读者再想一次。
+
+### 文字
+
+- **[行动号召](../call-to-action/README.zh-CN.md)** · 邮件里说周日还有票，选座链接上再写一次「周日」。

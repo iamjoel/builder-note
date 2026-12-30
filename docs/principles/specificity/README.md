@@ -27,12 +27,20 @@ Show someone just the labels and ask what they expect to see after tapping each 
 
 ## Applications
 
-| Area | Technique | What to do |
-| --- | --- | --- |
-| Visual | [Non-Color Cues](../non-color-cues/README.md) | Put the section letter inside each colored area of the seat map. |
-| Visual | [Locating Errors](../error-location/README.md) | Put the warning beside the empty email field to pinpoint what needs fixing. |
-| Interaction | [Empty States](../empty-states/README.md) | Show “0 of 2 tickets for Friday” so buyers know both tickets are still in the wallet. |
-| Writing | [Conversational Writing](../conversational-writing/README.md) | Name the person looking for the scarf and give a deadline for the reply. |
-| Writing | [Analogy](../analogy/README.md) | Use a noticeboard and a photo to show which version reflects a new address. |
-| Writing | [Plain Language](../plain-language/README.md) | Describe an unredeemed ticket as one that hasn’t been scanned at the door. |
-| Writing | [Clear Instructions](../instructions/README.md) | End the transfer instructions with the exact status readers should see beside the seat number. |
+![Specificity branches into Visual, Interaction, and Writing. All 7 techniques are linked below.](./assets/applications.svg)
+
+### Visual
+
+- **[Non-Color Cues](../non-color-cues/README.md)** · Put the section letter inside each colored area of the seat map.
+- **[Locating Errors](../error-location/README.md)** · Put the warning beside the empty email field to pinpoint what needs fixing.
+
+### Interaction
+
+- **[Empty States](../empty-states/README.md)** · Show “0 of 2 tickets for Friday” so buyers know both tickets are still in the wallet.
+
+### Writing
+
+- **[Conversational Writing](../conversational-writing/README.md)** · Name the person looking for the scarf and give a deadline for the reply.
+- **[Analogy](../analogy/README.md)** · Use a noticeboard and a photo to show which version reflects a new address.
+- **[Plain Language](../plain-language/README.md)** · Describe an unredeemed ticket as one that hasn’t been scanned at the door.
+- **[Clear Instructions](../instructions/README.md)** · End the transfer instructions with the exact status readers should see beside the seat number.

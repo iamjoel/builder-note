@@ -22,7 +22,12 @@ When an entrance changes, say [which show is affected](../relevance/README.md) r
 
 ## Applications
 
-| Area | Technique | What to do |
-| --- | --- | --- |
-| Interaction | [Retrieval Practice](../retrieval-practice/README.md) | Ask which paragraph the heading belongs with before revealing the answer. |
-| Writing | [Storytelling](../storytelling/README.md) | Show two friends missing each other before revealing how they met the next day. |
+![Curiosity branches into Interaction and Writing. All 2 techniques are linked below.](./assets/applications.svg)
+
+### Interaction
+
+- **[Retrieval Practice](../retrieval-practice/README.md)** · Ask which paragraph the heading belongs with before revealing the answer.
+
+### Writing
+
+- **[Storytelling](../storytelling/README.md)** · Show two friends missing each other before revealing how they met the next day.

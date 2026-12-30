@@ -23,8 +23,16 @@ At the corner, people need directions. Reprinting the entire booking notice woul
 
 ## Applications
 
-| Area | Technique | What to do |
-| --- | --- | --- |
-| Visual | [Association](../association/README.md) | Compare locker 8 to a snowman when dropping off a coat and mention it again at pickup. |
-| Interaction | [Retrieval Practice](../retrieval-practice/README.md) | Revisit proximity with a question about spacing above and below a heading. |
-| Writing | [Calls to Action](../call-to-action/README.md) | Repeat “Sunday” in the seating link after announcing Sunday tickets in the email. |
+![Repetition branches into Visual, Interaction, and Writing. All 3 techniques are linked below.](./assets/applications.svg)
+
+### Visual
+
+- **[Association](../association/README.md)** · Compare locker 8 to a snowman when dropping off a coat and mention it again at pickup.
+
+### Interaction
+
+- **[Retrieval Practice](../retrieval-practice/README.md)** · Revisit proximity with a question about spacing above and below a heading.
+
+### Writing
+
+- **[Calls to Action](../call-to-action/README.md)** · Repeat “Sunday” in the seating link after announcing Sunday tickets in the email.

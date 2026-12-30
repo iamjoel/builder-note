@@ -16,9 +16,17 @@ Open the source and cover your conclusion. Can you calculate the same difference
 
 ## Applications
 
-| Area | Technique | What to do |
-| --- | --- | --- |
-| Visual | [Zero Baselines for Bar Charts](../bar-baselines/README.md) | Start both bars at zero and label each with the number of tickets sold. |
-| Interaction | [Progress Indicators](../progress-indicators/README.md) | Fill a segment only when the phone confirms that a ticket has been saved. |
-| Writing | [Data in Context](../data-context/README.md) | Beside 90%, show that 18 of the 20 respondents would come back. |
-| Writing | [Quantifying a Claim](../quantification/README.md) | Give the walking distance and assumed pace alongside the estimated time. |
+![Facts and Evidence branches into Visual, Interaction, and Writing. All 4 techniques are linked below.](./assets/applications.svg)
+
+### Visual
+
+- **[Zero Baselines for Bar Charts](../bar-baselines/README.md)** · Start both bars at zero and label each with the number of tickets sold.
+
+### Interaction
+
+- **[Progress Indicators](../progress-indicators/README.md)** · Fill a segment only when the phone confirms that a ticket has been saved.
+
+### Writing
+
+- **[Data in Context](../data-context/README.md)** · Beside 90%, show that 18 of the 20 respondents would come back.
+- **[Quantifying a Claim](../quantification/README.md)** · Give the walking distance and assumed pace alongside the estimated time.

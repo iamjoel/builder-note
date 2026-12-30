@@ -16,9 +16,14 @@ Before paying, people can usually [undo a seat selection](../reversible-actions/
 
 ## Applications
 
-| Area | Technique | What to do |
-| --- | --- | --- |
-| Visual | [Locating Errors](../error-location/README.md) | Flag the row with the missing email address before the tickets go out. |
-| Interaction | [Interaction Targets](../target-size/README.md) | Make the whole seat row tappable and check that adjacent targets don’t overlap. |
-| Interaction | [Input Constraints](../input-constraints/README.md) | Disable the plus button at the ticket limit and keep the minus button active. |
-| Interaction | [Reversible Actions](../reversible-actions/README.md) | Let buyers undo just the extra seat before they pay. |
+![Error Prevention branches into Visual and Interaction. All 4 techniques are linked below.](./assets/applications.svg)
+
+### Visual
+
+- **[Locating Errors](../error-location/README.md)** · Flag the row with the missing email address before the tickets go out.
+
+### Interaction
+
+- **[Interaction Targets](../target-size/README.md)** · Make the whole seat row tappable and check that adjacent targets don’t overlap.
+- **[Input Constraints](../input-constraints/README.md)** · Disable the plus button at the ticket limit and keep the minus button active.
+- **[Reversible Actions](../reversible-actions/README.md)** · Let buyers undo just the extra seat before they pay.

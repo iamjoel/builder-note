@@ -16,8 +16,13 @@ Seeing both totals at the point of choice lets you pick digital tickets right aw
 
 ## Applications
 
-| Area | Technique | What to do |
-| --- | --- | --- |
-| Interaction | [Visibility of System Status](../system-status/README.md) | Show the time left beside held seats and mark them as released when the hold expires. |
-| Writing | [Addressing Concerns](../addressing-concerns/README.md) | Explain beside the digital ticket option that offline entry requires saving the ticket in advance. |
-| Writing | [Calls to Action](../call-to-action/README.md) | Put the amount buyers will be charged on the payment button. |
+![Transparency branches into Interaction and Writing. All 3 techniques are linked below.](./assets/applications.svg)
+
+### Interaction
+
+- **[Visibility of System Status](../system-status/README.md)** · Show the time left beside held seats and mark them as released when the hold expires.
+
+### Writing
+
+- **[Addressing Concerns](../addressing-concerns/README.md)** · Explain beside the digital ticket option that offline entry requires saving the ticket in advance.
+- **[Calls to Action](../call-to-action/README.md)** · Put the amount buyers will be charged on the payment button.

@@ -18,9 +18,14 @@ Ask a friend to pick a show with at least two tickets left. If they have to open
 
 ## Applications
 
-| Area | Technique | What to do |
-| --- | --- | --- |
-| Visual | [Visual Hierarchy](../visual-hierarchy/README.md) | Arrange the date, availability, and seat selection button in the order buyers need them. |
-| Visual | [Balance](../balance/README.md) | Keep the date and seat selection together and shrink the dark area around the button. |
-| Visual | [Alignment](../alignment/README.md) | Line up the story title, illustration, and opening paragraph along one left edge. |
-| Writing | [Subheadings](../subheadings/README.md) | Give luggage storage its own entry in the venue guide’s table of contents. |
+![Information Architecture branches into Visual and Writing. All 4 techniques are linked below.](./assets/applications.svg)
+
+### Visual
+
+- **[Visual Hierarchy](../visual-hierarchy/README.md)** · Arrange the date, availability, and seat selection button in the order buyers need them.
+- **[Balance](../balance/README.md)** · Keep the date and seat selection together and shrink the dark area around the button.
+- **[Alignment](../alignment/README.md)** · Line up the story title, illustration, and opening paragraph along one left edge.
+
+### Writing
+
+- **[Subheadings](../subheadings/README.md)** · Give luggage storage its own entry in the venue guide’s table of contents.

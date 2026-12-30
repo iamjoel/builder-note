@@ -54,11 +54,19 @@ The same “Seats” button works for every available show. Giving “Sold out�
 
 ## Applications
 
-| Area | Technique | What to do |
-| --- | --- | --- |
-| Visual | [Typography](../typography/README.md) | Keep hours and minutes together across ticket layouts of different sizes. |
-| Visual | [Non-Color Cues](../non-color-cues/README.md) | Use a check for selected seats on both the map and the order summary. |
-| Visual | [Spacing and Type Scales](../size-scales/README.md) | Keep an 8 px gap within each show and 24 px between shows. |
-| Interaction | [Spatial Continuity](../spatial-continuity/README.md) | Keep the checks on both yellow seats as the map zooms in. |
-| Writing | [Highlighting Keywords](../keywords/README.md) | Highlight the opening time the same way in entry reminders for different shows. |
-| Writing | [Clear Instructions](../instructions/README.md) | Use the button labels “Forward” and “Send” in the ticket transfer instructions. |
+![Consistency branches into Visual, Interaction, and Writing. All 6 techniques are linked below.](./assets/applications.svg)
+
+### Visual
+
+- **[Typography](../typography/README.md)** · Keep hours and minutes together across ticket layouts of different sizes.
+- **[Non-Color Cues](../non-color-cues/README.md)** · Use a check for selected seats on both the map and the order summary.
+- **[Spacing and Type Scales](../size-scales/README.md)** · Keep an 8 px gap within each show and 24 px between shows.
+
+### Interaction
+
+- **[Spatial Continuity](../spatial-continuity/README.md)** · Keep the checks on both yellow seats as the map zooms in.
+
+### Writing
+
+- **[Highlighting Keywords](../keywords/README.md)** · Highlight the opening time the same way in entry reminders for different shows.
+- **[Clear Instructions](../instructions/README.md)** · Use the button labels “Forward” and “Send” in the ticket transfer instructions.

@@ -16,9 +16,14 @@
 
 ## 具体应用
 
-| 领域 | 知识点 | 具体做法 |
-| --- | --- | --- |
-| 视觉 | [错误定位](../error-location/README.zh-CN.md) | 发送电子票前，标出还没填邮箱的那一行。 |
-| 交互 | [操作目标](../target-size/README.zh-CN.md) | 让座号整行可点，检查相邻两行的点击范围是否重叠。 |
-| 交互 | [输入约束](../input-constraints/README.zh-CN.md) | 选到最后一张余票时禁用加号，保留减号。 |
-| 交互 | [可逆操作](../reversible-actions/README.zh-CN.md) | 付款前允许单独取消 A2，让人有机会纠正误选。 |
+![「错误预防」的知识地图按视觉、交互分支，图下列出全部 4 种做法。](./assets/applications.svg)
+
+### 视觉
+
+- **[错误定位](../error-location/README.zh-CN.md)** · 发送电子票前，标出还没填邮箱的那一行。
+
+### 交互
+
+- **[操作目标](../target-size/README.zh-CN.md)** · 让座号整行可点，检查相邻两行的点击范围是否重叠。
+- **[输入约束](../input-constraints/README.zh-CN.md)** · 选到最后一张余票时禁用加号，保留减号。
+- **[可逆操作](../reversible-actions/README.zh-CN.md)** · 付款前允许单独取消 A2，让人有机会纠正误选。

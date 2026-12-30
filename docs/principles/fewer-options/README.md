@@ -16,7 +16,12 @@ If the first ticket already belongs to a specific person, reversing the order mi
 
 ## Applications
 
-| Area | Technique | What to do |
-| --- | --- | --- |
-| Interaction | [Filtering](../filtering/README.md) | Merge identical offers before letting buyers narrow the list by price. |
-| Writing | [Lead with a Verb](../verb-first/README.md) | Start menu labels with verbs so duplicate download actions are easier to spot. |
+![Fewer Options branches into Interaction and Writing. All 2 techniques are linked below.](./assets/applications.svg)
+
+### Interaction
+
+- **[Filtering](../filtering/README.md)** · Merge identical offers before letting buyers narrow the list by price.
+
+### Writing
+
+- **[Lead with a Verb](../verb-first/README.md)** · Start menu labels with verbs so duplicate download actions are easier to spot.

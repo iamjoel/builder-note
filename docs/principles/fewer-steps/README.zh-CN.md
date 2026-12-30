@@ -16,8 +16,13 @@
 
 ## 具体应用
 
-| 领域 | 知识点 | 具体做法 |
-| --- | --- | --- |
-| 视觉 | [构图](../composition/README.zh-CN.md) | 在座位图旁留出显示座号和总价的空间。 |
-| 交互 | [合理默认值](../defaults/README.zh-CN.md) | 把本次搜索的人数带到购票页，仍允许修改。 |
-| 交互 | [直接操作](../direct-manipulation/README.zh-CN.md) | 让人把照片直接拖到目标位置，省去填写序号。 |
+![「减少步骤」的知识地图按视觉、交互分支，图下列出全部 3 种做法。](./assets/applications.svg)
+
+### 视觉
+
+- **[构图](../composition/README.zh-CN.md)** · 在座位图旁留出显示座号和总价的空间。
+
+### 交互
+
+- **[合理默认值](../defaults/README.zh-CN.md)** · 把本次搜索的人数带到购票页，仍允许修改。
+- **[直接操作](../direct-manipulation/README.zh-CN.md)** · 让人把照片直接拖到目标位置，省去填写序号。

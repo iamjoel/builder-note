@@ -38,13 +38,14 @@ In `docs/`, start the body immediately after the title. Omit navigation links ba
 
 ### Linking general principles and their applications
 
-These tables and return links apply to the goals under Cognition and Communication. For methods shared across stages, link to the relevant practice from the method and back to the method where readers use it.
+These maps and return links apply to the goals under Cognition and Communication. For methods shared across stages, link to the relevant practice from the method and back to the method where readers use it.
 
 - **Keep the README organized by goal.** List each concept once under its primary goal and group. Show connections across goals in the notes. A general principle can inform several techniques, and one technique can apply several principles.
-- **End a general principle with “Applications” (具体应用).** Use a table with columns for area, linked technique, and what to do. Group rows by Visual, Interaction, then Writing (视觉、交互、文字), following the README. Use one concrete detail from the linked example to show how the principle works.
+- **End a general principle with “Applications” (具体应用).** Start with a hand-drawn knowledge map connecting the principle to its areas and techniques. Share one bilingual `./assets/applications.svg` across both notes. See [Contrast](docs/principles/contrast/assets/applications.svg) for an example.
+- **Follow the map with links.** Use a subheading for each area in README order, Visual, Interaction, then Writing (视觉、交互、文字). List the techniques in map order. Give each a clickable Markdown link and one concrete detail from its example so the list also works without the image.
 - **End a technique with “Related principles” (相关原则).** Link back to each applicable general principle in a short bullet. Explain why it matters in this example or give the reader a question to check their work.
 - **Choose links that teach something.** Include only relationships the examples support. Skip empty categories and omit the section if there is no relevant connection. Keep full explanations and illustrations in their original notes.
-- **Maintain both directions together.** When adding, changing, or removing a relationship, update both notes in English and Simplified Chinese. Use relative links with the target note’s title in the same language. Verify that every application has a matching return link, every return link has a matching row, and both languages cover the same pairs.
+- **Maintain both directions together.** When adding, changing, or removing a relationship, update the map and both notes in English and Simplified Chinese. Use relative links with the target note’s title in the same language. Verify that the map, application lists, and return links cover the same pairs in both languages.
 
 ### Explaining a design principle
 

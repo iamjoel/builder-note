@@ -16,9 +16,17 @@
 
 ## 具体应用
 
-| 领域 | 知识点 | 具体做法 |
-| --- | --- | --- |
-| 视觉 | [柱状图的零基线](../bar-baselines/README.zh-CN.md) | 让柱子从零起算，在柱旁标出两场的实际销量。 |
-| 交互 | [进度提示](../progress-indicators/README.zh-CN.md) | 每确认一张票已存到手机，才填满对应的一格。 |
-| 文字 | [数据的上下文](../data-context/README.zh-CN.md) | 给 90% 标上出处，写明 20 位答卷人中有 18 位愿意再来。 |
-| 文字 | [量化表达](../quantification/README.zh-CN.md) | 把步行距离和假设的步速一同写在预计用时旁。 |
+![「事实与证据」的知识地图按视觉、交互、文字分支，图下列出全部 4 种做法。](./assets/applications.svg)
+
+### 视觉
+
+- **[柱状图的零基线](../bar-baselines/README.zh-CN.md)** · 让柱子从零起算，在柱旁标出两场的实际销量。
+
+### 交互
+
+- **[进度提示](../progress-indicators/README.zh-CN.md)** · 每确认一张票已存到手机，才填满对应的一格。
+
+### 文字
+
+- **[数据的上下文](../data-context/README.zh-CN.md)** · 给 90% 标上出处，写明 20 位答卷人中有 18 位愿意再来。
+- **[量化表达](../quantification/README.zh-CN.md)** · 把步行距离和假设的步速一同写在预计用时旁。

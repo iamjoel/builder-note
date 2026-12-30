@@ -29,10 +29,18 @@
 
 ## 具体应用
 
-| 领域 | 知识点 | 具体做法 |
-| --- | --- | --- |
-| 视觉 | [颜色以外的提示](../non-color-cues/README.zh-CN.md) | 勾和斜线能区分座位状态时，只给已选座位上色。 |
-| 交互 | [筛选](../filtering/README.zh-CN.md) | 只列出有 180 元票的场次，同时保留已选条件。 |
-| 文字 | [关键词突出](../keywords/README.zh-CN.md) | 约在开门时碰头，只标亮入场时间。 |
-| 文字 | [短句](../short-sentences/README.zh-CN.md) | 拆开转票步骤，删去套话，保留谁要在什么时候点「接收」。 |
-| 文字 | [节奏](../rhythm/README.zh-CN.md) | 把检票广播压成三个动作，给每一步留出停顿。 |
+![「简洁」的知识地图按视觉、交互、文字分支，图下列出全部 5 种做法。](./assets/applications.svg)
+
+### 视觉
+
+- **[颜色以外的提示](../non-color-cues/README.zh-CN.md)** · 勾和斜线能区分座位状态时，只给已选座位上色。
+
+### 交互
+
+- **[筛选](../filtering/README.zh-CN.md)** · 只列出有 180 元票的场次，同时保留已选条件。
+
+### 文字
+
+- **[关键词突出](../keywords/README.zh-CN.md)** · 约在开门时碰头，只标亮入场时间。
+- **[短句](../short-sentences/README.zh-CN.md)** · 拆开转票步骤，删去套话，保留谁要在什么时候点「接收」。
+- **[节奏](../rhythm/README.zh-CN.md)** · 把检票广播压成三个动作，给每一步留出停顿。

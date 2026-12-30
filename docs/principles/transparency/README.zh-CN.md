@@ -16,8 +16,13 @@
 
 ## 具体应用
 
-| 领域 | 知识点 | 具体做法 |
-| --- | --- | --- |
-| 交互 | [状态可见性](../system-status/README.zh-CN.md) | 在锁定的座位旁显示倒计时，到期就标明座位已释放。 |
-| 文字 | [消除顾虑](../addressing-concerns/README.zh-CN.md) | 在电子票选项旁说明，离线出示前要先存票。 |
-| 文字 | [行动号召](../call-to-action/README.zh-CN.md) | 把实际扣款的金额写在付款按钮上。 |
+![「透明度」的知识地图按交互、文字分支，图下列出全部 3 种做法。](./assets/applications.svg)
+
+### 交互
+
+- **[状态可见性](../system-status/README.zh-CN.md)** · 在锁定的座位旁显示倒计时，到期就标明座位已释放。
+
+### 文字
+
+- **[消除顾虑](../addressing-concerns/README.zh-CN.md)** · 在电子票选项旁说明，离线出示前要先存票。
+- **[行动号召](../call-to-action/README.zh-CN.md)** · 把实际扣款的金额写在付款按钮上。

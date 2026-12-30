@@ -16,9 +16,14 @@ Try two contacts with the same name or profile picture. Keep a second identifyin
 
 ## Applications
 
-| Area | Technique | What to do |
-| --- | --- | --- |
-| Visual | [Non-Color Cues](../non-color-cues/README.md) | Label sections A and B directly on the map to save repeated trips to the legend. |
-| Visual | [Association](../association/README.md) | Keep both the snowman and a legible 8 on the locker door. |
-| Visual | [Side-by-Side Comparison](../side-by-side-comparison/README.md) | Place the totals for two seats in each section on the same row. |
-| Interaction | [Sensible Defaults](../defaults/README.md) | When someone searches for two people, show two tickets in the booking form. |
+![Recognition over Recall branches into Visual and Interaction. All 4 techniques are linked below.](./assets/applications.svg)
+
+### Visual
+
+- **[Non-Color Cues](../non-color-cues/README.md)** · Label sections A and B directly on the map to save repeated trips to the legend.
+- **[Association](../association/README.md)** · Keep both the snowman and a legible 8 on the locker door.
+- **[Side-by-Side Comparison](../side-by-side-comparison/README.md)** · Place the totals for two seats in each section on the same row.
+
+### Interaction
+
+- **[Sensible Defaults](../defaults/README.md)** · When someone searches for two people, show two tickets in the booking form.

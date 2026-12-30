@@ -16,8 +16,13 @@ Put “View ticket” beside the order. The confirmation email can also link str
 
 ## Applications
 
-| Area | Technique | What to do |
-| --- | --- | --- |
-| Visual | [Composition](../composition/README.md) | Leave room beside the seat map for the selected seats and total. |
-| Interaction | [Sensible Defaults](../defaults/README.md) | Carry the party size from this search into checkout and let people adjust it. |
-| Interaction | [Direct Manipulation](../direct-manipulation/README.md) | Let people drag a photo into place without entering a position number. |
+![Fewer Steps branches into Visual and Interaction. All 3 techniques are linked below.](./assets/applications.svg)
+
+### Visual
+
+- **[Composition](../composition/README.md)** · Leave room beside the seat map for the selected seats and total.
+
+### Interaction
+
+- **[Sensible Defaults](../defaults/README.md)** · Carry the party size from this search into checkout and let people adjust it.
+- **[Direct Manipulation](../direct-manipulation/README.md)** · Let people drag a photo into place without entering a position number.

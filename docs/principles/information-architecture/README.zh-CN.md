@@ -18,9 +18,14 @@
 
 ## 具体应用
 
-| 领域 | 知识点 | 具体做法 |
-| --- | --- | --- |
-| 视觉 | [视觉层级](../visual-hierarchy/README.zh-CN.md) | 把日期、余票和选座入口按购票顺序排成一行。 |
-| 视觉 | [平衡](../balance/README.zh-CN.md) | 在同一行保留日期和选座入口，收窄按钮的黑底。 |
-| 视觉 | [对齐](../alignment/README.zh-CN.md) | 沿同一条左边线依次排放故事标题、插图和正文。 |
-| 文字 | [小标题](../subheadings/README.zh-CN.md) | 把「行李寄存」单列在观演指南的目录里。 |
+![「信息架构」的知识地图按视觉、文字分支，图下列出全部 4 种做法。](./assets/applications.svg)
+
+### 视觉
+
+- **[视觉层级](../visual-hierarchy/README.zh-CN.md)** · 把日期、余票和选座入口按购票顺序排成一行。
+- **[平衡](../balance/README.zh-CN.md)** · 在同一行保留日期和选座入口，收窄按钮的黑底。
+- **[对齐](../alignment/README.zh-CN.md)** · 沿同一条左边线依次排放故事标题、插图和正文。
+
+### 文字
+
+- **[小标题](../subheadings/README.zh-CN.md)** · 把「行李寄存」单列在观演指南的目录里。

@@ -16,12 +16,17 @@
 
 ## 具体应用
 
-| 领域 | 知识点 | 具体做法 |
-| --- | --- | --- |
-| 交互 | [可供性](../affordances/README.zh-CN.md) | 让第二张票从右侧露出一角，提示观众向左滑。 |
-| 交互 | [状态可见性](../system-status/README.zh-CN.md) | 锁座到期后，把倒计时换成「座位已释放，请重新选座」。 |
-| 交互 | [缓动](../easing/README.zh-CN.md) | 让票码滑到扫码位置前慢下来，给观众留出对准的时间。 |
-| 交互 | [空状态](../empty-states/README.zh-CN.md) | 首次打开空票夹时引导浏览演出，筛选后没有匹配项时提供清除入口。 |
-| 文字 | [行动号召](../call-to-action/README.zh-CN.md) | 链接通往座位图，就写「查看周日空座」。 |
-| 文字 | [动词优先](../verb-first/README.zh-CN.md) | 把「下载」「转发」「打印」放在菜单各项的开头。 |
-| 文字 | [错误提示](../error-messages/README.zh-CN.md) | 邮箱没填完时，指出要在 @ 后面补什么。 |
+![「明确下一步」的知识地图按交互、文字分支，图下列出全部 7 种做法。](./assets/applications.svg)
+
+### 交互
+
+- **[可供性](../affordances/README.zh-CN.md)** · 让第二张票从右侧露出一角，提示观众向左滑。
+- **[状态可见性](../system-status/README.zh-CN.md)** · 锁座到期后，把倒计时换成「座位已释放，请重新选座」。
+- **[缓动](../easing/README.zh-CN.md)** · 让票码滑到扫码位置前慢下来，给观众留出对准的时间。
+- **[空状态](../empty-states/README.zh-CN.md)** · 首次打开空票夹时引导浏览演出，筛选后没有匹配项时提供清除入口。
+
+### 文字
+
+- **[行动号召](../call-to-action/README.zh-CN.md)** · 链接通往座位图，就写「查看周日空座」。
+- **[动词优先](../verb-first/README.zh-CN.md)** · 把「下载」「转发」「打印」放在菜单各项的开头。
+- **[错误提示](../error-messages/README.zh-CN.md)** · 邮箱没填完时，指出要在 @ 后面补什么。

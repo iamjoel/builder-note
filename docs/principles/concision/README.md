@@ -29,10 +29,18 @@ If people still reread the shorter copy, one sentence may be doing too many jobs
 
 ## Applications
 
-| Area | Technique | What to do |
-| --- | --- | --- |
-| Visual | [Non-Color Cues](../non-color-cues/README.md) | Use symbols for seat status and save color for selected seats. |
-| Interaction | [Filtering](../filtering/README.md) | Show only events with ¥180 tickets and keep the active price filter visible. |
-| Writing | [Highlighting Keywords](../keywords/README.md) | When meeting at the door, highlight only the time the doors open. |
-| Writing | [Short Sentences](../short-sentences/README.md) | Keep the steps short and say who taps “Accept.” |
-| Writing | [Rhythm](../rhythm/README.md) | Name three actions and pause after each one. |
+![Concision branches into Visual, Interaction, and Writing. All 5 techniques are linked below.](./assets/applications.svg)
+
+### Visual
+
+- **[Non-Color Cues](../non-color-cues/README.md)** · Use symbols for seat status and save color for selected seats.
+
+### Interaction
+
+- **[Filtering](../filtering/README.md)** · Show only events with ¥180 tickets and keep the active price filter visible.
+
+### Writing
+
+- **[Highlighting Keywords](../keywords/README.md)** · When meeting at the door, highlight only the time the doors open.
+- **[Short Sentences](../short-sentences/README.md)** · Keep the steps short and say who taps “Accept.”
+- **[Rhythm](../rhythm/README.md)** · Name three actions and pause after each one.

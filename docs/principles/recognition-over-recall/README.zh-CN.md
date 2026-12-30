@@ -16,9 +16,14 @@
 
 ## 具体应用
 
-| 领域 | 知识点 | 具体做法 |
-| --- | --- | --- |
-| 视觉 | [颜色以外的提示](../non-color-cues/README.zh-CN.md) | 把 A 和 B 直接标在座区里，省去来回查图例。 |
-| 视觉 | [联想](../association/README.zh-CN.md) | 在柜门上同时保留雪人图案和清晰的数字 8。 |
-| 视觉 | [并排比较](../side-by-side-comparison/README.zh-CN.md) | 把两个座区的双人总价并排放在同一行。 |
-| 交互 | [合理默认值](../defaults/README.zh-CN.md) | 沿用搜索时选的两人，在购票页显示「2 张」。 |
+![「识别优于回忆」的知识地图按视觉、交互分支，图下列出全部 4 种做法。](./assets/applications.svg)
+
+### 视觉
+
+- **[颜色以外的提示](../non-color-cues/README.zh-CN.md)** · 把 A 和 B 直接标在座区里，省去来回查图例。
+- **[联想](../association/README.zh-CN.md)** · 在柜门上同时保留雪人图案和清晰的数字 8。
+- **[并排比较](../side-by-side-comparison/README.zh-CN.md)** · 把两个座区的双人总价并排放在同一行。
+
+### 交互
+
+- **[合理默认值](../defaults/README.zh-CN.md)** · 沿用搜索时选的两人，在购票页显示「2 张」。

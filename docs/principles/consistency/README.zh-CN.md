@@ -54,11 +54,19 @@
 
 ## 具体应用
 
-| 领域 | 知识点 | 具体做法 |
-| --- | --- | --- |
-| 视觉 | [字体排印](../typography/README.zh-CN.md) | 票面宽度变了，仍把小时和分钟放在同一行。 |
-| 视觉 | [颜色以外的提示](../non-color-cues/README.zh-CN.md) | 从座位图到订单摘要，都用勾表示已选座位。 |
-| 视觉 | [间距与字号体系](../size-scales/README.zh-CN.md) | 每场的日期和时间之间留 8 px，两场之间留 24 px。 |
-| 交互 | [空间连续性](../spatial-continuity/README.zh-CN.md) | 从全图放大到局部，保留两个黄色座位上的勾。 |
-| 文字 | [关键词突出](../keywords/README.zh-CN.md) | 在不同场次的入场提醒中，用同一种样式突出开门时间。 |
-| 文字 | [明确指令](../instructions/README.zh-CN.md) | 转票说明里沿用页面上的「转发」和「发送」。 |
+![「一致性」的知识地图按视觉、交互、文字分支，图下列出全部 6 种做法。](./assets/applications.svg)
+
+### 视觉
+
+- **[字体排印](../typography/README.zh-CN.md)** · 票面宽度变了，仍把小时和分钟放在同一行。
+- **[颜色以外的提示](../non-color-cues/README.zh-CN.md)** · 从座位图到订单摘要，都用勾表示已选座位。
+- **[间距与字号体系](../size-scales/README.zh-CN.md)** · 每场的日期和时间之间留 8 px，两场之间留 24 px。
+
+### 交互
+
+- **[空间连续性](../spatial-continuity/README.zh-CN.md)** · 从全图放大到局部，保留两个黄色座位上的勾。
+
+### 文字
+
+- **[关键词突出](../keywords/README.zh-CN.md)** · 在不同场次的入场提醒中，用同一种样式突出开门时间。
+- **[明确指令](../instructions/README.zh-CN.md)** · 转票说明里沿用页面上的「转发」和「发送」。

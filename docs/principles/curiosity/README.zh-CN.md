@@ -22,7 +22,12 @@
 
 ## 具体应用
 
-| 领域 | 知识点 | 具体做法 |
-| --- | --- | --- |
-| 交互 | [回忆练习](../retrieval-practice/README.zh-CN.md) | 先让读者猜标题该靠近哪一段，再展开答案。 |
-| 文字 | [故事](../storytelling/README.zh-CN.md) | 写两人都说「我到门口了」却没碰面，再讲第二天怎么约。 |
+![「好奇心」的知识地图按交互、文字分支，图下列出全部 2 种做法。](./assets/applications.svg)
+
+### 交互
+
+- **[回忆练习](../retrieval-practice/README.zh-CN.md)** · 先让读者猜标题该靠近哪一段，再展开答案。
+
+### 文字
+
+- **[故事](../storytelling/README.zh-CN.md)** · 写两人都说「我到门口了」却没碰面，再讲第二天怎么约。

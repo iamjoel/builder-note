@@ -28,7 +28,12 @@ People with digital tickets can tell how long they have without opening the atta
 
 ## Applications
 
-| Area | Technique | What to do |
-| --- | --- | --- |
-| Interaction | [Timing a Prompt](../prompt-timing/README.md) | Ask for notification permission when someone requests a ticket alert. |
-| Writing | [Subheadings](../subheadings/README.md) | Put storage rules under “Luggage storage” so travelers with bags can find the details. |
+![Progressive Disclosure branches into Interaction and Writing. All 2 techniques are linked below.](./assets/applications.svg)
+
+### Interaction
+
+- **[Timing a Prompt](../prompt-timing/README.md)** · Ask for notification permission when someone requests a ticket alert.
+
+### Writing
+
+- **[Subheadings](../subheadings/README.md)** · Put storage rules under “Luggage storage” so travelers with bags can find the details.

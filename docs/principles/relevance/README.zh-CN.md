@@ -22,9 +22,14 @@
 
 ## 具体应用
 
-| 领域 | 知识点 | 具体做法 |
-| --- | --- | --- |
-| 交互 | [提示时机](../prompt-timing/README.zh-CN.md) | 把余票提醒放在已售完的场次旁，让想等票的人订阅。 |
-| 文字 | [标题](../headlines/README.zh-CN.md) | 把演出名和改期后的日期一起写进邮件标题。 |
-| 文字 | [利益点](../benefits/README.zh-CN.md) | 介绍离线存票时，点明地下剧场没信号也能验票。 |
-| 文字 | [结论先行](../lead-with-the-point/README.zh-CN.md) | 在改道通知第一句写明受影响的场次和新入口。 |
+![「相关性」的知识地图按交互、文字分支，图下列出全部 4 种做法。](./assets/applications.svg)
+
+### 交互
+
+- **[提示时机](../prompt-timing/README.zh-CN.md)** · 把余票提醒放在已售完的场次旁，让想等票的人订阅。
+
+### 文字
+
+- **[标题](../headlines/README.zh-CN.md)** · 把演出名和改期后的日期一起写进邮件标题。
+- **[利益点](../benefits/README.zh-CN.md)** · 介绍离线存票时，点明地下剧场没信号也能验票。
+- **[结论先行](../lead-with-the-point/README.zh-CN.md)** · 在改道通知第一句写明受影响的场次和新入口。

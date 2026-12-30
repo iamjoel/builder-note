@@ -22,9 +22,14 @@ If the change affects both shows, put the notice above the pair and say “Use t
 
 ## Applications
 
-| Area | Technique | What to do |
-| --- | --- | --- |
-| Interaction | [Timing a Prompt](../prompt-timing/README.md) | Offer alerts beside sold-out shows so people can choose which ones to follow. |
-| Writing | [Headlines](../headlines/README.md) | Include the show’s name and new date in the subject line. |
-| Writing | [Benefits](../benefits/README.md) | Explain how saving a ticket lets you show the barcode downstairs without a signal. |
-| Writing | [Lead with the Point](../lead-with-the-point/README.md) | Open the notice with the affected show and the entrance to use. |
+![Relevance branches into Interaction and Writing. All 4 techniques are linked below.](./assets/applications.svg)
+
+### Interaction
+
+- **[Timing a Prompt](../prompt-timing/README.md)** · Offer alerts beside sold-out shows so people can choose which ones to follow.
+
+### Writing
+
+- **[Headlines](../headlines/README.md)** · Include the show’s name and new date in the subject line.
+- **[Benefits](../benefits/README.md)** · Explain how saving a ticket lets you show the barcode downstairs without a signal.
+- **[Lead with the Point](../lead-with-the-point/README.md)** · Open the notice with the affected show and the entrance to use.
