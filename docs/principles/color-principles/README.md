@@ -53,3 +53,5 @@ Return to the order screen and check whether they can identify the issued ticket
 ## Related content
 
 Use [Art Direction](../art-direction/README.md) to keep imagery recognizable at different sizes and [UI Color Scales](../ui-palette/README.md) to reuse the palette on new screens.
+
+[Reading Guide · How to Choose a Color Palette](../../resources/reading/color-principles.md) Can readers match seat colors to the legend on a phone?

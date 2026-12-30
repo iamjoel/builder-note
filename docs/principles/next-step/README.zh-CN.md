@@ -36,3 +36,5 @@
 - **[行动号召](../call-to-action/README.zh-CN.md)** · 链接通往座位图，就写「查看周日空座」。
 - **[动词优先](../verb-first/README.zh-CN.md)** · 把「下载」「转发」「打印」放在菜单各项的开头。
 - **[错误提示](../error-messages/README.zh-CN.md)** · 邮箱没填完时，指出要在 @ 后面补什么。
+
+[精读 · 明确下一步](../../resources/reading/next-step.zh-CN.md) 登记候补后，知道何时查看通知吗？

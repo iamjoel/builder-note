@@ -25,3 +25,5 @@ Even if the save rate rises, that comparison alone can’t establish what people
 ## Related content
 
 Choose a success criterion with [Meaningful Outcomes](../meaningful-outcomes/README.md). Use [Behavioral Interviews](../behavioral-interviews/README.md) to ask how attendees interpreted the seat number.
+
+[Reading Guide · Testable Hypotheses](../../resources/reading/testable-hypotheses.md) What result would contradict your prediction?

@@ -25,3 +25,5 @@
 - **[信息分组](../information-grouping/README.zh-CN.md)** · 按已定的票价归组，剩下的场次就能直接比较。
 - **[简洁](../concision/README.zh-CN.md)** · 看得见筛选条件，读者才知道为什么有些场次消失了。
 - **[减少选项](../fewer-options/README.zh-CN.md)** · 取消筛选后，同一场的同一种票会重复出现吗？
+
+[精读 · 筛选](../../resources/reading/filtering.zh-CN.md) 取消票价筛选后，能只保留周六场吗？

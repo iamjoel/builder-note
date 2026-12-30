@@ -23,3 +23,5 @@ Ask Zhou to show you where the search started. If Zhou already saved a usable ba
 ## Related content
 
 When calculating [retention](../retention/README.md), you can examine people with a new digital ticket separately. Limiting this group to those who reopened the wallet would miss people who couldn’t find their way back.
+
+[Reading Guide · Opportunities for Repeat Use](../../resources/reading/repeat-use.md) Did guests who never saved again get another ticket?

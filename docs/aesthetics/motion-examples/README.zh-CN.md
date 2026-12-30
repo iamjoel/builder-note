@@ -173,3 +173,5 @@
 ![左边的小兔在终点旗旁跳起，右边的小熊读完书后微笑挥手。](./assets/celebrate-more.svg)
 
 想判断自己的界面哪里值得加动画，可以用[《动效》](../../principles/motion/README.zh-CN.md)里的三个问题检查。
+
+[精读 · 优秀动效赏析](../../resources/reading/motion-examples.zh-CN.md) 关闭大图前，能猜到照片会回到哪一格吗？

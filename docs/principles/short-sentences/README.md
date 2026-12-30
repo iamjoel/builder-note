@@ -27,3 +27,5 @@ Ask when A2 leaves the original wallet. The answer should be after the friend ac
 ![Knowledge map linking Short Sentences to Concision.](./assets/related-principles.svg)
 
 - **[Concision](../concision/README.md)** · If you cut “your friend,” can readers still tell who taps “Accept”?
+
+[Reading Guide · Short Sentences](../../resources/reading/short-sentences.md) Where should transfer instructions pause to show whose turn comes next?

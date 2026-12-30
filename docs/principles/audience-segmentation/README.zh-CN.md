@@ -38,3 +38,5 @@
 ## 相关内容
 
 在[市场调研](../../practice/research/README.zh-CN.md)中，分别问存过票和没存票的人上次如何入场。做[分发与运营](../../practice/operations/README.zh-CN.md)时，再用当前状态判断谁还需要指南。
+
+[精读 · 用户分群](../../resources/reading/audience-segmentation.zh-CN.md) 哪种分组会改变提醒的发送对象？

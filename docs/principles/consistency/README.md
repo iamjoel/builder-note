@@ -74,3 +74,5 @@ The same “Seats” button works for every available show. Giving “Sold out�
 
 - **[Highlighting Keywords](../keywords/README.md)** · Highlight the opening time the same way in entry reminders for different shows.
 - **[Clear Instructions](../instructions/README.md)** · Use the button labels “Forward” and “Send” in the ticket transfer instructions.
+
+[Reading Guide · Consistency](../../resources/reading/consistency.md) Does the email use the same wording as the wallet button?

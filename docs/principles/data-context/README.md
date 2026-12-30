@@ -27,3 +27,5 @@ Before comparing Friday and Saturday, check that both surveys asked the same que
 ![Knowledge map linking Data in Context to Facts and Evidence.](./assets/related-principles.svg)
 
 - **[Facts and Evidence](../evidence/README.md)** · What can 20 responses tell you about the other 180 people?
+
+[Reading Guide · Data in Context](../../resources/reading/data-context.md) Who counts in the denominator when 90% would return?

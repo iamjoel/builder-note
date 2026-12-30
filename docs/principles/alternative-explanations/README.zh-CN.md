@@ -22,3 +22,5 @@
 ## 相关内容
 
 即使确认有人断网，还得提出[可检验的假设](../testable-hypotheses/README.zh-CN.md)，再查[提醒是否改变了大家尝试保存的时机](../../cases/ticket-saving/README.zh-CN.md#是提醒让下载更容易失败吗)。
+
+[精读 · 其他解释](../../resources/reading/alternative-explanations.zh-CN.md) 下载中断和记录迟到，怎样区分？

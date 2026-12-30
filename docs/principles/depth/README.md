@@ -25,3 +25,5 @@ If people can still pick seats while the legend is open, keep the map bright. Di
 ![Knowledge map linking Depth to Contrast.](./assets/related-principles.svg)
 
 - **[Contrast](../contrast/README.md)** · Where the edges of the dialog meet the seats behind it, can you tell which layer is in front?
+
+[Reading Guide · Depth](../../resources/reading/depth.md) Can focus reach the seat map during refund confirmation?

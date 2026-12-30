@@ -59,3 +59,5 @@
 - 用[用户任务](../user-tasks/README.zh-CN.md)写清楚「断网验票」和「分开入场」各自怎样才算办成。
 - 用[行为访谈](../behavioral-interviews/README.zh-CN.md)还原上一次经历，再用[任务观察](../task-observation/README.zh-CN.md)核对这次的操作。
 - 回到[市场调研](../../practice/research/README.zh-CN.md#谁在门口遇到了麻烦)，查本场馆的求助记录，也找没向工作人员求助的人了解情况。
+
+[精读 · 需求线索](../../resources/reading/need-signals.zh-CN.md) 没有自己的用户，去哪里找第一条线索？

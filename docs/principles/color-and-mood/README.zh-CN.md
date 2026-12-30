@@ -49,3 +49,5 @@
 ## 相关内容
 
 选好主色后，试试用[色盘找搭配](../color-schemes/README.zh-CN.md#1-用色盘找搭配)。
+
+[精读 · 颜色给人什么感觉？](../../resources/reading/color-and-mood.zh-CN.md) 舞台换一组暖色，氛围会怎么变？

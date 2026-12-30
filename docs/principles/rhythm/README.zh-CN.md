@@ -31,3 +31,5 @@
 ![「节奏」与简洁的关系图。](./assets/related-principles.svg)
 
 - **[简洁](../concision/README.zh-CN.md)** · 缩短广播时，有没有漏掉多张票该何时翻页？
+
+[精读 · 节奏](../../resources/reading/rhythm.zh-CN.md) 广播只听一遍，能记住三个动作的顺序吗？

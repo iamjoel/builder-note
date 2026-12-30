@@ -27,3 +27,5 @@
 ![「类比」与具体化的关系图。](./assets/related-principles.svg)
 
 - **[具体化](../specificity/README.zh-CN.md)** · 读者能想象换掉公告后，照片上还留着哪个地址吗？
+
+[精读 · 类比](../../resources/reading/analogy.zh-CN.md) 公告栏和照片能解释链接与副本的区别吗？

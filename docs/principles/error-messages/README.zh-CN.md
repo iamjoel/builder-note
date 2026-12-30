@@ -25,3 +25,5 @@
 ![「错误提示」与明确下一步的关系图。](./assets/related-principles.svg)
 
 - **[明确下一步](../next-step/README.zh-CN.md)** · 读完提示，用户能接着刚才输入的内容改下去吗？
+
+[精读 · 错误提示](../../resources/reading/error-messages.zh-CN.md) 邮箱只填了一半，提示能帮人接着补全吗？

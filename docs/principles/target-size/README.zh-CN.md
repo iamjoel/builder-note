@@ -23,3 +23,5 @@
 ![「操作目标」与错误预防的关系图。](./assets/related-principles.svg)
 
 - **[错误预防](../error-prevention/README.zh-CN.md)** · 手指落在 A2 的边缘，会不会误选 A1？
+
+[精读 · 操作目标](../../resources/reading/target-size.zh-CN.md) 点座号旁的留白，会选中哪一行？

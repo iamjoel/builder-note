@@ -23,3 +23,5 @@ Tap the edge of the A2 row nearest A1. If you accidentally clear A1, check for o
 ![Knowledge map linking Interaction Targets to Error Prevention.](./assets/related-principles.svg)
 
 - **[Error Prevention](../error-prevention/README.md)** · Could a tap near the edge of A2 select A1 by mistake?
+
+[Reading Guide · Interaction Targets](../../resources/reading/target-size.md) Which row responds when you tap beside a seat number?

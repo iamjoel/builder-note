@@ -24,3 +24,5 @@ Check the totals at six and seven uses. At seven, the attachment takes 210 secon
 ## Related content
 
 This comparison covers lookup alone. Frequent sign-ins or attachments that still need downloading change the calculation. During [Content Planning](../../practice/planning/README.md), find out what readers have already done before recommending a method.
+
+[Reading Guide · Costs to the User](../../resources/reading/user-costs.md) What does the task cost beyond extra taps?

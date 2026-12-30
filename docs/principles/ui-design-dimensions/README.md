@@ -40,3 +40,5 @@ Suppose your friend showed the barcode for A1. Adjust only the space between eac
 ## Related content
 
 Use [Task Observation](../task-observation/README.md) to separate unaided and assisted attempts. Review changes and refunds with [Interaction Design](../interaction-design/README.md).
+
+[Reading Guide · Ten Dimensions of UI Design](../../resources/reading/ui-design-dimensions.md) Which steps did each reviewer miss when checking adjacent seat selection?

@@ -32,3 +32,5 @@
 
 - **[合理默认值](../defaults/README.zh-CN.md)** · 把本次搜索的人数带到购票页，仍允许修改。
 - **[直接操作](../direct-manipulation/README.zh-CN.md)** · 让人把照片直接拖到目标位置，省去填写序号。
+
+[精读 · 减少步骤](../../resources/reading/fewer-steps.zh-CN.md) 跳过订单详情直接出示票码，还能核对座号吗？

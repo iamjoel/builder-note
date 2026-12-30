@@ -29,3 +29,5 @@
 ## 相关内容
 
 把[市场调研](../../practice/research/README.zh-CN.md)里没问清的动作留给[任务观察](../task-observation/README.zh-CN.md)，看看对方这一次会在哪里停手。
+
+[精读 · 行为访谈](../../resources/reading/behavioral-interviews.zh-CN.md) 怎样让对方讲清上次出门前做了什么？

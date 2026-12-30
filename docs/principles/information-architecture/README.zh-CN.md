@@ -31,3 +31,5 @@
 ### 文字
 
 - **[小标题](../subheadings/README.zh-CN.md)** · 把「行李寄存」单列在观演指南的目录里。
+
+[精读 · 信息架构](../../resources/reading/information-architecture.zh-CN.md) 只看场次列表，知道周六还够买两张吗？

@@ -34,3 +34,5 @@
 
 - **[一致性](../consistency/README.zh-CN.md)** · 加上周日场，能沿用同样的间距和字号吗？
 - **[对比](../contrast/README.zh-CN.md)** · 日期和时间差几档，才能让人先找到周六？
+
+[精读 · 间距与字号体系](../../resources/reading/size-scales.zh-CN.md) 两场之间留多大空隙，时间才不会配错？

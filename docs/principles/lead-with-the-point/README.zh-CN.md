@@ -25,3 +25,5 @@
 ![「结论先行」与相关性的关系图。](./assets/related-principles.svg)
 
 - **[相关性](../relevance/README.zh-CN.md)** · 消息转发出去，其他场次的观众也能看出自己照旧走。
+
+[精读 · 结论先行](../../resources/reading/lead-with-the-point.zh-CN.md) 只读第一句，观众能走对入口吗？

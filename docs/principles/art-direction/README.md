@@ -43,3 +43,5 @@ Mix the thumbnail and the 32 px icon into listings for other shows. Readers shou
 ## Related content
 
 Try different sizes in [Images and Icons](../../practice/images-and-icons/README.md) and use [Whitespace](../whitespace/README.md) to separate the subject from the decorations.
+
+[Reading Guide · Art Direction](../../resources/reading/art-direction.md) What identifies the show in a square crop?

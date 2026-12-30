@@ -29,3 +29,5 @@ For box office staff looking up “Redemption history” in a dashboard, keep th
 ![Knowledge map linking Plain Language to Specificity.](./assets/related-principles.svg)
 
 - **[Specificity](../specificity/README.md)** · Buyers can tell which ticket qualifies by remembering what happened at the door.
+
+[Reading Guide · Plain Language](../../resources/reading/plain-language.md) How can plain words show which ticket is refundable?

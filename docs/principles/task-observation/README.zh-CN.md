@@ -25,3 +25,5 @@
 ## 相关内容
 
 回到[市场调研](../../practice/research/README.zh-CN.md)，把观察记录和[行为访谈](../behavioral-interviews/README.zh-CN.md)里的原话并排放，看看哪一步仍需核实。
+
+[精读 · 任务观察](../../resources/reading/task-observation.zh-CN.md) 哪一步是用户听到提示后才完成的？

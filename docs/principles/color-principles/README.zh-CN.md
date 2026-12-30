@@ -53,3 +53,5 @@
 ## 相关内容
 
 用[艺术指导](../art-direction/README.zh-CN.md)统一不同尺寸的图案，再用[界面色阶](../ui-palette/README.zh-CN.md)把配色用到新页面。
+
+[精读 · 如何配色](../../resources/reading/color-principles.zh-CN.md) 座位图缩到手机大小，颜色还能对上图例吗？

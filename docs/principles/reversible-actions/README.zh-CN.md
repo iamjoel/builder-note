@@ -23,3 +23,5 @@
 ![「可逆操作」与错误预防的关系图。](./assets/related-principles.svg)
 
 - **[错误预防](../error-prevention/README.zh-CN.md)** · 撤回一次误选后，座号和应付金额都恢复了吗？
+
+[精读 · 可逆操作](../../resources/reading/reversible-actions.zh-CN.md) 撤销加选后，座位和总价都恢复了吗？

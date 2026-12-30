@@ -19,3 +19,5 @@ Shrink the poster and ticket to phone thumbnails and hide their titles. Can you 
 ## Related content
 
 Use [Art Direction](../art-direction/README.md) to choose motifs to keep and [Color Schemes](../color-schemes/README.md) to refine how the colors work together.
+
+[Reading Guide · Sampling Colors from an Image](../../resources/reading/palette-extraction.md) Which three poster colors help readers recognize the matching ticket?

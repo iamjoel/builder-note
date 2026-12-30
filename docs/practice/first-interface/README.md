@@ -33,3 +33,5 @@ Now let them pick a pair and wait for [the hold to expire](../../principles/syst
 Once your friend can pick and change seats without help, decide [which spacing, type sizes, and colors to reuse](../interface-styles/README.md). Run the [Ten Dimensions of UI Design](../../principles/ui-design-dimensions/README.md) review with someone who hasn’t seen the sketches. Note their first hesitation, change one thing, and try again.
 
 This exercise draws on the feature-first approach in the opening chapter of *Refactoring UI* by Adam Wathan and Steve Schoger.
+
+[Reading Guide · Designing an Interface from Scratch](../../resources/reading/first-interface.md) Can a friend find adjacent seats within budget using paper sketches?

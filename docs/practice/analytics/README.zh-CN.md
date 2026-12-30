@@ -49,3 +49,5 @@
 ## 下次看演出还会存票吗？
 
 一张票用完，观众可能很久都不再买票。要研究[留存率](../../principles/retention/README.zh-CN.md)，先查哪些人后来又拿到了支持离线保存的新票。比较不同月份首次存票的观众时，用[同期群分析](../../principles/cohort-analysis/README.zh-CN.md)核对每组是否都经历了完整的次月。
+
+[精读 · 数据分析与迭代](../../resources/reading/analytics.zh-CN.md) 从漏斗里哪一步开始查操作记录？

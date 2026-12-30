@@ -27,3 +27,5 @@ Reset all three values and lower only saturation to 0%. The sun should turn gray
 ## Related content
 
 Use [Color Schemes](../color-schemes/README.md) to choose a background for the sun and [Text Contrast](../text-contrast/README.md) to check the poster date.
+
+[Reading Guide · Color Properties](../../resources/reading/color-properties.md) What happens when you rotate only the orange sun’s hue?

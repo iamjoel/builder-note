@@ -31,3 +31,5 @@ Ask a friend to pick a show with at least two tickets left. If they have to open
 ### Writing
 
 - **[Subheadings](../subheadings/README.md)** · Give luggage storage its own entry in the venue guide’s table of contents.
+
+[Reading Guide · Information Architecture](../../resources/reading/information-architecture.md) Does the show list reveal whether two Saturday tickets remain?

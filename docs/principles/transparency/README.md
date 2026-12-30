@@ -32,3 +32,5 @@ Give someone a ¥365 budget and show only the delivery options. Can they choose 
 
 - **[Addressing Concerns](../addressing-concerns/README.md)** · Explain beside the digital ticket option that offline entry requires saving the ticket in advance.
 - **[Calls to Action](../call-to-action/README.md)** · Put the amount buyers will be charged on the payment button.
+
+[Reading Guide · Transparency](../../resources/reading/transparency.md) Can buyers spot that paper tickets exceed their budget before checkout?

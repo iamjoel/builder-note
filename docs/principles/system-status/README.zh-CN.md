@@ -24,3 +24,5 @@
 
 - **[透明度](../transparency/README.zh-CN.md)** · 离开再回来，观众能看出座位还能保留多久吗？
 - **[明确下一步](../next-step/README.zh-CN.md)** · 回来时看到座位已释放，用户知道该重新选座吗？
+
+[精读 · 状态可见性](../../resources/reading/system-status.zh-CN.md) 回到选座页，能看出座位还保留多久吗？

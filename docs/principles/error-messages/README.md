@@ -25,3 +25,5 @@ If the address is complete but delivery failed, keep the address and offer to re
 ![Knowledge map linking Error Messages to The Next Step.](./assets/related-principles.svg)
 
 - **[The Next Step](../next-step/README.md)** · Does the message tell people how to finish the address they already started?
+
+[Reading Guide · Error Messages](../../resources/reading/error-messages.md) Can someone finish a partial email address using the error message?

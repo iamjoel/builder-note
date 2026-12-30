@@ -25,3 +25,5 @@
 ## 相关内容
 
 做[市场调研](../../practice/research/README.zh-CN.md)时，先检查招募渠道能否接触到每个[用户群体](../audience-segmentation/README.zh-CN.md)。如果只访谈了票夹里的答卷人，就把结论限定在这批人身上。
+
+[精读 · 抽样偏差](../../resources/reading/sampling-bias.zh-CN.md) 在票夹里发问卷会漏掉谁？

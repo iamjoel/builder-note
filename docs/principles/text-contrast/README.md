@@ -33,3 +33,5 @@ Try a narrow crop and find the lowest contrast under each letter in SAT. When te
 ![Knowledge map linking Text Contrast to Contrast.](./assets/related-principles.svg)
 
 - **[Contrast](../contrast/README.md)** · The background catches the eye, while the difference in lightness makes the letters legible.
+
+[Reading Guide · Text Contrast](../../resources/reading/text-contrast.md) Where is text hardest to read on the poster?

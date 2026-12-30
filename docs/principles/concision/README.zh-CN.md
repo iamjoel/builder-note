@@ -41,3 +41,5 @@
 - **[关键词突出](../keywords/README.zh-CN.md)** · 约在开门时碰头，只标亮入场时间。
 - **[短句](../short-sentences/README.zh-CN.md)** · 拆开转票步骤，删去套话，保留谁要在什么时候点「接收」。
 - **[节奏](../rhythm/README.zh-CN.md)** · 把检票广播压成三个动作，给每一步留出停顿。
+
+[精读 · 简洁](../../resources/reading/concision.zh-CN.md) 精简闭馆通知后，读者还知道去哪还书吗？

@@ -29,3 +29,5 @@ Ask who will look near A2 and when to expect a reply. If the roles are unclear, 
 ![Knowledge map linking Conversational Writing to Specificity.](./assets/related-principles.svg)
 
 - **[Specificity](../specificity/README.md)** · Can the reader tell when it makes sense to follow up?
+
+[Reading Guide · Conversational Writing](../../resources/reading/conversational-writing.md) Does the reply say who’ll search and when to expect news?

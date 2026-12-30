@@ -26,3 +26,5 @@
 ## 相关内容
 
 在[市场调研](../../practice/research/README.zh-CN.md#观众还有什么办法)中，对竞品乙的邮件附件做同样的检查。比较[替代方案](../alternatives/README.zh-CN.md)时，也算上观众自己想出的办法。
+
+[精读 · 竞品分析](../../resources/reading/competitive-analysis.zh-CN.md) 自动存票要在哪一步之后才生效？

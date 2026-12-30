@@ -24,3 +24,5 @@
 ## 相关内容
 
 用[留存率](../retention/README.zh-CN.md)核对分母，再用[其他解释](../alternative-explanations/README.zh-CN.md)排查两组差异。
+
+[精读 · 同期群分析](../../resources/reading/cohort-analysis.zh-CN.md) 两组人都经历了完整的次月吗？

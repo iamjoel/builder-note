@@ -25,3 +25,5 @@ Keep the filter visible even if [nothing matches](../empty-states/README.md#2-of
 - **[Information Grouping](../information-grouping/README.md)** · Grouping shows by the chosen price leaves people free to compare dates.
 - **[Concision](../concision/README.md)** · The active filter explains why some shows disappeared from the list.
 - **[Fewer Options](../fewer-options/README.md)** · When filters are cleared, does the same ticket type appear twice for one show?
+
+[Reading Guide · Filtering](../../resources/reading/filtering.md) Can you remove the price filter and keep Saturday selected?

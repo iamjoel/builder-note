@@ -25,3 +25,5 @@ Walk through the new process as someone who never opened the wallet before leavi
 ## Related content
 
 In [Market Research](../../practice/research/README.md), check whether your invitation can reach each [audience segment](../audience-segmentation/README.md). If you only interviewed people who replied in the wallet, limit your findings to those respondents.
+
+[Reading Guide · Sampling Bias](../../resources/reading/sampling-bias.md) Who never sees a survey inside the wallet?

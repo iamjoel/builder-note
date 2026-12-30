@@ -33,3 +33,5 @@
 ### 交互
 
 - **[合理默认值](../defaults/README.zh-CN.md)** · 沿用搜索时选的两人，在购票页显示「2 张」。
+
+[精读 · 识别优于回忆](../../resources/reading/recognition-over-recall.zh-CN.md) 转票给 Mia 时，还得查她的手机号吗？

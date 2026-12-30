@@ -25,3 +25,5 @@
 ![「相似律」与信息分组的关系图。](./assets/related-principles.svg)
 
 - **[信息分组](../information-grouping/README.zh-CN.md)** · 预算已定时，同价座位才是买票人想一起比较的那一组。
+
+[精读 · 相似律](../../resources/reading/similarity.zh-CN.md) 怎样一眼找全分散的同价座位？

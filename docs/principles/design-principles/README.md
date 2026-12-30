@@ -41,3 +41,5 @@ Ask someone to find the cat’s story, read the first line below the picture and
 Next, try the [Five Principles of Visual Design](../visual-design-principles/README.md) on a concert listing.
 
 Adapted from Robin Williams’s [*The Non-Designer’s Design Book*](https://www.peachpit.com/store/non-designers-design-book-9780133966350).
+
+[Reading Guide · Four Principles of Design](../../resources/reading/design-principles.md) Can readers tell where the cat entry ends?

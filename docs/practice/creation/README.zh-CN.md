@@ -34,3 +34,5 @@
 - 他能离线调出条码？把提醒、展开说明和成功状态一起交给负责[分发与运营](../operations/README.zh-CN.md)的人。
 
 如果读者根本找不到存票按钮，先用[交互设计](../../principles/interaction-design/README.zh-CN.md)检查操作入口。如果读者看见了却不知道按下会怎样，再检查[文案](../../principles/call-to-action/README.zh-CN.md)。
+
+[精读 · 内容创作](../../resources/reading/creation.zh-CN.md) 只看票旁的提醒，观众能离线出示条码吗？

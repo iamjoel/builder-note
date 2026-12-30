@@ -25,3 +25,5 @@
 ![「缓动」与明确下一步的关系图。](./assets/related-principles.svg)
 
 - **[明确下一步](../next-step/README.zh-CN.md)** · 翻到下一张票时，观众能预判票码会停在哪儿吗？
+
+[精读 · 缓动](../../resources/reading/easing.zh-CN.md) 切票动画播到一半，哪种缓动让条码更接近终点？

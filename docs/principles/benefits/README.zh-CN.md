@@ -25,3 +25,5 @@
 ![「利益点」与相关性的关系图。](./assets/related-principles.svg)
 
 - **[相关性](../relevance/README.zh-CN.md)** · 说出可能遇到的麻烦，读者才好判断这个功能用不用得上。
+
+[精读 · 利益点](../../resources/reading/benefits.zh-CN.md) 离线存票能帮观众在门口做什么？

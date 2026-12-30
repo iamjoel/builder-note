@@ -34,3 +34,5 @@ Give a friend a test ticket. Say, “Imagine you’ll lose reception inside the 
 - Can they open the barcode offline? Pass the reminder, expandable instructions, and saved state to the person handling [distribution and operations](../operations/README.md).
 
 If readers miss the save button, review [how they find the control](../../principles/interaction-design/README.md). If they spot it but hesitate over what it does, check [the wording](../../principles/call-to-action/README.md).
+
+[Reading Guide · Content Creation](../../resources/reading/creation.md) Can guests display the barcode offline using only the reminder?

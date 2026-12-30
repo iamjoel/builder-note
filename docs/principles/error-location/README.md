@@ -24,3 +24,5 @@ The illustration isolates placement. In the form, also say [how to fix the probl
 
 - **[Specificity](../specificity/README.md)** · A warning beside one field tells readers exactly where to type.
 - **[Error Prevention](../error-prevention/README.md)** · Which guest would miss their ticket if you sent the order now?
+
+[Reading Guide · Locating Errors](../../resources/reading/error-location.md) Does the error summary link to the missing email field?

@@ -28,3 +28,5 @@ Check that both tickets can be scanned. If the saved ticket still requires a tri
 ## Related content
 
 What would the guide save someone who already carries a printout the venue accepts? In [Market Research](../../practice/research/README.md), use the same [task](../user-tasks/README.md) to compare the new approach with each existing one.
+
+[Reading Guide · Alternatives](../../resources/reading/alternatives.md) How did guests get in without offline tickets?

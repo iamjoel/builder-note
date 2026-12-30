@@ -34,3 +34,5 @@ Convert the whole map to grayscale. Find section A, then identify A1 as selected
 - **[Specificity](../specificity/README.md)** · Section letters let people match their tickets to a map printed in black and white.
 - **[Consistency](../consistency/README.md)** · Does the same symbol still mean the same thing on the next screen?
 - **[Recognition over Recall](../recognition-over-recall/README.md)** · With the legend covered, can people find the section printed on their ticket?
+
+[Reading Guide · Non-Color Cues](../../resources/reading/non-color-cues.md) Which seats are available on a black-and-white printout?

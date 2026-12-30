@@ -23,3 +23,5 @@ A wide gap between a heading and its paragraph can separate details that belong 
 ![Knowledge map linking Whitespace to Contrast.](./assets/related-principles.svg)
 
 - **[Contrast](../contrast/README.md)** · The contrast between the busy edges and the quiet center brings out the cat’s silhouette.
+
+[Reading Guide · Whitespace](../../resources/reading/whitespace.md) How much space keeps the cat’s ears distinct from nearby notes?

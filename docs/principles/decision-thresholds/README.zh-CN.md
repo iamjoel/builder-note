@@ -23,3 +23,5 @@
 ## 相关内容
 
 回到[存票提醒复盘](../../cases/ticket-saving/README.zh-CN.md)。如果能复现「显示已保存，断网却打不开」，即使存票率提高，也要先修复。上面算出的 10 次只适用于那项人手安排。
+
+[精读 · 决策门槛](../../resources/reading/decision-thresholds.zh-CN.md) 少几次求助才值得多安排人手？

@@ -26,3 +26,5 @@ If “hard to find” leads you to recommend the same fix for both people, go ba
 ## Related content
 
 Use [Behavioral Interviews](../behavioral-interviews/README.md) to reconstruct the last attempt. In [Market Research](../../practice/research/README.md), ask how people got in even if they never asked staff for help.
+
+[Reading Guide · Pain Points](../../resources/reading/pain-points.md) Who got in but had to queue twice?

@@ -48,3 +48,5 @@ The showtime should stay intact and A2 should sit next to its own barcode. Revis
 ## Related content
 
 Try the [Four Principles of Design](../design-principles/README.md) on a page from an animal guide to see which of these checks carry over to illustrated text.
+
+[Reading Guide · Layout and Typography](../../resources/reading/layout-and-typography.md) How can readers match ticket counts to the right show?

@@ -33,3 +33,5 @@ Try two contacts with the same name or profile picture. Keep a second identifyin
 ### Interaction
 
 - **[Sensible Defaults](../defaults/README.md)** · When someone searches for two people, show two tickets in the booking form.
+
+[Reading Guide · Recognition over Recall](../../resources/reading/recognition-over-recall.md) Must you look up Mia’s number to send her a ticket?

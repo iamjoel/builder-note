@@ -25,3 +25,5 @@ If your friend is already looking for you, send “Meet me at the red piano by t
 ![Knowledge map linking Storytelling to Curiosity.](./assets/related-principles.svg)
 
 - **[Curiosity](../curiosity/README.md)** · If you save the second meeting for last, will readers wonder how the friends finally found each other?
+
+[Reading Guide · Storytelling](../../resources/reading/storytelling.md) What will readers remember about two friends at different doors?

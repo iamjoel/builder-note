@@ -38,3 +38,5 @@
 ## 相关内容
 
 用[直接操作](../direct-manipulation/README.zh-CN.md)检查移动方向，再用[状态可见性](../system-status/README.zh-CN.md)检查画面停稳后还看得见哪些结果。
+
+[精读 · 动效](../../resources/reading/motion.zh-CN.md) 订单摘要滑入时，会让人找不到刚选的座位吗？

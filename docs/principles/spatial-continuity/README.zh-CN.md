@@ -33,3 +33,5 @@
 ![「空间连续性」与一致性的关系图。](./assets/related-principles.svg)
 
 - **[一致性](../consistency/README.zh-CN.md)** · 缩放前后的标记相同，视线才有熟悉的参照物。
+
+[精读 · 空间连续性](../../resources/reading/spatial-continuity.zh-CN.md) 放大座位图时，能一直认出选中的两个座位吗？

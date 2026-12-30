@@ -25,3 +25,5 @@ Show only the subject line in a phone inbox. Readers should be able to name the 
 ![Knowledge map linking Headlines to Relevance.](./assets/related-principles.svg)
 
 - **[Relevance](../relevance/README.md)** · Ticket holders can see from their inbox whether they need to change plans.
+
+[Reading Guide · Headlines](../../resources/reading/headlines.md) Does the new date survive a shortened mobile subject line?

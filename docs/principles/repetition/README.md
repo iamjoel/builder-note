@@ -42,3 +42,5 @@ At the corner, people need directions. Reprinting the entire booking notice woul
 ### Writing
 
 - **[Calls to Action](../call-to-action/README.md)** · Repeat “Sunday” in the seating link after announcing Sunday tickets in the email.
+
+[Reading Guide · Repetition](../../resources/reading/repetition.md) Should reminders and signs both repeat the gate number?

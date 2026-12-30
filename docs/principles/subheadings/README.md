@@ -30,3 +30,5 @@ If people find “Luggage storage” but miss the pickup deadline inside that se
 
 - **[Information Architecture](../information-architecture/README.md)** · Each entry should lead readers to the information they expect to find.
 - **[Progressive Disclosure](../progressive-disclosure/README.md)** · Can readers tell from the contents alone which details they can skip for now?
+
+[Reading Guide · Subheadings](../../resources/reading/subheadings.md) Can readers find bag storage from the headings alone?

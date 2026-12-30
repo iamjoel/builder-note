@@ -39,3 +39,5 @@ Hide the dividers. Ask someone to point to the bear’s paragraph, the show with
 ![Knowledge map linking Proximity to Information Grouping.](./assets/related-principles.svg)
 
 - **[Information Grouping](../information-grouping/README.md)** · Grouping the details checked together helps people show the right barcode at the door.
+
+[Reading Guide · Proximity](../../resources/reading/proximity.md) Which paragraph should sit closer to its subheading?

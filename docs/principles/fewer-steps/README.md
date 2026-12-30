@@ -32,3 +32,5 @@ Open a ticket for a particular show from the order list. Keep the shortcut if it
 
 - **[Sensible Defaults](../defaults/README.md)** · Carry the party size from this search into checkout and let people adjust it.
 - **[Direct Manipulation](../direct-manipulation/README.md)** · Let people drag a photo into place without entering a position number.
+
+[Reading Guide · Fewer Steps](../../resources/reading/fewer-steps.md) Can buyers skip order details and still verify their seat number?

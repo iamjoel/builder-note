@@ -29,3 +29,5 @@
 把两张电子票放在同一屏，请朋友指出 [A2 的条码](../../principles/proximity/README.zh-CN.md#3-收紧座号和条码之间的间距)。再调大系统字号，换上更长的座区名。
 
 如果只有长名称会挤掉座号，先[调整换行位置](../../principles/typography/README.zh-CN.md)。如果多张票在相邻两档间距下都出现同一个问题，一档容易配错，另一档把条码推出屏幕，再试一个中间值。把它的用途和适用条件一起记下来。
+
+[精读 · 如何建立一套界面样式](../../resources/reading/interface-styles.zh-CN.md) 两页的辅助文字能共用一个字号吗？

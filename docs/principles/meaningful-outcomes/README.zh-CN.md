@@ -30,3 +30,5 @@
 ## 相关内容
 
 用[分发与运营](../../practice/operations/README.zh-CN.md)检查指南出现在哪一步，再用[数据分析与迭代](../../practice/analytics/README.zh-CN.md)比较两组结果。
+
+[精读 · 有效行动](../../resources/reading/meaningful-outcomes.zh-CN.md) 哪条记录能证明票已离线可用？

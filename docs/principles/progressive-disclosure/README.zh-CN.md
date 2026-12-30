@@ -43,3 +43,5 @@
 ### 文字
 
 - **[小标题](../subheadings/README.zh-CN.md)** · 用「行李寄存」标出寄存细则，让带行李的人按需查阅。
+
+[精读 · 渐进披露](../../resources/reading/progressive-disclosure.zh-CN.md) 不开发票的人也要填发票抬头吗？

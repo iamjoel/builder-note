@@ -29,3 +29,5 @@
 ![「口语化」与具体化的关系图。](./assets/related-principles.svg)
 
 - **[具体化](../specificity/README.zh-CN.md)** · 读者能从回复里知道何时该再来询问吗？
+
+[精读 · 口语化](../../resources/reading/conversational-writing.zh-CN.md) 回复里说清谁去找围巾、何时回信了吗？

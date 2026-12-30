@@ -23,3 +23,5 @@ If the third result occurs, try “Save this ticket on the phone you’ll bring 
 ## Related content
 
 One counterexample reveals the limits of a claim. To decide whether people who switch phones need a special reminder, return to [Market Research](../../practice/research/README.md) and check how often this happens.
+
+[Reading Guide · Counterexamples](../../resources/reading/counterexamples.md) Does the promise hold on a different phone?

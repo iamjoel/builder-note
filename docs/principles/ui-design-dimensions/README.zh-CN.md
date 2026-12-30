@@ -40,3 +40,5 @@
 ## 相关内容
 
 用[任务观察](../task-observation/README.zh-CN.md)区分独立完成和提示后完成，再用[交互设计](../interaction-design/README.zh-CN.md)检查改选和退票。
+
+[精读 · UI 设计的十个维度](../../resources/reading/ui-design-dimensions.zh-CN.md) 两人独立检查连座购票流程，各漏了哪一步？

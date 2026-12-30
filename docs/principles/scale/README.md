@@ -23,3 +23,5 @@ The poster should stand out when browsing, and the dates when choosing a show.
 ![Knowledge map linking Scale to Contrast.](./assets/related-principles.svg)
 
 - **[Contrast](../contrast/README.md)** · The size difference helps determine whether people notice the poster or the dates first.
+
+[Reading Guide · Scale](../../resources/reading/scale.md) Can readers spot Saturday from afar and read the time nearby?

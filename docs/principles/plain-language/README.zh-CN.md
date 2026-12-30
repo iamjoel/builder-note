@@ -29,3 +29,5 @@
 ![「避免术语」与具体化的关系图。](./assets/related-principles.svg)
 
 - **[具体化](../specificity/README.zh-CN.md)** · 读者能凭自己在入口做过的事判断哪张票能退。
+
+[精读 · 避免术语](../../resources/reading/plain-language.zh-CN.md) 不用「核销」，怎么说清哪张票还能退？

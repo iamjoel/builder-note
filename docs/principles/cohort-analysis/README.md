@@ -24,3 +24,5 @@ Suppose 28 people have saved again by the end of June. May’s next-month retent
 ## Related content
 
 Check the denominator in [Retention Rate](../retention/README.md), then use [Alternative Explanations](../alternative-explanations/README.md) to investigate differences between cohorts.
+
+[Reading Guide · Cohort Analysis](../../resources/reading/cohort-analysis.md) Did both groups have a full second month?

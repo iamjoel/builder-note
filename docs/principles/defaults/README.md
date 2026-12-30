@@ -26,3 +26,5 @@ Use the current search. Buying two tickets last time gives little indication of 
 
 - **[Recognition over Recall](../recognition-over-recall/README.md)** · Can buyers check the count here, or must they remember what they selected earlier?
 - **[Fewer Steps](../fewer-steps/README.md)** · Do people have to repeat a choice they made during this search?
+
+[Reading Guide · Sensible Defaults](../../resources/reading/defaults.md) Does checkout remember that you searched for two people?

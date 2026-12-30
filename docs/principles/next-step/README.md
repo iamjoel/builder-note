@@ -36,3 +36,5 @@ Then ask what to do when the email arrives and how long they have. They should k
 - **[Calls to Action](../call-to-action/README.md)** · Label a link to the seating map “View available seats for Sunday.”
 - **[Lead with a Verb](../verb-first/README.md)** · Start each menu item with the action, such as “Download,” “Forward,” or “Print.”
 - **[Error Messages](../error-messages/README.md)** · When an email address is incomplete, say what to add after the @ sign.
+
+[Reading Guide · The Next Step](../../resources/reading/next-step.md) Do people know when to check for a waitlist update?

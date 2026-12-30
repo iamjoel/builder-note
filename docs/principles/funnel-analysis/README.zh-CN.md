@@ -26,3 +26,5 @@
 ## 相关内容
 
 用[任务观察](../task-observation/README.zh-CN.md)查找停下的原因。要比较指南的效果，先设计[对照组](../control-groups/README.zh-CN.md)。
+
+[精读 · 漏斗分析](../../resources/reading/funnel-analysis.zh-CN.md) 跳过指南也能存票，漏斗应该怎么画？

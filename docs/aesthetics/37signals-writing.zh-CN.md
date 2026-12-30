@@ -45,3 +45,5 @@ Jason Fried [写工作压力](https://world.hey.com/jason/it-doesn-t-have-to-be-
 假如是价格，先试着把标签上的星星去掉，把标题调细一点。
 
 **价格一笔没动，反而更显眼了。**
+
+[精读 · 37signals 的写作风格](../resources/reading/37signals-writing.zh-CN.md) 只看标题，读者能说出你的主张吗？

@@ -25,3 +25,5 @@ Dragging past hundreds of photos takes effort. Keep options like “Move to end�
 ![Knowledge map linking Direct Manipulation to Fewer Steps.](./assets/related-principles.svg)
 
 - **[Fewer Steps](../fewer-steps/README.md)** · Can you place the photo after the bear without counting the bear’s position?
+
+[Reading Guide · Direct Manipulation](../../resources/reading/direct-manipulation.md) Can you predict the photo’s position before you drop it?

@@ -36,3 +36,5 @@ If Friday offered only 80 seats and Saturday offered 150, Friday filled a larger
 ## Related content
 
 Use [Facts and Evidence](../evidence/README.md) to verify the sales figures and [Alternative Explanations](../alternative-explanations/README.md) to examine what else could affect sales.
+
+[Reading Guide · Data Visualization](../../resources/reading/data-visualization.md) Can readers verify the headline’s sales difference from the bars?

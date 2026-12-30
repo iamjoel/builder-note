@@ -27,3 +27,5 @@ Dividing three people by seven taps mixes units. One fewer retry by B would chan
 ## Related content
 
 In [Analysis and Iteration](../../practice/analytics/README.md), check overall conversion by person. Then use [Funnel Analysis](../funnel-analysis/README.md) to find where people stopped.
+
+[Reading Guide · Conversion Rate](../../resources/reading/conversion-rates.md) How should three retries affect the numerator?

@@ -41,3 +41,5 @@ If several buttons seem to do the same thing, use the test in [Fewer Options](..
 - **[Highlighting Keywords](../keywords/README.md)** · When meeting at the door, highlight only the time the doors open.
 - **[Short Sentences](../short-sentences/README.md)** · Keep the steps short and say who taps “Accept.”
 - **[Rhythm](../rhythm/README.md)** · Name three actions and pause after each one.
+
+[Reading Guide · Concision](../../resources/reading/concision.md) Does the shorter notice still explain where to return books?

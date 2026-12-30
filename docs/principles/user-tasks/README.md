@@ -22,3 +22,5 @@ If the venue accepts printed tickets, someone who gets in with a printout has ac
 ## Related content
 
 Try the same description with a few [Alternatives](../alternatives/README.md). In [Content Planning](../../practice/planning/README.md), specify what people who plan to use their phones can verify before leaving home.
+
+[Reading Guide · User Tasks](../../resources/reading/user-tasks.md) Does the task end at purchase or admission?

@@ -23,3 +23,5 @@ Ask someone to pick seats for Saturday. Can they identify the date before tappin
 ![Knowledge map linking Balance to Information Architecture.](./assets/related-principles.svg)
 
 - **[Information Architecture](../information-architecture/README.md)** · Buyers need to check the date before deciding whether to choose seats.
+
+[Reading Guide · Balance](../../resources/reading/balance.md) Does the seat picker’s dark fill overshadow the date?

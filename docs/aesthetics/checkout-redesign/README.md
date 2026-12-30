@@ -39,3 +39,5 @@ Raise the budget to ¥380. This time you definitely want paper tickets. Hide the
 - If you [switch back to digital](../../principles/reversible-actions/README.md), do you still have the same seats?
 
 Show only your version to a friend. Ask how they’ll get their tickets and what they’ll pay. If they miss one answer, change one detail that affects it and try again.
+
+[Reading Guide · Redesigning a Ticket Checkout](../../resources/reading/checkout-redesign.md) Can buyers still check ticket delivery and total cost before paying?

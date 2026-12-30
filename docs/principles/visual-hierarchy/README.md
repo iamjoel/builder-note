@@ -40,3 +40,5 @@ Ask someone to buy two Saturday tickets for up to ¥400. Watch whether they go f
 
 - **[Information Architecture](../information-architecture/README.md)** · Showing availability on the list lets buyers compare shows in one pass.
 - **[Contrast](../contrast/README.md)** · Can buyers spot Pay first and still tell that Edit is clickable?
+
+[Reading Guide · Visual Hierarchy](../../resources/reading/visual-hierarchy.md) Can readers follow Saturday’s row to the ticket count?

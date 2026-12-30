@@ -37,3 +37,5 @@
 ## 相关内容
 
 做[市场调研](../../practice/research/README.zh-CN.md)时，先检查[抽样偏差](../sampling-bias/README.zh-CN.md)。如果只在票夹里发问卷，没打开过票夹的人就无法回答。
+
+[精读 · 问卷调查](../../resources/reading/surveys.zh-CN.md) 只看过票却没保存的人能准确作答吗？

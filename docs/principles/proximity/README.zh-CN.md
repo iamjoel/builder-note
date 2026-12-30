@@ -39,3 +39,5 @@
 ![「接近律」与信息分组的关系图。](./assets/related-principles.svg)
 
 - **[信息分组](../information-grouping/README.zh-CN.md)** · 把检票时要一起核对的信息归在一组，能少扫错票。
+
+[精读 · 接近律](../../resources/reading/proximity.zh-CN.md) 小标题该离上段近，还是离下段近？

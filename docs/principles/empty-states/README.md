@@ -34,3 +34,5 @@ If the wallet fails to load, the ticket count is still unknown. [Explain what we
 
 - **[Specificity](../specificity/README.md)** · “0 of 2 tickets for Friday” tells you that your tickets are still there, just for a different day.
 - **[The Next Step](../next-step/README.md)** · Can a first-time visitor browse shows and someone who picked the wrong day clear the filter?
+
+[Reading Guide · Empty States](../../resources/reading/empty-states.md) What helps first-time buyers versus people whose filters match nothing?

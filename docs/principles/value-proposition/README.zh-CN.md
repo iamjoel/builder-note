@@ -22,3 +22,5 @@
 ## 相关内容
 
 在[内容策划](../../practice/planning/README.zh-CN.md)时确定承诺，再把读者在意的[利益点](../benefits/README.zh-CN.md)写进提醒。
+
+[精读 · 价值主张](../../resources/reading/value-proposition.zh-CN.md) 提前存票能让哪些观众少跑一趟？

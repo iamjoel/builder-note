@@ -34,3 +34,5 @@ These sizes are examples. When adding a show, try the existing sizes first. Cons
 
 - **[Consistency](../consistency/README.md)** · Can you add a Sunday show with the same spacing and type sizes?
 - **[Contrast](../contrast/README.md)** · How many steps apart should dates and times be for Saturday to stand out?
+
+[Reading Guide · Spacing and Type Scales](../../resources/reading/size-scales.md) How much space keeps each show’s date and time together?

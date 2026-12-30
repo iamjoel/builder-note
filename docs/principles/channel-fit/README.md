@@ -24,3 +24,5 @@ If the first sight of the reminder comes too late to download the ticket, try an
 ## Related content
 
 Start with one channel in [Distribution and Operations](../../practice/operations/README.md). Check [reach](../reach/README.md) to see who still misses the reminder.
+
+[Reading Guide · Choosing a Channel](../../resources/reading/channel-fit.md) Where can guests still act on a reminder?

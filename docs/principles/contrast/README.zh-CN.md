@@ -70,3 +70,5 @@
 
 - **[关键词突出](../keywords/README.zh-CN.md)** · 只突出入场时间，让开演时间保持原来的字重。
 - **[量化表达](../quantification/README.zh-CN.md)** · 并列写出步行所需的 8 分钟和开演前剩下的 10 分钟。
+
+[精读 · 对比](../../resources/reading/contrast.zh-CN.md) 状态和按钮同色，怎样看出哪里能点？

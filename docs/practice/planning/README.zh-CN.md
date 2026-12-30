@@ -29,3 +29,5 @@
 按[有效行动](../../principles/meaningful-outcomes/README.zh-CN.md)选主指标，再写下[可检验的假设](../../principles/testable-hypotheses/README.zh-CN.md)。我们预计提醒组的 [24 小时存票成功率](../analytics/README.zh-CN.md#24-小时存票成功率怎么算)会高于原票夹组。如果只是更多人点了按钮，先查下载有没有失败。
 
 做[数据分析与迭代](../analytics/README.zh-CN.md)时，还要看检票有没有受阻。如果有人看到「已保存」却在入口打不开条码，即使存票成功率提高了，也要先查清原因再扩大投放。
+
+[精读 · 内容策划](../../resources/reading/planning.zh-CN.md) 存票指南发布前，怎样才算通过测试？

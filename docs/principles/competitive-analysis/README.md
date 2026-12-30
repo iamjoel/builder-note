@@ -26,3 +26,5 @@ Check whether your own users open their tickets while online. If most first open
 ## Related content
 
 Apply the same test to App B’s email attachment in [Market Research](../../practice/research/README.md#what-else-could-they-do). When comparing [Alternatives](../alternatives/README.md), include workarounds people have found for themselves.
+
+[Reading Guide · Competitive Analysis](../../resources/reading/competitive-analysis.md) What triggers automatic ticket saving?

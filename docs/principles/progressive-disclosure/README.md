@@ -43,3 +43,5 @@ People with digital tickets can tell how long they have without opening the atta
 ### Writing
 
 - **[Subheadings](../subheadings/README.md)** · Put storage rules under “Luggage storage” so travelers with bags can find the details.
+
+[Reading Guide · Progressive Disclosure](../../resources/reading/progressive-disclosure.md) Must buyers who skip invoicing still enter a billing name?

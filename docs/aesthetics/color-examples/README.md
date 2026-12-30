@@ -167,3 +167,5 @@ If pineapple joins the lineup in a similar yellow, fruit illustrations and flavo
   `#5C382F` · `#F4A9C0` · `#9FBD72`
 
 To adapt a palette, try the adjustments in [How to Choose a Color Palette](../../principles/color-principles/README.md) and compare the scenes in [What Do Colors Convey?](../../principles/color-and-mood/README.md).
+
+[Reading Guide · Color Palettes in Practice](../../resources/reading/color-examples.md) Where should the brightest color go in a nighttime bakery scene?

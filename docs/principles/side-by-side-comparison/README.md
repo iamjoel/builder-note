@@ -25,3 +25,5 @@ On a narrow phone, let people pick the two sections they want to compare. Squeez
 ![Knowledge map linking Side-by-Side Comparison to Recognition over Recall.](./assets/related-principles.svg)
 
 - **[Recognition over Recall](../recognition-over-recall/README.md)** · Can buyers check the price difference without having to remember what section A costs?
+
+[Reading Guide · Side-by-Side Comparison](../../resources/reading/side-by-side-comparison.md) Can buyers compare both seat totals at a glance?

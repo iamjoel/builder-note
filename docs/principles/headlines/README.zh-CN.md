@@ -25,3 +25,5 @@
 ![「标题」与相关性的关系图。](./assets/related-principles.svg)
 
 - **[相关性](../relevance/README.zh-CN.md)** · 只看收件箱，买票的人就能判断要不要改行程。
+
+[精读 · 标题](../../resources/reading/headlines.zh-CN.md) 手机截短标题后，还看得出改到哪天吗？

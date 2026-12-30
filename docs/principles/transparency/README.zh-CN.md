@@ -32,3 +32,5 @@
 
 - **[消除顾虑](../addressing-concerns/README.zh-CN.md)** · 在电子票选项旁说明，离线出示前要先存票。
 - **[行动号召](../call-to-action/README.zh-CN.md)** · 把实际扣款的金额写在付款按钮上。
+
+[精读 · 透明度](../../resources/reading/transparency.zh-CN.md) 不等到付款，能看出纸票会超预算吗？

@@ -39,3 +39,5 @@
 ### 文字
 
 - **[故事](../storytelling/README.zh-CN.md)** · 写两人都说「我到门口了」却没碰面，再讲第二天怎么约。
+
+[精读 · 好奇心](../../resources/reading/curiosity.zh-CN.md) 节目单写了六人，台上怎么只有五人？

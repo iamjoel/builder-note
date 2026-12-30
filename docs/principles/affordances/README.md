@@ -23,3 +23,5 @@ Ask a first-time user to show A2 without mentioning the swipe. If they spot the 
 ![Knowledge map linking Affordances to The Next Step.](./assets/related-principles.svg)
 
 - **[The Next Step](../next-step/README.md)** · Can a first-time user tell how to reach the second ticket?
+
+[Reading Guide · Affordances](../../resources/reading/affordances.md) Does a glimpse of the next ticket prompt a swipe?

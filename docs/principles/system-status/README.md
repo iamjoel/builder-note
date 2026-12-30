@@ -24,3 +24,5 @@ Show the screen to a friend who missed the selection step. Can they tell which s
 
 - **[Transparency](../transparency/README.md)** · Can returning buyers tell how much longer their seats will stay on hold?
 - **[The Next Step](../next-step/README.md)** · When people return to an expired hold, can they tell they need to choose again?
+
+[Reading Guide · Visibility of System Status](../../resources/reading/system-status.md) Can returning buyers see how long their seat hold lasts?

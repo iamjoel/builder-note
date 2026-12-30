@@ -34,3 +34,5 @@ Later, ask which number goes with the snowman. If every row has a snowman, the c
 
 - **[Repetition](../repetition/README.md)** · After the show, does hearing “snowman” again bring the locker number to mind?
 - **[Recognition over Recall](../recognition-over-recall/README.md)** · Can someone who remembers only the snowman pick out their locker among the others?
+
+[Reading Guide · Association](../../resources/reading/association.md) Which shape recalls the locker number, a snowman or an hourglass?

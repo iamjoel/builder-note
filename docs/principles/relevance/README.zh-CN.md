@@ -46,3 +46,5 @@
 - **[标题](../headlines/README.zh-CN.md)** · 把演出名和改期后的日期一起写进邮件标题。
 - **[利益点](../benefits/README.zh-CN.md)** · 介绍离线存票时，点明地下剧场没信号也能验票。
 - **[结论先行](../lead-with-the-point/README.zh-CN.md)** · 在改道通知第一句写明受影响的场次和新入口。
+
+[精读 · 相关性](../../resources/reading/relevance.zh-CN.md) 只看标题，哪一场的观众需要改道？

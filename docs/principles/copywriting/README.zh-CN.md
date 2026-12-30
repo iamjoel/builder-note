@@ -47,3 +47,5 @@
 ## 相关内容
 
 用[明确指令](../instructions/README.zh-CN.md)核对退票步骤，再用[简洁](../concision/README.zh-CN.md)删掉重复说明。
+
+[精读 · 文案写作](../../resources/reading/copywriting.zh-CN.md) 演出改期，怎么让退票的人找到下一步？

@@ -27,3 +27,5 @@
 ![「短句」与简洁的关系图。](./assets/related-principles.svg)
 
 - **[简洁](../concision/README.zh-CN.md)** · 删掉「朋友」后，还知道该由谁点「接收」吗？
+
+[精读 · 短句](../../resources/reading/short-sentences.zh-CN.md) 转票说明在哪儿断句，才看得清轮到谁？

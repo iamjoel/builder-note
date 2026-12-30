@@ -70,3 +70,5 @@ Give Friday and Saturday a [consistent style](../consistency/README.md) so peopl
 
 - **[Highlighting Keywords](../keywords/README.md)** · Highlight the opening time and leave the show’s start time in regular type.
 - **[Quantifying a Claim](../quantification/README.md)** · Compare the estimated eight-minute walk with the ten minutes left before the show.
+
+[Reading Guide · Contrast](../../resources/reading/contrast.md) What makes a button stand out beside a matching status label?

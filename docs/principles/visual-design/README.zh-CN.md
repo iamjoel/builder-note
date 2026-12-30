@@ -37,3 +37,5 @@
 ## 相关内容
 
 用[布局与排版](../layout-and-typography/README.zh-CN.md)调整信息的位置，再用[如何配色](../color-principles/README.zh-CN.md)检查重点是否醒目。
+
+[精读 · 视觉设计](../../resources/reading/visual-design.zh-CN.md) 核对订单时，突出字段名还是总价？

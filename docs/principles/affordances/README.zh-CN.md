@@ -23,3 +23,5 @@
 ![「可供性」与明确下一步的关系图。](./assets/related-principles.svg)
 
 - **[明确下一步](../next-step/README.zh-CN.md)** · 第一次用的人能看出怎么翻到第二张票吗？
+
+[精读 · 可供性](../../resources/reading/affordances.zh-CN.md) 露出下一张票的一角，新用户会试着滑动吗？

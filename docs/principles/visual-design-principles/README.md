@@ -47,3 +47,5 @@ Someone who goes from Saturday to “3 left” and straight to seat selection ha
 Try [Four Principles of Design](../design-principles/README.md) to review headings and groups on an illustrated page.
 
 The five principles are adapted from [*5 Principles of Visual Design in UX*](https://www.nngroup.com/articles/principles-visual-design/) by Kelley Gordon at Nielsen Norman Group.
+
+[Reading Guide · Five Principles of Visual Design](../../resources/reading/visual-design-principles.md) What stands out first, the date or the seat picker?

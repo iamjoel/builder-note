@@ -33,3 +33,5 @@ Hiding the answer makes sense for practice. At the venue, let people [recognize 
 
 - **[Curiosity](../curiosity/README.md)** · Making a choice gives readers a reason to check the explanation.
 - **[Repetition](../repetition/README.md)** · Revisiting the rule as a question reveals whether readers remember how to apply it.
+
+[Reading Guide · Retrieval Practice](../../resources/reading/retrieval-practice.md) Can you sketch spacing within and between groups from memory?

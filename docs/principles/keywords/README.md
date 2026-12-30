@@ -28,3 +28,5 @@ Once people are seated, the start time matters more. Change the emphasis to matc
 - **[Contrast](../contrast/README.md)** · Equal emphasis leaves readers to work out which time matters.
 - **[Concision](../concision/README.md)** · Can readers find the meeting time faster with one less highlight?
 - **[Consistency](../consistency/README.md)** · Can readers use the same cue to find when doors open for another show?
+
+[Reading Guide · Highlighting Keywords](../../resources/reading/keywords.md) How can the opening time stand out from showtime?

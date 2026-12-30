@@ -34,3 +34,5 @@
 
 - **[数据的上下文](../data-context/README.zh-CN.md)** · 给 90% 标上出处，写明 20 位答卷人中有 18 位愿意再来。
 - **[量化表达](../quantification/README.zh-CN.md)** · 把步行距离和假设的步速一同写在预计用时旁。
+
+[精读 · 事实与证据](../../resources/reading/evidence.zh-CN.md) 两张票省了多少钱，读者能自己算吗？

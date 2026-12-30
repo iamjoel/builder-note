@@ -29,3 +29,5 @@ Should the gold from the poster also mean “Scanned”? Pick [shades for the st
 Show both tickets together. Ask a friend to point to [the barcode for A2](../../principles/proximity/README.md#3-bring-each-seat-number-closer-to-its-barcode). Increase the device text size and try a longer section name.
 
 If only long names crowd out the seat number, try [changing where the text wraps](../../principles/typography/README.md). Suppose the same problem persists across several tickets. One gap leads to mismatched barcodes and the next pushes a barcode off screen. Try an intermediate value and record when to use it.
+
+[Reading Guide · Building a Set of UI Styles](../../resources/reading/interface-styles.md) Can secondary text share one size across both pages?

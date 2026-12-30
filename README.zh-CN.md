@@ -306,7 +306,62 @@
 
 ## 04 资源
 
-从[赏析](#赏析)和[案例](#案例)中学习如何取舍，用[素材](#素材)和[工具](#工具)完成自己的作品。
+从[精读文章](#精读文章)、[赏析](#赏析)和[案例](#案例)中学习如何取舍，用[素材](#素材)和[工具](#工具)完成自己的作品。
+
+### 精读文章
+
+**[精读文章导航](docs/resources/reading/README.zh-CN.md)** 按问题查找原文、阅读重点和练习。
+
+从[精读 · 需求线索](docs/resources/reading/need-signals.zh-CN.md)入手，看看如何从评论、社区、搜索记录和现场观察中找到选题。
+
+<details>
+<summary>按笔记展开全部导读</summary>
+
+**调研**
+
+[精读 · 需求线索](docs/resources/reading/need-signals.zh-CN.md) · [精读 · 用户任务](docs/resources/reading/user-tasks.zh-CN.md) · [精读 · 用户分群](docs/resources/reading/audience-segmentation.zh-CN.md) · [精读 · 痛点](docs/resources/reading/pain-points.zh-CN.md) · [精读 · 未满足的需求](docs/resources/reading/unmet-needs.zh-CN.md)
+
+[精读 · 行为访谈](docs/resources/reading/behavioral-interviews.zh-CN.md) · [精读 · 任务观察](docs/resources/reading/task-observation.zh-CN.md) · [精读 · 问卷调查](docs/resources/reading/surveys.zh-CN.md) · [精读 · 抽样偏差](docs/resources/reading/sampling-bias.zh-CN.md)
+
+[精读 · 替代方案](docs/resources/reading/alternatives.zh-CN.md) · [精读 · 竞品分析](docs/resources/reading/competitive-analysis.zh-CN.md) · [精读 · 交叉验证](docs/resources/reading/cross-checking.zh-CN.md) · [精读 · 反例](docs/resources/reading/counterexamples.zh-CN.md) · [精读 · 其他解释](docs/resources/reading/alternative-explanations.zh-CN.md)
+
+[精读 · 可检验的假设](docs/resources/reading/testable-hypotheses.zh-CN.md) · [精读 · 对照组](docs/resources/reading/control-groups.zh-CN.md) · [精读 · 决策门槛](docs/resources/reading/decision-thresholds.zh-CN.md)
+
+[精读 · 市场调研](docs/resources/reading/research.zh-CN.md)
+
+**创作**
+
+[精读 · 相关性](docs/resources/reading/relevance.zh-CN.md) · [精读 · 好奇心](docs/resources/reading/curiosity.zh-CN.md) · [精读 · 尺度](docs/resources/reading/scale.zh-CN.md) · [精读 · 视觉层级](docs/resources/reading/visual-hierarchy.zh-CN.md) · [精读 · 颜色的三属性](docs/resources/reading/color-properties.zh-CN.md) · [精读 · 色彩搭配](docs/resources/reading/color-schemes.zh-CN.md) · [精读 · 颜色给人什么感觉？](docs/resources/reading/color-and-mood.zh-CN.md) · [精读 · 从图片中取色](docs/resources/reading/palette-extraction.zh-CN.md) · [精读 · 艺术指导](docs/resources/reading/art-direction.zh-CN.md) · [精读 · 提示时机](docs/resources/reading/prompt-timing.zh-CN.md) · [精读 · 标题](docs/resources/reading/headlines.zh-CN.md) · [精读 · 利益点](docs/resources/reading/benefits.zh-CN.md)
+
+[精读 · 信息架构](docs/resources/reading/information-architecture.zh-CN.md) · [精读 · 信息分组](docs/resources/reading/information-grouping.zh-CN.md) · [精读 · 对比](docs/resources/reading/contrast.zh-CN.md) · [精读 · 相似律](docs/resources/reading/similarity.zh-CN.md) · [精读 · 对齐](docs/resources/reading/alignment.zh-CN.md) · [精读 · 平衡](docs/resources/reading/balance.zh-CN.md) · [精读 · 留白](docs/resources/reading/whitespace.zh-CN.md) · [精读 · 间距与字号体系](docs/resources/reading/size-scales.zh-CN.md) · [精读 · 错误定位](docs/resources/reading/error-location.zh-CN.md) · [精读 · 筛选](docs/resources/reading/filtering.zh-CN.md) · [精读 · 空状态](docs/resources/reading/empty-states.zh-CN.md) · [精读 · 结论先行](docs/resources/reading/lead-with-the-point.zh-CN.md) · [精读 · 小标题](docs/resources/reading/subheadings.zh-CN.md) · [精读 · 关键词突出](docs/resources/reading/keywords.zh-CN.md)
+
+[精读 · 简洁](docs/resources/reading/concision.zh-CN.md) · [精读 · 具体化](docs/resources/reading/specificity.zh-CN.md) · [精读 · 一致性](docs/resources/reading/consistency.zh-CN.md) · [精读 · 重复](docs/resources/reading/repetition.zh-CN.md) · [精读 · 事实与证据](docs/resources/reading/evidence.zh-CN.md) · [精读 · 透明度](docs/resources/reading/transparency.zh-CN.md) · [精读 · 接近律](docs/resources/reading/proximity.zh-CN.md) · [精读 · 空间层次](docs/resources/reading/depth.zh-CN.md) · [精读 · 字体排印](docs/resources/reading/typography.zh-CN.md) · [精读 · 文字对比度](docs/resources/reading/text-contrast.zh-CN.md) · [精读 · 颜色以外的提示](docs/resources/reading/non-color-cues.zh-CN.md) · [精读 · 界面色阶](docs/resources/reading/ui-palette.zh-CN.md) · [精读 · 联想](docs/resources/reading/association.zh-CN.md) · [精读 · 柱状图的零基线](docs/resources/reading/bar-baselines.zh-CN.md) · [精读 · 空间连续性](docs/resources/reading/spatial-continuity.zh-CN.md) · [精读 · 缓动](docs/resources/reading/easing.zh-CN.md) · [精读 · 回忆练习](docs/resources/reading/retrieval-practice.zh-CN.md) · [精读 · 状态可见性](docs/resources/reading/system-status.zh-CN.md) · [精读 · 进度提示](docs/resources/reading/progress-indicators.zh-CN.md) · [精读 · 口语化](docs/resources/reading/conversational-writing.zh-CN.md) · [精读 · 短句](docs/resources/reading/short-sentences.zh-CN.md) · [精读 · 类比](docs/resources/reading/analogy.zh-CN.md) · [精读 · 避免术语](docs/resources/reading/plain-language.zh-CN.md) · [精读 · 故事](docs/resources/reading/storytelling.zh-CN.md) · [精读 · 节奏](docs/resources/reading/rhythm.zh-CN.md) · [精读 · 数据的上下文](docs/resources/reading/data-context.zh-CN.md)
+
+[精读 · 渐进披露](docs/resources/reading/progressive-disclosure.zh-CN.md) · [精读 · 识别优于回忆](docs/resources/reading/recognition-over-recall.zh-CN.md) · [精读 · 减少选项](docs/resources/reading/fewer-options.zh-CN.md) · [精读 · 明确下一步](docs/resources/reading/next-step.zh-CN.md) · [精读 · 减少步骤](docs/resources/reading/fewer-steps.zh-CN.md) · [精读 · 错误预防](docs/resources/reading/error-prevention.zh-CN.md) · [精读 · 并排比较](docs/resources/reading/side-by-side-comparison.zh-CN.md) · [精读 · 构图](docs/resources/reading/composition.zh-CN.md) · [精读 · 合理默认值](docs/resources/reading/defaults.zh-CN.md) · [精读 · 可供性](docs/resources/reading/affordances.zh-CN.md) · [精读 · 操作目标](docs/resources/reading/target-size.zh-CN.md) · [精读 · 直接操作](docs/resources/reading/direct-manipulation.zh-CN.md) · [精读 · 即时反馈](docs/resources/reading/immediate-feedback.zh-CN.md) · [精读 · 可逆操作](docs/resources/reading/reversible-actions.zh-CN.md) · [精读 · 输入约束](docs/resources/reading/input-constraints.zh-CN.md) · [精读 · 量化表达](docs/resources/reading/quantification.zh-CN.md) · [精读 · 消除顾虑](docs/resources/reading/addressing-concerns.zh-CN.md) · [精读 · 行动号召](docs/resources/reading/call-to-action.zh-CN.md) · [精读 · 动词优先](docs/resources/reading/verb-first.zh-CN.md) · [精读 · 明确指令](docs/resources/reading/instructions.zh-CN.md) · [精读 · 错误提示](docs/resources/reading/error-messages.zh-CN.md)
+
+[精读 · 内容策划](docs/resources/reading/planning.zh-CN.md) · [精读 · 内容创作](docs/resources/reading/creation.zh-CN.md) · [精读 · 视觉设计](docs/resources/reading/visual-design.zh-CN.md) · [精读 · 布局与排版](docs/resources/reading/layout-and-typography.zh-CN.md) · [精读 · 如何配色](docs/resources/reading/color-principles.zh-CN.md) · [精读 · 图片与图标](docs/resources/reading/images-and-icons.zh-CN.md) · [精读 · 数据可视化](docs/resources/reading/data-visualization.zh-CN.md) · [精读 · 文案写作](docs/resources/reading/copywriting.zh-CN.md) · [精读 · 交互设计](docs/resources/reading/interaction-design.zh-CN.md) · [精读 · 动效](docs/resources/reading/motion.zh-CN.md) · [精读 · 如何从零设计一个界面](docs/resources/reading/first-interface.zh-CN.md) · [精读 · 如何建立一套界面样式](docs/resources/reading/interface-styles.zh-CN.md) · [精读 · 设计四原则](docs/resources/reading/design-principles.zh-CN.md) · [精读 · 视觉设计五原则](docs/resources/reading/visual-design-principles.zh-CN.md) · [精读 · UI 设计的十个维度](docs/resources/reading/ui-design-dimensions.zh-CN.md)
+
+**增长**
+
+[精读 · 价值主张](docs/resources/reading/value-proposition.zh-CN.md) · [精读 · 使用成本](docs/resources/reading/user-costs.zh-CN.md) · [精读 · 有效行动](docs/resources/reading/meaningful-outcomes.zh-CN.md)
+
+[精读 · 渠道选择](docs/resources/reading/channel-fit.zh-CN.md) · [精读 · 触达率](docs/resources/reading/reach.zh-CN.md) · [精读 · 频次控制](docs/resources/reading/frequency-capping.zh-CN.md)
+
+[精读 · 转化率](docs/resources/reading/conversion-rates.zh-CN.md) · [精读 · 漏斗分析](docs/resources/reading/funnel-analysis.zh-CN.md) · [精读 · 护栏指标](docs/resources/reading/guardrail-metrics.zh-CN.md)
+
+[精读 · 复用场景](docs/resources/reading/repeat-use.zh-CN.md) · [精读 · 留存率](docs/resources/reading/retention.zh-CN.md) · [精读 · 同期群分析](docs/resources/reading/cohort-analysis.zh-CN.md)
+
+[精读 · 分发与运营](docs/resources/reading/operations.zh-CN.md) · [精读 · 数据分析与迭代](docs/resources/reading/analytics.zh-CN.md)
+
+**赏析、案例与工具**
+
+[精读 · 优秀配色赏析](docs/resources/reading/color-examples.zh-CN.md) · [精读 · 优秀动效赏析](docs/resources/reading/motion-examples.zh-CN.md)
+
+[精读 · 37signals 的写作风格](docs/resources/reading/37signals-writing.zh-CN.md) · [精读 · 一步步改造购票确认页](docs/resources/reading/checkout-redesign.zh-CN.md) · [精读 · 存票提醒复盘](docs/resources/reading/ticket-saving.zh-CN.md)
+
+[精读 · 创作工具](docs/resources/reading/tools.zh-CN.md) · [精读 · 用 Impeccable 评审和改进界面](docs/resources/reading/impeccable.zh-CN.md)
+
+</details>
 
 ### 赏析
 
@@ -392,6 +447,7 @@
   - **原则** [明确价值](#明确价值) · [触达用户](#触达用户) · [改善转化](#改善转化) · [持续受益](#持续受益)
   - **[实践](#增长实践)** [分发与运营](docs/practice/operations/README.zh-CN.md) · [数据分析与迭代](docs/practice/analytics/README.zh-CN.md)
 - **[04 资源](#04-资源)**
+  - **[精读文章](#精读文章)** [精读文章导航](docs/resources/reading/README.zh-CN.md)
   - **[赏析](#赏析)** [优秀配色赏析](docs/aesthetics/color-examples/README.zh-CN.md) · [优秀动效赏析](docs/aesthetics/motion-examples/README.zh-CN.md)
   - **[案例](#案例)** [37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md) · [一步步改造购票确认页](docs/aesthetics/checkout-redesign/README.zh-CN.md) · [存票提醒复盘](docs/cases/ticket-saving/README.zh-CN.md)
   - **[素材](#素材)** [插图素材库](assets/illustrations/README.md)

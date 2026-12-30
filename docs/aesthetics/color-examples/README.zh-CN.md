@@ -167,3 +167,5 @@
   `#5C382F` · `#F4A9C0` · `#9FBD72`
 
 想把其中一组颜色用在自己的作品里，可以跟着[《如何配色》](../../principles/color-principles/README.zh-CN.md)调整深浅和面积，再看看[《颜色给人什么感觉？》](../../principles/color-and-mood/README.zh-CN.md)里的场景。
+
+[精读 · 优秀配色赏析](../../resources/reading/color-examples.zh-CN.md) 面包店改成夜景，哪里该留一处亮色？

@@ -25,3 +25,5 @@ Compare the last gap with the first. The ticket that eases out should cover less
 ![Knowledge map linking Easing to The Next Step.](./assets/related-principles.svg)
 
 - **[The Next Step](../next-step/README.md)** · Can people anticipate where the next barcode will settle as they line up the phone?
+
+[Reading Guide · Easing](../../resources/reading/easing.md) Which easing brings the barcode closer to its destination halfway through?

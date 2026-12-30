@@ -25,3 +25,5 @@
 ## 相关内容
 
 用[有效行动](../meaningful-outcomes/README.zh-CN.md)选定成功条件，再用[行为访谈](../behavioral-interviews/README.zh-CN.md)追问观众怎样理解座号。
+
+[精读 · 可检验的假设](../../resources/reading/testable-hypotheses.zh-CN.md) 什么结果会让你放弃原先的预测？

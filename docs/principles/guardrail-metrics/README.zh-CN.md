@@ -21,3 +21,5 @@
 ## 相关内容
 
 用[决策门槛](../decision-thresholds/README.zh-CN.md)约定何时暂停，再用[频次控制](../frequency-capping/README.zh-CN.md)检查各渠道是否都停止了提醒。
+
+[精读 · 护栏指标](../../resources/reading/guardrail-metrics.zh-CN.md) 谁有机会在关闭提醒后再次被打扰？

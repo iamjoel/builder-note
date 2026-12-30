@@ -30,3 +30,5 @@
 
 - **[信息架构](../information-architecture/README.zh-CN.md)** · 目录里的每个入口都该指向读者能预料的内容。
 - **[渐进披露](../progressive-disclosure/README.zh-CN.md)** · 只看目录，读者能判断哪些细则可以先跳过吗？
+
+[精读 · 小标题](../../resources/reading/subheadings.zh-CN.md) 只看目录，读者能找到行李寄存吗？

@@ -53,3 +53,5 @@
 ## 相关内容
 
 用[任务观察](../task-observation/README.zh-CN.md)记录第一次尝试时的停顿，再用[动效](../motion/README.zh-CN.md)检查重复点击的原因。
+
+[精读 · 交互设计](../../resources/reading/interaction-design.zh-CN.md) 只退一张票时，能确认另一张还在吗？

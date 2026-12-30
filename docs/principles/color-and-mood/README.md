@@ -49,3 +49,5 @@ Hide the title and shuffle the posters. Ask what time of day each depicts. For a
 ## Related content
 
 Once you have a main color, [find companion colors on the wheel](../color-schemes/README.md#1-find-colors-on-the-wheel).
+
+[Reading Guide · What Do Colors Convey?](../../resources/reading/color-and-mood.md) How do two warm palettes change the stage’s mood?

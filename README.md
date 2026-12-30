@@ -312,7 +312,62 @@ Predict what will change, then compare your prediction with the simulated result
 
 ## 04 Resources
 
-Explore [galleries](#galleries) and [cases](#cases) to see how creators make decisions. Use the [assets](#assets) and [tools](#tools) in your own work.
+Explore [reading guides](#further-reading), [galleries](#galleries), and [cases](#cases) to see how creators make decisions. Use the [assets](#assets) and [tools](#tools) in your own work.
+
+### Further Reading
+
+**[Reading Guide Index](docs/resources/reading/README.md)** Find a source, a reading prompt, and a hands-on exercise by topic.
+
+Start with [Reading Guide · Clues to User Needs](docs/resources/reading/need-signals.md) to explore six ways to find leads in reviews, community posts, search logs, and field observations.
+
+<details>
+<summary>Browse all reading guides by note</summary>
+
+**Research**
+
+[Reading Guide · Clues to User Needs](docs/resources/reading/need-signals.md) · [Reading Guide · User Tasks](docs/resources/reading/user-tasks.md) · [Reading Guide · Audience Segmentation](docs/resources/reading/audience-segmentation.md) · [Reading Guide · Pain Points](docs/resources/reading/pain-points.md) · [Reading Guide · Unmet Needs](docs/resources/reading/unmet-needs.md)
+
+[Reading Guide · Behavioral Interviews](docs/resources/reading/behavioral-interviews.md) · [Reading Guide · Task Observation](docs/resources/reading/task-observation.md) · [Reading Guide · Surveys](docs/resources/reading/surveys.md) · [Reading Guide · Sampling Bias](docs/resources/reading/sampling-bias.md)
+
+[Reading Guide · Alternatives](docs/resources/reading/alternatives.md) · [Reading Guide · Competitive Analysis](docs/resources/reading/competitive-analysis.md) · [Reading Guide · Cross-Checking Sources](docs/resources/reading/cross-checking.md) · [Reading Guide · Counterexamples](docs/resources/reading/counterexamples.md) · [Reading Guide · Alternative Explanations](docs/resources/reading/alternative-explanations.md)
+
+[Reading Guide · Testable Hypotheses](docs/resources/reading/testable-hypotheses.md) · [Reading Guide · Control Groups](docs/resources/reading/control-groups.md) · [Reading Guide · Decision Thresholds](docs/resources/reading/decision-thresholds.md)
+
+[Reading Guide · Market Research](docs/resources/reading/research.md)
+
+**Creation**
+
+[Reading Guide · Relevance](docs/resources/reading/relevance.md) · [Reading Guide · Curiosity](docs/resources/reading/curiosity.md) · [Reading Guide · Scale](docs/resources/reading/scale.md) · [Reading Guide · Visual Hierarchy](docs/resources/reading/visual-hierarchy.md) · [Reading Guide · Color Properties](docs/resources/reading/color-properties.md) · [Reading Guide · Color Schemes](docs/resources/reading/color-schemes.md) · [Reading Guide · What Do Colors Convey?](docs/resources/reading/color-and-mood.md) · [Reading Guide · Sampling Colors from an Image](docs/resources/reading/palette-extraction.md) · [Reading Guide · Art Direction](docs/resources/reading/art-direction.md) · [Reading Guide · Timing a Prompt](docs/resources/reading/prompt-timing.md) · [Reading Guide · Headlines](docs/resources/reading/headlines.md) · [Reading Guide · Benefits](docs/resources/reading/benefits.md)
+
+[Reading Guide · Information Architecture](docs/resources/reading/information-architecture.md) · [Reading Guide · Information Grouping](docs/resources/reading/information-grouping.md) · [Reading Guide · Contrast](docs/resources/reading/contrast.md) · [Reading Guide · Similarity](docs/resources/reading/similarity.md) · [Reading Guide · Alignment](docs/resources/reading/alignment.md) · [Reading Guide · Balance](docs/resources/reading/balance.md) · [Reading Guide · Whitespace](docs/resources/reading/whitespace.md) · [Reading Guide · Spacing and Type Scales](docs/resources/reading/size-scales.md) · [Reading Guide · Locating Errors](docs/resources/reading/error-location.md) · [Reading Guide · Filtering](docs/resources/reading/filtering.md) · [Reading Guide · Empty States](docs/resources/reading/empty-states.md) · [Reading Guide · Lead with the Point](docs/resources/reading/lead-with-the-point.md) · [Reading Guide · Subheadings](docs/resources/reading/subheadings.md) · [Reading Guide · Highlighting Keywords](docs/resources/reading/keywords.md)
+
+[Reading Guide · Concision](docs/resources/reading/concision.md) · [Reading Guide · Specificity](docs/resources/reading/specificity.md) · [Reading Guide · Consistency](docs/resources/reading/consistency.md) · [Reading Guide · Repetition](docs/resources/reading/repetition.md) · [Reading Guide · Facts and Evidence](docs/resources/reading/evidence.md) · [Reading Guide · Transparency](docs/resources/reading/transparency.md) · [Reading Guide · Proximity](docs/resources/reading/proximity.md) · [Reading Guide · Depth](docs/resources/reading/depth.md) · [Reading Guide · Typography](docs/resources/reading/typography.md) · [Reading Guide · Text Contrast](docs/resources/reading/text-contrast.md) · [Reading Guide · Non-Color Cues](docs/resources/reading/non-color-cues.md) · [Reading Guide · UI Color Scales](docs/resources/reading/ui-palette.md) · [Reading Guide · Association](docs/resources/reading/association.md) · [Reading Guide · Zero Baselines for Bar Charts](docs/resources/reading/bar-baselines.md) · [Reading Guide · Spatial Continuity](docs/resources/reading/spatial-continuity.md) · [Reading Guide · Easing](docs/resources/reading/easing.md) · [Reading Guide · Retrieval Practice](docs/resources/reading/retrieval-practice.md) · [Reading Guide · Visibility of System Status](docs/resources/reading/system-status.md) · [Reading Guide · Progress Indicators](docs/resources/reading/progress-indicators.md) · [Reading Guide · Conversational Writing](docs/resources/reading/conversational-writing.md) · [Reading Guide · Short Sentences](docs/resources/reading/short-sentences.md) · [Reading Guide · Analogy](docs/resources/reading/analogy.md) · [Reading Guide · Plain Language](docs/resources/reading/plain-language.md) · [Reading Guide · Storytelling](docs/resources/reading/storytelling.md) · [Reading Guide · Rhythm](docs/resources/reading/rhythm.md) · [Reading Guide · Data in Context](docs/resources/reading/data-context.md)
+
+[Reading Guide · Progressive Disclosure](docs/resources/reading/progressive-disclosure.md) · [Reading Guide · Recognition over Recall](docs/resources/reading/recognition-over-recall.md) · [Reading Guide · Fewer Options](docs/resources/reading/fewer-options.md) · [Reading Guide · The Next Step](docs/resources/reading/next-step.md) · [Reading Guide · Fewer Steps](docs/resources/reading/fewer-steps.md) · [Reading Guide · Error Prevention](docs/resources/reading/error-prevention.md) · [Reading Guide · Side-by-Side Comparison](docs/resources/reading/side-by-side-comparison.md) · [Reading Guide · Composition](docs/resources/reading/composition.md) · [Reading Guide · Sensible Defaults](docs/resources/reading/defaults.md) · [Reading Guide · Affordances](docs/resources/reading/affordances.md) · [Reading Guide · Interaction Targets](docs/resources/reading/target-size.md) · [Reading Guide · Direct Manipulation](docs/resources/reading/direct-manipulation.md) · [Reading Guide · Immediate Feedback](docs/resources/reading/immediate-feedback.md) · [Reading Guide · Reversible Actions](docs/resources/reading/reversible-actions.md) · [Reading Guide · Input Constraints](docs/resources/reading/input-constraints.md) · [Reading Guide · Quantifying a Claim](docs/resources/reading/quantification.md) · [Reading Guide · Addressing Concerns](docs/resources/reading/addressing-concerns.md) · [Reading Guide · Calls to Action](docs/resources/reading/call-to-action.md) · [Reading Guide · Lead with a Verb](docs/resources/reading/verb-first.md) · [Reading Guide · Clear Instructions](docs/resources/reading/instructions.md) · [Reading Guide · Error Messages](docs/resources/reading/error-messages.md)
+
+[Reading Guide · Content Planning](docs/resources/reading/planning.md) · [Reading Guide · Content Creation](docs/resources/reading/creation.md) · [Reading Guide · Visual Design](docs/resources/reading/visual-design.md) · [Reading Guide · Layout and Typography](docs/resources/reading/layout-and-typography.md) · [Reading Guide · How to Choose a Color Palette](docs/resources/reading/color-principles.md) · [Reading Guide · Images and Icons](docs/resources/reading/images-and-icons.md) · [Reading Guide · Data Visualization](docs/resources/reading/data-visualization.md) · [Reading Guide · Copywriting](docs/resources/reading/copywriting.md) · [Reading Guide · Interaction Design](docs/resources/reading/interaction-design.md) · [Reading Guide · Motion](docs/resources/reading/motion.md) · [Reading Guide · Designing an Interface from Scratch](docs/resources/reading/first-interface.md) · [Reading Guide · Building a Set of UI Styles](docs/resources/reading/interface-styles.md) · [Reading Guide · Four Principles of Design](docs/resources/reading/design-principles.md) · [Reading Guide · Five Principles of Visual Design](docs/resources/reading/visual-design-principles.md) · [Reading Guide · Ten Dimensions of UI Design](docs/resources/reading/ui-design-dimensions.md)
+
+**Growth**
+
+[Reading Guide · Value Proposition](docs/resources/reading/value-proposition.md) · [Reading Guide · Costs to the User](docs/resources/reading/user-costs.md) · [Reading Guide · Meaningful Outcomes](docs/resources/reading/meaningful-outcomes.md)
+
+[Reading Guide · Choosing a Channel](docs/resources/reading/channel-fit.md) · [Reading Guide · Reach Rate](docs/resources/reading/reach.md) · [Reading Guide · Frequency Capping](docs/resources/reading/frequency-capping.md)
+
+[Reading Guide · Conversion Rate](docs/resources/reading/conversion-rates.md) · [Reading Guide · Funnel Analysis](docs/resources/reading/funnel-analysis.md) · [Reading Guide · Guardrail Metrics](docs/resources/reading/guardrail-metrics.md)
+
+[Reading Guide · Opportunities for Repeat Use](docs/resources/reading/repeat-use.md) · [Reading Guide · Retention Rate](docs/resources/reading/retention.md) · [Reading Guide · Cohort Analysis](docs/resources/reading/cohort-analysis.md)
+
+[Reading Guide · Distribution and Operations](docs/resources/reading/operations.md) · [Reading Guide · Analysis and Iteration](docs/resources/reading/analytics.md)
+
+**Galleries, Cases and Tools**
+
+[Reading Guide · Color Palettes in Practice](docs/resources/reading/color-examples.md) · [Reading Guide · Motion Design in Practice](docs/resources/reading/motion-examples.md)
+
+[Reading Guide · How 37signals Writes](docs/resources/reading/37signals-writing.md) · [Reading Guide · Redesigning a Ticket Checkout](docs/resources/reading/checkout-redesign.md) · [Reading Guide · Reviewing a Ticket Reminder](docs/resources/reading/ticket-saving.md)
+
+[Reading Guide · Creative Tools](docs/resources/reading/tools.md) · [Reading Guide · Reviewing and Improving Interfaces with Impeccable](docs/resources/reading/impeccable.md)
+
+</details>
 
 ### Galleries
 
@@ -398,6 +453,7 @@ Explore [galleries](#galleries) and [cases](#cases) to see how creators make dec
   - **Principles** [Define the Benefit](#define-the-benefit) · [Reach the Audience](#reach-the-audience) · [Improve Conversion](#improve-conversion) · [Check Lasting Value](#check-lasting-value)
   - **[Practice](#growth-practice)** [Distribution and Operations](docs/practice/operations/README.md) · [Analysis and Iteration](docs/practice/analytics/README.md)
 - **[04 Resources](#04-resources)**
+  - **[Further Reading](#further-reading)** [Reading Guide Index](docs/resources/reading/README.md)
   - **[Galleries](#galleries)** [Color Palettes in Practice](docs/aesthetics/color-examples/README.md) · [Motion Design in Practice](docs/aesthetics/motion-examples/README.md)
   - **[Cases](#cases)** [How 37signals Writes](docs/aesthetics/37signals-writing.md) · [Redesigning a Ticket Checkout](docs/aesthetics/checkout-redesign/README.md) · [Reviewing a Ticket Reminder](docs/cases/ticket-saving/README.md)
   - **[Assets](#assets)** [Illustration catalog](assets/illustrations/README.md)

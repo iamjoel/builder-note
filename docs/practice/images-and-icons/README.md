@@ -23,3 +23,5 @@ Switch from the wide banner to the narrow image on the phone. Does the white SAT
 3. Show the ticket. Which [details from the poster](../../principles/art-direction/README.md#1-carry-recognizable-poster-details-onto-the-ticket) can stay while leaving enough room for the barcode?
 
 Finally, add Friday’s show by the same band. With identical icons, can your friend still [pick out Saturday’s ticket](../../principles/contrast/README.md#2-make-two-tickets-easy-to-compare) at a glance?
+
+[Reading Guide · Images and Icons](../../resources/reading/images-and-icons.md) Which icon would you tap to show your barcode?

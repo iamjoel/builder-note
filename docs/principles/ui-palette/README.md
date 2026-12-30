@@ -31,3 +31,5 @@ Try the existing shades on the next message. If you add words, measure the [text
 ![Knowledge map linking UI Color Scales to Contrast.](./assets/related-principles.svg)
 
 - **[Contrast](../contrast/README.md)** · When the check and its background are both green, are they far enough apart in lightness?
+
+[Reading Guide · UI Color Scales](../../resources/reading/ui-palette.md) Does the confirmation check mark stand out on both backgrounds?

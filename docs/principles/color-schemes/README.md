@@ -32,3 +32,5 @@ Reduce the four versions to the same size. Check whether the cat stands out agai
 ## Related content
 
 Explore the mood in [What Do Colors Convey?](../color-and-mood/README.md), then try [Sampling Colors from an Image](../palette-extraction/README.md) to carry the poster palette onto the ticket.
+
+[Reading Guide · Color Schemes](../../resources/reading/color-schemes.md) Which sky color makes the orange sun stand out?

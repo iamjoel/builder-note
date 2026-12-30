@@ -23,3 +23,5 @@
 ![「平衡」与信息架构的关系图。](./assets/related-principles.svg)
 
 - **[信息架构](../information-architecture/README.zh-CN.md)** · 同一行要让人先核对场次，再决定是否选座。
+
+[精读 · 平衡](../../resources/reading/balance.zh-CN.md) 选座按钮的深色背景会让人忽略日期吗？

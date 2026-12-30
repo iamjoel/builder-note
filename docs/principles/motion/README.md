@@ -38,3 +38,5 @@ With reduced motion enabled, the three ticket animations display still frames. R
 ## Related content
 
 Check movement direction with [Direct Manipulation](../direct-manipulation/README.md) and the resting state with [Visibility of System Status](../system-status/README.md).
+
+[Reading Guide · Motion](../../resources/reading/motion.md) Does a sliding order summary distract buyers from their selected seat?

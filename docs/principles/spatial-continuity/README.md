@@ -33,3 +33,5 @@ With reduced motion enabled, you can go straight to the enlarged view. Check tha
 ![Knowledge map linking Spatial Continuity to Consistency.](./assets/related-principles.svg)
 
 - **[Consistency](../consistency/README.md)** · Familiar selection marks give the eye a landmark to follow through the zoom.
+
+[Reading Guide · Spatial Continuity](../../resources/reading/spatial-continuity.md) Can you track both selected seats as the map zooms in?

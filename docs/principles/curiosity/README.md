@@ -39,3 +39,5 @@ When an entrance changes, say [which show is affected](../relevance/README.md) r
 ### Writing
 
 - **[Storytelling](../storytelling/README.md)** · Show two friends missing each other before revealing how they met the next day.
+
+[Reading Guide · Curiosity](../../resources/reading/curiosity.md) The program lists six musicians. Why are only five onstage?

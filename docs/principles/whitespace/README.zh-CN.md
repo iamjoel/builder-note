@@ -23,3 +23,5 @@
 ![「留白」与对比的关系图。](./assets/related-principles.svg)
 
 - **[对比](../contrast/README.zh-CN.md)** · 音符集中在四周，留白就能衬出猫脸的轮廓。
+
+[精读 · 留白](../../resources/reading/whitespace.zh-CN.md) 音符离猫耳多远，缩小后才看得清轮廓？

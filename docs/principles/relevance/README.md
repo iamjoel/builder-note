@@ -46,3 +46,5 @@ Suppose only Saturday’s entrance has changed. Ask these questions before anyon
 - **[Headlines](../headlines/README.md)** · Include the show’s name and new date in the subject line.
 - **[Benefits](../benefits/README.md)** · Explain how saving a ticket lets you show the barcode downstairs without a signal.
 - **[Lead with the Point](../lead-with-the-point/README.md)** · Open the notice with the affected show and the entrance to use.
+
+[Reading Guide · Relevance](../../resources/reading/relevance.md) Does the headline tell guests which show requires a detour?

@@ -26,3 +26,5 @@ Thirty people never started and ten started without finishing. First, watch whet
 ## Related content
 
 Use [Task Observation](../task-observation/README.md) to investigate where people stop. To estimate the guide’s effect, set up [Control Groups](../control-groups/README.md).
+
+[Reading Guide · Funnel Analysis](../../resources/reading/funnel-analysis.md) How should the funnel handle people who skip the guide?

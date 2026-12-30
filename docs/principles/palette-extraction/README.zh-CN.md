@@ -19,3 +19,5 @@
 ## 相关内容
 
 用[艺术指导](../art-direction/README.zh-CN.md)选择要保留的图案，再用[色彩搭配](../color-schemes/README.zh-CN.md)调整颜色之间的关系。
+
+[精读 · 从图片中取色](../../resources/reading/palette-extraction.zh-CN.md) 从海报取哪三种颜色，能让人认出配套门票？

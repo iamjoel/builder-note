@@ -23,3 +23,5 @@
 ## 相关内容
 
 计算[留存率](../retention/README.zh-CN.md)时，可以单独看有新电子票的人。若用「又打开过票夹」筛选，就会漏掉找不到入口的人。
+
+[精读 · 复用场景](../../resources/reading/repeat-use.zh-CN.md) 没再存票的人有过新票吗？

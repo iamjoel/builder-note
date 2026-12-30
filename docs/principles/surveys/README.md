@@ -37,3 +37,5 @@ Count “I don’t remember” separately. The answers tell you who recalls open
 ## Related content
 
 Check for [Sampling Bias](../sampling-bias/README.md) in [Market Research](../../practice/research/README.md). A survey inside the wallet can’t reach people who never opened it.
+
+[Reading Guide · Surveys](../../resources/reading/surveys.md) Can someone who only viewed a ticket answer accurately?

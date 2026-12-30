@@ -24,3 +24,5 @@
 ## 相关内容
 
 回到[市场调研](../../practice/research/README.zh-CN.md)。观众说自己存过票，设备也记录了保存成功。要确认断网时条码能否打开，还得补一次离线测试。倘若条码打不开，这就是「存过就能用」的[反例](../counterexamples/README.zh-CN.md)。
+
+[精读 · 交叉验证](../../resources/reading/cross-checking.zh-CN.md) 三处写着同一门号，算几条独立证据？

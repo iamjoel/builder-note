@@ -31,3 +31,5 @@ Try selecting A1 and A2 at widths from desktop to phone. At each width you shoul
 ![Knowledge map linking Composition to Fewer Steps.](./assets/related-principles.svg)
 
 - **[Fewer Steps](../fewer-steps/README.md)** · Keeping the order in view saves a trip to the summary after each change.
+
+[Reading Guide · Composition](../../resources/reading/composition.md) When should the summary move below the seat map?

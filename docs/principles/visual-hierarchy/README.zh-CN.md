@@ -40,3 +40,5 @@
 
 - **[信息架构](../information-architecture/README.zh-CN.md)** · 把余票放回列表，读者才有机会一次看完各场情况。
 - **[对比](../contrast/README.zh-CN.md)** · 买家能先看到「付款」，也能看出旁边的「改座」可以点吗？
+
+[精读 · 视觉层级](../../resources/reading/visual-hierarchy.zh-CN.md) 找到周六后，视线能顺着移到余票吗？

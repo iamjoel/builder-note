@@ -31,3 +31,5 @@
 ![「构图」与减少步骤的关系图。](./assets/related-principles.svg)
 
 - **[减少步骤](../fewer-steps/README.zh-CN.md)** · 挑座时能随时核对订单，就不用反复切换页面。
+
+[精读 · 构图](../../resources/reading/composition.zh-CN.md) 屏幕缩到多窄，该把订单摘要移到下方？

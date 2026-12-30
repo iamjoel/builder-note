@@ -45,3 +45,5 @@ What do you want people to see first?
 If it’s the price, try removing the star and setting the headline in a lighter weight.
 
 **The price stands out more. You haven’t touched it.**
+
+[Reading Guide · How 37signals Writes](../resources/reading/37signals-writing.md) Can readers state your argument from the title alone?

@@ -25,3 +25,5 @@ In [Distribution and Operations](../../practice/operations/README.md), people ke
 ## Related content
 
 Chance can still affect the difference at a single show. Before deciding on a rollout, agree on [how much improvement would be worthwhile](../decision-thresholds/README.md).
+
+[Reading Guide · Control Groups](../../resources/reading/control-groups.md) Can readers who opened the guide serve as controls?

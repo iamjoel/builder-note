@@ -25,3 +25,5 @@
 ![「直接操作」与减少步骤的关系图。](./assets/related-principles.svg)
 
 - **[减少步骤](../fewer-steps/README.zh-CN.md)** · 把照片放到小熊后面，还需要先数小熊排第几吗？
+
+[精读 · 直接操作](../../resources/reading/direct-manipulation.zh-CN.md) 拖动照片时，松手前能看出它会排第几吗？

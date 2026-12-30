@@ -33,3 +33,5 @@
 
 - **[好奇心](../curiosity/README.zh-CN.md)** · 先选好答案，读者更想知道自己为什么答对或答错。
 - **[重复](../repetition/README.zh-CN.md)** · 同一条原则换成一道题，能看出读者是否记得怎么用。
+
+[精读 · 回忆练习](../../resources/reading/retrieval-practice.zh-CN.md) 合上笔记，还能画出组内和组间的间距吗？

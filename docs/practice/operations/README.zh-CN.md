@@ -39,3 +39,5 @@
 如果测试时断网打不开已保存的条码，先暂停发布。上线后，按人和场次记下分组、每次打开票夹的时间、提醒的展示和关闭时间，以及[保存尝试和结果](../../principles/meaningful-outcomes/README.zh-CN.md#1-选出最接近用户目标的完成记录)。
 
 核对[触达率](../../principles/reach/README.zh-CN.md)时，查提醒组里有多少人的屏幕上实际出现过提醒。再检查一项[护栏指标](../../principles/guardrail-metrics/README.zh-CN.md)。关闭提醒后又打开票夹的人里，有多大比例再次看到了提醒？把记录交给[数据分析与迭代](../analytics/README.zh-CN.md)，判断还要不要继续。
+
+[精读 · 分发与运营](../../resources/reading/operations.zh-CN.md) 哪些观众应该在发送前排除？

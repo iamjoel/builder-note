@@ -33,3 +33,5 @@
 朋友能独立选座和改选后，再把两页反复用到的[间距、字号和颜色](../interface-styles/README.zh-CN.md)定下来。换一个没见过草图的人，用 [UI 设计的十个维度](../../principles/ui-design-dimensions/README.zh-CN.md)检查成品。记下他第一次停顿的位置，改一处再试。
 
 这套练习借鉴了 Adam Wathan 和 Steve Schoger 在《Refactoring UI》第一章中从一个功能开始设计的方法。
+
+[精读 · 如何从零设计一个界面](../../resources/reading/first-interface.zh-CN.md) 只用纸上草图，朋友能选到预算内的连座吗？

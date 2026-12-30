@@ -23,3 +23,5 @@
 ![「尺度」与对比的关系图。](./assets/related-principles.svg)
 
 - **[对比](../contrast/README.zh-CN.md)** · 海报和日期的大小差距决定哪一个先被看见。
+
+[精读 · 尺度](../../resources/reading/scale.zh-CN.md) 远看能找到周六，近看能读清时间吗？

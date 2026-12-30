@@ -48,3 +48,5 @@ SAT 和 19:30 的字号不同，能落在[同一条基线](../alignment/README.z
 ## 相关内容
 
 再用[设计四原则](../design-principles/README.zh-CN.md)检查一页动物图鉴，看看哪些判断也适用于图文排版。
+
+[精读 · 布局与排版](../../resources/reading/layout-and-typography.zh-CN.md) 怎样排布场次，才不会把余票看串行？

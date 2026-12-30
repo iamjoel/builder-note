@@ -31,3 +31,5 @@
 ### 文字
 
 - **[动词优先](../verb-first/README.zh-CN.md)** · 把菜单改成动词开头，找出并合并重复的下载入口。
+
+[精读 · 减少选项](../../resources/reading/fewer-options.zh-CN.md) 合并重复的座位组合后，还有几组连座可选？

@@ -47,3 +47,5 @@ Separate what you saw from what you recommend and what remains uncertain. If the
 > Some people put their phones away as soon as they saw their seat number. They expected to be able to show the barcode at the door. Try a short reminder beside the ticket. The interviews uncovered a misunderstanding. We still need to test whether the reminder helps more people save before they leave.
 
 To find out whether attendees save tickets on their own next time, first check for an [opportunity to use the feature again](../../principles/repeat-use/README.md). Have they bought another digital ticket they needed to show offline?
+
+[Reading Guide · Market Research](../../resources/reading/research.md) Who else can you learn from beyond support requests?

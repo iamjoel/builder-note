@@ -32,3 +32,5 @@
 ## 相关内容
 
 用[颜色给人什么感觉？](../color-and-mood/README.zh-CN.md)判断氛围，再试试[从图片中取色](../palette-extraction/README.zh-CN.md)，把海报配色带到门票上。
+
+[精读 · 色彩搭配](../../resources/reading/color-schemes.zh-CN.md) 哪种天空配色更能衬出橙色太阳？

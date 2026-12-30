@@ -28,3 +28,5 @@
 ## 相关内容
 
 如果他平时就拿着场馆认可的纸票，存票指南还能帮他省什么？回到[市场调研](../../practice/research/README.zh-CN.md)，按同一个[用户任务](../user-tasks/README.zh-CN.md)比较新旧做法。
+
+[精读 · 替代方案](../../resources/reading/alternatives.zh-CN.md) 没有离线票，观众上次是怎么进场的？

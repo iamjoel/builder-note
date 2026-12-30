@@ -26,3 +26,5 @@
 
 - **[减少选项](../fewer-options/README.zh-CN.md)** · 两个菜单项会把同一份票存到同一个地方吗？
 - **[明确下一步](../next-step/README.zh-CN.md)** · 想把票发给朋友的人，扫一眼行首能找到「转发」吗？
+
+[精读 · 动词优先](../../resources/reading/verb-first.zh-CN.md) 只看菜单项开头，能选对转发操作吗？

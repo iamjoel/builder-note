@@ -28,3 +28,5 @@
 
 - **[相关性](../relevance/README.zh-CN.md)** · 刚选好想等的场次，用户才知道通知能帮上什么忙。
 - **[渐进披露](../progressive-disclosure/README.zh-CN.md)** · 只想浏览场次的人也得先决定是否接收通知吗？
+
+[精读 · 提示时机](../../resources/reading/prompt-timing.zh-CN.md) 浏览演出和订阅余票提醒，何时该问通知权限？

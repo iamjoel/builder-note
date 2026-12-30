@@ -59,3 +59,5 @@ The comment tells you which screen to ask about. If you’ve already settled on 
 - Use [User Tasks](../user-tasks/README.md) to define success for offline entry and for separate arrivals.
 - Use [Behavioral Interviews](../behavioral-interviews/README.md) to reconstruct a past visit and [Task Observation](../task-observation/README.md) to check what happens on the next attempt.
 - Return to [Market Research](../../practice/research/README.md#who-had-trouble-at-the-door) to check this venue’s help log and talk to people who never asked staff for help.
+
+[Reading Guide · Clues to User Needs](../../resources/reading/need-signals.md) Where can you look before you have an audience?

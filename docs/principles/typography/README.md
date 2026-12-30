@@ -31,3 +31,5 @@ Enlarge the text on a phone and ask someone to read both times in order. The ful
 ![Knowledge map linking Typography to Consistency.](./assets/related-principles.svg)
 
 - **[Consistency](../consistency/README.md)** · Can readers still recognize the whole time at a glance on a narrower screen?
+
+[Reading Guide · Typography](../../resources/reading/typography.md) Where do readers lose their place in the entry instructions?

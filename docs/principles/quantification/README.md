@@ -28,3 +28,5 @@ If you only know the straight-line distance, label it as such. Wait until you kn
 
 - **[Contrast](../contrast/README.md)** · Measuring both times in minutes reveals how much time remains for the queue.
 - **[Facts and Evidence](../evidence/README.md)** · Can readers use the figures to recalculate the time at their own pace?
+
+[Reading Guide · Quantifying a Claim](../../resources/reading/quantification.md) How can readers estimate walking time at their own pace?

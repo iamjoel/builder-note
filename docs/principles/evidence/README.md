@@ -34,3 +34,5 @@ Open the source and cover your conclusion. Can you calculate the same difference
 
 - **[Data in Context](../data-context/README.md)** · Beside 90%, show that 18 of the 20 respondents would come back.
 - **[Quantifying a Claim](../quantification/README.md)** · Give the walking distance and assumed pace alongside the estimated time.
+
+[Reading Guide · Facts and Evidence](../../resources/reading/evidence.md) Can readers check the savings on two tickets themselves?

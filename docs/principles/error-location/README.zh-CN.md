@@ -24,3 +24,5 @@
 
 - **[具体化](../specificity/README.zh-CN.md)** · 警示标记指向一个输入框，读者就知道具体要补哪一项。
 - **[错误预防](../error-prevention/README.zh-CN.md)** · 两位观众中，谁会因为漏填邮箱而收不到票？
+
+[精读 · 错误定位](../../resources/reading/error-location.zh-CN.md) 点错误摘要，能跳到漏填的邮箱那一行吗？

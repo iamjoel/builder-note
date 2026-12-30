@@ -43,3 +43,5 @@
 ## 相关内容
 
 在[图片与图标](../../practice/images-and-icons/README.zh-CN.md)里试排几种尺寸，再用[留白](../whitespace/README.zh-CN.md)分开主体和装饰。
+
+[精读 · 艺术指导](../../resources/reading/art-direction.zh-CN.md) 海报裁成方图，靠什么认出演出？

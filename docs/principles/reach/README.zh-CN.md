@@ -25,3 +25,5 @@
 ## 相关内容
 
 在[分发与运营](../../practice/operations/README.zh-CN.md)中，先查没有触达的 40 人是否打开过票夹。没打开过，就要重新考虑[渠道选择](../channel-fit/README.zh-CN.md)。要看触达后有多少人存好了票，再算对应的[转化率](../conversion-rates/README.zh-CN.md)。
+
+[精读 · 触达率](../../resources/reading/reach.zh-CN.md) 展示一百次，有多少人真正看到过？

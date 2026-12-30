@@ -25,3 +25,5 @@ Reduce each person’s impressions to a yes or no. The counts should add up to t
 ## Related content
 
 In [Distribution and Operations](../../practice/operations/README.md), check whether the other 40 opened the wallet. If they didn’t, revisit the [channel](../channel-fit/README.md). To see how many of those reached then saved a ticket, calculate the corresponding [conversion rate](../conversion-rates/README.md).
+
+[Reading Guide · Reach Rate](../../resources/reading/reach.md) How many people do a hundred impressions represent?

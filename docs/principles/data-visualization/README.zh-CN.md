@@ -36,3 +36,5 @@
 ## 相关内容
 
 用[事实与证据](../evidence/README.zh-CN.md)核对销量出处，再用[其他解释](../alternative-explanations/README.zh-CN.md)检查还有什么因素会影响销量。
+
+[精读 · 数据可视化](../../resources/reading/data-visualization.zh-CN.md) 标题写出销量差，读者能从图里核对吗？

@@ -27,3 +27,5 @@ If entry requires a live connection, say so and explain which other ways of pick
 ![Knowledge map linking Addressing Concerns to Transparency.](./assets/related-principles.svg)
 
 - **[Transparency](../transparency/README.md)** · Before buying, can people tell what they’ll need to show a ticket without a signal?
+
+[Reading Guide · Addressing Concerns](../../resources/reading/addressing-concerns.md) Is it clear when to save with the help text collapsed?

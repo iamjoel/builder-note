@@ -25,3 +25,5 @@
 ![「故事」与好奇心的关系图。](./assets/related-principles.svg)
 
 - **[好奇心](../curiosity/README.zh-CN.md)** · 读到两人各等在一扇门前，读者会想知道下次该怎么约。
+
+[精读 · 故事](../../resources/reading/storytelling.zh-CN.md) 两人走错门的故事能让读者记住什么？

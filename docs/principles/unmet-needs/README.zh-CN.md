@@ -23,3 +23,5 @@
 ## 相关内容
 
 用[用户任务](../user-tasks/README.zh-CN.md)写清想要的结果。在[市场调研](../../practice/research/README.zh-CN.md)中核对[替代方案](../alternatives/README.zh-CN.md)，看看哪些人仍做不到。
+
+[精读 · 未满足的需求](../../resources/reading/unmet-needs.zh-CN.md) 想要转发按钮的人究竟想办成什么？

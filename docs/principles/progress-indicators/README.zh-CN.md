@@ -36,3 +36,5 @@
 ![「进度提示」与事实与证据的关系图。](./assets/related-principles.svg)
 
 - **[事实与证据](../evidence/README.zh-CN.md)** · 进度停在 3/4 时，手机里能打开几张票？
+
+[精读 · 进度提示](../../resources/reading/progress-indicators.zh-CN.md) 保存四张票时，能看出还有几张没存好吗？

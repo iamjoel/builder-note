@@ -23,3 +23,5 @@ If both can already enter independently, drop the claim that they can’t. If th
 ## Related content
 
 Use [User Tasks](../user-tasks/README.md) to describe the outcome. In [Market Research](../../practice/research/README.md), check [Alternatives](../alternatives/README.md) to find out who still can’t achieve it.
+
+[Reading Guide · Unmet Needs](../../resources/reading/unmet-needs.md) What would forwarding a ticket let someone do?

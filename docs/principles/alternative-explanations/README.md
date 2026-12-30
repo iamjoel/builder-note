@@ -22,3 +22,5 @@ Suppose someone lost their connection 23 hours after first opening the wallet an
 ## Related content
 
 Even if a connection dropped, you still need a [testable hypothesis](../testable-hypotheses/README.md) about [whether the reminder changed when people tried to save](../../cases/ticket-saving/README.md#did-the-reminder-make-downloads-less-reliable).
+
+[Reading Guide · Alternative Explanations](../../resources/reading/alternative-explanations.md) Did the download stop or did the record arrive late?

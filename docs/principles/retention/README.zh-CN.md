@@ -24,3 +24,5 @@
 ## 相关内容
 
 做[数据分析与迭代](../../practice/analytics/README.zh-CN.md)时，先查有新票却没再保存的 10 人遇到了什么。其余 60 人没有新电子票，单凭存票记录无法判断他们是否还愿意用。
+
+[精读 · 留存率](../../resources/reading/retention.zh-CN.md) 隔月才回来，算次月留存吗？

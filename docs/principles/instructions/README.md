@@ -24,3 +24,5 @@ Have a friend follow the instructions without help. Check the label at any step 
 
 - **[Specificity](../specificity/README.md)** · A visible “Sent” label tells people when to stop so they don’t send the ticket twice.
 - **[Consistency](../consistency/README.md)** · Do readers have to guess whether the instructions and the button mean the same thing?
+
+[Reading Guide · Clear Instructions](../../resources/reading/instructions.md) How can first-time users tell the ticket was sent?

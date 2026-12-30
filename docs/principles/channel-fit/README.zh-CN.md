@@ -24,3 +24,5 @@
 ## 相关内容
 
 在[分发与运营](../../practice/operations/README.zh-CN.md)中，先试一种渠道。再查[触达率](../reach/README.zh-CN.md)，看看还有哪些人没遇到提醒。
+
+[精读 · 渠道选择](../../resources/reading/channel-fit.zh-CN.md) 在哪里提醒，观众还来得及下载？

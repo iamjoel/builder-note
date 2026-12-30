@@ -27,3 +27,5 @@ Anyone passing a public noticeboard can read it. A shared document may require p
 ![Knowledge map linking Analogy to Specificity.](./assets/related-principles.svg)
 
 - **[Specificity](../specificity/README.md)** · Can readers picture which address stays in the photo after someone replaces the notice?
+
+[Reading Guide · Analogy](../../resources/reading/analogy.md) Can a noticeboard and photo explain links and copies?

@@ -27,3 +27,5 @@
 ## 相关内容
 
 用[色彩搭配](../color-schemes/README.zh-CN.md)为太阳挑选背景，再用[文字对比度](../text-contrast/README.zh-CN.md)检查海报上的日期。
+
+[精读 · 颜色的三属性](../../resources/reading/color-properties.zh-CN.md) 只转动色相，橙色太阳会变成什么颜色？

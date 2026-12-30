@@ -28,3 +28,5 @@
 
 - **[对比](../contrast/README.zh-CN.md)** · 两段时间都用分钟表示，就能看出还剩多久排队。
 - **[事实与证据](../evidence/README.zh-CN.md)** · 换个步速，读者能用给出的数据重新算一遍吗？
+
+[精读 · 量化表达](../../resources/reading/quantification.zh-CN.md) 怎样让读者按自己的步速估算用时？

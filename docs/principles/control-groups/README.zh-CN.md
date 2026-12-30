@@ -25,3 +25,5 @@
 ## 相关内容
 
 随机分组后，单场的差异仍可能有偶然成分。要决定是否推广，先说清[多大改善值得做](../decision-thresholds/README.zh-CN.md)。
+
+[精读 · 对照组](../../resources/reading/control-groups.zh-CN.md) 主动展开指南的人能当对照组吗？

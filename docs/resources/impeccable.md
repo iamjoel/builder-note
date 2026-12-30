@@ -30,3 +30,5 @@ If the page shows only the ticket price and postage, buyers have to add them up.
 Buyers use the totals beside the options to compare prices and the amount on the button to verify the charge. Keep both.
 
 Switch from digital to paper tickets. Both totals should stay visible at ¥360 and ¥370 while the button changes from “Pay ¥360” to “Pay ¥370.” If buyers can no longer tell why paper tickets cost ¥10 more, restore the postage label.
+
+[Reading Guide · Reviewing and Improving Interfaces with Impeccable](reading/impeccable.md) Can buyers still verify the charge after simplifying delivery options?

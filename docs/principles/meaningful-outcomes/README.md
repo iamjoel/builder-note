@@ -30,3 +30,5 @@ Pick a ticket marked “Saved” and [reopen its barcode offline](../benefits/RE
 ## Related content
 
 Use [Distribution and Operations](../../practice/operations/README.md) to check where the guide appears. Follow [Analysis and Iteration](../../practice/analytics/README.md) to compare the two groups.
+
+[Reading Guide · Meaningful Outcomes](../../resources/reading/meaningful-outcomes.md) Which record confirms the ticket works offline?

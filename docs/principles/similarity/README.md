@@ -25,3 +25,5 @@ Ask someone to point out all the ¥180 seats, then check each price. The fill sh
 ![Knowledge map linking Similarity to Information Grouping.](./assets/related-principles.svg)
 
 - **[Information Grouping](../information-grouping/README.md)** · With a fixed budget, buyers want to compare seats in the same price range.
+
+[Reading Guide · Similarity](../../resources/reading/similarity.md) How can you spot every seat at the same price?

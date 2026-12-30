@@ -33,3 +33,5 @@
 ![「文字对比度」与对比的关系图。](./assets/related-principles.svg)
 
 - **[对比](../contrast/README.zh-CN.md)** · 底色能吸引视线，字和底色的明暗差距才让日期读得清。
+
+[精读 · 文字对比度](../../resources/reading/text-contrast.zh-CN.md) 海报上哪一处文字最难看清？

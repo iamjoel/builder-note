@@ -21,3 +21,5 @@ In this example, one verified incident triggers a pause. Dismiss the reminder, e
 ## Related content
 
 Use [Decision Thresholds](../decision-thresholds/README.md) to agree on when to pause and [Frequency Capping](../frequency-capping/README.md) to check that reminders stop across channels.
+
+[Reading Guide · Guardrail Metrics](../../resources/reading/guardrail-metrics.md) Who could encounter a dismissed reminder again?

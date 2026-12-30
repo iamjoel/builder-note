@@ -23,3 +23,5 @@
 ## 相关内容
 
 如果观众只关掉推送，是否也想停掉邮件？让设置里的文字说清范围。再用[分发与运营](../../practice/operations/README.zh-CN.md)的停止规则检查退票、转票和跨设备登录的情况。
+
+[精读 · 频次控制](../../resources/reading/frequency-capping.zh-CN.md) 推送已发出，下一封邮件还该发吗？

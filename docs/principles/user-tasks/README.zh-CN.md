@@ -22,3 +22,5 @@
 ## 相关内容
 
 把[替代方案](../alternatives/README.zh-CN.md)也放进这句话里试一遍。回到[内容策划](../../practice/planning/README.zh-CN.md)，为打算用手机出示电子票的人写下一个出门前就能核对的结果。
+
+[精读 · 用户任务](../../resources/reading/user-tasks.zh-CN.md) 买到票和顺利入场，哪个才算完成任务？

@@ -24,3 +24,5 @@
 
 - **[具体化](../specificity/README.zh-CN.md)** · 读者能凭「已发送」判断何时可以停手，避免重复操作。
 - **[一致性](../consistency/README.zh-CN.md)** · 读者照着说明找按钮时，还要自己猜两个词是否同义吗？
+
+[精读 · 明确指令](../../resources/reading/instructions.zh-CN.md) 第一次转票，怎么确认已经发出？

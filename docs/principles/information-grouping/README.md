@@ -32,3 +32,5 @@ If a friend is already sitting in A and you only want that section, the left gro
 ### Interaction
 
 - **[Filtering](../filtering/README.md)** · Let buyers select ¥180 to see all shows at that price together.
+
+[Reading Guide · Information Grouping](../../resources/reading/information-grouping.md) Which grouping puts every two-person ticket offer together?

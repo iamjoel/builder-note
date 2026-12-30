@@ -27,3 +27,5 @@
 ![「数据的上下文」与事实与证据的关系图。](./assets/related-principles.svg)
 
 - **[事实与证据](../evidence/README.zh-CN.md)** · 从这 20 份答卷，能推断其他 180 人的想法吗？
+
+[精读 · 数据的上下文](../../resources/reading/data-context.zh-CN.md) 九成愿意再来，分母是哪些人？

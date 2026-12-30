@@ -42,3 +42,5 @@
 ### 文字
 
 - **[行动号召](../call-to-action/README.zh-CN.md)** · 邮件里说周日还有票，选座链接上再写一次「周日」。
+
+[精读 · 重复](../../resources/reading/repetition.zh-CN.md) 提醒和路牌上都要重提入口编号吗？

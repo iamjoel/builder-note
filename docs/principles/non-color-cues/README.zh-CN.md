@@ -34,3 +34,5 @@
 - **[具体化](../specificity/README.zh-CN.md)** · 有了座区字母，拿着黑白地图也能对照票面找座。
 - **[一致性](../consistency/README.zh-CN.md)** · 换个页面，同一个符号还表示同一种状态吗？
 - **[识别优于回忆](../recognition-over-recall/README.zh-CN.md)** · 遮住图例，观众还能找到票面上的座区吗？
+
+[精读 · 颜色以外的提示](../../resources/reading/non-color-cues.zh-CN.md) 座位图印成黑白，还能找出空座吗？

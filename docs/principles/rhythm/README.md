@@ -31,3 +31,5 @@ Ask listeners with several tickets when to swipe. They should know to wait for e
 ![Knowledge map linking Rhythm to Concision.](./assets/related-principles.svg)
 
 - **[Concision](../concision/README.md)** · Can listeners with several tickets still tell when to swipe after you shorten the announcement?
+
+[Reading Guide · Rhythm](../../resources/reading/rhythm.md) Can listeners recall three steps in order after one announcement?

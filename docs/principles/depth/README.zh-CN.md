@@ -25,3 +25,5 @@
 ![「空间层次」与对比的关系图。](./assets/related-principles.svg)
 
 - **[对比](../contrast/README.zh-CN.md)** · 确认框的边缘和背后的座位挨在一起时，还能看出哪一层在前吗？
+
+[精读 · 空间层次](../../resources/reading/depth.zh-CN.md) 退票确认框弹出后，焦点还能移到座位图吗？

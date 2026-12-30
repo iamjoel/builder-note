@@ -173,3 +173,5 @@ The rabbit’s leap at the finish line carries the energy of the race into the c
 ![A rabbit jumps beside a finish flag on the left. A bear smiles and waves after finishing a book on the right.](./assets/celebrate-more.svg)
 
 To decide where motion would help in your own interface, try the three checks in [Motion](../../principles/motion/README.md).
+
+[Reading Guide · Motion Design in Practice](../../resources/reading/motion-examples.md) Can you predict which cell the photo will return to?

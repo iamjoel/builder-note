@@ -41,3 +41,5 @@
 再试试用[视觉设计五原则](../visual-design-principles/README.zh-CN.md)检查一份演出列表。
 
 参考 Robin Williams 的[《写给大家看的设计书》](https://www.peachpit.com/store/non-designers-design-book-9780133966350)。
+
+[精读 · 设计四原则](../../resources/reading/design-principles.zh-CN.md) 读者能看出猫和熊的介绍在哪里分开吗？

@@ -23,3 +23,5 @@
 3. 出示电子票。哪些[海报上的图案](../../principles/art-direction/README.zh-CN.md#1-把海报上的识别特征带到票面)可以留下，又能给条码留够地方？
 
 最后在列表里加上同一支乐队的周五场。就算两场的图标完全一样，朋友还能[一眼挑出周六的票](../../principles/contrast/README.zh-CN.md#2-让两张票容易比较)吗？
+
+[精读 · 图片与图标](../../resources/reading/images-and-icons.zh-CN.md) 只看图标，能找到出示条码的入口吗？

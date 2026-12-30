@@ -27,3 +27,5 @@
 ![「柱状图的零基线」与事实与证据的关系图。](./assets/related-principles.svg)
 
 - **[事实与证据](../evidence/README.zh-CN.md)** · 如果图上看着销量翻倍，旁边的票数也支持这个结论吗？
+
+[精读 · 柱状图的零基线](../../resources/reading/bar-baselines.zh-CN.md) 横柱从哪里起算，长度才和销量成比例？

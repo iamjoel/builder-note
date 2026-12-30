@@ -32,3 +32,5 @@
 ### 交互
 
 - **[筛选](../filtering/README.zh-CN.md)** · 让用户选定 180 元，把符合票价的场次列在一起。
+
+[精读 · 信息分组](../../resources/reading/information-grouping.zh-CN.md) 和朋友看演出，怎样分组能一次找齐双人票？

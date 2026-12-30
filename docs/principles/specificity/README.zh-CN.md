@@ -52,3 +52,5 @@
 - **[类比](../analogy/README.zh-CN.md)** · 用公告栏和照片，演示地址改动后哪一份会跟着变。
 - **[避免术语](../plain-language/README.zh-CN.md)** · 把退票条件里的「未核销」换成「还没扫码入场」。
 - **[明确指令](../instructions/README.zh-CN.md)** · 在转票步骤末尾写出成功时座号旁会出现的字样。
+
+[精读 · 具体化](../../resources/reading/specificity.zh-CN.md) 怎样指路，第一次来的人就能找到取票处？

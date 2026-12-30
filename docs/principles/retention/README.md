@@ -24,3 +24,5 @@ Reconcile the 100 people in three groups. Thirty saved another ticket, ten recei
 ## Related content
 
 In [Analysis and Iteration](../../practice/analytics/README.md), start by asking what happened to the ten people who received a new ticket but didn’t save it. The remaining 60 had no new digital ticket. Save records alone can’t tell you whether they would use the feature again.
+
+[Reading Guide · Retention Rate](../../resources/reading/retention.md) Does a later return count as next-month retention?

@@ -27,3 +27,5 @@ At the final payment step, use “Pay ¥360” only if the click actually submit
 - **[Repetition](../repetition/README.md)** · Readers who skip straight to the link can still check which day they’re choosing.
 - **[Transparency](../transparency/README.md)** · Does the button alone tell buyers whether they’ll be charged and how much?
 - **[The Next Step](../next-step/README.md)** · Can readers tell from the link alone whether they’ll choose seats or pay?
+
+[Reading Guide · Calls to Action](../../resources/reading/call-to-action.md) Does the link open a seat map or request payment?

@@ -23,3 +23,5 @@ Replay the timeline. After the push alert, the email should be skipped and manua
 ## Related content
 
 Does switching off push alerts also turn off email? Spell out the scope in settings. Use the stopping rules in [Distribution and Operations](../../practice/operations/README.md) to check refunds, transfers, and sign-ins on other devices.
+
+[Reading Guide · Frequency Capping](../../resources/reading/frequency-capping.md) Should the email still follow the push notification?

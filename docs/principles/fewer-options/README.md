@@ -31,3 +31,5 @@ If the first ticket already belongs to a specific person, reversing the order mi
 ### Writing
 
 - **[Lead with a Verb](../verb-first/README.md)** · Start menu labels with verbs so duplicate download actions are easier to spot.
+
+[Reading Guide · Fewer Options](../../resources/reading/fewer-options.md) How many adjacent pairs remain after merging duplicate seat combinations?

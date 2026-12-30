@@ -37,3 +37,5 @@ At each step, ask what they notice first and what they plan to do next. If the f
 ## Related content
 
 Use [Layout and Typography](../layout-and-typography/README.md) to position information and [How to Choose a Color Palette](../color-principles/README.md) to check emphasis.
+
+[Reading Guide · Visual Design](../../resources/reading/visual-design.md) Should the label or the total stand out at checkout?

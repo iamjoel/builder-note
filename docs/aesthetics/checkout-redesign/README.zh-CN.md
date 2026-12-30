@@ -39,3 +39,5 @@
 - 如果[切回电子票](../../principles/reversible-actions/README.zh-CN.md)，座号还在吗？
 
 请朋友只看你画的版本，说出取票方式和扣款金额。若答错一项，先改和它有关的一处，再试一次。
+
+[精读 · 一步步改造购票确认页](../../resources/reading/checkout-redesign.zh-CN.md) 付款前，买家还能核对取票方式和总价吗？

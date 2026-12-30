@@ -27,3 +27,5 @@
 ## 相关内容
 
 回到[数据分析与迭代](../../practice/analytics/README.zh-CN.md)，先按人核对总转化率，再用[漏斗分析](../funnel-analysis/README.zh-CN.md)找出人在哪一步停下。
+
+[精读 · 转化率](../../resources/reading/conversion-rates.zh-CN.md) 一个人重试三次，分子该加几？

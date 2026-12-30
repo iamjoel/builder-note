@@ -74,3 +74,5 @@
 
 - **[关键词突出](../keywords/README.zh-CN.md)** · 在不同场次的入场提醒中，用同一种样式突出开门时间。
 - **[明确指令](../instructions/README.zh-CN.md)** · 转票说明里沿用页面上的「转发」和「发送」。
+
+[精读 · 一致性](../../resources/reading/consistency.zh-CN.md) 按邮件里的说法，能找到票夹里的按钮吗？

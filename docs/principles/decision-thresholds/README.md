@@ -23,3 +23,5 @@ Test values on either side of the threshold. Six fewer requests save 18 minutes 
 ## Related content
 
 In [Reviewing a Ticket Reminder](../../cases/ticket-saving/README.md), a reproducible failure to open a ticket offline after seeing “Saved” calls for a fix even if the save rate rises. The threshold of 10 requests applies only to the staffing decision above.
+
+[Reading Guide · Decision Thresholds](../../resources/reading/decision-thresholds.md) How many fewer requests would justify extra staff?

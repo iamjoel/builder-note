@@ -52,3 +52,5 @@ Show someone just the labels and ask what they expect to see after tapping each 
 - **[Analogy](../analogy/README.md)** · Use a noticeboard and a photo to show which version reflects a new address.
 - **[Plain Language](../plain-language/README.md)** · Describe an unredeemed ticket as one that hasn’t been scanned at the door.
 - **[Clear Instructions](../instructions/README.md)** · End the transfer instructions with the exact status readers should see beside the seat number.
+
+[Reading Guide · Specificity](../../resources/reading/specificity.md) Which directions help newcomers find the ticket counter?

@@ -22,3 +22,5 @@ After comparing the [alternatives](../alternatives/README.md), recommend the wal
 ## Related content
 
 Settle on a promise during [Content Planning](../../practice/planning/README.md). Then put the [benefit](../benefits/README.md) people care about in the reminder.
+
+[Reading Guide · Value Proposition](../../resources/reading/value-proposition.md) Who saves an extra trip by downloading tickets in advance?

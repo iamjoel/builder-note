@@ -29,3 +29,5 @@ Ask [Distribution and Operations](../operations/README.md) to keep the existing 
 Use [Meaningful Outcomes](../../principles/meaningful-outcomes/README.md) to choose the primary measure, then write a [testable hypothesis](../../principles/testable-hypotheses/README.md). We expect a higher [24-hour save rate](../analytics/README.md#how-do-we-calculate-the-24-hour-save-rate) in the reminder group than in the original wallet group. If only taps increase, check for failed downloads.
 
 During [Analysis and Iteration](../analytics/README.md), check for delays at the door too. If people see “Saved” but can’t open the barcode at the door, investigate before expanding the test, even if the save rate rises.
+
+[Reading Guide · Content Planning](../../resources/reading/planning.md) What must the ticket guide achieve before publication?

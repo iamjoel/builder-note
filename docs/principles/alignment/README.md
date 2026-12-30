@@ -31,3 +31,5 @@ Hide the guides. Ask someone to keep reading after the picture and then read out
 ![Knowledge map linking Alignment to Information Architecture.](./assets/related-principles.svg)
 
 - **[Information Architecture](../information-architecture/README.md)** · A clear reading order helps readers find the story’s opening after the illustration.
+
+[Reading Guide · Alignment](../../resources/reading/alignment.md) Which line should different type sizes share?

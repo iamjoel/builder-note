@@ -27,3 +27,5 @@
 ![「消除顾虑」与透明度的关系图。](./assets/related-principles.svg)
 
 - **[透明度](../transparency/README.zh-CN.md)** · 买票前，观众能知道没信号时用票的条件吗？
+
+[精读 · 消除顾虑](../../resources/reading/addressing-concerns.zh-CN.md) 收起详细说明，读者还知道何时存票吗？

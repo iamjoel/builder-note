@@ -25,3 +25,5 @@ The attendee could save a ticket offline with a hint. To check whether people ca
 ## Related content
 
 In [Market Research](../../practice/research/README.md), compare the observation log with the participant’s own words from [Behavioral Interviews](../behavioral-interviews/README.md). What still needs checking?
+
+[Reading Guide · Task Observation](../../resources/reading/task-observation.md) Which step required a hint?

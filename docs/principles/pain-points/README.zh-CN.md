@@ -26,3 +26,5 @@
 ## 相关内容
 
 用[行为访谈](../behavioral-interviews/README.zh-CN.md)还原上次经历。做[市场调研](../../practice/research/README.zh-CN.md)时，也问问没向工作人员求助的人是怎么进场的。
+
+[精读 · 痛点](../../resources/reading/pain-points.zh-CN.md) 都进了场，谁多排了一次队？

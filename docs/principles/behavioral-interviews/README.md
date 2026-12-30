@@ -29,3 +29,5 @@ Write down “The attendee recalls seeing a seat number.” You still don’t kn
 ## Related content
 
 Take the unanswered questions from [Market Research](../../practice/research/README.md) into [Task Observation](../task-observation/README.md). Notice when this person decides they’re ready this time.
+
+[Reading Guide · Behavioral Interviews](../../resources/reading/behavioral-interviews.md) How can you reconstruct the last trip to the venue?

@@ -23,3 +23,5 @@
 ## 相关内容
 
 一个反例能揭示承诺的边界。要决定是否专门提醒换机用户，回到[市场调研](../../practice/research/README.zh-CN.md)，核实这种情况有多常见。
+
+[精读 · 反例](../../resources/reading/counterexamples.zh-CN.md) 换一部手机，原来的承诺还成立吗？

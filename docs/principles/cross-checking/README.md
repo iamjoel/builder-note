@@ -24,3 +24,5 @@ Suppose the ticketing system has the wrong gate. Cross out everything drawn from
 ## Related content
 
 In [Market Research](../../practice/research/README.md), a guest says they saved a ticket. Their device also recorded a successful save. To check whether the barcode actually opens without a signal, try it offline. If it fails, you have a [counterexample](../counterexamples/README.md) to the claim that saved tickets always work offline.
+
+[Reading Guide · Cross-Checking Sources](../../resources/reading/cross-checking.md) How many independent sources confirm the gate number?

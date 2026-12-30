@@ -33,3 +33,5 @@ Before paying, people can usually [undo a seat selection](../reversible-actions/
 - **[Interaction Targets](../target-size/README.md)** · Make the whole seat row tappable and check that adjacent targets don’t overlap.
 - **[Input Constraints](../input-constraints/README.md)** · Disable the plus button at the ticket limit and keep the minus button active.
 - **[Reversible Actions](../reversible-actions/README.md)** · Let buyers undo just the extra seat before they pay.
+
+[Reading Guide · Error Prevention](../../resources/reading/error-prevention.md) Can buyers catch and correct a full refund before confirming?

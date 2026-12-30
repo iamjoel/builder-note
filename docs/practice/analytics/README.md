@@ -49,3 +49,5 @@ Choose one change to test and write down how you’ll judge it. Compare your pla
 ## Will people save a ticket for their next show?
 
 After this show, some people may go months without buying another ticket. To study [retention](../../principles/retention/README.md), first check who got another ticket they could save offline. When comparing people who first saved in different months, use [cohort analysis](../../principles/cohort-analysis/README.md) to check that each group has had a full calendar month after its first month.
+
+[Reading Guide · Analysis and Iteration](../../resources/reading/analytics.md) Which funnel step should you inspect first?

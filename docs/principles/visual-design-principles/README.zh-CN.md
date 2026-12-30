@@ -47,3 +47,5 @@
 再用[设计四原则](../design-principles/README.zh-CN.md)检查图文页面的标题和分组。
 
 五条原则参考 Kelley Gordon 在 Nielsen Norman Group 发表的[《5 Principles of Visual Design in UX》](https://www.nngroup.com/articles/principles-visual-design/)。
+
+[精读 · 视觉设计五原则](../../resources/reading/visual-design-principles.zh-CN.md) 看场次页时，先看到日期还是选座按钮？

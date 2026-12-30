@@ -23,3 +23,5 @@ This example covers seat selection before payment. Once tickets have been issued
 ![Knowledge map linking Reversible Actions to Error Prevention.](./assets/related-principles.svg)
 
 - **[Error Prevention](../error-prevention/README.md)** · After undoing a mistaken selection, do both the seats and the amount due match the original order?
+
+[Reading Guide · Reversible Actions](../../resources/reading/reversible-actions.md) Does undo restore both the seats and the total?

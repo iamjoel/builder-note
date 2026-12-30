@@ -47,3 +47,5 @@ People who can attend should know their tickets are valid. Others should find �
 ## Related content
 
 Use [Clear Instructions](../instructions/README.md) to check the refund steps and [Concision](../concision/README.md) to remove repetition.
+
+[Reading Guide · Copywriting](../../resources/reading/copywriting.md) Can readers find the refund instructions in a rescheduling email?
