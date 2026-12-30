@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Shorten the lines of the admission notice and leave room to find the next line</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="marker" d="M6 3 L217 0 L210 51 L0 54Z" fill="#ffd354" stroke="none"/>
+      <path id="heading" d="M10 0 Q47 -2 85 0 M113 0 L183 0" stroke-width="21"/>
+
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="time">
+        <g transform="translate(-68.5 -14)">
+          <path transform="translate(0)" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+          <path transform="translate(29)" d="M5 29 C17 25 26 0 11 0 C-3 0 -3 22 17 14"/>
+          <path transform="translate(58)" d="M10 6 v1 M10 21 v1"/>
+          <path transform="translate(87)" d="M1 4 C16 -5 29 11 9 14 C30 13 21 35 1 26"/>
+          <path transform="translate(116)" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+        </g>
+      </g>
+
+      <g id="notice">
+        <path d="M45 82 Q241 81 438 82 Q457 82 457 101 L456 355 Q456 373 437 373 Q240 375 44 373 Q23 373 24 355 L24 101 Q24 82 45 82Z" fill="#fffef9"/>
+        <use xlink:href="#marker" transform="translate(164 110) scale(.77)"/>
+        <use xlink:href="#heading" transform="translate(173 130) scale(.77)"/>
+        <use xlink:href="#cat" transform="translate(115 132) scale(.86)"/>
+      </g>
+      <g id="doors" transform="scale(.69)" stroke-width="5.8">
+        <path d="M3 8 L12 1 L12 28 M4 28 H20 M34 29 C46 25 55 0 40 0 C26 0 26 22 46 14 M68 6 v1 M68 21 v1 M98 0 C85 0 84 28 97 29 C111 30 111 0 98 0Z M127 0 C114 0 113 28 126 29 C140 30 140 0 127 0Z" transform="translate(-68.5 -14)"/>
+      </g>
+      <g id="words" stroke="#77737a" stroke-width="10">
+        <path d="M0 0 Q22 -1 51 0 M74 0 L101 0"/>
+      </g>
+      <path id="phrase" d="M0 0 Q47 1 91 0" stroke="#77737a" stroke-width="10"/>
+      <path id="short" d="M0 0 Q36 -1 58 0" stroke="#77737a" stroke-width="10"/>
+    </defs>
+    <g id="before">
+      <use xlink:href="#notice"/>
+      <use xlink:href="#words" x="52" y="191"/>
+      <use xlink:href="#doors" x="221" y="191"/>
+      <use xlink:href="#short" x="288" y="191"/>
+      <use xlink:href="#short" x="368" y="191"/>
+      <use xlink:href="#phrase" x="52" y="219"/>
+      <use xlink:href="#time" transform="translate(211 219) scale(.69)" stroke-width="5.8"/>
+      <use xlink:href="#words" x="278" y="219"/>
+      <use xlink:href="#words" x="52" y="247"/>
+      <use xlink:href="#phrase" x="174" y="247"/>
+      <use xlink:href="#short" x="285" y="247"/>
+      <use xlink:href="#short" x="365" y="247"/>
+      <use xlink:href="#words" x="52" y="275"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#notice"/>
+      <use xlink:href="#words" x="94" y="191"/>
+      <use xlink:href="#doors" x="263" y="191"/>
+      <use xlink:href="#short" x="330" y="191"/>
+      <use xlink:href="#short" x="94" y="230"/>
+      <use xlink:href="#phrase" x="173" y="230"/>
+      <use xlink:href="#time" transform="translate(332 230) scale(.69)" stroke-width="5.8"/>
+      <use xlink:href="#words" x="94" y="269"/>
+      <use xlink:href="#words" x="216" y="269"/>
+      <use xlink:href="#phrase" x="94" y="308"/>
+      <use xlink:href="#short" x="205" y="308"/>
+      <use xlink:href="#short" x="285" y="308"/>
+      <use xlink:href="#words" x="94" y="347"/>
+    </g>
+  </g>
+</svg>

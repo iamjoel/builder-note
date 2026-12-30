@@ -14,9 +14,15 @@ Narrow the window. At what point does it become easier to [read the summary belo
 
 Go back to the show listings. Do your eyes jump sideways as you scan the dates for Saturday? Check [alignment](../alignment/README.md). Then follow Saturday’s row across. Can you tell [which show has three tickets left](../proximity/README.md#shows-and-availability)?
 
+When SAT and 19:30 use different sizes, do they still [sit on the same baseline](../alignment/README.md#align-text-of-different-sizes)?
+
 ## How should you arrange options and details?
 
 You already know you need two seats. Is it easier to compare pair prices when offers are [grouped by section or party size](../information-grouping/README.md)? At checkout, [which fields can stay hidden](../progressive-disclosure/README.md) if you don’t need an invoice?
+
+## Can you follow a whole paragraph?
+
+Read the entry instructions aloud. If your eyes skip a line between the door time and the showtime, check [line length and spacing](../typography/README.md#adjust-line-length-and-spacing).
 
 ## What happens on a phone?
 

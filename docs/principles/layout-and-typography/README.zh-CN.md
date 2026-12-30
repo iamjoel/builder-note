@@ -14,9 +14,15 @@
 
 回到场次列表。沿着日期一列找周六，视线需要左右跳吗？检查[对齐](../alignment/README.zh-CN.md)。再沿周六这一行找余票，能确定[「余 3 张」属于哪一场](../proximity/README.zh-CN.md#场次与余票)吗？
 
+SAT 和 19:30 的字号不同，能落在[同一条基线](../alignment/README.zh-CN.md#对齐不同字号的文字)上吗？
+
 ## 选项和细节怎么排？
 
 你已经决定买两张票。把票价[按座区或人数分组](../information-grouping/README.zh-CN.md)，哪种排法更容易比较双人票？到了订单页，如果不开发票，[哪些输入框可以先收起来](../progressive-disclosure/README.zh-CN.md)？
+
+## 一整段话读得顺吗？
+
+读一遍入场须知。如果从开门时间读到开演时间时跳了一行，检查[行长和行距](../typography/README.zh-CN.md#调整段落的行长和行距)。
 
 ## 换到手机上，还读得清吗？
 
