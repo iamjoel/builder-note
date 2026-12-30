@@ -10,7 +10,14 @@ Apply these guidelines to both English and Chinese notes.
 
 In `docs/`, start the body immediately after the title. Omit navigation links back to the homepage or to the other language version.
 
-### Organizing design knowledge
+### Organizing the collection
+
+- **Principles** explain decisions readers can reuse. Under Cognition and Communication (认知与表达), keep the six reader goals and their General, Visual, Interaction, and Writing groups. Use Research and Judgment (研究与判断) for how to assess evidence. Use Value and Growth (价值与增长) for how to recognize a user benefit and judge whether it lasts.
+- **Practice** follows the work. Use `docs/practice/research/`, `planning/`, `creation/`, `operations/`, and `analytics/` for market research, content planning, creation, distribution and operations, and analysis and iteration. Give each stage a decision, a usable output, and a link to the next relevant task. A finding can send readers back to research.
+- **Aesthetics** develops judgment through close observation and exercises. **Cases** examine decisions in a specific situation. Put new cases under `docs/cases/`. **Resources and Tools** collects reusable materials and tools.
+- Keep working links to existing notes when reorganizing the indexes. A topic can point to a note in another directory. Add a category when it has something readers can use.
+
+### Connecting concepts, methods, and cases
 
 - **Give each concept one home.** Keep its full explanation, practical steps, and comparison illustrations in one note with English and Chinese versions.
 - **Check for overlap before adding a note.** Search by meaning as well as name. If two passages teach the same decision in different settings, combine them. Add a new example only when it teaches a different application.
@@ -18,7 +25,20 @@ In `docs/`, start the body immediately after the title. Omit navigation links ba
 - **Connect concepts through topics.** Organize a topic around a task or a framework. Keep the scenario, questions, and reading order. Link to the relevant section of the concept note in the reader’s language instead of repeating the explanation or illustration.
 - **Use case studies to show judgment.** Explain what works in the example and where it might fail. Link to the underlying concepts for the general guidance.
 
+### Writing about research, practice, and results
+
+- **Market research.** Start with a decision and a question that could change it. Identify whose needs you studied, how you found them, and which alternatives they use today. Separate reported opinions from observed behavior. Include a contrary finding or say what would overturn the recommendation.
+- **Planning.** Turn one finding into a brief. Name the audience, the desired action, the promise, the format and the channel. Define success and a possible downside before publishing. Link to the metric definition.
+- **Creation.** Show the actual draft or artifact. Explain one consequential edit, how to test it with the intended audience, and what would make you revise it.
+- **Distribution and operations.** Explain where and when to reach people, who should be excluded, and when to stop. Cover repeat exposure and at least one failure or recovery path.
+- **Analysis.** Define the population, unit, numerator, denominator, counting rules, and observation window. Show the underlying counts and a reproducible comparison. Separate observations from explanations. State what the data cannot establish and what decision comes next.
+- **Case studies and retrospectives.** Give the context, alternatives, choice, and trade-off. In a retrospective, compare the expected and observed results, check for competing explanations, and choose a follow-up with a decision criterion. Link to the method instead of repeating it.
+- Cite sources for real findings. Label fictional scenarios, simulated data, and assumptions where they first appear. Keep the numbers, sample definitions, dates, and interface labels consistent between stages and languages.
+- Use a worked decision, sample brief, or calculation when it best illustrates a method. Reserve the visual comparison template for design changes.
+
 ### Linking general principles and their applications
+
+These tables and return links apply to the goals under Cognition and Communication. For methods shared across stages, link to the relevant practice from the method and back to the method where readers use it.
 
 - **Keep the README organized by goal.** List each concept once under its primary goal and group. Show connections across goals in the notes. A general principle can inform several techniques, and one technique can apply several principles.
 - **End a general principle with “Applications” (具体应用).** Use a table with columns for area, linked technique, and what to do. Group rows by Visual, Interaction, then Writing (视觉、交互、文字), following the README. Use one concrete detail from the linked example to show how the principle works.
