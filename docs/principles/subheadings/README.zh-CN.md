@@ -17,3 +17,8 @@
 只读左边三项，每一项都可能提到行李。读右边，你可以直接打开第二节。
 
 小标题能帮人找到一整节。如果已经找到了「行李寄存」，却看漏了最晚取件时间，看看[怎样突出关键词](../keywords/README.zh-CN.md)。
+
+## 相关原则
+
+- **[信息架构](../information-architecture/README.zh-CN.md)** · 目录里的每个入口都该指向读者能预料的内容。
+- **[渐进披露](../progressive-disclosure/README.zh-CN.md)** · 只看目录，读者能判断哪些细则可以先跳过吗？

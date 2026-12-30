@@ -13,3 +13,7 @@ Start the horizontal axis at 60 and the visible bars represent 20 and 40. The se
 ![Both charts label the bars 80 and 100. Starting at 60 on the left gives a length ratio of one to two. Starting at zero on the right gives four to five.](./assets/sales.svg)
 
 To emphasize the difference, write “20 more tickets” beside the chart. This check applies to bars that encode quantities through length.
+
+## Related principles
+
+- **[Facts and Evidence](../evidence/README.md)** · If sales look twice as high, do the ticket counts support that claim?

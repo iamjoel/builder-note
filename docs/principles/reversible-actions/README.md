@@ -13,3 +13,7 @@ Two tickets cost ¥360. If the check on A2 disappears but the total stays at ¥3
 ![Both sides start with A1 and A2 checked and a total of ¥360. Tapping A2 leaves only A1 checked. The total stays at ¥360 on the left and returns to ¥180 on the right.](./assets/undo.svg)
 
 This example covers seat selection before payment. Once tickets have been issued, the refund policy determines whether a purchase can be reversed.
+
+## Related principles
+
+- **[Error Prevention](../error-prevention/README.md)** · After undoing a mistaken selection, do both the seats and the amount due match the original order?

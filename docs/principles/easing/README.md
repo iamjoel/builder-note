@@ -13,3 +13,7 @@ The usher scans A1. You swipe left to bring up A2. Say the switch takes 240 mill
 ![Both A2 tickets slide from right to left. Halfway through, the left ticket is still near the start and the right ticket is near the destination. They reach the same spot at the same time.](./assets/easing.svg)
 
 The animation plays at one eighth of the original speed. The five dots below each ticket mark its position every 60 milliseconds at full speed. The closer the dots, the slower the ticket moves. With reduced motion enabled, compare the middle frames to see the difference.
+
+## Related principles
+
+- **[The Next Step](../next-step/README.md)** · Can people anticipate where the next barcode will settle as they line up the phone?

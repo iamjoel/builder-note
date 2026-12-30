@@ -11,3 +11,8 @@ You’re sending a ticket each to the cat and the rabbit. A warning at the top l
 ![In both forms the cat’s address is filled and the rabbit’s is missing. The warning moves from the top of the form to the outlined second field.](./assets/fields.svg)
 
 The illustration isolates placement. In the form, also say [how to fix the problem](../error-messages/README.md). For several errors, keep a summary at the top that links to each affected field.
+
+## Related principles
+
+- **[Specificity](../specificity/README.md)** · A warning beside one field tells readers exactly where to type.
+- **[Error Prevention](../error-prevention/README.md)** · Which guest would miss their ticket if you sent the order now?

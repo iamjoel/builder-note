@@ -25,4 +25,14 @@ A reader finds a book in their account and wants to keep it for another week. Su
 
 If borrowing it again requires joining a waiting list, keep that option and explain how it differs from renewal.
 
-If people still reread the shorter copy, one sentence may be doing too many jobs. Try [short sentences](../short-sentences/README.md).
+If people still reread the shorter copy, one sentence may be doing too many jobs. Try separating the steps.
+
+## Applications
+
+| Area | Technique | What to do |
+| --- | --- | --- |
+| Visual | [Non-Color Cues](../non-color-cues/README.md) | Use symbols for seat status and save color for selected seats. |
+| Interaction | [Filtering](../filtering/README.md) | Show only events with ¥180 tickets and keep the active price filter visible. |
+| Writing | [Highlighting Keywords](../keywords/README.md) | When meeting at the door, highlight only the time the doors open. |
+| Writing | [Short Sentences](../short-sentences/README.md) | Keep the steps short and say who taps “Accept.” |
+| Writing | [Rhythm](../rhythm/README.md) | Name three actions and pause after each one. |

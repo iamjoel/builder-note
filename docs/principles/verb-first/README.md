@@ -15,3 +15,8 @@ You want to forward a ticket to a friend. Every item in the menu starts with “
 | Ticket printing | Print ticket |
 
 Cover the second half of each line. Can you still pick the right action? If every action is a download, emphasize the different file names instead.
+
+## Related principles
+
+- **[Fewer Options](../fewer-options/README.md)** · Do two menu items save the same ticket in the same place?
+- **[The Next Step](../next-step/README.md)** · Can someone sending a ticket to a friend spot “Forward” by scanning the first words?

@@ -15,3 +15,7 @@ You’d like a digital ticket but worry about losing reception inside an undergr
 A quick rehearsal shows you where to find the ticket. Add a “View saved tickets” link after the download to make that check easy.
 
 If entry requires a live connection, say so and explain which other ways of picking up tickets the venue offers.
+
+## Related principles
+
+- **[Transparency](../transparency/README.md)** · Before buying, can people tell what they’ll need to show a ticket without a signal?

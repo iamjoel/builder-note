@@ -12,4 +12,12 @@ Group them by party size and both pair prices appear together. Section A costs �
 
 ![The left groups offers by section, each with a single ticket and a pair. The right groups them by party size, putting the two pair prices of ¥360 and ¥280 together at the bottom.](./assets/offers.svg)
 
-If a friend is already sitting in A and you only want that section, the left grouping works better. Once you choose a grouping, use [proximity](../proximity/README.md) to check whether its boundaries are clear.
+If a friend is already sitting in A and you only want that section, the left grouping works better. Once you choose a grouping, use proximity to check whether its boundaries are clear.
+
+## Applications
+
+| Area | Technique | What to do |
+| --- | --- | --- |
+| Visual | [Similarity](../similarity/README.md) | Use one fill color for seats at the same price across different rows. |
+| Visual | [Proximity](../proximity/README.md) | Keep each seat number close to its barcode and leave more space between tickets. |
+| Interaction | [Filtering](../filtering/README.md) | Let buyers select ¥180 to see all shows at that price together. |

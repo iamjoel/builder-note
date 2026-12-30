@@ -51,3 +51,13 @@ On the seat map, clicking the check on A2 clears the selection. In the list, cli
 ## What can change
 
 The same “Seats” button works for every available show. Giving “Sold out” that same shape invites people to click a status label. Use [contrast](../contrast/README.md#distinguish-a-status-from-an-action) to make the two roles clear.
+
+## Applications
+
+| Area | Technique | What to do |
+| --- | --- | --- |
+| Visual | [Typography](../typography/README.md) | Keep hours and minutes together across ticket layouts of different sizes. |
+| Visual | [Non-Color Cues](../non-color-cues/README.md) | Use a check for selected seats on both the map and the order summary. |
+| Interaction | [Spatial Continuity](../spatial-continuity/README.md) | Keep the checks on both yellow seats as the map zooms in. |
+| Writing | [Highlighting Keywords](../keywords/README.md) | Highlight the opening time the same way in entry reminders for different shows. |
+| Writing | [Clear Instructions](../instructions/README.md) | Use the button labels “Forward” and “Send” in the ticket transfer instructions. |

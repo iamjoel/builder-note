@@ -13,4 +13,10 @@ You plan to meet a friend as soon as the doors open. Highlighting both times in 
 
 ![On the left, both times have yellow backgrounds. On the right, only 19:00 beside the door is highlighted. The 19:30 start time beside the notes remains legible.](./assets/doors.svg)
 
-Once people are seated, the start time matters more. Change the emphasis to match. After choosing which words to highlight, use [contrast](../contrast/README.md) to decide how much they should stand out.
+Once people are seated, the start time matters more. Change the emphasis to match.
+
+## Related principles
+
+- **[Contrast](../contrast/README.md)** · Equal emphasis leaves readers to work out which time matters.
+- **[Concision](../concision/README.md)** · Can readers find the meeting time faster with one less highlight?
+- **[Consistency](../consistency/README.md)** · Can readers use the same cue to find when doors open for another show?

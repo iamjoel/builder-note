@@ -13,3 +13,7 @@ Write “Add a domain after @” below the field. Show `cat@example.com` as an e
 ![Both fields retain cat@ and show a red exclamation mark. The right adds a complete address below the field with the missing example.com highlighted in yellow.](./assets/email.svg)
 
 If the address is complete but delivery failed, keep the address and offer to resend the tickets. Retyping the address won’t fix a delivery failure.
+
+## Related principles
+
+- **[The Next Step](../next-step/README.md)** · Does the message tell people how to finish the address they already started?

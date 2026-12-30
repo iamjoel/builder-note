@@ -25,3 +25,10 @@ Suppose everyone can get a full refund by 6 pm on Friday. Only people with paper
 | The show has moved to Sunday. See the attachment for refunds. | The show has moved to Sunday. You can get a full refund until 6 pm Friday. Have a paper ticket? See the attachment “How to mail back your ticket.” |
 
 People with digital tickets can tell how long they have without opening the attachment. Check for [fees or restrictions](../transparency/README.md) that might change their decision.
+
+## Applications
+
+| Area | Technique | What to do |
+| --- | --- | --- |
+| Interaction | [Timing a Prompt](../prompt-timing/README.md) | Ask for notification permission when someone requests a ticket alert. |
+| Writing | [Subheadings](../subheadings/README.md) | Put storage rules under “Luggage storage” so travelers with bags can find the details. |

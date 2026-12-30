@@ -17,3 +17,7 @@ You bought two tickets. Yours was scanned at the door, but your friend hasn’t 
 In this example the venue redeems a ticket only when it’s scanned for entry. The buyer can now use what happened at the door to work out which ticket qualifies.
 
 For box office staff looking up “Redemption history” in a dashboard, keep the exact label they need to find. To check how the wording sounds, see [Conversational Writing](../conversational-writing/README.md).
+
+## Related principles
+
+- **[Specificity](../specificity/README.md)** · Buyers can tell which ticket qualifies by remembering what happened at the door.

@@ -17,3 +17,7 @@ After the concert, you message the theater about a blue scarf left at A2. The pe
 Use “I” only if you’ll personally follow up. If another shift may take over, “We’ll get back to you before noon tomorrow” is more accurate.
 
 Read the reply aloud. Would you say it that way to a stranger who just lost something?
+
+## Related principles
+
+- **[Specificity](../specificity/README.md)** · Can the reader tell when it makes sense to follow up?

@@ -13,3 +13,11 @@ Suppose two concert tickets cost ¥360. Digital delivery is free and mailing pap
 | Digital or paper tickets. Shipping costs extra. | Digital tickets total ¥360. Paper tickets total ¥370, including ¥10 shipping per order. |
 
 Seeing both totals at the point of choice lets you pick digital tickets right away. If the fee depends on the address, say so up front and calculate the total once the address is known. The full delivery terms can [open on demand](../progressive-disclosure/README.md).
+
+## Applications
+
+| Area | Technique | What to do |
+| --- | --- | --- |
+| Interaction | [Visibility of System Status](../system-status/README.md) | Show the time left beside held seats and mark them as released when the hold expires. |
+| Writing | [Addressing Concerns](../addressing-concerns/README.md) | Explain beside the digital ticket option that offline entry requires saving the ticket in advance. |
+| Writing | [Calls to Action](../call-to-action/README.md) | Put the amount buyers will be charged on the payment button. |

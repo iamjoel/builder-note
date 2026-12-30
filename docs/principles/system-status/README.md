@@ -15,3 +15,8 @@ Once the booking system confirms the hold, show a lock and countdown below the s
 ## How can you check?
 
 Show the screen to a friend who missed the selection step. Can they tell which seats you picked, whether the seats are on hold, and how long they have left? To check whether people can tell that a click registered, look at the [immediate feedback](../immediate-feedback/README.md) at the moment of the click.
+
+## Related principles
+
+- **[Transparency](../transparency/README.md)** · Can returning buyers tell how much longer their seats will stay on hold?
+- **[The Next Step](../next-step/README.md)** · When people return to an expired hold, can they tell they need to choose again?

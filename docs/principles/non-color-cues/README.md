@@ -19,3 +19,10 @@ Keep the checks and slashes. Remove the bright fills from sold and available sea
 You’ve selected A1. Is A2 available? A1 has a check, sold seats have slashes, and A2 is an empty outline. You can tell A2 is open even when only the selected seat keeps its bright yellow fill.
 
 ![Both maps use checks and slashes. The left uses orange, yellow, and blue. On the right, only the checked seat A1 keeps its bright yellow fill. A2 beside it is an empty outline.](./assets/color.svg)
+
+## Related principles
+
+- **[Concision](../concision/README.md)** · Can people still tell available seats from sold ones after you remove the extra colors?
+- **[Specificity](../specificity/README.md)** · Section letters let people match their tickets to a map printed in black and white.
+- **[Consistency](../consistency/README.md)** · Does the same symbol still mean the same thing on the next screen?
+- **[Recognition over Recall](../recognition-over-recall/README.md)** · With the legend covered, can people find the section printed on their ticket?

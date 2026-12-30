@@ -13,3 +13,11 @@ The usher is waiting. The order list already shows the concert, date, and seat. 
 | Orders → Order details → View ticket → Barcode | Orders → View ticket → Barcode |
 
 Put “View ticket” beside the order. The confirmation email can also link straight to the ticket. Check the refund flow separately. Reviewing the seat number can [prevent a mistaken refund](../error-prevention/README.md), so keep that step.
+
+## Applications
+
+| Area | Technique | What to do |
+| --- | --- | --- |
+| Visual | [Composition](../composition/README.md) | Leave room beside the seat map for the selected seats and total. |
+| Interaction | [Sensible Defaults](../defaults/README.md) | Carry the party size from this search into checkout and let people adjust it. |
+| Interaction | [Direct Manipulation](../direct-manipulation/README.md) | Let people drag a photo into place without entering a position number. |

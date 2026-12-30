@@ -20,3 +20,8 @@
 </details>
 
 练习时可以暂时收起答案。真正到检票口，应该让人直接[认出自己的票](../recognition-over-recall/README.zh-CN.md)，别考验记性。
+
+## 相关原则
+
+- **[好奇心](../curiosity/README.zh-CN.md)** · 先选好答案，读者更想知道自己为什么答对或答错。
+- **[重复](../repetition/README.zh-CN.md)** · 同一条原则换成一道题，能看出读者是否记得怎么用。

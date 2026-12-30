@@ -21,3 +21,7 @@
 ![左图点击 A2 后座位和总价都没变。右图 A2 出现勾号，总价更新为 ¥360。](./assets/interaction.svg)
 
 再点一次 A2，检查[取消选择](../reversible-actions/README.zh-CN.md)后总价是否也跟着恢复。
+
+## 相关原则
+
+- **[对比](../contrast/README.zh-CN.md)** · 选中前后的差别越清楚，越容易确认刚才那一下生效了。

@@ -22,3 +22,7 @@ Fill one segment for each saved ticket. At “3/4” you know there’s one to g
 The four files may differ in size. Three saved tickets tell you how many are left, but not how much longer the last one will take. If the total is unknown, show “Finding your tickets” until the list is ready to count.
 
 If the fourth download fails, keep the other three and [identify the ticket to retry](../error-messages/README.md).
+
+## Related principles
+
+- **[Facts and Evidence](../evidence/README.md)** · When the count reads 3/4, how many tickets can you open on the phone?

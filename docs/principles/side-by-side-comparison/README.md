@@ -13,3 +13,7 @@ Put the two cards together. Check that each shows two seats, then read across th
 ![The left shows section A with arrows to switch sections. On the right, A and B are both visible, with seat icons in one row and prices for two in the next.](./assets/sections.svg)
 
 On a narrow phone, let people pick the two sections they want to compare. Squeezing in more cards defeats the purpose if the prices become hard to read.
+
+## Related principles
+
+- **[Recognition over Recall](../recognition-over-recall/README.md)** · Can buyers check the price difference without having to remember what section A costs?

@@ -17,3 +17,7 @@ Hide the last two sentences and ask readers what they’d do the next night. If 
 ## When should you skip the story?
 
 If your friend is already looking for you, send “Meet me at the red piano by the east door.” Yesterday’s adventure can wait.
+
+## Related principles
+
+- **[Curiosity](../curiosity/README.md)** · If you save the second meeting for last, will readers wonder how the friends finally found each other?

@@ -18,6 +18,14 @@ In `docs/`, start the body immediately after the title. Omit navigation links ba
 - **Connect concepts through topics.** Organize a topic around a task or a framework. Keep the scenario, questions, and reading order. Link to the relevant section of the concept note in the reader’s language instead of repeating the explanation or illustration.
 - **Use case studies to show judgment.** Explain what works in the example and where it might fail. Link to the underlying concepts for the general guidance.
 
+### Linking general principles and their applications
+
+- **Keep the README organized by goal.** List each concept once under its primary goal and group. Show connections across goals in the notes. A general principle can inform several techniques, and one technique can apply several principles.
+- **End a general principle with “Applications” (具体应用).** Use a table with columns for area, linked technique, and what to do. Group rows by Visual, Interaction, then Writing (视觉、交互、文字), following the README. Use one concrete detail from the linked example to show how the principle works.
+- **End a technique with “Related principles” (相关原则).** Link back to each applicable general principle in a short bullet. Explain why it matters in this example or give the reader a question to check their work.
+- **Choose links that teach something.** Include only relationships the examples support. Skip empty categories and omit the section if there is no relevant connection. Keep full explanations and illustrations in their original notes.
+- **Maintain both directions together.** When adding, changing, or removing a relationship, update both notes in English and Simplified Chinese. Use relative links with the target note’s title in the same language. Verify that every application has a matching return link, every return link has a matching row, and both languages cover the same pairs.
+
 ### Explaining a design principle
 
 Use **Principle → Practical steps → Real-world example → Illustration** in both versions of the concept note. State the principle once, then repeat steps 2–4 for each distinct application.

@@ -13,3 +13,8 @@ Use the party size from the search to start at two tickets. Keep the minus and p
 ![The cat and bunny at the top represent a search for two people. The booking page on the left resets to one ticket. The right starts at two. Both have minus and plus buttons.](./assets/quantity.svg)
 
 Use the current search. Buying two tickets last time gives little indication of who is coming today. Leave paid extras for the buyer to select explicitly.
+
+## Related principles
+
+- **[Recognition over Recall](../recognition-over-recall/README.md)** · Can buyers check the count here, or must they remember what they selected earlier?
+- **[Fewer Steps](../fewer-steps/README.md)** · Do people have to repeat a choice they made during this search?

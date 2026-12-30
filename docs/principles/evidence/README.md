@@ -13,3 +13,12 @@ You’re recommending seats to a friend. They want to know whether the saving ap
 | A pair in B saves you ¥80. | Two tickets in B cost ¥80 less than two in A. The [bottom right of the price list](../information-grouping/README.md#which-section-works-for-two) shows ¥360 for A and ¥280 for B. |
 
 Open the source and cover your conclusion. Can you calculate the same difference from the prices? The list supports the saving. To judge the view from B, you’d want a photo taken from those seats.
+
+## Applications
+
+| Area | Technique | What to do |
+| --- | --- | --- |
+| Visual | [Zero Baselines for Bar Charts](../bar-baselines/README.md) | Start both bars at zero and label each with the number of tickets sold. |
+| Interaction | [Progress Indicators](../progress-indicators/README.md) | Fill a segment only when the phone confirms that a ticket has been saved. |
+| Writing | [Data in Context](../data-context/README.md) | Beside 90%, show that 18 of the 20 respondents would come back. |
+| Writing | [Quantifying a Claim](../quantification/README.md) | Give the walking distance and assumed pace alongside the estimated time. |

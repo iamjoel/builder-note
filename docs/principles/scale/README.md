@@ -11,3 +11,7 @@ Decide what readers need to find at this step. Zoom out to a thumbnail and check
 When you browse concerts, a large poster helps you recognize Sunset Jazz. Once you’re choosing a show, you need to find Saturday. Shrink the poster and enlarge both dates so Saturday is easy to spot.
 
 ![On the left, a poster of a cat playing piano dwarfs the dates. On the right, a smaller poster makes room for larger Friday and Saturday dates.](./assets/scale.svg)
+
+## Related principles
+
+- **[Contrast](../contrast/README.md)** · The size difference helps determine whether people notice the poster or the dates first.

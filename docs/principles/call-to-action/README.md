@@ -13,3 +13,9 @@ An email says Sunday tickets are available. The link opens a seating map. Paymen
 | Buy now | View available seats for Sunday |
 
 Read the link on its own. Can you predict the next screen? At the final payment step, use “Pay ¥360” only if the click actually submits the payment.
+
+## Related principles
+
+- **[Repetition](../repetition/README.md)** · Readers who skip straight to the link can still check which day they’re choosing.
+- **[Transparency](../transparency/README.md)** · Does the button alone tell buyers whether they’ll be charged and how much?
+- **[The Next Step](../next-step/README.md)** · Can readers tell from the link alone whether they’ll choose seats or pay?

@@ -20,3 +20,8 @@ Shrink the gap below. The heading introduces the next paragraph, so moving them 
 </details>
 
 Hiding the answer makes sense for practice. At the venue, let people [recognize their tickets](../recognition-over-recall/README.md) without testing their memory.
+
+## Related principles
+
+- **[Curiosity](../curiosity/README.md)** · Making a choice gives readers a reason to check the explanation.
+- **[Repetition](../repetition/README.md)** · Revisiting the rule as a question reveals whether readers remember how to apply it.

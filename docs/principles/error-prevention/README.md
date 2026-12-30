@@ -13,3 +13,12 @@ A prompt asking “Confirm refund?” gives you little reason to pause. Seeing A
 ![The left refund dialog shows only a question mark. The right lists tickets A1 and A2 and a refund of ¥360 above the same buttons.](./assets/refund.svg)
 
 Before paying, people can usually [undo a seat selection](../reversible-actions/README.md) directly. Asking for confirmation on every click can teach people to skip the warning.
+
+## Applications
+
+| Area | Technique | What to do |
+| --- | --- | --- |
+| Visual | [Locating Errors](../error-location/README.md) | Flag the row with the missing email address before the tickets go out. |
+| Interaction | [Interaction Targets](../target-size/README.md) | Make the whole seat row tappable and check that adjacent targets don’t overlap. |
+| Interaction | [Input Constraints](../input-constraints/README.md) | Disable the plus button at the ticket limit and keep the minus button active. |
+| Interaction | [Reversible Actions](../reversible-actions/README.md) | Let buyers undo just the extra seat before they pay. |

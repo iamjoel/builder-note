@@ -20,3 +20,11 @@ Keep the entrance number intact and change the words around it to suit the momen
 | At the corner | Turn right for the entrance. | Turn right for B2. |
 
 At the corner, people need directions. Reprinting the entire booking notice would make the turn harder to spot. Whether B2 always refers to the same door is a question of [consistency](../consistency/README.md).
+
+## Applications
+
+| Area | Technique | What to do |
+| --- | --- | --- |
+| Visual | [Association](../association/README.md) | Compare locker 8 to a snowman when dropping off a coat and mention it again at pickup. |
+| Interaction | [Retrieval Practice](../retrieval-practice/README.md) | Revisit proximity with a question about spacing above and below a heading. |
+| Writing | [Calls to Action](../call-to-action/README.md) | Repeat “Sunday” in the seating link after announcing Sunday tickets in the email. |

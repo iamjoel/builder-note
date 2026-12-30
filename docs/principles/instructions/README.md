@@ -13,3 +13,8 @@ A friend can find her order but has never used the app. “Distribute tickets”
 | Open the order to distribute tickets. | Open “My tickets,” select A2, and tap “Forward.” Choose a recipient and tap “Send.” Look for “Sent” beside A2. |
 
 Have a friend follow the instructions without help. Check the label at any step where they need you to point. If everyone misses the same control, check its [affordances](../affordances/README.md).
+
+## Related principles
+
+- **[Specificity](../specificity/README.md)** · A visible “Sent” label tells people when to stop so they don’t send the ticket twice.
+- **[Consistency](../consistency/README.md)** · Do readers have to guess whether the instructions and the button mean the same thing?

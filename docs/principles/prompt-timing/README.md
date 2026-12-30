@@ -15,3 +15,8 @@ A visitor may just be browsing weekend shows. Ticket alerts become useful when t
 Try browsing without subscribing. Can you finish without having to dismiss a prompt?
 
 Disclose restrictions that affect a purchase before people decide to pay.
+
+## Related principles
+
+- **[Relevance](../relevance/README.md)** · People know what notifications are for once they choose a show to track.
+- **[Progressive Disclosure](../progressive-disclosure/README.md)** · Do people who just want to browse have to make a decision about notifications?

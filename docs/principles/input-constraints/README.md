@@ -13,3 +13,7 @@ Show the limit beside the quantity. At three tickets, display “3 / 3” and di
 ![Three tickets remain on both sides. On the left, the plus button is active at three. On the right, the counter reads 3 / 3 and only the minus button remains active.](./assets/quantity.svg)
 
 Availability can change. Check it again at checkout. If only two tickets remain, keep the selected show and [explain the new limit](../error-messages/README.md) beside the quantity.
+
+## Related principles
+
+- **[Error Prevention](../error-prevention/README.md)** · Enforcing the limit early keeps people from ordering more tickets than are available.

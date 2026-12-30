@@ -13,3 +13,12 @@ Put each contact’s name and photo beside the digits. You can recognize Mia by 
 ![The left lists only 0812, 1023, and 3018. The right adds a name and avatar beside each number. Mia’s bunny avatar appears beside 1023.](./assets/recipients.svg)
 
 Try two contacts with the same name or profile picture. Keep a second identifying detail available when one cue leaves room for doubt.
+
+## Applications
+
+| Area | Technique | What to do |
+| --- | --- | --- |
+| Visual | [Non-Color Cues](../non-color-cues/README.md) | Label sections A and B directly on the map to save repeated trips to the legend. |
+| Visual | [Association](../association/README.md) | Keep both the snowman and a legible 8 on the locker door. |
+| Visual | [Side-by-Side Comparison](../side-by-side-comparison/README.md) | Place the totals for two seats in each section on the same row. |
+| Interaction | [Sensible Defaults](../defaults/README.md) | When someone searches for two people, show two tickets in the booking form. |

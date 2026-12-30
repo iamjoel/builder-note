@@ -13,3 +13,7 @@ Saturday’s Sunset Jazz show has moved to Sunday. Ticket holders need to rearra
 | Important update about the event | Sunset Jazz moves to Sunday. Your ticket is still valid. |
 
 “Important” leaves the change a mystery. The revised headline identifies the show, gives the new day, and answers the first question about the ticket. Save refund instructions for a [subheading](../subheadings/README.md) in the message.
+
+## Related principles
+
+- **[Relevance](../relevance/README.md)** · Ticket holders can see from their inbox whether they need to change plans.

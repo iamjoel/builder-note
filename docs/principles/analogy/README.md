@@ -17,3 +17,7 @@ You’re writing a guide for friends going to a concert. Tomorrow you may change
 Now ask the reverse. Which should someone choose to keep today’s version? If they can answer “a copy,” the analogy carried the relationship across.
 
 Anyone passing a public noticeboard can read it. A shared document may require permission. If your friends can’t open the link, check their access settings separately.
+
+## Related principles
+
+- **[Specificity](../specificity/README.md)** · Can readers picture which address stays in the photo after someone replaces the notice?

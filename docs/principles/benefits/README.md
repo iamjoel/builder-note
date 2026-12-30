@@ -17,3 +17,7 @@ The first version names the feature. The second tells you when to act and what t
 ## Can you keep the promise?
 
 Switch to airplane mode, close the app, and open it again. If the seat number loads but the barcode needs a connection, narrow the promise to “Save your ticket to check your seat number offline.”
+
+## Related principles
+
+- **[Relevance](../relevance/README.md)** · Naming the likely obstacle helps readers decide whether the feature will help them.

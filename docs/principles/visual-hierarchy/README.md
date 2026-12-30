@@ -19,3 +19,7 @@ When the reader needs a single result, emphasize it and keep the calculation nea
 Do two tickets fit your ¥400 budget? Move the emphasis from “¥180 × 2” to “¥360.” You can see the answer at a glance and still check the price per ticket.
 
 ![The left highlights the unit price and quantity. The right gives the same emphasis to the ¥360 total.](./assets/total.svg)
+
+## Related principles
+
+- **[Information Architecture](../information-architecture/README.md)** · Showing availability on the list lets buyers compare shows in one pass.

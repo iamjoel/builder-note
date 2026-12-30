@@ -14,4 +14,8 @@ You’re sending A2 to a friend and want to know when the transfer takes effect.
 > **After**<br>
 > Select A2 and send the link to your friend. Your friend opens the link and taps “Accept.” A2 moves to their wallet only after they accept.
 
-Ask who acts in each sentence. “Open the link. Tap Accept.” still leaves the reader wondering whose turn it is. To remove unnecessary content, see [Concision](../concision/README.md).
+Ask who acts in each sentence. “Open the link. Tap Accept.” still leaves the reader wondering whose turn it is.
+
+## Related principles
+
+- **[Concision](../concision/README.md)** · If you cut “your friend,” can readers still tell who taps “Accept”?

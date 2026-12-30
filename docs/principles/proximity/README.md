@@ -27,3 +27,7 @@ When two groups look alike, tighten each group first, then widen the gap between
 Both tickets are on your phone. Put A1 and A2 just above their respective barcodes and leave a larger gap between tickets. When the usher asks for A2, you know which barcode to show.
 
 ![Even spacing leaves A2 midway between two barcodes on the left. On the right, each seat number sits close to its own barcode.](./assets/barcodes.svg)
+
+## Related principles
+
+- **[Information Grouping](../information-grouping/README.md)** · Grouping the details checked together helps people show the right barcode at the door.

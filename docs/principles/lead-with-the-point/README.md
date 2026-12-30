@@ -15,3 +15,7 @@ The venue sends an update just before a concert. Someone heading out of the subw
 > Use the east gate tonight. Crews are repairing the pavement outside the west gate. A barrier blocks the entrance.
 
 Cover the last two sentences. Can the reader still pick the right direction? Only the order changed here. If the change applies only to Saturday’s show, include that detail in the first sentence so it survives a forwarded message.
+
+## Related principles
+
+- **[Relevance](../relevance/README.md)** · Even in a forwarded message, people attending other shows can tell their route hasn’t changed.

@@ -17,3 +17,8 @@ You have a train to catch after the concert. Before you arrive, you want to chec
 Any of the headings on the left could cover luggage. On the right, you can go straight to the second section.
 
 If people find “Luggage storage” but miss the pickup deadline inside that section, try [highlighting keywords](../keywords/README.md).
+
+## Related principles
+
+- **[Information Architecture](../information-architecture/README.md)** · Each entry should lead readers to the information they expect to find.
+- **[Progressive Disclosure](../progressive-disclosure/README.md)** · Can readers tell from the contents alone which details they can skip for now?

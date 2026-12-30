@@ -21,3 +21,7 @@ Each ticket costs ¥180. When you select A2, the total rises from ¥180 to ¥360
 ![Tapping A2 leaves the seat and total unchanged on the left. On the right, A2 gets a check mark and the total updates to ¥360.](./assets/interaction.svg)
 
 Tap A2 again. Does [undoing the selection](../reversible-actions/README.md) also restore the previous total?
+
+## Related principles
+
+- **[Contrast](../contrast/README.md)** · A visible difference between states helps people tell whether their tap registered.

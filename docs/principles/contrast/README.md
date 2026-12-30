@@ -42,4 +42,15 @@ For first-time visitors, “Use the west door tonight” is enough.
 
 ## Where to use contrast
 
-Give Friday and Saturday a [consistent style](../consistency/README.md) so people can compare dates across rows. Make the dates stand out from the surrounding details. If people can find the day but struggle to read it, check the [contrast between the text and its background](../text-contrast/README.md).
+Give Friday and Saturday a [consistent style](../consistency/README.md) so people can compare dates across rows. Make the dates stand out from the surrounding details. If people can find the day but struggle to read it, check the contrast between the text and its background.
+
+## Applications
+
+| Area | Technique | What to do |
+| --- | --- | --- |
+| Visual | [Scale](../scale/README.md) | Shrink the poster and enlarge the dates when it’s time to pick a show. |
+| Visual | [Whitespace](../whitespace/README.md) | Move the musical notes toward the edges to leave clear space around the cat. |
+| Visual | [Text Contrast](../text-contrast/README.md) | Keep the gold background and switch the day label from white to charcoal. |
+| Interaction | [Immediate Feedback](../immediate-feedback/README.md) | Show a check mark on A2 as soon as someone selects the seat. |
+| Writing | [Highlighting Keywords](../keywords/README.md) | Highlight the opening time and leave the show’s start time in regular type. |
+| Writing | [Quantifying a Claim](../quantification/README.md) | Compare the estimated eight-minute walk with the ten minutes left before the show. |

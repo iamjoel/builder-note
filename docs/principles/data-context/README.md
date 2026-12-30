@@ -15,3 +15,7 @@ Suppose 200 people attended Saturday’s Sunset Jazz show. At the exit, 20 peopl
 The denominator is 20. The other 180 people’s views are unknown. In a dashboard, put “18 of 20 respondents” beside the percentage so a screenshot carries the sample size with it.
 
 Before comparing Friday and Saturday, check that both surveys asked the same question at a similar point in the evening.
+
+## Related principles
+
+- **[Facts and Evidence](../evidence/README.md)** · What can 20 responses tell you about the other 180 people?

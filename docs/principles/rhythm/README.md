@@ -17,3 +17,7 @@ Each phrase starts with an action. Leave a beat after each one so listeners can 
 ## When should you break the pattern?
 
 Pause for exceptions and give them their own sentence. “If you have several tickets, wait for each scan before you swipe.” Cutting that to “Swipe in order” would lose the timing that matters.
+
+## Related principles
+
+- **[Concision](../concision/README.md)** · Can listeners with several tickets still tell when to swipe after you shorten the announcement?

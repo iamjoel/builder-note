@@ -9,3 +9,7 @@ White lettering on gold (`#FFD354`) gives a contrast ratio of about 1.43:1. Chan
 ![Both tickets use the same gold background and type size. SAT is hard to read in white on the left and stands out in charcoal on the right.](./assets/contrast.svg)
 
 If you need to keep the white lettering, try darkening the background and measuring again.
+
+## Related principles
+
+- **[Contrast](../contrast/README.md)** · The background catches the eye, while the difference in lightness makes the letters legible.

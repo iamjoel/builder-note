@@ -11,3 +11,7 @@ A band uses a cat to identify its concert posters. Musical notes crowd its ears 
 ![The cat and musical notes keep the same size and count. The notes crowd the face on the left and move toward the edges on the right.](./assets/poster.svg)
 
 A wide gap between a heading and its paragraph can separate details that belong together. Check those gaps using [proximity](../proximity/README.md).
+
+## Related principles
+
+- **[Contrast](../contrast/README.md)** · The contrast between the busy edges and the quiet center brings out the cat’s silhouette.

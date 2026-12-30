@@ -13,3 +13,10 @@ Both orders cost the same and neither ticket is assigned to a specific person ye
 ![On the left, each pair of seats appears twice in opposite orders. On the right, the three remaining pairs are 1 and 2, 2 and 3, and 3 and 4.](./assets/pairs.svg)
 
 If the first ticket already belongs to a specific person, reversing the order might change who gets the aisle. Keep the option to swap in that case. When many options have distinct uses, try [grouping them](../information-grouping/README.md).
+
+## Applications
+
+| Area | Technique | What to do |
+| --- | --- | --- |
+| Interaction | [Filtering](../filtering/README.md) | Merge identical offers before letting buyers narrow the list by price. |
+| Writing | [Lead with a Verb](../verb-first/README.md) | Start menu labels with verbs so duplicate download actions are easier to spot. |

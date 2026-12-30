@@ -15,3 +15,8 @@ Suppose the walking route from subway exit B to the ticket gate is 600 meters lo
 You’d have about two minutes left to get through the queue. You decide to go straight in. Keeping the distance in the directions lets a slower walker recalculate.
 
 If you only know the straight-line distance, label it as such. Wait until you know the walking route before giving a time estimate.
+
+## Related principles
+
+- **[Contrast](../contrast/README.md)** · Measuring both times in minutes reveals how much time remains for the queue.
+- **[Facts and Evidence](../evidence/README.md)** · Can readers use the figures to recalculate the time at their own pace?

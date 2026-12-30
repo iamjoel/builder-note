@@ -13,3 +13,7 @@ You’ve selected A1 and want to add A2. Tapping “A2” does nothing because o
 ![Blue dashes mark the active areas. On the left they surround each small box. On the right they span each row. Both pointers land on the A2 label.](./assets/seat-row.svg)
 
 Tap the edge of the A2 row nearest A1. If you accidentally clear A1, check for overlapping targets. If a row also has a details button, give that button its own target.
+
+## Related principles
+
+- **[Error Prevention](../error-prevention/README.md)** · Could a tap near the edge of A2 select A1 by mistake?

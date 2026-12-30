@@ -13,3 +13,7 @@ You want the first photo, the cat, to come after the bear. Entering a position m
 ![On the left, the cat’s position must change from 1 to 3. On the right, the bunny and bear have shifted left, leaving a dashed space after the bear for the cat.](./assets/photos.svg)
 
 Dragging past hundreds of photos takes effort. Keep options like “Move to end” or “Move to position” for long moves and for people who find dragging difficult.
+
+## Related principles
+
+- **[Fewer Steps](../fewer-steps/README.md)** · Can you place the photo after the bear without counting the bear’s position?

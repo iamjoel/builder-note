@@ -19,3 +19,10 @@ Pay it off in the next lines. “The drummer pointed his sticks at the audience.
 In an interactive program, show a photo of the stage and let readers uncover the sixth name. Label the button “Reveal the sixth musician” so they know what a tap will get them.
 
 When an entrance changes, say [which show is affected](../relevance/README.md) right away. People rushing to a show have no time for a puzzle.
+
+## Applications
+
+| Area | Technique | What to do |
+| --- | --- | --- |
+| Interaction | [Retrieval Practice](../retrieval-practice/README.md) | Ask which paragraph the heading belongs with before revealing the answer. |
+| Writing | [Storytelling](../storytelling/README.md) | Show two friends missing each other before revealing how they met the next day. |

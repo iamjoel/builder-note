@@ -21,3 +21,7 @@ Zooming from the left edge of the map pushes A1 and A2 off the screen. Zooming a
 ![On the left, the two yellow seats slide out of view to the right as the map grows. On the right, the map zooms around the midpoint of the pair, keeping both checks in the center.](./assets/anchor.svg)
 
 With reduced motion enabled, you can go straight to the enlarged view. Check that both marks and seat numbers are still visible.
+
+## Related principles
+
+- **[Consistency](../consistency/README.md)** · Familiar selection marks give the eye a landmark to follow through the zoom.

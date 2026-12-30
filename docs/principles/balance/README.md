@@ -11,3 +11,7 @@ Zoom out and see which side draws your eye. Keep the type size fixed while adjus
 When the black Seats button fills most of the row, the date on the left is easy to miss. Narrow the padding on both sides of the label so readers can check Saturday before clicking Seats. The two sides can still differ in width.
 
 ![The black Seats button fills most of Saturday’s row on the left. On the right, the black background shrinks while the label stays the same size.](./assets/balance.svg)
+
+## Related principles
+
+- **[Information Architecture](../information-architecture/README.md)** · Buyers need to check the date before deciding whether to choose seats.

@@ -19,3 +19,12 @@ Some people have tickets for both nights. A bell above the pair leaves them gues
 ![On the left, a bell sits above the gap between the Friday and Saturday tickets. On the right, only the bell moves, to the top right of Saturday’s ticket.](./assets/notice.svg)
 
 If the change affects both shows, put the notice above the pair and say “Use the west entrance on Friday and Saturday.”
+
+## Applications
+
+| Area | Technique | What to do |
+| --- | --- | --- |
+| Interaction | [Timing a Prompt](../prompt-timing/README.md) | Offer alerts beside sold-out shows so people can choose which ones to follow. |
+| Writing | [Headlines](../headlines/README.md) | Include the show’s name and new date in the subject line. |
+| Writing | [Benefits](../benefits/README.md) | Explain how saving a ticket lets you show the barcode downstairs without a signal. |
+| Writing | [Lead with the Point](../lead-with-the-point/README.md) | Open the notice with the affected show and the entrance to use. |

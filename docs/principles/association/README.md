@@ -21,3 +21,8 @@ Give a child coming with you a way to remember the locker number.
 | Remember locker 8. | Two circles, one above the other, like a snowman. Our locker is number 8. |
 
 Later, ask which number goes with the snowman. If every row has a snowman, the cue loses its value. Keep the number legible so people can check it when they get back.
+
+## Related principles
+
+- **[Repetition](../repetition/README.md)** · After the show, does hearing “snowman” again bring the locker number to mind?
+- **[Recognition over Recall](../recognition-over-recall/README.md)** · Can someone who remembers only the snowman pick out their locker among the others?
