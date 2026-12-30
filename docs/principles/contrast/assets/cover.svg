@@ -1,18 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
-  <title id="title">Contrast — a gold star stands out among small blue dots</title>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">One orange tabby is easy to spot among seven white rabbits</title>
   <rect width="200" height="128" rx="14" fill="#e1efff"/>
   <defs>
-    <path id="dot" d="M0 -8 C11 -8 11 8 0 8 C-11 8 -10 -8 0 -8Z" fill="#75a6e0" stroke="#365783" stroke-width="2.5"/>
-    <g id="row">
-      <use xlink:href="#dot" x="27"/>
-      <use xlink:href="#dot" x="56" y="1"/>
-      <use xlink:href="#dot" x="144" y="-1"/>
-      <use xlink:href="#dot" x="173"/>
-    </g>
+    <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+    <g id="bunny">
+        <path d="M-22 -11 C-37 -49 -15 -55 -9 -17 L6 -17 C11 -54 34 -53 21 -11 C39 2 33 29 1 29 C-30 30 -41 4 -22 -11Z" fill="#fff"/>
+        <path d="M-20 -30 l3 11 M17 -30 l-3 11 M-21 11 h4 M17 11 h4" stroke="#f09880" stroke-width="5"/>
+        <path d="M-11 2 v3 M11 2 v3" stroke-width="5"/>
+        <path d="M-3 8 l6 5 M3 8 l-6 5" stroke-width="2.8"/>
+      </g>
   </defs>
-  <use xlink:href="#row" y="26"/>
-  <use xlink:href="#dot" x="27" y="64"/>
-  <use xlink:href="#dot" x="173" y="64"/>
-  <use xlink:href="#row" y="102"/>
-  <path d="M96 28 Q99 18 104 28 L114 48 L135 51 Q144 52 138 59 L121 76 L125 97 Q127 106 118 102 L100 92 L80 103 Q72 106 74 97 L78 75 L62 60 Q55 53 64 51 L87 48Z" fill="#ffd354" stroke="#25252a" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="none" stroke="#25252a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="5.2">
+      <use xlink:href="#bunny" transform="translate(28 41) scale(.56)"/>
+      <use xlink:href="#bunny" transform="translate(76 41) scale(.56)"/>
+      <use xlink:href="#cat" transform="translate(124 39) scale(.55)"/>
+      <use xlink:href="#bunny" transform="translate(172 41) scale(.56)"/>
+      <use xlink:href="#bunny" transform="translate(28 99) scale(.56)"/>
+      <use xlink:href="#bunny" transform="translate(76 99) scale(.56)"/>
+      <use xlink:href="#bunny" transform="translate(124 99) scale(.56)"/>
+      <use xlink:href="#bunny" transform="translate(172 99) scale(.56)"/>
+    </g>
+  </g>
 </svg>

@@ -1,21 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
-  <title id="title">Consistency — a seat map and a list use the same yellow check box</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">A single tap sends a paper airplane flying</title>
   <rect width="200" height="128" rx="14" fill="#e8e3fc"/>
-  <defs>
-    <path id="seat" d="M-9 -13 Q0 -14 9 -13 Q14 -13 14 -8 L13 9 Q13 14 8 14 L-9 13 Q-14 13 -14 8 L-14 -8 Q-14 -13 -9 -13Z" fill="#fffef9"/>
-    <g id="selected">
-      <rect x="-14" y="-13.5" width="28" height="27" rx="5" fill="#ffd354"/>
-      <path d="M-7 0 L-2 6 Q2 0 8 -6" stroke-width="4"/>
-    </g>
-  </defs>
-  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.3">
-    <use xlink:href="#seat" x="28" y="46"/>
-    <use xlink:href="#seat" x="65" y="46"/>
-    <use xlink:href="#seat" x="28" y="82"/>
-    <use xlink:href="#selected" x="65" y="82"/>
-    <path d="M91 64 H109 M102 56 L110 64 L102 72"/>
-    <path d="M130 18 Q152 17 179 18 Q188 18 188 27 L187 102 Q187 111 178 111 L130 110 Q121 110 121 101 L121 27 Q121 18 130 18Z" fill="#fffef9"/>
-    <path d="M135 37 H173 M135 50 H161" stroke="#807e87" stroke-width="5"/>
-    <use xlink:href="#selected" x="154" y="82"/>
+  <g fill="none" stroke="#25252a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="23" y="50" width="89" height="43" rx="21" fill="#b49af2"/>
+    <path d="M121 75 Q136 77 145 69" stroke-dasharray="6 9" stroke-width="4"/>
+    <path d="M100 25 L177 12 L149 64 L135 45 L122 54 L120 38Z" fill="#fffef9" stroke-width="4"/>
+    <path d="M120 38 L177 12 L135 45 L122 54Z" fill="#ffd354" stroke-width="4"/>
+    <path d="M55 119 L39 100 Q34 91 41 88 Q45 86 54 94 L54 74 C54 63 68 63 68 74 L68 86 Q76 81 81 88 Q89 85 93 91 Q105 90 104 104 L102 119" fill="#ffd16c"/>
+    <path d="M39 73 H44 M46 60 L50 64 M61 56 V60 M76 60 L72 64 M83 73 H78" stroke-width="4"/>
   </g>
 </svg>
