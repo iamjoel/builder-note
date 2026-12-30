@@ -22,7 +22,7 @@ For [Content Creation](../creation/README.md), include views of the ticket befor
 
 A confirmation email can reach people earlier, but they still have to find the ticket in the app. Use [Audience Segmentation](../../principles/audience-segmentation/README.md) to choose the channel. This test is for people who already see their ticket and may think it’s ready. For people who never open the wallet before leaving, try an earlier reminder in a separate test.
 
-Ask Distribution and Operations to keep the existing wallet for one group. Both groups can tap “Save to phone.” Only one sees the guide.
+Ask [Distribution and Operations](../operations/README.md) to keep the existing wallet for one group. Both groups can tap “Save to phone.” Only one sees the guide.
 
 ## How will you decide whether to keep the guide?
 

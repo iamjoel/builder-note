@@ -113,6 +113,7 @@
 | [市场调研](docs/practice/research/README.zh-CN.md) | 观众以为已经存好票，还是应用出了问题？ | 需求判断 |
 | [内容策划](docs/practice/planning/README.zh-CN.md) | 提醒要写给谁，怎样才算有用？ | 选题简报 |
 | [内容创作](docs/practice/creation/README.zh-CN.md) | 票旁写哪一句，哪些说明可以展开？ | 提醒文案 |
+| [分发与运营](docs/practice/operations/README.zh-CN.md) | 什么时候显示，什么时候撤下？ | 投放规则 |
 
 ### 设计与写作
 
@@ -255,7 +256,7 @@
   - [易于理解](#易于理解) · [易于决策](#易于决策)
   - [建立信任](#建立信任) · [易于纠错](#易于纠错)
 - **02 实践**
-  - [市场调研](docs/practice/research/README.zh-CN.md) · [内容策划](docs/practice/planning/README.zh-CN.md) · [内容创作](docs/practice/creation/README.zh-CN.md)
+  - [市场调研](docs/practice/research/README.zh-CN.md) · [内容策划](docs/practice/planning/README.zh-CN.md) · [内容创作](docs/practice/creation/README.zh-CN.md) · [分发与运营](docs/practice/operations/README.zh-CN.md)
   - [从零开始](#从零开始) · [按主题学习](#按主题学习) · [设计检查](#设计检查)
 - **03 审美**
   - [色彩与风格](#色彩与风格) · [作品赏析](#作品赏析) · [设计拆解与练习](#设计拆解与练习)

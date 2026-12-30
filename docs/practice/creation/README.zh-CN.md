@@ -31,6 +31,6 @@
 
 - 他先去翻邮件？检查[这条提醒和哪张票放在一起](../../principles/relevance/README.zh-CN.md)。
 - 他点完就关掉页面？检查[保存过程和完成标记](../../principles/progress-indicators/README.zh-CN.md)。
-- 他能离线调出条码？把提醒、展开说明和成功状态一起交给负责分发与运营的人。
+- 他能离线调出条码？把提醒、展开说明和成功状态一起交给负责[分发与运营](../operations/README.zh-CN.md)的人。
 
 如果读者根本找不到存票按钮，先用[交互设计](../../principles/interaction-design/README.zh-CN.md)检查操作入口。如果读者看见了却不知道按下会怎样，再检查[文案](../../principles/call-to-action/README.zh-CN.md)。
