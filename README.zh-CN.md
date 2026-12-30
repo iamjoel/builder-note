@@ -27,8 +27,9 @@
     </td>
     <td width="600" align="left" valign="top">
       <a name="容易找到"></a>
+      <a name="易于查找"></a>
       <img src="docs/principles/contrast/assets/cover.svg" width="104" alt=""><br>
-      <strong>容易找到</strong>
+      <strong>易于查找</strong>
       <p>快速找到眼下需要的信息。</p>
       <strong>通用</strong> <a href="docs/principles/information-architecture/README.zh-CN.md">信息架构</a> · <a href="docs/principles/information-grouping/README.zh-CN.md">信息分组</a> · <a href="docs/principles/contrast/README.zh-CN.md">对比</a><br>
       <strong>视觉</strong> <a href="docs/principles/similarity/README.zh-CN.md">相似律</a> · <a href="docs/principles/alignment/README.zh-CN.md">对齐</a> · <a href="docs/principles/balance/README.zh-CN.md">平衡</a> · <a href="docs/principles/whitespace/README.zh-CN.md">留白</a> · <a href="docs/principles/size-scales/README.zh-CN.md">间距与字号体系</a><br>
@@ -39,23 +40,28 @@
   <tr>
     <td width="50%" align="left" valign="top">
       <a name="容易理解"></a>
+      <a name="易于理解"></a>
+      <a name="容易记住"></a>
       <img src="docs/principles/proximity/assets/cover.svg" width="104" alt=""><br>
-      <strong>容易理解</strong>
-      <p>看懂含义，分清信息之间的关系。</p>
-      <strong>通用</strong> <a href="docs/principles/concision/README.zh-CN.md">简洁</a> · <a href="docs/principles/specificity/README.zh-CN.md">具体化</a> · <a href="docs/principles/consistency/README.zh-CN.md">一致性</a><br>
-      <strong>视觉</strong> <a href="docs/principles/proximity/README.zh-CN.md">接近律</a> · <a href="docs/principles/depth/README.zh-CN.md">空间层次</a> · <a href="docs/principles/typography/README.zh-CN.md">字体排印</a> · <a href="docs/principles/text-contrast/README.zh-CN.md">文字对比度</a> · <a href="docs/principles/non-color-cues/README.zh-CN.md">颜色以外的提示</a> · <a href="docs/principles/ui-palette/README.zh-CN.md">界面色阶</a><br>
-      <strong>交互</strong> <a href="docs/principles/spatial-continuity/README.zh-CN.md">空间连续性</a> · <a href="docs/principles/easing/README.zh-CN.md">缓动</a><br>
-      <strong>文字</strong> <a href="docs/principles/conversational-writing/README.zh-CN.md">口语化</a> · <a href="docs/principles/short-sentences/README.zh-CN.md">短句</a> · <a href="docs/principles/analogy/README.zh-CN.md">类比</a> · <a href="docs/principles/plain-language/README.zh-CN.md">避免术语</a>
+      <strong>易于理解</strong>
+      <p>看懂信息之间的关系，记住关键内容。</p>
+      <strong>通用</strong> <a href="docs/principles/concision/README.zh-CN.md">简洁</a> · <a href="docs/principles/specificity/README.zh-CN.md">具体化</a> · <a href="docs/principles/consistency/README.zh-CN.md">一致性</a> · <a href="docs/principles/repetition/README.zh-CN.md">重复</a><br>
+      <strong>视觉</strong> <a href="docs/principles/proximity/README.zh-CN.md">接近律</a> · <a href="docs/principles/depth/README.zh-CN.md">空间层次</a> · <a href="docs/principles/typography/README.zh-CN.md">字体排印</a> · <a href="docs/principles/text-contrast/README.zh-CN.md">文字对比度</a> · <a href="docs/principles/non-color-cues/README.zh-CN.md">颜色以外的提示</a> · <a href="docs/principles/ui-palette/README.zh-CN.md">界面色阶</a> · <a href="docs/principles/association/README.zh-CN.md">联想</a><br>
+      <strong>交互</strong> <a href="docs/principles/spatial-continuity/README.zh-CN.md">空间连续性</a> · <a href="docs/principles/easing/README.zh-CN.md">缓动</a> · <a href="docs/principles/retrieval-practice/README.zh-CN.md">回忆练习</a><br>
+      <strong>文字</strong> <a href="docs/principles/conversational-writing/README.zh-CN.md">口语化</a> · <a href="docs/principles/short-sentences/README.zh-CN.md">短句</a> · <a href="docs/principles/analogy/README.zh-CN.md">类比</a> · <a href="docs/principles/plain-language/README.zh-CN.md">避免术语</a> · <a href="docs/principles/storytelling/README.zh-CN.md">故事</a> · <a href="docs/principles/rhythm/README.zh-CN.md">节奏</a>
     </td>
     <td width="50%" align="left" valign="top">
-      <a name="容易记住"></a>
-      <img src="docs/principles/association/assets/cover.svg" width="104" alt=""><br>
-      <strong>容易记住</strong>
-      <p>让人需要时想得起关键信息。</p>
-      <strong>通用</strong> <a href="docs/principles/repetition/README.zh-CN.md">重复</a><br>
-      <strong>视觉</strong> <a href="docs/principles/association/README.zh-CN.md">联想</a><br>
-      <strong>交互</strong> <a href="docs/principles/retrieval-practice/README.zh-CN.md">回忆练习</a><br>
-      <strong>文字</strong> <a href="docs/principles/storytelling/README.zh-CN.md">故事</a> · <a href="docs/principles/rhythm/README.zh-CN.md">节奏</a>
+      <a name="容易决策"></a>
+      <a name="易于决策"></a>
+      <a name="容易操作"></a>
+      <a name="容易行动"></a>
+      <img src="docs/principles/information-grouping/assets/cover.svg" width="104" alt=""><br>
+      <strong>易于决策</strong>
+      <p>看清选项的差别，做出选择并付诸行动。</p>
+      <strong>通用</strong> <a href="docs/principles/progressive-disclosure/README.zh-CN.md">渐进披露</a> · <a href="docs/principles/recognition-over-recall/README.zh-CN.md">识别优于回忆</a> · <a href="docs/principles/fewer-options/README.zh-CN.md">减少选项</a> · <a href="docs/principles/next-step/README.zh-CN.md">明确下一步</a> · <a href="docs/principles/fewer-steps/README.zh-CN.md">减少步骤</a><br>
+      <strong>视觉</strong> <a href="docs/principles/side-by-side-comparison/README.zh-CN.md">并排比较</a> · <a href="docs/principles/composition/README.zh-CN.md">构图</a><br>
+      <strong>交互</strong> <a href="docs/principles/defaults/README.zh-CN.md">合理默认值</a> · <a href="docs/principles/affordances/README.zh-CN.md">可供性</a> · <a href="docs/principles/target-size/README.zh-CN.md">操作目标</a> · <a href="docs/principles/direct-manipulation/README.zh-CN.md">直接操作</a> · <a href="docs/principles/immediate-feedback/README.zh-CN.md">即时反馈</a><br>
+      <strong>文字</strong> <a href="docs/principles/quantification/README.zh-CN.md">量化表达</a> · <a href="docs/principles/addressing-concerns/README.zh-CN.md">消除顾虑</a> · <a href="docs/principles/call-to-action/README.zh-CN.md">行动号召</a> · <a href="docs/principles/verb-first/README.zh-CN.md">动词优先</a> · <a href="docs/principles/instructions/README.zh-CN.md">明确指令</a>
     </td>
   </tr>
   <tr>
@@ -71,32 +77,10 @@
       <strong>文字</strong> <a href="docs/principles/data-context/README.zh-CN.md">数据的上下文</a>
     </td>
     <td width="50%" align="left" valign="top">
-      <a name="容易决策"></a>
-      <img src="docs/principles/information-grouping/assets/cover.svg" width="104" alt=""><br>
-      <strong>容易决策</strong>
-      <p>看清选项的差别，判断哪个适合自己。</p>
-      <strong>通用</strong> <a href="docs/principles/progressive-disclosure/README.zh-CN.md">渐进披露</a> · <a href="docs/principles/recognition-over-recall/README.zh-CN.md">识别优于回忆</a> · <a href="docs/principles/fewer-options/README.zh-CN.md">减少选项</a><br>
-      <strong>视觉</strong> <a href="docs/principles/side-by-side-comparison/README.zh-CN.md">并排比较</a><br>
-      <strong>交互</strong> <a href="docs/principles/defaults/README.zh-CN.md">合理默认值</a><br>
-      <strong>文字</strong> <a href="docs/principles/quantification/README.zh-CN.md">量化表达</a> · <a href="docs/principles/addressing-concerns/README.zh-CN.md">消除顾虑</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="left" valign="top">
-      <a name="容易操作"></a>
-      <a name="容易行动"></a>
-      <img src="docs/principles/consistency/assets/cover.svg" width="104" alt=""><br>
-      <strong>容易行动</strong>
-      <p>知道下一步做什么，做完能确认结果。</p>
-      <strong>通用</strong> <a href="docs/principles/next-step/README.zh-CN.md">明确下一步</a> · <a href="docs/principles/fewer-steps/README.zh-CN.md">减少步骤</a><br>
-      <strong>视觉</strong> <a href="docs/principles/composition/README.zh-CN.md">构图</a><br>
-      <strong>交互</strong> <a href="docs/principles/affordances/README.zh-CN.md">可供性</a> · <a href="docs/principles/target-size/README.zh-CN.md">操作目标</a> · <a href="docs/principles/direct-manipulation/README.zh-CN.md">直接操作</a> · <a href="docs/principles/immediate-feedback/README.zh-CN.md">即时反馈</a><br>
-      <strong>文字</strong> <a href="docs/principles/call-to-action/README.zh-CN.md">行动号召</a> · <a href="docs/principles/verb-first/README.zh-CN.md">动词优先</a> · <a href="docs/principles/instructions/README.zh-CN.md">明确指令</a>
-    </td>
-    <td width="50%" align="left" valign="top">
       <a name="容易纠正"></a>
+      <a name="易于纠错"></a>
       <img src="docs/principles/reversible-actions/assets/cover.svg" width="104" alt=""><br>
-      <strong>容易纠正</strong>
+      <strong>易于纠错</strong>
       <p>提前发现疏忽，出错后也能继续。</p>
       <strong>通用</strong> <a href="docs/principles/error-prevention/README.zh-CN.md">错误预防</a><br>
       <strong>视觉</strong> <a href="docs/principles/error-location/README.zh-CN.md">错误定位</a><br>
@@ -238,8 +222,9 @@
 ## 全部内容
 
 - **01 原则**
-  - [吸引注意](#吸引注意) · [容易找到](#容易找到) · [容易理解](#容易理解) · [容易记住](#容易记住)
-  - [建立信任](#建立信任) · [容易决策](#容易决策) · [容易行动](#容易行动) · [容易纠正](#容易纠正)
+  - [吸引注意](#吸引注意) · [易于查找](#易于查找)
+  - [易于理解](#易于理解) · [易于决策](#易于决策)
+  - [建立信任](#建立信任) · [易于纠错](#易于纠错)
 - **02 设计与写作实践**
   - [从零开始](#从零开始)
   - 主题
