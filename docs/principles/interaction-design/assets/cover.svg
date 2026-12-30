@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">Interaction design — a click turns a switch on</title>
+  <rect width="200" height="128" rx="14" fill="#e8e3fc"/>
+  <defs>
+    <path id="pointer" d="M0 0 L11 62 L24 48 L41 74 L56 64 L39 38 L60 34Z" fill="#fffef9" stroke-width="5"/>
+  </defs>
+  <g fill="none" stroke="#25252a" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M57 34 Q96 33 134 34 C177 35 177 93 135 94 Q94 96 57 94 C16 94 16 34 57 34Z" fill="#73d7bc"/>
+    <path d="M56 64 H87 M78 55 L87 64 L78 73" stroke="#265f52"/>
+    <circle cx="134" cy="64" r="22" fill="#fffef9"/>
+    <path d="M124 64 L131 71 L144 56" stroke-width="4.6"/>
+    <path d="M131 20 L129 10 M147 24 L153 13 M162 33 L173 26"/>
+    <use xlink:href="#pointer" transform="translate(143 75) rotate(-12) scale(.69)"/>
+  </g>
+</svg>

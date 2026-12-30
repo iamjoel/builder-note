@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">Consistency — a seat map and a list use the same yellow check box</title>
+  <rect width="200" height="128" rx="14" fill="#e8e3fc"/>
+  <defs>
+    <path id="seat" d="M-9 -13 Q0 -14 9 -13 Q14 -13 14 -8 L13 9 Q13 14 8 14 L-9 13 Q-14 13 -14 8 L-14 -8 Q-14 -13 -9 -13Z" fill="#fffef9"/>
+    <g id="selected">
+      <rect x="-14" y="-13.5" width="28" height="27" rx="5" fill="#ffd354"/>
+      <path d="M-7 0 L-2 6 Q2 0 8 -6" stroke-width="4"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.3">
+    <use xlink:href="#seat" x="28" y="46"/>
+    <use xlink:href="#seat" x="65" y="46"/>
+    <use xlink:href="#seat" x="28" y="82"/>
+    <use xlink:href="#selected" x="65" y="82"/>
+    <path d="M91 64 H109 M102 56 L110 64 L102 72"/>
+    <path d="M130 18 Q152 17 179 18 Q188 18 188 27 L187 102 Q187 111 178 111 L130 110 Q121 110 121 101 L121 27 Q121 18 130 18Z" fill="#fffef9"/>
+    <path d="M135 37 H173 M135 50 H161" stroke="#807e87" stroke-width="5"/>
+    <use xlink:href="#selected" x="154" y="82"/>
+  </g>
+</svg>

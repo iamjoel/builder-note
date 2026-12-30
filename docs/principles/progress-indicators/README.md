@@ -1,0 +1,22 @@
+# Progress Indicators
+
+**A progress indicator tells people whether a task is moving forward and how much work remains.**
+
+Choose a unit people care about and the system can measure. Show the count against the total as each item finishes.
+
+## How many tickets are saved?
+
+Before heading to the venue, you save four tickets to your phone. A spinner looks the same whether the first ticket is still downloading or the last one is nearly done.
+
+Fill one segment for each saved ticket. At “3/4” you know there’s one to go. Replace the bar with a check only when the final ticket has been saved.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/tickets.svg#still">
+  <img src="./assets/tickets.svg" alt="Both sides save four tickets. The left shows a spinner while the right counts the tickets as each segment fills. With reduced motion, the right shows 3/4.">
+</picture>
+
+## When should you skip percentages?
+
+The four files may differ in size. Three saved tickets tell you how many are left, but not how much longer the last one will take. If the total is unknown, show “Finding your tickets” until the list is ready to count.
+
+If the fourth download fails, keep the other three and [identify the ticket to retry](../error-messages/README.md).

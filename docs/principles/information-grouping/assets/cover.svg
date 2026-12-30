@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">Compare two options under the same headings</title>
+  <rect width="200" height="128" rx="14" fill="#fff1c8"/>
+  <defs>
+    <g id="option">
+      <path d="M-25 -46 Q3 -47 25 -46 Q32 -46 32 -39 V39 Q32 46 25 46 H-25 Q-32 46 -32 39 V-39 Q-32 -46 -25 -46Z" fill="#fffef9"/>
+      <path d="M-32 -17 H32 M-17 -3 H16 M-17 10 H8" stroke-width="4"/>
+      <path d="M-17 29 H16" stroke-width="9" stroke="#ec9158"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#25252a" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6">
+    <use xlink:href="#option" x="57" y="64"/>
+    <use xlink:href="#option" x="143" y="64"/>
+    <circle cx="57" cy="32" r="8" fill="#ffd354"/>
+    <path d="M143 23 L153 40 H133Z" fill="#8ec5ee"/>
+    <path d="M157 91 l9 9 20 -25" stroke="#168361" stroke-width="8"/>
+  </g>
+</svg>

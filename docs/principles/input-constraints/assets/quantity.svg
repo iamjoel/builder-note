@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Three tickets remain — make the limit visible and stop the plus button at three</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="ticket" d="M291 108 Q362 106 433 108 Q449 108 449 124 L448 257 C426 257 426 282 448 282 L449 324 Q449 340 433 340 Q357 342 291 340 Q276 340 276 324 L276 282 C298 282 298 257 276 257 L275 124 Q275 108 291 108Z"/>
+      <path id="band" d="M291 108 Q362 106 433 108 Q449 108 449 124 L449 192 Q356 194 275 192 L275 124 Q275 108 291 108Z"/>
+      <g id="details">
+        <use xlink:href="#ticket"/>
+        <path d="M275 192 Q356 194 449 192"/>
+        <path d="M3 8 L12 1 L12 28 M4 28 H20 M34 29 C46 25 55 0 40 0 C26 0 26 22 46 14 M65 6 v1 M65 21 v1 M83 4 C98 -5 111 11 91 14 C112 13 103 35 83 26 M124 0 C111 0 110 28 123 29 C137 30 137 0 124 0Z" transform="translate(294 214)" stroke-width="5.6"/>
+        <path d="M301 270 H424" stroke-dasharray="5 8" stroke-width="3"/>
+        <g stroke-linecap="butt">
+          <path d="M300 291 V322 M318 291 V322 M345 291 V322 M355 291 V322 M384 291 V322 M404 291 V322 M424 291 V322" stroke-width="7"/>
+          <path d="M309 291 V322 M327 291 V322 M332 291 V322 M337 291 V322 M364 291 V322 M370 291 V322 M376 291 V322 M394 291 V322 M413 291 V322 M418 291 V322" stroke-width="3"/>
+        </g>
+      </g>
+      <path id="sat" d="M20 4 C6 -6 -7 9 8 14 C31 19 19 37 1 27 M30 31 L41 1 L52 31 M34 21 H48 M57 2 H80 M68 2 V31" transform="translate(302 126) scale(1.5)" stroke-width="5.6"/>
+      <g id="stub">
+        <use xlink:href="#ticket" stroke="none"/>
+        <use xlink:href="#band" fill="#ffd354" stroke="none"/>
+        <use xlink:href="#details" fill="none"/>
+      </g>
+      <g id="ticket-sat" transform="scale(.59) translate(-362 -224)" stroke-width="7">
+        <use xlink:href="#stub" fill="#fffef9"/>
+        <use xlink:href="#sat"/>
+      </g>
+      <path id="three" d="M-10 -11 C5 -20 18 -4 -2 -1 C19 -2 12 20 -10 11" stroke-width="5"/>
+      <path id="button" d="M-29 -40 Q-3 -41 29 -40 Q41 -40 41 -27 L40 28 Q40 40 28 40 L-28 41 Q-40 41 -40 28 L-41 -27 Q-41 -40 -29 -40Z"/>
+      <g id="plus">
+        <use xlink:href="#button"/>
+        <path d="M-16 0 H16 M0 -16 V16" stroke-width="8"/>
+      </g>
+      <path id="pointer" d="M0 0 L11 62 L24 48 L41 74 L56 64 L39 38 L60 34Z" fill="#fffef9" stroke-width="5"/>
+      <g id="scene">
+        <use xlink:href="#ticket-sat" x="107" y="153"/>
+        <use xlink:href="#ticket-sat" x="240" y="153"/>
+        <use xlink:href="#ticket-sat" x="373" y="153"/>
+        <path d="M53 244 Q252 242 425 244" stroke="#c9bead" stroke-width="3" stroke-dasharray="7 9"/>
+        <use xlink:href="#button" x="93" y="312" fill="#ffd354"/>
+        <path d="M77 312 H109" stroke-width="8"/>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#scene"/>
+      <use xlink:href="#three" transform="translate(240 312) scale(1.7)"/>
+      <use xlink:href="#plus" x="387" y="312" fill="#ffd354"/>
+      <use xlink:href="#pointer" transform="translate(403 332) scale(.68)"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#scene"/>
+      <use xlink:href="#three" transform="translate(181 312) scale(1.7)"/>
+      <path d="M253 282 L226 342" stroke-width="6"/>
+      <use xlink:href="#three" transform="translate(297 312) scale(1.7)"/>
+      <use xlink:href="#plus" x="387" y="312" stroke="#95918d" fill="#e3e0db"/>
+      <use xlink:href="#pointer" transform="translate(403 332) scale(.68)"/>
+    </g>
+  </g>
+</svg>

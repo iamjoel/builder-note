@@ -34,7 +34,7 @@ Jason Fried [写工作压力](https://world.hey.com/jason/it-doesn-t-have-to-be-
 
 ---
 
-下面用[设计四原则](../principles/design-principles/README.zh-CN.md)里的「对比」试写一段。
+我也试着用这种写法讲讲[对比](../principles/contrast/README.zh-CN.md)。
 
 ## 当一切都很重要，就没有重点了
 

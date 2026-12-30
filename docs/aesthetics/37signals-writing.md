@@ -34,7 +34,7 @@ If the last paragraph just repeats the first, cut it.
 
 ---
 
-Here’s my take on contrast from [Four Principles of Design](../principles/design-principles/README.md).
+Here’s how I’d write about [contrast](../principles/contrast/README.md) in that style.
 
 ## When everything stands out, nothing does
 

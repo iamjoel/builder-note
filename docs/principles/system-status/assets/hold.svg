@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Seat selection and hold status — the lock shows that A1 and A2 are held for another 4 minutes and 30 seconds</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="seat" d="M-22 -30 Q0 -31 21 -30 Q30 -30 30 -20 L31 20 Q31 30 20 30 L-21 31 Q-31 30 -30 20 L-31 -21 Q-31 -30 -22 -30Z"/>
+      <g id="selected">
+        <use xlink:href="#seat" fill="#ffd354"/>
+        <path d="M-15 0 L-4 12 Q6 -2 16 -12" stroke-width="7.5"/>
+      </g>
+      <g id="a1">
+        <g transform="translate(-25 -14)">
+          <path transform="translate(0)" d="M0 28 L10 1 L21 28 M5 18 L17 18"/>
+          <path transform="translate(29)" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+        </g>
+      </g>
+      <g id="a2">
+        <g transform="translate(-25 -14)">
+          <path transform="translate(0)" d="M0 28 L10 1 L21 28 M5 18 L17 18"/>
+          <path transform="translate(29)" d="M1 7 C5 -5 26 1 19 12 Q15 18 1 28 L21 28"/>
+        </g>
+      </g>
+      <g id="seats">
+        <use xlink:href="#selected" transform="translate(160 131) scale(1.54)"/>
+        <use xlink:href="#selected" transform="translate(320 131) scale(1.54)"/>
+        <use xlink:href="#a1" transform="translate(160 212) scale(1.2)" stroke-width="5"/>
+        <use xlink:href="#a2" transform="translate(320 212) scale(1.2)" stroke-width="5"/>
+        <path d="M60 255 Q225 253 420 255" stroke="#c9bead" stroke-dasharray="7 10" stroke-width="3"/>
+      </g>
+      <path id="zero" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+      <g id="hold">
+        <path d="M125 273 Q240 271 355 273 C413 273 411 361 355 361 Q239 363 125 361 C69 361 68 273 125 273Z" stroke="none" fill="#cfeee1"/>
+        <g transform="translate(135 317)" stroke-width="5">
+          <path d="M-16 -4 V-13 C-16 -35 16 -35 16 -13 V-4"/>
+          <rect x="-24" y="-7" width="48" height="36" rx="7" fill="#fffef9"/>
+          <path d="M0 8 v7" stroke-width="7"/>
+        </g>
+        <g transform="translate(189 296) scale(1.45)" stroke-width="4">
+          <use xlink:href="#zero"/>
+          <path transform="translate(29)" d="M16 0 L0 19 H21 M16 0 V29"/>
+          <path transform="translate(58)" d="M9 7 v1 M9 22 v1" stroke-width="5"/>
+          <path transform="translate(83)" d="M1 4 C16 -5 29 11 9 14 C30 13 21 35 1 26"/>
+          <use xlink:href="#zero" x="112"/>
+        </g>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#seats"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#seats"/>
+      <use xlink:href="#hold"/>
+    </g>
+  </g>
+</svg>

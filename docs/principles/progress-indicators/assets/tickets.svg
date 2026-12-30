@@ -1,0 +1,104 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Saving four tickets — a spinner versus a count of completed downloads</title>
+  <style>
+    :root:target * { animation: none !important }
+    .spinner { transform-origin: 240px 302px }
+    .n0,.n1,.n2,.n4,.done { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .spinner { animation: spin 1.05s linear infinite }
+      .n0 { animation: n0 7s step-end infinite }
+      .n1 { animation: n1 7s step-end infinite }
+      .n2 { animation: n2 7s step-end infinite }
+      .n3 { animation: n3 7s step-end infinite }
+      .n4 { animation: n4 7s step-end infinite }
+      .s1 { animation: s1 7s step-end infinite }
+      .s2 { animation: s2 7s step-end infinite }
+      .s3 { animation: s3 7s step-end infinite }
+      .loading { animation: loading 7s step-end infinite }
+      .done { animation: done 7s step-end infinite }
+    }
+    @keyframes spin { to { transform: rotate(360deg) } }
+    @keyframes n0 { 0% { opacity:1 } 15%,100% { opacity:0 } }
+    @keyframes n1 { 0% { opacity:0 } 15% { opacity:1 } 36%,100% { opacity:0 } }
+    @keyframes n2 { 0% { opacity:0 } 36% { opacity:1 } 55%,100% { opacity:0 } }
+    @keyframes n3 { 0% { opacity:0 } 55% { opacity:1 } 79%,100% { opacity:0 } }
+    @keyframes n4 { 0% { opacity:0 } 79%,100% { opacity:1 } }
+    @keyframes s1 { 0% { opacity:0 } 15%,100% { opacity:1 } }
+    @keyframes s2 { 0% { opacity:0 } 36%,100% { opacity:1 } }
+    @keyframes s3 { 0% { opacity:0 } 55%,100% { opacity:1 } }
+    @keyframes loading { 0% { opacity:1 } 85%,100% { opacity:0 } }
+    @keyframes done { 0% { opacity:0 } 85%,100% { opacity:1 } }
+  </style>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="ticket">
+        <path d="M-105 -47 Q0 -49 105 -47 Q117 -47 117 -35 V-14 C99 -13 99 13 117 14 V35 Q117 47 105 47 L-105 47 Q-117 47 -117 35 V14 C-99 13 -99 -13 -117 -14 V-35 Q-117 -47 -105 -47Z" fill="#fffef9"/>
+        <path d="M38 -40 V40" stroke="#ab9c88" stroke-dasharray="4 8" stroke-width="3"/>
+        <g stroke-linecap="butt">
+          <path d="M55 -29 V29 M77 -29 V29 M94 -29 V29" stroke-width="7"/>
+          <path d="M65 -29 V29 M69 -29 V29 M87 -29 V29" stroke-width="3"/>
+        </g>
+        <use xlink:href="#cat" transform="translate(-35 2) scale(.94)"/>
+      </g>
+      <g id="batch">
+        <use xlink:href="#ticket" transform="translate(222 134) rotate(-7)"/>
+        <use xlink:href="#ticket" transform="translate(235 152) rotate(-4)"/>
+        <use xlink:href="#ticket" transform="translate(248 169) rotate(-1)"/>
+        <use xlink:href="#ticket" transform="translate(260 186) rotate(3)"/>
+      </g>
+      <g id="complete">
+        <circle r="38" fill="#cfeee1" stroke="#13835f" stroke-width="5"/>
+        <path d="M-18 1 L-5 15 Q5 3 19 -14" stroke="#13835f" stroke-width="8"/>
+      </g>
+      <rect id="cell" width="77" height="27" rx="7"/>
+      <path id="four" d="M16 0 L0 19 H21 M16 0 V29"/>
+    </defs>
+    <g id="before">
+      <use xlink:href="#batch"/>
+      <g class="loading">
+        <circle cx="240" cy="302" r="33" stroke="#ded6c8" stroke-width="12"/>
+        <path class="spinner" d="M207 302 A33 33 0 0 1 267 283" stroke="#3579bf" stroke-width="12"/>
+      </g>
+      <use xlink:href="#complete" class="done" x="240" y="302"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#batch"/>
+      <g class="loading">
+        <g transform="translate(193 254) scale(1.23)" stroke-width="4.6">
+          <path class="n0" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+          <path class="n1" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+          <path class="n2" d="M1 7 C5 -5 26 1 19 12 Q15 18 1 28 L21 28"/>
+          <path class="n3" d="M1 4 C16 -5 29 11 9 14 C30 13 21 35 1 26"/>
+          <use xlink:href="#four" class="n4"/>
+          <path d="M45 -1 L31 30"/>
+          <use xlink:href="#four" x="55"/>
+        </g>
+        <g transform="translate(68 313)" fill="#fffef9">
+          <use xlink:href="#cell"/>
+          <use xlink:href="#cell" x="89"/>
+          <use xlink:href="#cell" x="178"/>
+          <use xlink:href="#cell" x="267"/>
+          <g fill="#ffd354">
+            <use xlink:href="#cell" class="s1"/>
+            <use xlink:href="#cell" x="89" class="s2"/>
+            <use xlink:href="#cell" x="178" class="s3"/>
+            <use xlink:href="#cell" x="267" class="n4"/>
+          </g>
+        </g>
+      </g>
+      <use xlink:href="#complete" class="done" x="240" y="302"/>
+    </g>
+  </g>
+</svg>

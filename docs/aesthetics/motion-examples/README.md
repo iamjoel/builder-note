@@ -14,7 +14,7 @@ Did the interface register my tap?
 
 **Shrink on press and spring back on release.** The button and its paper plane shrink to 92% of their size in 120 milliseconds. Lift your finger and the button rises with it, returning to full size in 160 milliseconds.
 
-The press confirms the tap. Wait until the message arrives before showing a delivery receipt beside it.
+The shrinking button gives [immediate feedback](../../principles/immediate-feedback/README.md) that the app registered the tap. Wait until the message arrives before showing a delivery receipt beside it.
 
 A dip in the shutter tells you the camera registered your tap. On a calculator, only the 8 key shrinks, so the next key stays where you expect it.
 
@@ -68,7 +68,7 @@ Where did this come from? Can I find it again when I go back?
 
 ![The cat thumbnail on the left grows toward the center as the rabbit and bear fade away. It returns to its original spot when the photo closes.](./assets/expand.svg)
 
-**Keep the same photo in view across both screens.** The cat moves from the left to the center and doubles in size. When you close the photo, it returns to its slot. You can pick up with the rabbit next door.
+**Keeping the cat in view gives the transition [spatial continuity](../../principles/spatial-continuity/README.md).** The cat moves from the left to the center and doubles in size. When you close the photo, it returns to its slot. You can pick up with the rabbit next door.
 
 If the gallery has been sorted in the meantime, aim for the photo’s new location. Flying back into a different thumbnail would point to the wrong image.
 

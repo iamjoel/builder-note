@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Similarity — the same purple fill identifies ¥180 seats across rows</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="price">
+        <g transform="translate(-54 -14)">
+          <path transform="translate(0)" d="M0 0 L11 13 L22 0 M2 13 H20 M2 20 H20 M11 13 V28"/>
+          <path transform="translate(58)" d="M11 14 C-4 10 0 0 11 0 C24 0 24 10 11 14 C-3 17 -3 29 11 29 C24 29 25 18 11 14Z"/>
+          <path transform="translate(87)" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+        </g>
+      </g>
+      <path id="seat" d="M-48 -36 Q0 -38 48 -36 Q62 -36 62 -21 L62 22 Q62 36 48 36 L-49 37 Q-62 37 -62 23 L-62 -21 Q-62 -36 -48 -36Z"/>
+      <g id="low">
+        <use xlink:href="#seat"/>
+        <g fill="none">
+          <use xlink:href="#price"/>
+          <g transform="translate(-54 -14)">
+            <path transform="translate(29)" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+          </g>
+        </g>
+      </g>
+      <g id="high">
+        <use xlink:href="#seat" fill="#fffef9"/>
+        <use xlink:href="#price"/>
+        <g transform="translate(-54 -14)">
+          <path transform="translate(29)" d="M1 7 C5 -5 26 1 19 12 Q15 18 1 28 L21 28"/>
+        </g>
+      </g>
+      <g id="auditorium">
+        <path d="M99 88 Q240 68 381 88 L364 104 Q240 88 116 104Z" fill="#cce8e8"/>
+        <use xlink:href="#high" x="240" y="156"/>
+        <use xlink:href="#high" x="387" y="156"/>
+        <use xlink:href="#high" x="93" y="247"/>
+        <use xlink:href="#high" x="240" y="247"/>
+        <use xlink:href="#high" x="93" y="338"/>
+        <use xlink:href="#high" x="387" y="338"/>
+      </g>
+      <g id="special">
+        <use xlink:href="#low" x="93" y="156"/>
+        <use xlink:href="#low" x="387" y="247"/>
+        <use xlink:href="#low" x="240" y="338"/>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#auditorium"/>
+      <use xlink:href="#special" fill="#fffef9"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#auditorium"/>
+      <use xlink:href="#special" fill="#dac6ff"/>
+    </g>
+  </g>
+</svg>

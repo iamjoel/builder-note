@@ -1,0 +1,24 @@
+# Layout and Typography
+
+**Good layout and typography help readers follow a page and see which details belong together.**
+
+Lay out the show listings, seat map, and tickets for Sunset Jazz on screens of different sizes. Start with the whole page and work down to a single line.
+
+## What fits on one screen?
+
+When choosing seats on a desktop, can you see both the gaps between seats and the order total? Start with [composition](../composition/README.md) to decide how wide each panel needs to be.
+
+## Which details belong in a row?
+
+Go back to the show listings. Do your eyes jump sideways as you scan the dates for Saturday? Check [alignment](../alignment/README.md). Then follow Saturday’s row across. Can you tell [which show has three tickets left](../proximity/README.md#shows-and-availability)?
+
+## How should you arrange options and details?
+
+You already know you need two seats. Is it easier to compare pair prices when offers are [grouped by section or party size](../information-grouping/README.md)? At checkout, [which fields can stay hidden](../progressive-disclosure/README.md) if you don’t need an invoice?
+
+## What happens on a phone?
+
+1. Enlarge the text. Check [where the showtime wraps](../typography/README.md).
+2. Open both tickets together. When the usher asks for A2, can you point to the [matching barcode](../proximity/README.md#seat-numbers-and-barcodes) immediately?
+
+Try the [Four Principles of Design](../design-principles/README.md) on a page from an animal guide to see which of these checks carry over to illustrated text.

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Refund confirmation — show both seat numbers and the total before the buyer commits</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="a1">
+        <g transform="translate(-25 -14)">
+          <path transform="translate(0)" d="M0 28 L10 1 L21 28 M5 18 L17 18"/>
+          <path transform="translate(29)" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+        </g>
+      </g>
+      <g id="a2">
+        <g transform="translate(-25 -14)">
+          <path transform="translate(0)" d="M0 28 L10 1 L21 28 M5 18 L17 18"/>
+          <path transform="translate(29)" d="M1 7 C5 -5 26 1 19 12 Q15 18 1 28 L21 28"/>
+        </g>
+      </g>
+      <g id="two">
+        <g transform="translate(-54 -14)">
+          <path transform="translate(0)" d="M0 0 L11 13 L22 0 M2 13 H20 M2 20 H20 M11 13 V28"/>
+          <path transform="translate(29)" d="M1 4 C16 -5 29 11 9 14 C30 13 21 35 1 26"/>
+          <path transform="translate(58)" d="M16 1 C3 4 -5 29 10 29 C24 29 24 8 4 15"/>
+          <path transform="translate(87)" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+        </g>
+      </g>
+      <g id="stub">
+        <path d="M-58 -34 Q-1 -36 58 -34 Q68 -34 68 -24 L68 -12 C53 -12 53 12 68 12 L68 24 Q68 34 58 34 L-58 35 Q-68 35 -68 24 L-68 12 C-53 12 -53 -12 -68 -12 L-68 -24 Q-68 -34 -58 -34Z" fill="#ffd354"/>
+        <path d="M37 -29 L37 29" stroke-dasharray="4 7" stroke-width="3"/>
+      </g>
+      <g id="frame">
+        <path d="M66 82 Q240 80 414 82 Q437 82 437 105 L436 343 Q436 365 414 365 Q240 367 66 365 Q43 365 43 343 L44 105 Q44 82 66 82Z" fill="#fffef9" stroke-width="5"/>
+        <path d="M44 264 Q250 262 436 264" stroke="#d5cbbf"/>
+        <path d="M91 283 Q150 282 208 283 Q221 283 221 297 L220 332 Q220 345 207 345 L91 345 Q78 345 78 332 L78 296 Q78 283 91 283Z"/>
+        <path d="M274 283 Q331 281 389 283 Q403 283 403 296 L402 333 Q402 345 389 345 L274 346 Q261 346 261 333 L261 296 Q261 283 274 283Z" fill="#25252a"/>
+        <path d="M136 301 L163 328 M162 301 L136 328" stroke-width="7"/>
+        <path d="M312 315 L326 328 L350 299" stroke="#fffef9" stroke-width="7"/>
+      </g>
+      <path id="refund" d="M0 13 H33 C62 13 63 -17 34 -17 H0 M14 -31 L-1 -17 L14 -2" stroke-width="7"/>
+    </defs>
+    <g id="before">
+      <use xlink:href="#frame"/>
+      <use xlink:href="#refund" transform="translate(160 182) scale(1.1)"/>
+      <path d="M255 150 C257 111 321 114 318 150 Q318 166 300 176 Q286 183 286 196 M286 222 v1" stroke-width="12"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#frame"/>
+      <use xlink:href="#stub" x="160" y="139"/>
+      <use xlink:href="#stub" x="320" y="139"/>
+      <use xlink:href="#a1" transform="translate(150 139) scale(1.23)" stroke-width="5"/>
+      <use xlink:href="#a2" transform="translate(310 139) scale(1.23)" stroke-width="5"/>
+      <use xlink:href="#refund" transform="translate(126 225)"/>
+      <use xlink:href="#two" transform="translate(286 218) scale(1.45)" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

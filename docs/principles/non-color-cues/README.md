@@ -1,0 +1,21 @@
+# Non-Color Cues
+
+**People who can’t tell colors apart still need to distinguish categories and states to make the right choice.**
+
+Label each category and give each state a distinct symbol. This follows the [WCAG 2.2 guidance on color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html).
+
+## Label seating sections
+
+Place the section letter inside the area it identifies so people can find it directly on the map.
+
+On a black-and-white printout, the blue and orange seats look almost identical. Put A and B in the middle of their respective rows so you can still find section A near the stage.
+
+![On the left, only the legend has letters. On the right, the front row is also marked A and the back row B.](./assets/cues.svg)
+
+## Mark seat states with symbols
+
+Keep the checks and slashes. Remove the bright fills from sold and available seats. Can the symbols carry the meaning on their own?
+
+You’ve selected A1. Is A2 available? A1 has a check, sold seats have slashes, and A2 is an empty outline. You can tell A2 is open even when only the selected seat keeps its bright yellow fill.
+
+![Both maps use checks and slashes. The left uses orange, yellow, and blue. On the right, only the checked seat A1 keeps its bright yellow fill. A2 beside it is an empty outline.](./assets/color.svg)

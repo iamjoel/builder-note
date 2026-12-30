@@ -1,0 +1,15 @@
+# Reversible Actions
+
+**Reversible actions let people correct a mistake or change their mind without losing earlier choices.**
+
+Identify everything the last action changed. Put a way to undo it nearby and restore just those details together.
+
+## Deselect one seat
+
+Select A1 and note the total. Add A2, then tap A2 again to deselect it. Compare the seats and total with what you saw when only A1 was selected.
+
+Two tickets cost ¥360. If the check on A2 disappears but the total stays at ¥360, how many tickets will you pay for? Keeping A1 checked and restoring the total to ¥180 fully undoes the last selection.
+
+![Both sides start with A1 and A2 checked and a total of ¥360. Tapping A2 leaves only A1 checked. The total stays at ¥360 on the left and returns to ¥180 on the right.](./assets/undo.svg)
+
+This example covers seat selection before payment. Once tickets have been issued, the refund policy determines whether a purchase can be reversed.

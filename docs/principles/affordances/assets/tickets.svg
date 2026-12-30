@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">A glimpse of the next ticket and a pair of dots hint that a swipe reveals more tickets</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="a1">
+        <g transform="translate(-25 -14)">
+          <path transform="translate(0)" d="M0 28 L10 1 L21 28 M5 18 L17 18"/>
+          <path transform="translate(29)" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+        </g>
+      </g>
+      <g id="a2">
+        <g transform="translate(-25 -14)">
+          <path transform="translate(0)" d="M0 28 L10 1 L21 28 M5 18 L17 18"/>
+          <path transform="translate(29)" d="M1 7 C5 -5 26 1 19 12 Q15 18 1 28 L21 28"/>
+        </g>
+      </g>
+      <path id="barcode" d="M-131 -16 V16 M-124 -16 V16 M-109 -16 V16 M-89 -16 V16 M-80 -16 V16 M-61 -16 V16 M-54 -16 V16 M-33 -16 V16 M-25 -16 V16 M-7 -16 V16 M6 -16 V16 M14 -16 V16 M34 -16 V16 M49 -16 V16 M57 -16 V16 M75 -16 V16 M92 -16 V16 M104 -16 V16 M112 -16 V16 M131 -16 V16" stroke-width="5" stroke-linecap="butt"/>
+      <path id="thick" d="M-97 -16 V16 M-70 -16 V16 M-43 -16 V16 M-15 -16 V16 M24 -16 V16 M65 -16 V16 M84 -16 V16 M121 -16 V16" stroke-width="10" stroke-linecap="butt"/>
+      <path id="edge" d="M62 111 Q194 109 327 111 Q341 111 341 125 L342 211 Q313 225 341 241 L341 291 Q341 305 326 305 Q194 307 62 305 Q47 305 47 291 L47 241 Q75 226 47 211 L47 126 Q47 111 62 111Z"/>
+      <g id="ticket">
+        <use xlink:href="#edge" fill="#fffef9" stroke="none"/>
+        <path d="M62 111 Q194 109 327 111 Q341 111 341 125 L342 211 Q329 218 328 226 H61 Q60 218 47 211 L47 126 Q47 111 62 111Z" fill="#ffd354" stroke="none"/>
+        <use xlink:href="#edge"/>
+        <path d="M68 226 Q181 224 321 226" stroke="#766e61" stroke-width="3" stroke-dasharray="5 10"/>
+        <use xlink:href="#barcode" transform="translate(194 266) scale(.9 1.15)"/>
+        <use xlink:href="#thick" transform="translate(194 266) scale(.9 1.15)"/>
+      </g>
+      <clipPath id="window">
+        <rect x="32" y="88" width="416" height="277" rx="18"/>
+      </clipPath>
+      <g id="first">
+        <rect x="30" y="86" width="420" height="281" rx="20" fill="#ebe5dc" stroke-width="5"/>
+        <use xlink:href="#ticket"/>
+        <use xlink:href="#a1" transform="translate(194 166) scale(2.2)" stroke-width="5"/>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#first"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#first"/>
+      <g clip-path="url(#window)">
+        <use xlink:href="#ticket" x="322"/>
+        <use xlink:href="#a2" transform="translate(516 166) scale(2.2)" stroke-width="5"/>
+      </g>
+      <circle cx="220" cy="337" r="9" fill="#25252a"/>
+      <circle cx="259" cy="337" r="9" fill="#fffef9"/>
+    </g>
+  </g>
+</svg>

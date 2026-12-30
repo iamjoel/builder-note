@@ -1,31 +1,25 @@
 # Four Principles of Design
 
-**A good layout makes it easy to see what matters most and which details belong together.**
+**The four principles of design help you check whether readers can spot what matters on a page and tell which details belong together.**
+
+Try them on a page from an animal guide. A reader wants to find the cat’s story, then move on to the bear. Use these four questions to anticipate where they might pause.
 
 ## Contrast
 
-**Make important elements stand out.** To draw the eye to the title first, set it noticeably larger and bolder than the body text.
-
-![On the left, “Meow!” is small and gray. On the right, it stands out in large, bold letters over a yellow highlight.](./assets/contrast.svg)
+When you turn to the cat’s story, can you spot “Meow!” at a glance? Compare [two ways to set the headline](../contrast/README.md#make-the-headline-stand-out).
 
 ## Repetition
 
-**Repeat visual elements to unify the design.** Give headings at the same level the same size, weight, and spacing so readers can quickly spot where each section begins.
-
-![The animal names on the left use white on black, blue italics, and an orange frame. On the right, all three use bold black letters on yellow.](./assets/repetition.svg)
+After reading about the cat, can you find the bunny and bear by scanning for [the same heading style](../consistency/README.md#headings-at-the-same-level)? [Similarity](../similarity/README.md) explains why readers see the headings as a group.
 
 ## Alignment
 
-**Give elements a common edge.** Line up the left edges of headings, paragraphs, and images to guide the eye down the page.
-
-![A red zigzag traces the staggered left edges of the heading, illustration, and text. On the right, all three line up along a straight green guide.](./assets/alignment.svg)
+After looking at the cat, can you follow the [common left edge of the picture and text](../alignment/README.md) to the first word?
 
 ## Proximity
 
-**Use spacing to show relationships.** Place a heading closer to the paragraph it introduces than to the one above it.
+“Bear” sits between two paragraphs. Which one describes the bear? Use [proximity](../proximity/README.md#headings-and-paragraphs) to check the space above and below the heading.
 
-![Even spacing makes the left side look like one block. On the right, each heading sits close to its paragraph, with a larger gap between the cat and bear sections.](./assets/proximity.svg)
-
-Once you have a layout, use the [Five Principles of Visual Design](../visual-design-principles/README.md) to check what readers notice first and which details they group together.
+Next, try the [Five Principles of Visual Design](../visual-design-principles/README.md) on a concert listing.
 
 Adapted from Robin Williams’s [*The Non-Designer’s Design Book*](https://www.peachpit.com/store/non-designers-design-book-9780133966350).

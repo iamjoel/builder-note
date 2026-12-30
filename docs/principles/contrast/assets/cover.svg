@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">Contrast — a gold star stands out among small blue dots</title>
+  <rect width="200" height="128" rx="14" fill="#e1efff"/>
+  <defs>
+    <path id="dot" d="M0 -8 C11 -8 11 8 0 8 C-11 8 -10 -8 0 -8Z" fill="#75a6e0" stroke="#365783" stroke-width="2.5"/>
+    <g id="row">
+      <use xlink:href="#dot" x="27"/>
+      <use xlink:href="#dot" x="56" y="1"/>
+      <use xlink:href="#dot" x="144" y="-1"/>
+      <use xlink:href="#dot" x="173"/>
+    </g>
+  </defs>
+  <use xlink:href="#row" y="26"/>
+  <use xlink:href="#dot" x="27" y="64"/>
+  <use xlink:href="#dot" x="173" y="64"/>
+  <use xlink:href="#row" y="102"/>
+  <path d="M96 28 Q99 18 104 28 L114 48 L135 51 Q144 52 138 59 L121 76 L125 97 Q127 106 118 102 L100 92 L80 103 Q72 106 74 97 L78 75 L62 60 Q55 53 64 51 L87 48Z" fill="#ffd354" stroke="#25252a" stroke-width="4" stroke-linejoin="round"/>
+</svg>

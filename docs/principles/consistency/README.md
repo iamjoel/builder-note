@@ -1,0 +1,41 @@
+# Consistency
+
+**Consistency makes new situations easier to navigate by letting people use what they already know.**
+
+Use the same words, colors, or icons for the same meaning. Make sure the same action produces the same result under the same conditions.
+
+## Headings at the same level
+
+Line up the headings at one level and compare their size, weight, and background. Choose one treatment for the start of each section.
+
+In an animal guide, the cat, bunny, and bear each get a different heading style. The blue underlined name even looks like a link. Set all three names in bold black on yellow so readers can scan for section openings.
+
+![The names on the left use white on black, blue italics, and an orange frame. On the right, all three use bold black letters on yellow.](./assets/headings.svg)
+
+## Map and legend
+
+Pick a color in the legend. Follow it to the corresponding area on the map and check its label.
+
+Your friend is in section A. The legend sends you to the blue seats, but that row says B. Restore blue to A in front and orange to B in back, and the legend leads you to your friend’s row.
+
+![On the left, the legend shows blue for A and orange for B, but the seat colors are reversed. On the right, only the seats change color to match the legend.](./assets/legend.svg)
+
+## Selection marks
+
+Select an item and compare its icon with the one in the order summary. Where space is tight, shrink the icon while keeping its shape and color.
+
+A1 and A2 have check marks on the map, but the summary shows stars. Are those recommendations? Repeat the checks on yellow squares so buyers can confirm their seats before paying.
+
+![On the left, the map uses checks and the summary uses stars. On the right, both show selected seats as yellow squares with checks.](./assets/selection.svg)
+
+## Results of an action
+
+Start in the same state in two views. Perform the same action in each and compare the results.
+
+On the seat map, clicking the check on A2 clears the selection. In the list, clicking the same check does nothing. Let people clear the selection with one click in either view so they can switch without having to learn a new control.
+
+![Each panel shows a map above a list. On the left, clicking A2 clears the check only on the map. On the right, the click works in either view.](./assets/toggle.svg)
+
+## What can change
+
+The same “Seats” button works for every available show. Giving “Sold out” that same shape invites people to click a status label. Use [contrast](../contrast/README.md#distinguish-a-status-from-an-action) to make the two roles clear.

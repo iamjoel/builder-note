@@ -1,6 +1,8 @@
 # What Do Colors Convey?
 
-**How a color feels depends on how light or dark it is, the colors around it, and where it appears.**
+**Color can set the mood of a scene before anyone reads the title.**
+
+Picture the scene first. Then try warmer or cooler colors, vary their lightness, and see how they work together.
 
 Red on a Lunar New Year envelope suggests celebration. The same red around a form field suggests an error.
 
@@ -34,4 +36,4 @@ I want the Sunset Jazz poster to catch the last warmth of the day. Against a blu
 
 ![The same cat plays piano on both posters. Violet and icy blue suggest evening on the left. Peach and gold suggest a warm sunset on the right.](./assets/mood.svg)
 
-Once you have a main color, use [How to Choose a Color Palette](../color-principles/README.md) to find companion colors and adjust their lightness and proportions.
+Once you have a main color, [find companion colors on the wheel](../color-schemes/README.md#find-colors-on-the-wheel).

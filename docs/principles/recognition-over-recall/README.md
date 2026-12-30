@@ -1,0 +1,15 @@
+# Recognition over Recall
+
+**Recognizable cues reduce the need to remember details and the risk of choosing from a faulty memory.**
+
+Find the information people have to remember from elsewhere. Show a familiar name, image, or preview where they make the choice.
+
+## Who should get the ticket?
+
+You want to send a ticket to your friend Mia. The recipient list shows only the last four digits of each phone number. You have to open your contacts, look up 1023, then return to find that row.
+
+Put each contact’s name and photo beside the digits. You can recognize Mia by her name and familiar bunny avatar, then double-check the number before sending.
+
+![The left lists only 0812, 1023, and 3018. The right adds a name and avatar beside each number. Mia’s bunny avatar appears beside 1023.](./assets/recipients.svg)
+
+Try two contacts with the same name or profile picture. Keep a second identifying detail available when one cue leaves room for doubt.

@@ -1,0 +1,33 @@
+# Contrast
+
+**Contrast highlights what matters and reduces the mental effort it takes to understand what you see.**
+
+Vary size, weight, color, or shape to make key information stand out from its surroundings.
+
+## Make the headline stand out
+
+Zoom out and see whether the headline blends into the body text. Try a larger size and heavier weight first. Then decide whether it still needs a highlight.
+
+When someone flips to the cat’s story, a small gray “Meow!” looks like the first line of a paragraph. Large, bold letters over a stroke of yellow make the start of the story easy to find.
+
+![On the left, a small gray “Meow!” blends into the text. On the right, a yellow stroke runs behind the lower half of the large, bold headline.](./assets/headline.svg)
+
+## Make two tickets easy to compare
+
+Put the items side by side. Find the detail that determines which one to pick. Try removing the accent color everywhere else.
+
+Both shows start at 19:30. When both tickets are solid gold, the whole ticket catches your eye. Keep the gold behind just FRI and SAT and you can pick out Saturday’s ticket at a glance.
+
+![Both tickets are solid gold on the left. On the right, only FRI and SAT keep their gold background. The time and barcode sit on cream.](./assets/accent.svg)
+
+## Distinguish a status from an action
+
+Cover the labels. What looks clickable? If two elements with different jobs both look like buttons, try removing the fill and border from one of them.
+
+When “Sold out” and “Seats” both sit in black boxes with rounded corners, a buyer might try clicking Friday’s sold-out status. Set “Sold out” in plain text so it’s clear that only Saturday offers a choice of seats.
+
+![On the left, both “Sold out” and “Seats” look clickable. On the right, only “Seats” keeps the black button shape.](./assets/action.svg)
+
+## Where to use contrast
+
+Give Friday and Saturday a [consistent style](../consistency/README.md) so people can compare dates across rows. Make the dates stand out from the surrounding details. If people can find the day but struggle to read it, check the [contrast between the text and its background](../text-contrast/README.md).

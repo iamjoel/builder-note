@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Show invoice fields only when a buyer requests an invoice</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="unit">
+        <g transform="translate(-95 -14)">
+          <path transform="translate(0)" d="M0 0 L11 13 L22 0 M2 13 H20 M2 20 H20 M11 13 V28"/>
+          <path transform="translate(29)" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+          <path transform="translate(58)" d="M11 14 C-4 10 0 0 11 0 C24 0 24 10 11 14 C-3 17 -3 29 11 29 C24 29 25 18 11 14Z"/>
+          <path transform="translate(87)" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+          <path transform="translate(128)" d="M3 6 L19 22 M3 22 L19 6"/>
+          <path transform="translate(169)" d="M1 7 C5 -5 26 1 19 12 Q15 18 1 28 L21 28"/>
+        </g>
+      </g>
+      <g id="total">
+        <g transform="translate(-54 -14)">
+          <path transform="translate(0)" d="M0 0 L11 13 L22 0 M2 13 H20 M2 20 H20 M11 13 V28"/>
+          <path transform="translate(29)" d="M1 4 C16 -5 29 11 9 14 C30 13 21 35 1 26"/>
+          <path transform="translate(58)" d="M16 1 C3 4 -5 29 10 29 C24 29 24 8 4 15"/>
+          <path transform="translate(87)" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+        </g>
+      </g>
+      <g id="summary">
+        <path d="M53 76 Q238 75 428 77 Q443 77 443 92 L442 132 Q443 147 427 147 L53 147 Q37 147 37 132 L37 91 Q37 76 53 76Z" fill="#fffef9"/>
+        <use xlink:href="#unit" transform="translate(143 111) scale(.87)" stroke-width="4.8"/>
+        <path d="M249 105 L272 105 M249 117 L272 117" stroke-width="5"/>
+        <path d="M293 106 L429 101 L425 129 L294 132Z" fill="#ffd354" stroke="none"/>
+        <use xlink:href="#total" transform="translate(360 111) scale(1.08)" stroke-width="5"/>
+        <path d="M48 172 H77 Q84 172 84 179 V209 Q84 215 77 215 H47 Q40 215 40 207 V179 Q40 172 48 172Z" fill="#fffef9"/>
+        <path d="M114 166 H149 L163 181 V217 L155 212 L147 218 L138 212 L129 218 L121 212 L114 217Z" fill="#fffef9"/>
+        <path d="M148 167 L148 181 H162 M125 187 H138 M125 198 H151" stroke-width="3.6"/>
+        <path d="M183 194 Q252 193 318 194" stroke="#76727a" stroke-width="11"/>
+      </g>
+      <g id="field">
+        <path d="M122 -24 Q258 -26 432 -24 Q442 -24 442 -13 L442 14 Q442 24 432 24 H122 Q112 24 112 14 L112 -14 Q112 -24 122 -24Z" fill="#fffef9"/>
+      </g>
+      <g id="next">
+        <path d="M332 -24 Q382 -25 419 -24 C452 -24 453 24 419 24 L331 24 C298 24 299 -24 332 -24Z" fill="#ffd354"/>
+        <path d="M358 0 H392 M381 -11 L393 0 L381 11" stroke-width="5"/>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#summary"/>
+      <use xlink:href="#field" transform="translate(0 251) scale(1 .81)"/>
+      <path transform="translate(0 -4)" d="M43 275 V244 L62 234 L82 244 V275Z M58 275 V260 H68 V275 M55 249 H56 M68 249 H69" fill="#fffef9"/>
+      <use xlink:href="#field" transform="translate(0 305) scale(1 .81)"/>
+      <path transform="translate(0 -12)" d="M40 301 H85 L85 333 H40Z M40 302 L62 319 L84 302" fill="#fffef9"/>
+      <use xlink:href="#next" y="362"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#summary" x="0" y="0"/>
+      <use xlink:href="#next" x="0" y="256"/>
+    </g>
+  </g>
+</svg>

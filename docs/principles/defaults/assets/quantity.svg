@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Use the search party size of two as the editable ticket count</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="bunny">
+        <path d="M-22 -11 C-37 -49 -15 -55 -9 -17 L6 -17 C11 -54 34 -53 21 -11 C39 2 33 29 1 29 C-30 30 -41 4 -22 -11Z" fill="#fff"/>
+        <path d="M-20 -30 l3 11 M17 -30 l-3 11 M-21 11 h4 M17 11 h4" stroke="#f09880" stroke-width="5"/>
+        <path d="M-11 2 v3 M11 2 v3" stroke-width="5"/>
+        <path d="M-3 8 l6 5 M3 8 l-6 5" stroke-width="2.8"/>
+      </g>
+      <path id="d1" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+      <path id="d2" d="M1 7 C5 -5 26 1 19 12 Q15 18 1 28 L21 28"/>
+      <g id="search">
+        <path d="M75 84 Q241 82 406 84 C482 85 480 198 405 199 L74 199 C0 199 0 85 75 84Z" fill="#fffef9"/>
+        <circle cx="72" cy="133" r="21" stroke-width="6"/>
+        <path d="M88 149 L111 172" stroke-width="7"/>
+        <use xlink:href="#cat" transform="translate(185 141) scale(1.2)"/>
+        <use xlink:href="#bunny" transform="translate(289 150) scale(1.2)"/>
+        <path d="M344 135 H366 M344 148 H366" stroke-width="5.5"/>
+        <use xlink:href="#d2" transform="translate(385 120) scale(1.5)" stroke-width="4.6"/>
+        <path d="M240 211 V247 M224 233 L240 248 L256 233" stroke-width="6"/>
+      </g>
+      <g id="stepper">
+        <path d="M131 263 Q241 262 349 264 C419 265 415 364 349 365 H128 C60 365 63 263 131 263Z" fill="#fffef9"/>
+        <path d="M185 265 Q244 264 296 265 L296 363 L185 363Z" fill="#ffd354" stroke="none"/>
+        <path d="M185 265 L185 363 M296 265 L296 363"/>
+        <path d="M111 314 H151 M330 314 H370 M350 294 V334" stroke-width="8"/>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#search" x="0" y="0"/>
+      <use xlink:href="#stepper" x="0" y="0"/>
+      <g transform="translate(240 314) scale(2) translate(-10.5 -14)" stroke-width="4.8">
+        <use xlink:href="#d1" x="0"/>
+      </g>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#search" x="0" y="0"/>
+      <use xlink:href="#stepper" x="0" y="0"/>
+      <g transform="translate(240 314) scale(2) translate(-10.5 -14)" stroke-width="4.8">
+        <use xlink:href="#d2" x="0"/>
+      </g>
+    </g>
+  </g>
+</svg>

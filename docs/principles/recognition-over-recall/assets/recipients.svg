@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Recognize Mia by name and avatar and verify her number ending in 1023</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="bunny">
+        <path d="M-22 -11 C-37 -49 -15 -55 -9 -17 L6 -17 C11 -54 34 -53 21 -11 C39 2 33 29 1 29 C-30 30 -41 4 -22 -11Z" fill="#fff"/>
+        <path d="M-20 -30 l3 11 M17 -30 l-3 11 M-21 11 h4 M17 11 h4" stroke="#f09880" stroke-width="5"/>
+        <path d="M-11 2 v3 M11 2 v3" stroke-width="5"/>
+        <path d="M-3 8 l6 5 M3 8 l-6 5" stroke-width="2.8"/>
+      </g>
+      <g id="bear">
+        <path d="M-31 -6 C-53 -23 -25 -42 -16 -23 Q0 -29 15 -23 C29 -45 51 -19 31 -6 C42 19 20 29 0 29 C-24 29 -41 17 -31 -6Z" fill="#c6936e"/>
+        <ellipse cy="10" rx="15" ry="12" fill="#ffe2b4" stroke="none"/>
+        <path d="M-13 -3 v3 M13 -3 v3" stroke-width="5.5"/>
+        <path d="M-3 6 Q0 4 3 6 L0 8Z" fill="#25252a"/>
+        <path d="M0 10 L0 13 M-5 13 Q0 17 5 13" stroke-width="2.7"/>
+      </g>
+      <path id="d0" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+      <path id="d1" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+      <path id="d2" d="M1 7 C5 -5 26 1 19 12 Q15 18 1 28 L21 28"/>
+      <path id="d3" d="M1 4 C16 -5 29 11 9 14 C30 13 21 35 1 26"/>
+      <path id="d8" d="M11 14 C-4 10 0 0 11 0 C24 0 24 10 11 14 C-3 17 -3 29 11 29 C24 29 25 18 11 14Z"/>
+      <g id="placeholder">
+        <circle r="34" fill="#eeeae5" stroke="none"/>
+        <circle cy="-9" r="12" fill="#a39fa1" stroke="none"/>
+        <path d="M-24 21 C-22 -2 22 -2 24 21 Q0 41 -24 21Z" fill="#a39fa1" stroke="none"/>
+      </g>
+      <g id="line">
+        <circle cx="405" r="15" fill="#fffef9"/>
+        <path d="M236 2 h.1 M249 2 h.1 M262 2 h.1" stroke-width="7" stroke="#77727a"/>
+      </g>
+      <g id="list">
+        <path d="M48 76 Q224 74 432 76 Q451 76 451 94 L451 355 Q451 375 434 375 H47 Q28 375 28 354 V94 Q28 76 48 76Z" fill="#fffef9"/>
+        <path d="M46 174 L432 174 M46 274 Q241 275 432 274" stroke="#c9bead" stroke-width="3"/>
+        <use xlink:href="#line" y="125"/>
+        <use xlink:href="#line" y="225"/>
+        <use xlink:href="#line" y="325"/>
+        <g transform="translate(325 125) scale(0.86) translate(-54 -14)" stroke-width="4.8">
+          <use xlink:href="#d0" x="0"/>
+          <use xlink:href="#d8" x="29"/>
+          <use xlink:href="#d1" x="58"/>
+          <use xlink:href="#d2" x="87"/>
+        </g>
+        <g transform="translate(325 225) scale(0.86) translate(-54 -14)" stroke-width="4.8">
+          <use xlink:href="#d1" x="0"/>
+          <use xlink:href="#d0" x="29"/>
+          <use xlink:href="#d2" x="58"/>
+          <use xlink:href="#d3" x="87"/>
+        </g>
+        <g transform="translate(325 325) scale(0.86) translate(-54 -14)" stroke-width="4.8">
+          <use xlink:href="#d3" x="0"/>
+          <use xlink:href="#d0" x="29"/>
+          <use xlink:href="#d1" x="58"/>
+          <use xlink:href="#d8" x="87"/>
+        </g>
+      </g>
+      <g id="names" stroke-width="5.2">
+        <path transform="translate(135 109)" d="M0 32 V0 Q36 0 12 15 Q39 32 0 32Z M1 15 H12 M41 0 C24 0 24 32 41 32 C59 32 59 0 41 0Z"/>
+        <path transform="translate(135 209)" d="M0 32 V0 L13 23 L26 0 V32 M37 0 H49 M43 0 V32 M37 32 H49 M58 32 L70 0 L82 32 M63 21 H77"/>
+        <path transform="translate(135 309)" d="M0 0 V32 H18 M46 0 H27 V32 H46 M27 15 H43 M68 0 C51 0 51 32 68 32 C85 32 85 0 68 0Z"/>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#list" x="0" y="0"/>
+      <use xlink:href="#placeholder" x="83" y="125"/>
+      <use xlink:href="#placeholder" x="83" y="225"/>
+      <use xlink:href="#placeholder" x="83" y="325"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#list" x="0" y="0"/>
+      <use xlink:href="#cat" x="83" y="125"/>
+      <use xlink:href="#bunny" x="83" y="232"/>
+      <use xlink:href="#bear" x="83" y="325"/>
+      <use xlink:href="#names" x="0" y="0"/>
+    </g>
+  </g>
+</svg>

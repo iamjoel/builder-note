@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Compare prices for two by grouping offers by party size instead of section</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="a" d="M-15 19 L-1 -19 Q0 -22 2 -18 L15 19 M-10 6 L10 6"/>
+      <path id="b" d="M-12 19 L-13 -19 C17 -25 19 -3 -1 -1 C21 -3 19 23 -12 19Z M-12 -1 H-1"/>
+      <g id="seat">
+        <path d="M-21 -2 Q-21 -23 -15 -24 Q0 -26 15 -24 Q21 -24 21 -2 L20 13 L-20 13Z"/>
+        <path d="M-24 -4 Q-19 -5 -16 -3 L-15 10 Q-2 9 15 10 L16 -3 Q20 -5 24 -4 L24 16 Q24 23 16 23 L-16 23 Q-24 23 -24 16Z"/>
+      </g>
+      <path id="d0" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+      <path id="d1" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+      <path id="d2" d="M1 7 C5 -5 26 1 19 12 Q15 18 1 28 L21 28"/>
+      <path id="d3" d="M1 4 C16 -5 29 11 9 14 C30 13 21 35 1 26"/>
+      <path id="d4" d="M15 29 L15 0 L0 19 L21 19"/>
+      <path id="d6" d="M16 1 C3 4 -5 29 10 29 C24 29 24 8 4 15"/>
+      <path id="d8" d="M11 14 C-4 10 0 0 11 0 C24 0 24 10 11 14 C-3 17 -3 29 11 29 C24 29 25 18 11 14Z"/>
+      <path id="dyen" d="M0 0 L11 13 L22 0 M2 13 H20 M2 20 H20 M11 13 V28"/>
+      <g id="offer">
+        <path fill="#fffef9" d="M50 79 Q236 76 430 79 Q449 79 449 96 L450 198 Q450 215 433 215 L48 215 Q30 215 30 198 L31 96 Q31 79 50 79Z"/>
+        <path d="M45 147 Q226 145 433 147" stroke="#c9bead" stroke-width="3" stroke-dasharray="6 9"/>
+      </g>
+      <g id="groups">
+        <use xlink:href="#offer"/>
+        <use xlink:href="#offer" y="158"/>
+      </g>
+      <g id="solo" fill="#ffd354">
+        <use xlink:href="#seat" x="196"/>
+      </g>
+      <g id="pair" fill="#ffd354">
+        <use xlink:href="#seat" x="165"/>
+        <use xlink:href="#seat" x="227"/>
+      </g>
+      <g id="offer-180">
+        <use xlink:href="#a" x="82" y="0"/>
+        <use xlink:href="#solo" x="0" y="0"/>
+        <g transform="translate(359 0) scale(1.25) translate(-54 -14)" stroke-width="4.8">
+          <use xlink:href="#dyen" x="0"/>
+          <use xlink:href="#d1" x="29"/>
+          <use xlink:href="#d8" x="58"/>
+          <use xlink:href="#d0" x="87"/>
+        </g>
+      </g>
+      <g id="offer-360">
+        <use xlink:href="#a" x="82" y="0"/>
+        <use xlink:href="#pair" x="0" y="0"/>
+        <g transform="translate(359 0) scale(1.25) translate(-54 -14)" stroke-width="4.8">
+          <use xlink:href="#dyen" x="0"/>
+          <use xlink:href="#d3" x="29"/>
+          <use xlink:href="#d6" x="58"/>
+          <use xlink:href="#d0" x="87"/>
+        </g>
+      </g>
+      <g id="offer-140">
+        <use xlink:href="#b" x="82" y="0"/>
+        <use xlink:href="#solo" x="0" y="0"/>
+        <g transform="translate(359 0) scale(1.25) translate(-54 -14)" stroke-width="4.8">
+          <use xlink:href="#dyen" x="0"/>
+          <use xlink:href="#d1" x="29"/>
+          <use xlink:href="#d4" x="58"/>
+          <use xlink:href="#d0" x="87"/>
+        </g>
+      </g>
+      <g id="offer-280">
+        <use xlink:href="#b" x="82" y="0"/>
+        <use xlink:href="#pair" x="0" y="0"/>
+        <g transform="translate(359 0) scale(1.25) translate(-54 -14)" stroke-width="4.8">
+          <use xlink:href="#dyen" x="0"/>
+          <use xlink:href="#d2" x="29"/>
+          <use xlink:href="#d8" x="58"/>
+          <use xlink:href="#d0" x="87"/>
+        </g>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#groups" x="0" y="0"/>
+      <use xlink:href="#offer-180" x="0" y="113"/>
+      <use xlink:href="#offer-360" x="0" y="181"/>
+      <use xlink:href="#offer-140" x="0" y="271"/>
+      <use xlink:href="#offer-280" x="0" y="339"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#groups" x="0" y="0"/>
+      <use xlink:href="#offer-180" x="0" y="113"/>
+      <use xlink:href="#offer-140" x="0" y="181"/>
+      <use xlink:href="#offer-360" x="0" y="271"/>
+      <use xlink:href="#offer-280" x="0" y="339"/>
+    </g>
+  </g>
+</svg>

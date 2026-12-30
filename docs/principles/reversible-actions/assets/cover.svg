@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">Undo an action and return to the previous state</title>
+  <rect width="200" height="128" rx="14" fill="#ffdfdf"/>
+  <g stroke="#25252a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M35 53 L82 16 L82 37 C143 30 166 62 161 107 Q135 65 82 71 L82 93Z" fill="#ff9473"/>
+    <path d="M108 49 Q126 50 135 61" stroke="#fff4dc" stroke-width="6" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">Proximity — a gap separates two groups of matching dots</title>
+  <rect width="200" height="128" rx="14" fill="#ffe6da"/>
+  <defs>
+    <path id="dot" d="M0 -11 C15 -11 16 12 0 12 C-15 12 -15 -11 0 -11Z"/>
+    <g id="cluster" fill="#ff926d" stroke="#25252a" stroke-width="3.6">
+      <use xlink:href="#dot" x="-16" y="-16"/>
+      <use xlink:href="#dot" x="16" y="-17"/>
+      <use xlink:href="#dot" x="-16" y="16"/>
+      <use xlink:href="#dot" x="16" y="16"/>
+    </g>
+  </defs>
+  <use xlink:href="#cluster" x="48" y="64"/>
+  <use xlink:href="#cluster" x="152" y="64"/>
+</svg>

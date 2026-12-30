@@ -1,0 +1,15 @@
+# Direct Manipulation
+
+**Direct manipulation lets people arrange what they see without translating the result they want into commands or numbers.**
+
+Let people act on the object itself, preview the result as they move, and adjust before they let go.
+
+## Put the cat after the bear
+
+When someone rearranges an album, have the photo follow the pointer and open up a gap where it would land.
+
+You want the first photo, the cat, to come after the bear. Entering a position means counting the photos first. Drag the cat past the bunny and the bear instead. When a space opens to the right of the bear, drop the cat there.
+
+![On the left, the cat’s position must change from 1 to 3. On the right, the bunny and bear have shifted left, leaving a dashed space after the bear for the cat.](./assets/photos.svg)
+
+Dragging past hundreds of photos takes effort. Keep options like “Move to end” or “Move to position” for long moves and for people who find dragging difficult.

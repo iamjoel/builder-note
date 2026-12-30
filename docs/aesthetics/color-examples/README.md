@@ -74,7 +74,7 @@ If today also gets an orange fill, booking tomorrow leaves two dates competing f
 
 Sky blue `#A8D8F0` · Sea blue `#276AA3` · Vermilion `#FF5E3A`
 
-**Surround a small warm target with a broad field of cool colors.** Follow the orange-red roof down to the two stripes and you can quickly pick out the whole lighthouse on the coast.
+**The orange-red roof [contrasts](../../principles/contrast/README.md) with the cool blue sky.** Follow the warm color down to the two stripes and you can quickly pick out the whole lighthouse on the coast.
 
 At sunset, the roof could blend into an orange sky. A dark blue roof would bring back its outline through contrast in lightness.
 
@@ -96,7 +96,7 @@ Do people need to tell categories apart or compare amounts?
 
 Blue `#2877C7` · Red `#E95348` · Gold `#EDA714`
 
-**Give each route one color from end to end.** Try getting from North Station (北站) to the airport (机场) on this fictional metro map. Follow red Line 2 through People’s Park (人民公园) to South Station (南站). Switch to gold Line 3 there. The airport is one stop past Jiangwan (江湾).
+**Line 2 [stays red](../../principles/consistency/README.md) on both sides of People’s Park (人民公园).** Try getting from North Station (北站) to the airport (机场) on this fictional metro map. When you reach the blue line, keep following the red line to South Station (南站). Switch to gold Line 3 there. The airport is one stop past Jiangwan (江湾).
 
 On a black-and-white printout, use the numbers at both ends to identify the lines. Follow each line to the double rings that mark the interchanges.
 

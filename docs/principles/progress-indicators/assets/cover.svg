@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">Three of four items complete</title>
+  <rect width="200" height="128" rx="14" fill="#dcf3e8"/>
+  <defs>
+    <rect id="cell" width="34" height="27" rx="6"/>
+  </defs>
+  <g fill="#ffd354" stroke="#25252a" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M98 19 Q102 19 102 23 V40 L117 40 L100 59 L82 40 H97Z" fill="#fffef9"/>
+    <use xlink:href="#cell" x="20" y="75"/>
+    <use xlink:href="#cell" x="62" y="75"/>
+    <use xlink:href="#cell" x="104" y="75"/>
+    <use xlink:href="#cell" x="146" y="75" fill="#fffef9"/>
+  </g>
+</svg>

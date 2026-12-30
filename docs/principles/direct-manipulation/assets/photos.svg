@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Reorder the cat photo by typing its position or dragging it into a gap after the bear</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="bunny">
+        <path d="M-22 -11 C-37 -49 -15 -55 -9 -17 L6 -17 C11 -54 34 -53 21 -11 C39 2 33 29 1 29 C-30 30 -41 4 -22 -11Z" fill="#fff"/>
+        <path d="M-20 -30 l3 11 M17 -30 l-3 11 M-21 11 h4 M17 11 h4" stroke="#f09880" stroke-width="5"/>
+        <path d="M-11 2 v3 M11 2 v3" stroke-width="5"/>
+        <path d="M-3 8 l6 5 M3 8 l-6 5" stroke-width="2.8"/>
+      </g>
+      <g id="bear">
+        <path d="M-31 -6 C-53 -23 -25 -42 -16 -23 Q0 -29 15 -23 C29 -45 51 -19 31 -6 C42 19 20 29 0 29 C-24 29 -41 17 -31 -6Z" fill="#c6936e"/>
+        <ellipse cy="10" rx="15" ry="12" fill="#ffe2b4" stroke="none"/>
+        <path d="M-13 -3 v3 M13 -3 v3" stroke-width="5.5"/>
+        <path d="M-3 6 Q0 4 3 6 L0 8Z" fill="#25252a"/>
+        <path d="M0 10 L0 13 M-5 13 Q0 17 5 13" stroke-width="2.7"/>
+      </g>
+      <path id="pointer" d="M0 0 L11 62 L24 48 L41 74 L56 64 L39 38 L60 34Z" fill="#fffef9" stroke-width="5"/>
+      <rect id="frame" x="-58" y="-58" width="116" height="116" rx="13" stroke-width="4.5"/>
+      <g id="cat-photo">
+        <use xlink:href="#frame" fill="#fff0b6"/>
+        <use xlink:href="#cat" transform="translate(0 5) scale(1.1)"/>
+      </g>
+      <g id="bunny-photo">
+        <use xlink:href="#frame" fill="#d2effe"/>
+        <use xlink:href="#bunny" transform="translate(0 10) scale(1.1)"/>
+      </g>
+      <g id="bear-photo">
+        <use xlink:href="#frame" fill="#e0efcb"/>
+        <use xlink:href="#bear" transform="translate(0 5) scale(1.1)"/>
+      </g>
+    </defs>
+    <g id="before">
+      <rect x="26" y="89" width="138" height="138" rx="20" stroke="#3166a7" stroke-width="5"/>
+      <use xlink:href="#cat-photo" x="95" y="158"/>
+      <use xlink:href="#bunny-photo" x="240" y="158"/>
+      <use xlink:href="#bear-photo" x="385" y="158"/>
+      <path d="M96 242 L96 302 H135 M121 290 L136 302 L121 314" stroke-width="5"/>
+      <path d="M165 267 H367 Q382 267 382 282 L382 330 Q382 344 368 344 H165 Q152 344 152 330 V282 Q152 267 165 267Z" fill="#fffef9"/>
+      <path d="M184 295 L198 283 L198 326 M186 326 H211" stroke="#777278" stroke-width="7"/>
+      <path d="M235 305 H278 M265 291 L279 305 L265 319" stroke-width="5"/>
+      <path d="M306 287 C330 273 347 300 317 304 C350 303 339 339 306 324" stroke-width="7"/>
+      <path d="M350 282 V328" stroke="#3166a7" stroke-width="4"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#bunny-photo" x="95" y="158"/>
+      <use xlink:href="#bear-photo" x="240" y="158"/>
+      <use xlink:href="#frame" x="385" y="158" stroke="#3166a7" fill="#e5f2ff" stroke-dasharray="9 10"/>
+      <path d="M94 241 C121 361 325 351 375 225" stroke="#3166a7" stroke-width="5" stroke-dasharray="10 12"/>
+      <path d="M358 234 L376 220 L382 244" stroke="#3166a7" stroke-width="5"/>
+      <use xlink:href="#cat-photo" transform="translate(262 293) rotate(-7)"/>
+      <use xlink:href="#pointer" transform="translate(287 310) rotate(-14) scale(.94)"/>
+    </g>
+  </g>
+</svg>

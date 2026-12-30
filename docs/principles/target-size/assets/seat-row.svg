@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">The same click on A2 misses a small check box but lands inside a full-row target</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="pointer" d="M0 0 L11 62 L24 48 L41 74 L56 64 L39 38 L60 34Z" fill="#fffef9" stroke-width="5"/>
+      <g id="a1">
+        <g transform="translate(-25 -14)">
+          <path transform="translate(0)" d="M0 28 L10 1 L21 28 M5 18 L17 18"/>
+          <path transform="translate(29)" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+        </g>
+      </g>
+      <g id="a2">
+        <g transform="translate(-25 -14)">
+          <path transform="translate(0)" d="M0 28 L10 1 L21 28 M5 18 L17 18"/>
+          <path transform="translate(29)" d="M1 7 C5 -5 26 1 19 12 Q15 18 1 28 L21 28"/>
+        </g>
+      </g>
+      <g id="list">
+        <path d="M77 92 Q229 90 404 92 Q428 93 428 114 L427 333 Q427 354 405 354 Q239 356 76 354 Q52 354 52 333 L52 115 Q52 92 77 92Z" fill="#fffef9"/>
+        <path d="M54 223 Q230 221 425 223" stroke="#c9bead" stroke-width="3"/>
+        <rect x="118" y="135" width="46" height="46" rx="8" fill="#ffd354" stroke-width="5"/>
+        <path d="M130 157 L138 166 L153 148" stroke-width="6"/>
+        <rect x="118" y="264" width="46" height="46" rx="8" stroke-width="5"/>
+        <use xlink:href="#a1" transform="translate(242 158) scale(1.6)" stroke-width="5"/>
+        <use xlink:href="#a2" transform="translate(242 287) scale(1.6)" stroke-width="5"/>
+      </g>
+      <rect id="small" stroke="#3166a7" stroke-width="4" stroke-dasharray="8 8" fill="#7fbcff" fill-opacity=".13" x="106" y="-35" width="70" height="70" rx="12"/>
+      <rect id="large" stroke="#3166a7" stroke-width="4" stroke-dasharray="8 8" fill="#7fbcff" fill-opacity=".13" x="70" y="-49" width="340" height="98" rx="12"/>
+      <g id="tip">
+        <circle cx="275" cy="297" r="6" stroke="#3166a7" fill="#fffef9" stroke-width="3"/>
+        <use xlink:href="#pointer" transform="translate(275 297) rotate(-9) scale(.68)"/>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#list"/>
+      <use xlink:href="#small" y="158"/>
+      <use xlink:href="#small" y="287"/>
+      <use xlink:href="#tip"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#list"/>
+      <use xlink:href="#large" y="158"/>
+      <use xlink:href="#large" y="287"/>
+      <use xlink:href="#tip"/>
+    </g>
+  </g>
+</svg>
