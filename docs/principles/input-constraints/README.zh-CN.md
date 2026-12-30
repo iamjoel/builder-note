@@ -16,4 +16,6 @@
 
 ## 相关原则
 
+![「输入约束」与错误预防的关系图。](./assets/related-principles.svg)
+
 - **[错误预防](../error-prevention/README.zh-CN.md)** · 在提交前限制数量，能避免用户选到买不到的票。

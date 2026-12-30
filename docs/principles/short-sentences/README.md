@@ -18,4 +18,6 @@ Ask who acts in each sentence. “Open the link. Tap Accept.” still leaves the
 
 ## Related principles
 
+![Knowledge map linking Short Sentences to Concision.](./assets/related-principles.svg)
+
 - **[Concision](../concision/README.md)** · If you cut “your friend,” can readers still tell who taps “Accept”?

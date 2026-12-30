@@ -24,4 +24,6 @@ On the Sunset Jazz poster, the white letters SAT cross a dark sky and a bright s
 
 ## Related principles
 
+![Knowledge map linking Text Contrast to Contrast.](./assets/related-principles.svg)
+
 - **[Contrast](../contrast/README.md)** · The background catches the eye, while the difference in lightness makes the letters legible.

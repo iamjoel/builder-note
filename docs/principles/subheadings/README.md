@@ -20,5 +20,7 @@ If people find “Luggage storage” but miss the pickup deadline inside that se
 
 ## Related principles
 
+![Knowledge map linking Subheadings to Information Architecture and Progressive Disclosure.](./assets/related-principles.svg)
+
 - **[Information Architecture](../information-architecture/README.md)** · Each entry should lead readers to the information they expect to find.
 - **[Progressive Disclosure](../progressive-disclosure/README.md)** · Can readers tell from the contents alone which details they can skip for now?

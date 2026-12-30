@@ -16,4 +16,6 @@ The animation plays at one eighth of the original speed. The five dots below eac
 
 ## Related principles
 
+![Knowledge map linking Easing to The Next Step.](./assets/related-principles.svg)
+
 - **[The Next Step](../next-step/README.md)** · Can people anticipate where the next barcode will settle as they line up the phone?

@@ -30,5 +30,7 @@
 
 ## 相关原则
 
+![「视觉层级」与信息架构、对比的关系图。](./assets/related-principles.svg)
+
 - **[信息架构](../information-architecture/README.zh-CN.md)** · 把余票放回列表，读者才有机会一次看完各场情况。
 - **[对比](../contrast/README.zh-CN.md)** · 买家能先看到「付款」，也能看出旁边的「改座」可以点吗？

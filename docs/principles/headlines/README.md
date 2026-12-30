@@ -16,4 +16,6 @@ Saturday’s Sunset Jazz show has moved to Sunday. Ticket holders need to rearra
 
 ## Related principles
 
+![Knowledge map linking Headlines to Relevance.](./assets/related-principles.svg)
+
 - **[Relevance](../relevance/README.md)** · Ticket holders can see from their inbox whether they need to change plans.

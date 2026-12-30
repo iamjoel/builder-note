@@ -18,4 +18,6 @@
 
 ## 相关原则
 
+![「短句」与简洁的关系图。](./assets/related-principles.svg)
+
 - **[简洁](../concision/README.zh-CN.md)** · 删掉「朋友」后，还知道该由谁点「接收」吗？

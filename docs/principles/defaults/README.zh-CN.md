@@ -16,5 +16,7 @@
 
 ## 相关原则
 
+![「合理默认值」与识别优于回忆、减少步骤的关系图。](./assets/related-principles.svg)
+
 - **[识别优于回忆](../recognition-over-recall/README.zh-CN.md)** · 买家能当场核对人数，还是要回想上一步选了几人？
 - **[减少步骤](../fewer-steps/README.zh-CN.md)** · 用户已经选过人数，还需要在购票时再选一次吗？

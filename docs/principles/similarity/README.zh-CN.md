@@ -16,4 +16,6 @@
 
 ## 相关原则
 
+![「相似律」与信息分组的关系图。](./assets/related-principles.svg)
+
 - **[信息分组](../information-grouping/README.zh-CN.md)** · 预算已定时，同价座位才是买票人想一起比较的那一组。

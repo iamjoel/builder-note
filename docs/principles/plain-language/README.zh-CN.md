@@ -20,4 +20,6 @@
 
 ## 相关原则
 
+![「避免术语」与具体化的关系图。](./assets/related-principles.svg)
+
 - **[具体化](../specificity/README.zh-CN.md)** · 读者能凭自己在入口做过的事判断哪张票能退。

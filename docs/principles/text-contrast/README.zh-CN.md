@@ -24,4 +24,6 @@
 
 ## 相关原则
 
+![「文字对比度」与对比的关系图。](./assets/related-principles.svg)
+
 - **[对比](../contrast/README.zh-CN.md)** · 底色能吸引视线，字和底色的明暗差距才让日期读得清。

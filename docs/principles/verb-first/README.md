@@ -18,5 +18,7 @@ Cover the second half of each line. Can you still pick the right action? If ever
 
 ## Related principles
 
+![Knowledge map linking Lead with a Verb to Fewer Options and The Next Step.](./assets/related-principles.svg)
+
 - **[Fewer Options](../fewer-options/README.md)** · Do two menu items save the same ticket in the same place?
 - **[The Next Step](../next-step/README.md)** · Can someone sending a ticket to a friend spot “Forward” by scanning the first words?

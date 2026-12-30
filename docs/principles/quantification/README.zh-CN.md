@@ -18,5 +18,7 @@
 
 ## 相关原则
 
+![「量化表达」与对比、事实与证据的关系图。](./assets/related-principles.svg)
+
 - **[对比](../contrast/README.zh-CN.md)** · 两段时间都用分钟表示，就能看出还剩多久排队。
 - **[事实与证据](../evidence/README.zh-CN.md)** · 换个步速，读者能用给出的数据重新算一遍吗？

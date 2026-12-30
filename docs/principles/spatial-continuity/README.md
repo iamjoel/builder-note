@@ -24,4 +24,6 @@ With reduced motion enabled, you can go straight to the enlarged view. Check tha
 
 ## Related principles
 
+![Knowledge map linking Spatial Continuity to Consistency.](./assets/related-principles.svg)
+
 - **[Consistency](../consistency/README.md)** · Familiar selection marks give the eye a landmark to follow through the zoom.

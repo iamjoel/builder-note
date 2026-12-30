@@ -14,4 +14,6 @@
 
 ## 相关原则
 
+![「尺度」与对比的关系图。](./assets/related-principles.svg)
+
 - **[对比](../contrast/README.zh-CN.md)** · 海报和日期的大小差距决定哪一个先被看见。

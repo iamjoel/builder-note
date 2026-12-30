@@ -20,4 +20,6 @@ Pause for exceptions and give them their own sentence. “If you have several ti
 
 ## Related principles
 
+![Knowledge map linking Rhythm to Concision.](./assets/related-principles.svg)
+
 - **[Concision](../concision/README.md)** · Can listeners with several tickets still tell when to swipe after you shorten the announcement?

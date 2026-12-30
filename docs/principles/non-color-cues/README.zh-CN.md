@@ -22,6 +22,8 @@
 
 ## 相关原则
 
+![「颜色以外的提示」与简洁、具体化、一致性、识别优于回忆的关系图。](./assets/related-principles.svg)
+
 - **[简洁](../concision/README.zh-CN.md)** · 删掉多余的底色后，还能分清空座和已售座位吗？
 - **[具体化](../specificity/README.zh-CN.md)** · 有了座区字母，拿着黑白地图也能对照票面找座。
 - **[一致性](../consistency/README.zh-CN.md)** · 换个页面，同一个符号还表示同一种状态吗？

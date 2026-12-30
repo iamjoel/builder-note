@@ -22,4 +22,6 @@ The admission notice says doors open at 19:00 and the show starts at 19:30. Skip
 
 ## Related principles
 
+![Knowledge map linking Typography to Consistency.](./assets/related-principles.svg)
+
 - **[Consistency](../consistency/README.md)** · Can readers still recognize the whole time at a glance on a narrower screen?

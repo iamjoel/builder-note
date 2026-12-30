@@ -25,4 +25,6 @@
 
 ## 相关原则
 
+![「进度提示」与事实与证据的关系图。](./assets/related-principles.svg)
+
 - **[事实与证据](../evidence/README.zh-CN.md)** · 进度停在 3/4 时，手机里能打开几张票？

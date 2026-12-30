@@ -18,5 +18,7 @@
 
 ## 相关原则
 
+![「状态可见性」与透明度、明确下一步的关系图。](./assets/related-principles.svg)
+
 - **[透明度](../transparency/README.zh-CN.md)** · 离开再回来，观众能看出座位还能保留多久吗？
 - **[明确下一步](../next-step/README.zh-CN.md)** · 回来时看到座位已释放，用户知道该重新选座吗？

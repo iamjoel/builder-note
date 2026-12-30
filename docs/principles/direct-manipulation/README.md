@@ -16,4 +16,6 @@ Dragging past hundreds of photos takes effort. Keep options like “Move to end�
 
 ## Related principles
 
+![Knowledge map linking Direct Manipulation to Fewer Steps.](./assets/related-principles.svg)
+
 - **[Fewer Steps](../fewer-steps/README.md)** · Can you place the photo after the bear without counting the bear’s position?

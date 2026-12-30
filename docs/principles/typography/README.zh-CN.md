@@ -22,4 +22,6 @@
 
 ## 相关原则
 
+![「字体排印」与一致性的关系图。](./assets/related-principles.svg)
+
 - **[一致性](../consistency/README.zh-CN.md)** · 换到较窄的屏幕，读者还能一眼认出完整的时间吗？

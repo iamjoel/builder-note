@@ -16,4 +16,6 @@ Seats in a row look like a group because of their [proximity](../proximity/READM
 
 ## Related principles
 
+![Knowledge map linking Similarity to Information Grouping.](./assets/related-principles.svg)
+
 - **[Information Grouping](../information-grouping/README.md)** · With a fixed budget, buyers want to compare seats in the same price range.

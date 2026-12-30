@@ -20,5 +20,7 @@
 
 ## 相关原则
 
+![「小标题」与信息架构、渐进披露的关系图。](./assets/related-principles.svg)
+
 - **[信息架构](../information-architecture/README.zh-CN.md)** · 目录里的每个入口都该指向读者能预料的内容。
 - **[渐进披露](../progressive-disclosure/README.zh-CN.md)** · 只看目录，读者能判断哪些细则可以先跳过吗？

@@ -24,4 +24,6 @@
 
 ## 相关原则
 
+![「空间连续性」与一致性的关系图。](./assets/related-principles.svg)
+
 - **[一致性](../consistency/README.zh-CN.md)** · 缩放前后的标记相同，视线才有熟悉的参照物。

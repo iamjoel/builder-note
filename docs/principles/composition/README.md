@@ -22,4 +22,6 @@ On a phone, the summary takes up half the width. Give the map the full width and
 
 ## Related principles
 
+![Knowledge map linking Composition to Fewer Steps.](./assets/related-principles.svg)
+
 - **[Fewer Steps](../fewer-steps/README.md)** · Keeping the order in view saves a trip to the summary after each change.

@@ -22,4 +22,6 @@
 
 ## 相关原则
 
+![「对齐」与信息架构的关系图。](./assets/related-principles.svg)
+
 - **[信息架构](../information-architecture/README.zh-CN.md)** · 看完插图，读者能顺着页面结构找到故事的开头。

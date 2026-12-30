@@ -22,6 +22,8 @@ You’ve selected A1. Is A2 available? A1 has a check, sold seats have slashes, 
 
 ## Related principles
 
+![Knowledge map linking Non-Color Cues to Concision, Specificity, Consistency, and Recognition over Recall.](./assets/related-principles.svg)
+
 - **[Concision](../concision/README.md)** · Can people still tell available seats from sold ones after you remove the extra colors?
 - **[Specificity](../specificity/README.md)** · Section letters let people match their tickets to a map printed in black and white.
 - **[Consistency](../consistency/README.md)** · Does the same symbol still mean the same thing on the next screen?

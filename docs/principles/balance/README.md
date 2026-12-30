@@ -14,4 +14,6 @@ When the black Seats button fills most of the row, the date on the left is easy 
 
 ## Related principles
 
+![Knowledge map linking Balance to Information Architecture.](./assets/related-principles.svg)
+
 - **[Information Architecture](../information-architecture/README.md)** · Buyers need to check the date before deciding whether to choose seats.

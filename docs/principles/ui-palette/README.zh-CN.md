@@ -22,4 +22,6 @@
 
 ## 相关原则
 
+![「界面色阶」与对比的关系图。](./assets/related-principles.svg)
+
 - **[对比](../contrast/README.zh-CN.md)** · 勾号和底色同为绿色，深浅差距够大吗？

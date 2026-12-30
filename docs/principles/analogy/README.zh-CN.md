@@ -20,4 +20,6 @@
 
 ## 相关原则
 
+![「类比」与具体化的关系图。](./assets/related-principles.svg)
+
 - **[具体化](../specificity/README.zh-CN.md)** · 读者能想象换掉公告后，照片上还留着哪个地址吗？

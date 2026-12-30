@@ -17,6 +17,8 @@
 
 ## 相关原则
 
+![「关键词突出」与对比、简洁、一致性的关系图。](./assets/related-principles.svg)
+
 - **[对比](../contrast/README.zh-CN.md)** · 两处时间一样醒目，读者就得自己找出该看哪一个。
 - **[简洁](../concision/README.zh-CN.md)** · 去掉一处强调后，读者能否更快找到碰头时间？
 - **[一致性](../consistency/README.zh-CN.md)** · 换一场演出，读者还能按相同的标记找到开门时间吗？

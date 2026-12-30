@@ -24,5 +24,7 @@
 
 ## 相关原则
 
+![「空状态」与具体化、明确下一步的关系图。](./assets/related-principles.svg)
+
 - **[具体化](../specificity/README.zh-CN.md)** · 「共 2 张，周五 0 张」让人知道票还在，只是日期不符。
 - **[明确下一步](../next-step/README.zh-CN.md)** · 还没买票的人能去看演出列表，选错日期的人能直接清除筛选吗？

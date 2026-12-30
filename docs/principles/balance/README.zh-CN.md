@@ -14,4 +14,6 @@
 
 ## 相关原则
 
+![「平衡」与信息架构的关系图。](./assets/related-principles.svg)
+
 - **[信息架构](../information-architecture/README.zh-CN.md)** · 同一行要让人先核对场次，再决定是否选座。

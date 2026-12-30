@@ -24,5 +24,7 @@ Later, ask which number goes with the snowman. If every row has a snowman, the c
 
 ## Related principles
 
+![Knowledge map linking Association to Repetition and Recognition over Recall.](./assets/related-principles.svg)
+
 - **[Repetition](../repetition/README.md)** · After the show, does hearing “snowman” again bring the locker number to mind?
 - **[Recognition over Recall](../recognition-over-recall/README.md)** · Can someone who remembers only the snowman pick out their locker among the others?

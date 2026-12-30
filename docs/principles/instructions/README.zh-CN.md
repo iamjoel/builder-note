@@ -16,5 +16,7 @@
 
 ## 相关原则
 
+![「明确指令」与具体化、一致性的关系图。](./assets/related-principles.svg)
+
 - **[具体化](../specificity/README.zh-CN.md)** · 读者能凭「已发送」判断何时可以停手，避免重复操作。
 - **[一致性](../consistency/README.zh-CN.md)** · 读者照着说明找按钮时，还要自己猜两个词是否同义吗？

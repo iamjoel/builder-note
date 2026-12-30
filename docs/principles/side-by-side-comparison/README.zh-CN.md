@@ -16,4 +16,6 @@
 
 ## 相关原则
 
+![「并排比较」与识别优于回忆的关系图。](./assets/related-principles.svg)
+
 - **[识别优于回忆](../recognition-over-recall/README.zh-CN.md)** · 看 B 区总价时，还得靠记忆回想 A 区的价格吗？

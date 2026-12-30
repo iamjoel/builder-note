@@ -20,4 +20,6 @@ Read the reply aloud. Would you say it that way to a stranger who just lost some
 
 ## Related principles
 
+![Knowledge map linking Conversational Writing to Specificity.](./assets/related-principles.svg)
+
 - **[Specificity](../specificity/README.md)** · Can the reader tell when it makes sense to follow up?

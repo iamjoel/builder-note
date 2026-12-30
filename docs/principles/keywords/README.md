@@ -17,6 +17,8 @@ Once people are seated, the start time matters more. Change the emphasis to matc
 
 ## Related principles
 
+![Knowledge map linking Highlighting Keywords to Contrast, Concision, and Consistency.](./assets/related-principles.svg)
+
 - **[Contrast](../contrast/README.md)** · Equal emphasis leaves readers to work out which time matters.
 - **[Concision](../concision/README.md)** · Can readers find the meeting time faster with one less highlight?
 - **[Consistency](../consistency/README.md)** · Can readers use the same cue to find when doors open for another show?

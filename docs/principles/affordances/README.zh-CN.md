@@ -16,4 +16,6 @@
 
 ## 相关原则
 
+![「可供性」与明确下一步的关系图。](./assets/related-principles.svg)
+
 - **[明确下一步](../next-step/README.zh-CN.md)** · 第一次用的人能看出怎么翻到第二张票吗？

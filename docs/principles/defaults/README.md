@@ -16,5 +16,7 @@ Use the current search. Buying two tickets last time gives little indication of 
 
 ## Related principles
 
+![Knowledge map linking Sensible Defaults to Recognition over Recall and Fewer Steps.](./assets/related-principles.svg)
+
 - **[Recognition over Recall](../recognition-over-recall/README.md)** · Can buyers check the count here, or must they remember what they selected earlier?
 - **[Fewer Steps](../fewer-steps/README.md)** · Do people have to repeat a choice they made during this search?

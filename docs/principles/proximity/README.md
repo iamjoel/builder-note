@@ -30,4 +30,6 @@ Both tickets are on your phone. Put A1 and A2 just above their respective barcod
 
 ## Related principles
 
+![Knowledge map linking Proximity to Information Grouping.](./assets/related-principles.svg)
+
 - **[Information Grouping](../information-grouping/README.md)** · Grouping the details checked together helps people show the right barcode at the door.

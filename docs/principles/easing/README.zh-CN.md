@@ -16,4 +16,6 @@
 
 ## 相关原则
 
+![「缓动」与明确下一步的关系图。](./assets/related-principles.svg)
+
 - **[明确下一步](../next-step/README.zh-CN.md)** · 翻到下一张票时，观众能预判票码会停在哪儿吗？

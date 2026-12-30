@@ -22,4 +22,6 @@
 
 ## 相关原则
 
+![「构图」与减少步骤的关系图。](./assets/related-principles.svg)
+
 - **[减少步骤](../fewer-steps/README.zh-CN.md)** · 挑座时能随时核对订单，就不用反复切换页面。

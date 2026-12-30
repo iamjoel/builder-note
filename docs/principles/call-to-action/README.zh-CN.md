@@ -16,6 +16,8 @@
 
 ## 相关原则
 
+![「行动号召」与重复、透明度、明确下一步的关系图。](./assets/related-principles.svg)
+
 - **[重复](../repetition/README.zh-CN.md)** · 读者跳过正文直接点链接，也能核对自己选的是哪一天。
 - **[透明度](../transparency/README.zh-CN.md)** · 只看按钮，买家知道这一步是否扣款、扣多少吗？
 - **[明确下一步](../next-step/README.zh-CN.md)** · 只看链接，读者能分清下一步是选座还是付款吗？

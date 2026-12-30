@@ -14,6 +14,8 @@ Keep the filter visible even if [nothing matches](../empty-states/README.md#no-t
 
 ## Related principles
 
+![Knowledge map linking Filtering to Information Grouping, Concision, and Fewer Options.](./assets/related-principles.svg)
+
 - **[Information Grouping](../information-grouping/README.md)** · Grouping shows by the chosen price leaves people free to compare dates.
 - **[Concision](../concision/README.md)** · The active filter explains why some shows disappeared from the list.
 - **[Fewer Options](../fewer-options/README.md)** · When filters are cleared, does the same ticket type appear twice for one show?

@@ -24,5 +24,7 @@ These sizes are examples. When adding a show, try the existing sizes first. Cons
 
 ## Related principles
 
+![Knowledge map linking Spacing and Type Scales to Consistency and Contrast.](./assets/related-principles.svg)
+
 - **[Consistency](../consistency/README.md)** · Can you add a Sunday show with the same spacing and type sizes?
 - **[Contrast](../contrast/README.md)** · How many steps apart should dates and times be for Saturday to stand out?

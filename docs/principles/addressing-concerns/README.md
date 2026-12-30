@@ -18,4 +18,6 @@ If entry requires a live connection, say so and explain which other ways of pick
 
 ## Related principles
 
+![Knowledge map linking Addressing Concerns to Transparency.](./assets/related-principles.svg)
+
 - **[Transparency](../transparency/README.md)** · Before buying, can people tell what they’ll need to show a ticket without a signal?

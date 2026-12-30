@@ -18,4 +18,6 @@ Cover the last two sentences. Can the reader still pick the right direction? Onl
 
 ## Related principles
 
+![Knowledge map linking Lead with the Point to Relevance.](./assets/related-principles.svg)
+
 - **[Relevance](../relevance/README.md)** · Even in a forwarded message, people attending other shows can tell their route hasn’t changed.

@@ -23,5 +23,7 @@ Hiding the answer makes sense for practice. At the venue, let people [recognize 
 
 ## Related principles
 
+![Knowledge map linking Retrieval Practice to Curiosity and Repetition.](./assets/related-principles.svg)
+
 - **[Curiosity](../curiosity/README.md)** · Making a choice gives readers a reason to check the explanation.
 - **[Repetition](../repetition/README.md)** · Revisiting the rule as a question reveals whether readers remember how to apply it.

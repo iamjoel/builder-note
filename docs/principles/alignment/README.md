@@ -22,4 +22,6 @@ You’re checking when Saturday’s show starts. Center the small SAT vertically
 
 ## Related principles
 
+![Knowledge map linking Alignment to Information Architecture.](./assets/related-principles.svg)
+
 - **[Information Architecture](../information-architecture/README.md)** · A clear reading order helps readers find the story’s opening after the illustration.

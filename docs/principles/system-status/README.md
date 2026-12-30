@@ -18,5 +18,7 @@ Show the screen to a friend who missed the selection step. Can they tell which s
 
 ## Related principles
 
+![Knowledge map linking Visibility of System Status to Transparency and The Next Step.](./assets/related-principles.svg)
+
 - **[Transparency](../transparency/README.md)** · Can returning buyers tell how much longer their seats will stay on hold?
 - **[The Next Step](../next-step/README.md)** · When people return to an expired hold, can they tell they need to choose again?

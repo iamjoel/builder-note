@@ -24,5 +24,7 @@
 
 ## 相关原则
 
+![「间距与字号体系」与一致性、对比的关系图。](./assets/related-principles.svg)
+
 - **[一致性](../consistency/README.zh-CN.md)** · 加上周日场，能沿用同样的间距和字号吗？
 - **[对比](../contrast/README.zh-CN.md)** · 日期和时间差几档，才能让人先找到周六？

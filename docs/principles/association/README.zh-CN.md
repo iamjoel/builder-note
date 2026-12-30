@@ -24,5 +24,7 @@
 
 ## 相关原则
 
+![「联想」与重复、识别优于回忆的关系图。](./assets/related-principles.svg)
+
 - **[重复](../repetition/README.zh-CN.md)** · 隔了一场演出，再听到「雪人」还能想起柜号吗？
 - **[识别优于回忆](../recognition-over-recall/README.zh-CN.md)** · 只记得雪人的人，能在一排柜门里认出自己的柜子吗？

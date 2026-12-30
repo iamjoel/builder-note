@@ -14,4 +14,6 @@ When you browse concerts, a large poster helps you recognize Sunset Jazz. Once y
 
 ## Related principles
 
+![Knowledge map linking Scale to Contrast.](./assets/related-principles.svg)
+
 - **[Contrast](../contrast/README.md)** · The size difference helps determine whether people notice the poster or the dates first.

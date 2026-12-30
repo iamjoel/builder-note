@@ -16,4 +16,6 @@ To emphasize the difference, write “20 more tickets” beside the chart. This 
 
 ## Related principles
 
+![Knowledge map linking Zero Baselines for Bar Charts to Facts and Evidence.](./assets/related-principles.svg)
+
 - **[Facts and Evidence](../evidence/README.md)** · If sales look twice as high, do the ticket counts support that claim?

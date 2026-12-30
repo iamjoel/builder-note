@@ -20,4 +20,6 @@
 
 ## 相关原则
 
+![「节奏」与简洁的关系图。](./assets/related-principles.svg)
+
 - **[简洁](../concision/README.zh-CN.md)** · 缩短广播时，有没有漏掉多张票该何时翻页？

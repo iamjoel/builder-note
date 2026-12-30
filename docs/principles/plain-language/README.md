@@ -20,4 +20,6 @@ For box office staff looking up “Redemption history” in a dashboard, keep th
 
 ## Related principles
 
+![Knowledge map linking Plain Language to Specificity.](./assets/related-principles.svg)
+
 - **[Specificity](../specificity/README.md)** · Buyers can tell which ticket qualifies by remembering what happened at the door.

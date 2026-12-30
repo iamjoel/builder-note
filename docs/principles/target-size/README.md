@@ -16,4 +16,6 @@ Tap the edge of the A2 row nearest A1. If you accidentally clear A1, check for o
 
 ## Related principles
 
+![Knowledge map linking Interaction Targets to Error Prevention.](./assets/related-principles.svg)
+
 - **[Error Prevention](../error-prevention/README.md)** · Could a tap near the edge of A2 select A1 by mistake?

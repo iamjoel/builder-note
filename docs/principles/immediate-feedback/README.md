@@ -24,4 +24,6 @@ Tap A2 again. Does [undoing the selection](../reversible-actions/README.md) also
 
 ## Related principles
 
+![Knowledge map linking Immediate Feedback to Contrast.](./assets/related-principles.svg)
+
 - **[Contrast](../contrast/README.md)** · A visible difference between states helps people tell whether their tap registered.

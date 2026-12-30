@@ -18,5 +18,7 @@ If you only know the straight-line distance, label it as such. Wait until you kn
 
 ## Related principles
 
+![Knowledge map linking Quantifying a Claim to Contrast and Facts and Evidence.](./assets/related-principles.svg)
+
 - **[Contrast](../contrast/README.md)** · Measuring both times in minutes reveals how much time remains for the queue.
 - **[Facts and Evidence](../evidence/README.md)** · Can readers use the figures to recalculate the time at their own pace?

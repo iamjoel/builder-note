@@ -14,5 +14,7 @@ The illustration isolates placement. In the form, also say [how to fix the probl
 
 ## Related principles
 
+![Knowledge map linking Locating Errors to Specificity and Error Prevention.](./assets/related-principles.svg)
+
 - **[Specificity](../specificity/README.md)** · A warning beside one field tells readers exactly where to type.
 - **[Error Prevention](../error-prevention/README.md)** · Which guest would miss their ticket if you sent the order now?

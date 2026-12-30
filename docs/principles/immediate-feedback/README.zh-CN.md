@@ -24,4 +24,6 @@
 
 ## 相关原则
 
+![「即时反馈」与对比的关系图。](./assets/related-principles.svg)
+
 - **[对比](../contrast/README.zh-CN.md)** · 选中前后的差别越清楚，越容易确认刚才那一下生效了。

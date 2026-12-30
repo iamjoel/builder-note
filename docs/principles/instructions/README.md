@@ -16,5 +16,7 @@ Have a friend follow the instructions without help. Check the label at any step 
 
 ## Related principles
 
+![Knowledge map linking Clear Instructions to Specificity and Consistency.](./assets/related-principles.svg)
+
 - **[Specificity](../specificity/README.md)** · A visible “Sent” label tells people when to stop so they don’t send the ticket twice.
 - **[Consistency](../consistency/README.md)** · Do readers have to guess whether the instructions and the button mean the same thing?

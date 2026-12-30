@@ -23,5 +23,7 @@
 
 ## 相关原则
 
+![「回忆练习」与好奇心、重复的关系图。](./assets/related-principles.svg)
+
 - **[好奇心](../curiosity/README.zh-CN.md)** · 先选好答案，读者更想知道自己为什么答对或答错。
 - **[重复](../repetition/README.zh-CN.md)** · 同一条原则换成一道题，能看出读者是否记得怎么用。

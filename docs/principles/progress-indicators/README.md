@@ -25,4 +25,6 @@ If the fourth download fails, keep the other three and [identify the ticket to r
 
 ## Related principles
 
+![Knowledge map linking Progress Indicators to Facts and Evidence.](./assets/related-principles.svg)
+
 - **[Facts and Evidence](../evidence/README.md)** · When the count reads 3/4, how many tickets can you open on the phone?

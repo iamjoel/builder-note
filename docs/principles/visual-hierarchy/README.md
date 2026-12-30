@@ -30,5 +30,7 @@ You’ve checked A1, A2, and the ¥360 total. If Edit and Pay both have a dark f
 
 ## Related principles
 
+![Knowledge map linking Visual Hierarchy to Information Architecture and Contrast.](./assets/related-principles.svg)
+
 - **[Information Architecture](../information-architecture/README.md)** · Showing availability on the list lets buyers compare shows in one pass.
 - **[Contrast](../contrast/README.md)** · Can buyers spot Pay first and still tell that Edit is clickable?

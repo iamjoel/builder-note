@@ -20,4 +20,6 @@ Switch to airplane mode, close the app, and open it again. If the seat number lo
 
 ## Related principles
 
+![Knowledge map linking Benefits to Relevance.](./assets/related-principles.svg)
+
 - **[Relevance](../relevance/README.md)** · Naming the likely obstacle helps readers decide whether the feature will help them.

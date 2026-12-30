@@ -16,4 +16,6 @@
 
 ## 相关原则
 
+![「直接操作」与减少步骤的关系图。](./assets/related-principles.svg)
+
 - **[减少步骤](../fewer-steps/README.zh-CN.md)** · 把照片放到小熊后面，还需要先数小熊排第几吗？

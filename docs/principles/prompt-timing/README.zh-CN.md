@@ -18,5 +18,7 @@
 
 ## 相关原则
 
+![「提示时机」与相关性、渐进披露的关系图。](./assets/related-principles.svg)
+
 - **[相关性](../relevance/README.zh-CN.md)** · 刚选好想等的场次，用户才知道通知能帮上什么忙。
 - **[渐进披露](../progressive-disclosure/README.zh-CN.md)** · 只想浏览场次的人也得先决定是否接收通知吗？

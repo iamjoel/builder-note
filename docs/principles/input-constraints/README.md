@@ -16,4 +16,6 @@ Availability can change. Check it again at checkout. If only two tickets remain,
 
 ## Related principles
 
+![Knowledge map linking Input Constraints to Error Prevention.](./assets/related-principles.svg)
+
 - **[Error Prevention](../error-prevention/README.md)** · Enforcing the limit early keeps people from ordering more tickets than are available.

@@ -16,4 +16,6 @@ This example covers seat selection before payment. Once tickets have been issued
 
 ## Related principles
 
+![Knowledge map linking Reversible Actions to Error Prevention.](./assets/related-principles.svg)
+
 - **[Error Prevention](../error-prevention/README.md)** · After undoing a mistaken selection, do both the seats and the amount due match the original order?
