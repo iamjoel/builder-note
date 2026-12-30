@@ -25,3 +25,5 @@
 
 - 用[竞品分析](../competitive-analysis/README.zh-CN.md)核实功能生效的条件。再用[支付意愿](../willingness-to-pay/README.zh-CN.md)验证选择。
 - 在[市场调研](../../practice/research/README.zh-CN.md#现在值得推出收费服务吗)中，找出现有工具仍然耽误验票的场次。
+
+[精读 · 差异化](../../resources/reading/differentiation.zh-CN.md) 哪些剧场需要知道名单上次同步的时间？

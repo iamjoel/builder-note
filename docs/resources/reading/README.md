@@ -10,13 +10,14 @@ Choose a topic for a reading guide and exercise, or select a publisher to open t
 
 ## Research
 
-[Uncover User Needs](#uncover-user-needs) · [Gather Evidence](#gather-evidence) · [Analyze User Needs](#analyze-user-needs) · [Test a Hypothesis](#test-a-hypothesis) · [Research Practice](#research-practice)
+[Uncover User Needs](#uncover-user-needs) · [Gather Evidence](#gather-evidence) · [Analyze User Needs](#analyze-user-needs) · [Assess Market Opportunities](#assess-market-opportunities) · [Test a Hypothesis](#test-a-hypothesis) · [Research Practice](#research-practice)
 
 ### Uncover User Needs
 
 | Reading guide | Question to explore | Source |
 | --- | --- | --- |
 | [Audience Segmentation](audience-segmentation.md) | Which distinction changes who gets a reminder? | [Mailchimp](https://mailchimp.com/resources/customer-segmentation-analysis/) |
+| [Willingness to Pay](willingness-to-pay.md) | Can a refundable deposit count as a sale? | [Strategyzer](https://www.strategyzer.com/library/business-testing-is-your-hypothesis-really-validated) |
 
 ### Gather Evidence
 
@@ -33,11 +34,22 @@ Choose a topic for a reading guide and exercise, or select a publisher to open t
 | Reading guide | Question to explore | Source |
 | --- | --- | --- |
 | [User Tasks](user-tasks.md) | Does the task end at purchase or admission? | [Office for National Statistics](https://service-manual.ons.gov.uk/content/writing-for-users/user-needs) |
+| [User Motivation](user-motivation.md) | What happened to the screenshot after the show? | [Christensen Institute](https://www.christenseninstitute.org/theory/jobs-to-be-done/) |
 | [Pain Points](pain-points.md) | Who got in but had to queue twice? | [GOV.UK](https://www.gov.uk/service-manual/user-research/creating-an-experience-map) |
 | [Unmet Needs](unmet-needs.md) | What would forwarding a ticket let someone do? | [Product Talk](https://www.producttalk.org/glossary-discovery-opportunity/) |
 | [Alternatives](alternatives.md) | How did guests get in without offline tickets? | [April Dunford](https://www.aprildunford.com/post/positioning-and-competition) |
 | [Competitive Analysis](competitive-analysis.md) | What triggers automatic ticket saving? | [Nielsen Norman Group](https://www.nngroup.com/articles/competitive-usability-evaluations/) |
+| [User Value](user-value.md) | Why keep the paper list after a faster trial? | [Intercom](https://www.intercom.com/blog/lessons-learned-in-growing-a-product-business) |
 | [Cross-Checking Sources](cross-checking.md) | How many independent sources confirm the gate number? | [First Draft](https://firstdraftnews.org/long-form-article/verifying-online-information/) |
+
+### Assess Market Opportunities
+
+| Reading guide | Question to explore | Source |
+| --- | --- | --- |
+| [Market Growth](market-growth.md) | Did two theaters open in East, or did their district assignment change? | [Statistics Canada](https://www150.statcan.gc.ca/n1/daily-quotidien/220210/dq220210g-eng.htm) |
+| [Market Concentration](market-concentration.md) | Can orders become more concentrated if the top two suppliers’ combined share stays flat? | [U.S. DOJ](https://www.justice.gov/atr/herfindahl-hirschman-index) |
+| [Differentiation](differentiation.md) | Which theaters need to know when the list last synced? | [April Dunford](https://www.aprildunford.com/post/a-product-positioning-exercise) |
+| [Market Entry Timing](market-entry-timing.md) | What would delay a sale even after a successful trial? | [Sequoia Capital](https://sequoiacap.com/article/writing-a-business-plan) |
 
 ### Test a Hypothesis
 
@@ -48,6 +60,7 @@ Choose a topic for a reading guide and exercise, or select a publisher to open t
 | [Alternative Explanations](alternative-explanations.md) | Did the download stop or did the record arrive late? | [Microsoft Research](https://www.microsoft.com/en-us/research/publication/a-dirty-dozen-twelve-common-metric-interpretation-pitfalls-in-online-controlled-experiments/) |
 | [Control Groups](control-groups.md) | Can readers who opened the guide serve as controls? | [GOV.UK](https://www.gov.uk/guidance/ab-testing-comparative-studies) |
 | [Decision Thresholds](decision-thresholds.md) | How many fewer requests would justify extra staff? | [Statsig](https://www.statsig.com/glossary/minimum-detectable-effect) |
+| [Opportunity Cost](opportunity-cost.md) | What could the editor finish while waiting for approval? | [St. Louis Fed](https://www.stlouisfed.org/open-vault/2020/january/real-life-examples-opportunity-cost) |
 
 ### Research Practice
 

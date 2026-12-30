@@ -27,3 +27,5 @@ Now suppose emails can still change and the wallet reminder would help only six 
 ## Related content
 
 - Check which options remain feasible in [Market Research](../../practice/research/README.md#what-goes-into-the-research-summary). Use [Decision Thresholds](../decision-thresholds/README.md) to judge whether the expected improvement is large enough.
+
+[Reading Guide · Opportunity Cost](../../resources/reading/opportunity-cost.md) What could the editor finish while waiting for approval?

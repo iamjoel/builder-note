@@ -357,13 +357,15 @@ Start with [Reading Guide · Clues to User Needs](docs/resources/reading/need-si
 
 **Research**
 
-[Reading Guide · Audience Segmentation](docs/resources/reading/audience-segmentation.md)
+[Reading Guide · Audience Segmentation](docs/resources/reading/audience-segmentation.md) · [Reading Guide · Willingness to Pay](docs/resources/reading/willingness-to-pay.md)
 
 [Reading Guide · Clues to User Needs](docs/resources/reading/need-signals.md) · [Reading Guide · Behavioral Interviews](docs/resources/reading/behavioral-interviews.md) · [Reading Guide · Task Observation](docs/resources/reading/task-observation.md) · [Reading Guide · Surveys](docs/resources/reading/surveys.md) · [Reading Guide · Sampling Bias](docs/resources/reading/sampling-bias.md)
 
-[Reading Guide · User Tasks](docs/resources/reading/user-tasks.md) · [Reading Guide · Pain Points](docs/resources/reading/pain-points.md) · [Reading Guide · Unmet Needs](docs/resources/reading/unmet-needs.md) · [Reading Guide · Alternatives](docs/resources/reading/alternatives.md) · [Reading Guide · Competitive Analysis](docs/resources/reading/competitive-analysis.md) · [Reading Guide · Cross-Checking Sources](docs/resources/reading/cross-checking.md)
+[Reading Guide · User Tasks](docs/resources/reading/user-tasks.md) · [Reading Guide · User Motivation](docs/resources/reading/user-motivation.md) · [Reading Guide · Pain Points](docs/resources/reading/pain-points.md) · [Reading Guide · Unmet Needs](docs/resources/reading/unmet-needs.md) · [Reading Guide · Alternatives](docs/resources/reading/alternatives.md) · [Reading Guide · Competitive Analysis](docs/resources/reading/competitive-analysis.md) · [Reading Guide · User Value](docs/resources/reading/user-value.md) · [Reading Guide · Cross-Checking Sources](docs/resources/reading/cross-checking.md)
 
-[Reading Guide · Testable Hypotheses](docs/resources/reading/testable-hypotheses.md) · [Reading Guide · Counterexamples](docs/resources/reading/counterexamples.md) · [Reading Guide · Alternative Explanations](docs/resources/reading/alternative-explanations.md) · [Reading Guide · Control Groups](docs/resources/reading/control-groups.md) · [Reading Guide · Decision Thresholds](docs/resources/reading/decision-thresholds.md)
+[Reading Guide · Market Growth](docs/resources/reading/market-growth.md) · [Reading Guide · Market Concentration](docs/resources/reading/market-concentration.md) · [Reading Guide · Differentiation](docs/resources/reading/differentiation.md) · [Reading Guide · Market Entry Timing](docs/resources/reading/market-entry-timing.md)
+
+[Reading Guide · Testable Hypotheses](docs/resources/reading/testable-hypotheses.md) · [Reading Guide · Counterexamples](docs/resources/reading/counterexamples.md) · [Reading Guide · Alternative Explanations](docs/resources/reading/alternative-explanations.md) · [Reading Guide · Control Groups](docs/resources/reading/control-groups.md) · [Reading Guide · Decision Thresholds](docs/resources/reading/decision-thresholds.md) · [Reading Guide · Opportunity Cost](docs/resources/reading/opportunity-cost.md)
 
 [Reading Guide · Market Research](docs/resources/reading/research.md)
 

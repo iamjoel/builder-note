@@ -26,3 +26,5 @@
 
 - 用[用户价值](../user-value/README.zh-CN.md)追问被拒绝的原因。纸质名单是否已经够用？
 - 在[市场调研](../../practice/research/README.zh-CN.md#现在值得推出收费服务吗)中对照[单位经济模型](../unit-economics/README.zh-CN.md)，判断签单数量能否支撑服务。
+
+[精读 · 支付意愿](../../resources/reading/willingness-to-pay.zh-CN.md) 可退的预付款能算成交吗？

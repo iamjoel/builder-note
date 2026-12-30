@@ -27,3 +27,5 @@ If she took screenshots on both occasions, ask who saw each one. Both motives co
 
 - Use [Clues to User Needs](../need-signals/README.md) to find competing explanations for comments about screenshots.
 - Check [Unmet Needs](../unmet-needs/README.md) to see what keeps the friends from entering separately. Return to [Market Research](../../practice/research/README.md#who-had-trouble-at-the-door) to decide whom to interview.
+
+[Reading Guide · User Motivation](../../resources/reading/user-motivation.md) What happened to the screenshot after the show?

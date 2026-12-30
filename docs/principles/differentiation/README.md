@@ -25,3 +25,5 @@ What if a final batch of tickets sells after the last sync and the entrance goes
 
 - Use [Competitive Analysis](../competitive-analysis/README.md) to verify when the feature works. Test buyers’ choices with [Willingness to Pay](../willingness-to-pay/README.md).
 - In [Market Research](../../practice/research/README.md#should-you-launch-the-paid-service-now), find shows where the current tool still delays admission.
+
+[Reading Guide · Differentiation](../../resources/reading/differentiation.md) Which theaters need to know when the list last synced?

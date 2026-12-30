@@ -38,3 +38,5 @@ If deployment takes five days, when must Theater 1 sign to be ready before openi
 
 - Use [Market Concentration](../market-concentration/README.md) to identify the existing contracts to check.
 - In [Market Research](../../practice/research/README.md#should-you-launch-the-paid-service-now), group orders by the month payments can start. Keep orders from different months separate.
+
+[Reading Guide · Market Entry Timing](../../resources/reading/market-entry-timing.md) What would delay a sale even after a successful trial?

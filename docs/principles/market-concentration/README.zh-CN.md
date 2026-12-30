@@ -28,3 +28,5 @@
 ## 相关内容
 
 - 用[入场时机](../market-entry-timing/README.zh-CN.md)核对采购期限，再回到[市场调研](../../practice/research/README.zh-CN.md#现在值得推出收费服务吗)决定先找谁试用。
+
+[精读 · 市场集中度](../../resources/reading/market-concentration.zh-CN.md) 前两家份额之和没变，订单还能更集中吗？

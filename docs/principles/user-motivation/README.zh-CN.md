@@ -27,3 +27,5 @@
 
 - [需求线索](../need-signals/README.zh-CN.md)帮你从提到「截图」的留言中找出不同的猜测。
 - 用[未满足的需求](../unmet-needs/README.zh-CN.md)核对两人分开入场的困难，再回到[市场调研](../../practice/research/README.zh-CN.md#谁在门口遇到了麻烦)决定该找谁访谈。
+
+[精读 · 用户动机](../../resources/reading/user-motivation.zh-CN.md) 散场后，那张截图去了哪里？

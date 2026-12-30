@@ -28,3 +28,5 @@ If venues can add tools, an independent service may still be worth testing in a 
 ## Related content
 
 - Use [Market Entry Timing](../market-entry-timing/README.md) to check purchasing deadlines. Return to [Market Research](../../practice/research/README.md#should-you-launch-the-paid-service-now) to decide whom to invite to a trial.
+
+[Reading Guide · Market Concentration](../../resources/reading/market-concentration.md) Can orders become more concentrated if the top two suppliers’ combined share stays flat?

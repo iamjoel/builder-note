@@ -26,3 +26,5 @@ If both trial venues praise the service, have you reached eight orders? You stil
 
 - Use [User Value](../user-value/README.md) to investigate refusals. Does the printed list already work well enough?
 - In [Market Research](../../practice/research/README.md#should-you-launch-the-paid-service-now), compare orders with [Unit Economics](../unit-economics/README.md) to decide whether the service can cover its costs.
+
+[Reading Guide · Willingness to Pay](../../resources/reading/willingness-to-pay.md) Can a refundable deposit count as a sale?

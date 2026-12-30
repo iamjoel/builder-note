@@ -30,3 +30,5 @@ Check whether anyone with a valid ticket was turned away. If so, investigate tho
 
 - Use [Alternatives](../alternatives/README.md) to identify the theater’s current method. Use [Costs to the User](../user-costs/README.md) to separate setup time from work at each show.
 - Check next month’s schedule in [Market Research](../../practice/research/README.md#which-theaters-should-you-approach-first). Use [Willingness to Pay](../willingness-to-pay/README.md) to test whether the manager will pay for the improvement.
+
+[Reading Guide · User Value](../../resources/reading/user-value.md) Why keep the paper list after a faster trial?

@@ -28,3 +28,5 @@
 
 - 用[市场集中度](../market-concentration/README.zh-CN.md)核对现有供应商各服务了多少剧场。
 - 回到[市场调研](../../practice/research/README.zh-CN.md#现在值得推出收费服务吗)，查新增剧场何时能买。
+
+[精读 · 市场增长](../../resources/reading/market-growth.zh-CN.md) 东区多了两家剧场，是新开业还是改了区域归属？

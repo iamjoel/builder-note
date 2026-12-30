@@ -27,3 +27,5 @@
 ## 相关内容
 
 - 在[市场调研](../../practice/research/README.zh-CN.md#给策划留下什么)中核对选项是否可行，再用[决策门槛](../decision-thresholds/README.zh-CN.md)判断改善幅度够不够。
+
+[精读 · 机会成本](../../resources/reading/opportunity-cost.zh-CN.md) 等审核的时间里，编辑还能做完什么？

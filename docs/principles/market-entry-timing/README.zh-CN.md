@@ -38,3 +38,5 @@
 
 - 用[市场集中度](../market-concentration/README.zh-CN.md)找出要核对的现有合同。
 - 在[市场调研](../../practice/research/README.zh-CN.md#现在值得推出收费服务吗)中按能开始付费的月份分组，别把不同月份的订单凑在一起。
+
+[精读 · 入场时机](../../resources/reading/market-entry-timing.zh-CN.md) 试用通过后，还有什么会推迟签约？

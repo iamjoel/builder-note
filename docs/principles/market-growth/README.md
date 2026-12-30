@@ -28,3 +28,5 @@ Even if the buyer count grew, you need paid order records to assess revenue grow
 
 - Use [Market Concentration](../market-concentration/README.md) to check how many theaters each supplier serves.
 - Return to [Market Research](../../practice/research/README.md#should-you-launch-the-paid-service-now) to find out when additional venues can buy.
+
+[Reading Guide · Market Growth](../../resources/reading/market-growth.md) Did two theaters open in East, or did their district assignment change?

@@ -351,13 +351,15 @@
 
 **调研**
 
-[精读 · 用户分群](docs/resources/reading/audience-segmentation.zh-CN.md)
+[精读 · 用户分群](docs/resources/reading/audience-segmentation.zh-CN.md) · [精读 · 支付意愿](docs/resources/reading/willingness-to-pay.zh-CN.md)
 
 [精读 · 需求线索](docs/resources/reading/need-signals.zh-CN.md) · [精读 · 行为访谈](docs/resources/reading/behavioral-interviews.zh-CN.md) · [精读 · 任务观察](docs/resources/reading/task-observation.zh-CN.md) · [精读 · 问卷调查](docs/resources/reading/surveys.zh-CN.md) · [精读 · 抽样偏差](docs/resources/reading/sampling-bias.zh-CN.md)
 
-[精读 · 用户任务](docs/resources/reading/user-tasks.zh-CN.md) · [精读 · 痛点](docs/resources/reading/pain-points.zh-CN.md) · [精读 · 未满足的需求](docs/resources/reading/unmet-needs.zh-CN.md) · [精读 · 替代方案](docs/resources/reading/alternatives.zh-CN.md) · [精读 · 竞品分析](docs/resources/reading/competitive-analysis.zh-CN.md) · [精读 · 交叉验证](docs/resources/reading/cross-checking.zh-CN.md)
+[精读 · 用户任务](docs/resources/reading/user-tasks.zh-CN.md) · [精读 · 用户动机](docs/resources/reading/user-motivation.zh-CN.md) · [精读 · 痛点](docs/resources/reading/pain-points.zh-CN.md) · [精读 · 未满足的需求](docs/resources/reading/unmet-needs.zh-CN.md) · [精读 · 替代方案](docs/resources/reading/alternatives.zh-CN.md) · [精读 · 竞品分析](docs/resources/reading/competitive-analysis.zh-CN.md) · [精读 · 用户价值](docs/resources/reading/user-value.zh-CN.md) · [精读 · 交叉验证](docs/resources/reading/cross-checking.zh-CN.md)
 
-[精读 · 可检验的假设](docs/resources/reading/testable-hypotheses.zh-CN.md) · [精读 · 反例](docs/resources/reading/counterexamples.zh-CN.md) · [精读 · 其他解释](docs/resources/reading/alternative-explanations.zh-CN.md) · [精读 · 对照组](docs/resources/reading/control-groups.zh-CN.md) · [精读 · 决策门槛](docs/resources/reading/decision-thresholds.zh-CN.md)
+[精读 · 市场增长](docs/resources/reading/market-growth.zh-CN.md) · [精读 · 市场集中度](docs/resources/reading/market-concentration.zh-CN.md) · [精读 · 差异化](docs/resources/reading/differentiation.zh-CN.md) · [精读 · 入场时机](docs/resources/reading/market-entry-timing.zh-CN.md)
+
+[精读 · 可检验的假设](docs/resources/reading/testable-hypotheses.zh-CN.md) · [精读 · 反例](docs/resources/reading/counterexamples.zh-CN.md) · [精读 · 其他解释](docs/resources/reading/alternative-explanations.zh-CN.md) · [精读 · 对照组](docs/resources/reading/control-groups.zh-CN.md) · [精读 · 决策门槛](docs/resources/reading/decision-thresholds.zh-CN.md) · [精读 · 机会成本](docs/resources/reading/opportunity-cost.zh-CN.md)
 
 [精读 · 市场调研](docs/resources/reading/research.zh-CN.md)
 

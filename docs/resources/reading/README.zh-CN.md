@@ -10,13 +10,14 @@
 
 ## 调研
 
-[挖掘需求](#挖掘需求) · [收集证据](#收集证据) · [分析需求](#分析需求) · [验证判断](#验证判断) · [调研实践](#调研实践)
+[挖掘需求](#挖掘需求) · [收集证据](#收集证据) · [分析需求](#分析需求) · [判断市场机会](#判断市场机会) · [验证判断](#验证判断) · [调研实践](#调研实践)
 
 ### 挖掘需求
 
 | 精读主题 | 带着什么问题读 | 原文 |
 | --- | --- | --- |
 | [用户分群](audience-segmentation.zh-CN.md) | 哪种分组会改变提醒的发送对象？ | [Mailchimp](https://mailchimp.com/resources/customer-segmentation-analysis/) |
+| [支付意愿](willingness-to-pay.zh-CN.md) | 可退的预付款能算成交吗？ | [Strategyzer](https://www.strategyzer.com/library/business-testing-is-your-hypothesis-really-validated) |
 
 ### 收集证据
 
@@ -33,11 +34,22 @@
 | 精读主题 | 带着什么问题读 | 原文 |
 | --- | --- | --- |
 | [用户任务](user-tasks.zh-CN.md) | 买到票和顺利入场，哪个才算完成任务？ | [Office for National Statistics](https://service-manual.ons.gov.uk/content/writing-for-users/user-needs) |
+| [用户动机](user-motivation.zh-CN.md) | 散场后，那张截图去了哪里？ | [Christensen Institute](https://www.christenseninstitute.org/theory/jobs-to-be-done/) |
 | [痛点](pain-points.zh-CN.md) | 都进了场，谁多排了一次队？ | [GOV.UK](https://www.gov.uk/service-manual/user-research/creating-an-experience-map) |
 | [未满足的需求](unmet-needs.zh-CN.md) | 想要转发按钮的人究竟想办成什么？ | [Product Talk](https://www.producttalk.org/glossary-discovery-opportunity/) |
 | [替代方案](alternatives.zh-CN.md) | 没有离线票，观众上次是怎么进场的？ | [April Dunford](https://www.aprildunford.com/post/positioning-and-competition) |
 | [竞品分析](competitive-analysis.zh-CN.md) | 自动存票要在哪一步之后才生效？ | [Nielsen Norman Group](https://www.nngroup.com/articles/competitive-usability-evaluations/) |
+| [用户价值](user-value.zh-CN.md) | 试过更快的工具，为什么还留着纸质名单？ | [Intercom](https://www.intercom.com/blog/lessons-learned-in-growing-a-product-business) |
 | [交叉验证](cross-checking.zh-CN.md) | 三处写着同一门号，算几条独立证据？ | [First Draft](https://firstdraftnews.org/long-form-article/verifying-online-information/) |
+
+### 判断市场机会
+
+| 精读主题 | 带着什么问题读 | 原文 |
+| --- | --- | --- |
+| [市场增长](market-growth.zh-CN.md) | 东区多了两家剧场，是新开业还是改了区域归属？ | [加拿大统计局](https://www150.statcan.gc.ca/n1/daily-quotidien/220210/dq220210g-eng.htm) |
+| [市场集中度](market-concentration.zh-CN.md) | 前两家份额之和没变，订单还能更集中吗？ | [美国司法部](https://www.justice.gov/atr/herfindahl-hirschman-index) |
+| [差异化](differentiation.zh-CN.md) | 哪些剧场需要知道名单上次同步的时间？ | [April Dunford](https://www.aprildunford.com/post/a-product-positioning-exercise) |
+| [入场时机](market-entry-timing.zh-CN.md) | 试用通过后，还有什么会推迟签约？ | [红杉资本](https://sequoiacap.com/article/writing-a-business-plan) |
 
 ### 验证判断
 
@@ -48,6 +60,7 @@
 | [其他解释](alternative-explanations.zh-CN.md) | 下载中断和记录迟到，怎样区分？ | [Microsoft Research](https://www.microsoft.com/en-us/research/publication/a-dirty-dozen-twelve-common-metric-interpretation-pitfalls-in-online-controlled-experiments/) |
 | [对照组](control-groups.zh-CN.md) | 主动展开指南的人能当对照组吗？ | [GOV.UK](https://www.gov.uk/guidance/ab-testing-comparative-studies) |
 | [决策门槛](decision-thresholds.zh-CN.md) | 少几次求助才值得多安排人手？ | [Statsig](https://www.statsig.com/glossary/minimum-detectable-effect) |
+| [机会成本](opportunity-cost.zh-CN.md) | 等审核的时间里，编辑还能做完什么？ | [圣路易斯联储](https://www.stlouisfed.org/open-vault/2020/january/real-life-examples-opportunity-cost) |
 
 ### 调研实践
 

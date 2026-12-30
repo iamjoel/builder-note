@@ -30,3 +30,5 @@
 
 - 用[替代方案](../alternatives/README.zh-CN.md)找出剧场实际采用的办法，再按[使用成本](../user-costs/README.zh-CN.md)分开记录首次和每场的投入。
 - 回到[市场调研](../../practice/research/README.zh-CN.md#哪些剧场值得先谈)核对下月场次。再用[支付意愿](../willingness-to-pay/README.zh-CN.md)查经理是否愿意为这些好处买单。
+
+[精读 · 用户价值](../../resources/reading/user-value.zh-CN.md) 试过更快的工具，为什么还留着纸质名单？
