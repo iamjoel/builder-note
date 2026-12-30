@@ -12,7 +12,7 @@ In `docs/`, start the body immediately after the title. Omit navigation links ba
 
 ### Organizing the collection
 
-- **Principles** explain decisions readers can reuse. Under Cognition and Communication (认知与表达), keep the six reader goals and their General, Visual, Interaction, and Writing groups. Use Research and Judgment (研究与判断) for how to assess evidence. Use Value and Growth (价值与增长) for how to recognize a user benefit and judge whether it lasts.
+- **Principles** explain decisions readers can reuse. Under Cognition and Communication (认知与表达), keep the four reader goals and their General, Visual, Interaction, and Writing groups. Use Research and Judgment (研究与判断) for how to assess evidence. Use Value and Growth (价值与增长) for how to recognize a user benefit and judge whether it lasts.
 - **Practice** follows the work. Use `docs/practice/research/`, `planning/`, `creation/`, `operations/`, and `analytics/` for market research, content planning, creation, distribution and operations, and analysis and iteration. Give each stage a decision, a usable output, and a link to the next relevant task. A finding can send readers back to research.
 - **Aesthetics** develops judgment through close observation and exercises. **Cases** examine decisions in a specific situation. Put new cases under `docs/cases/`. **Resources and Tools** collects reusable materials and tools.
 - Keep working links to existing notes when reorganizing the indexes. A topic can point to a note in another directory. Add a category when it has something readers can use.

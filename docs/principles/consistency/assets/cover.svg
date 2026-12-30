@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
-  <title id="title">A single tap sends a paper airplane flying</title>
+  <title id="title">A bright yellow sign points the way to the right</title>
   <rect width="200" height="128" rx="14" fill="#e8e3fc"/>
   <g fill="none" stroke="#25252a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="23" y="50" width="89" height="43" rx="21" fill="#b49af2"/>
-    <path d="M121 75 Q136 77 145 69" stroke-dasharray="6 9" stroke-width="4"/>
-    <path d="M100 25 L177 12 L149 64 L135 45 L122 54 L120 38Z" fill="#fffef9" stroke-width="4"/>
-    <path d="M120 38 L177 12 L135 45 L122 54Z" fill="#ffd354" stroke-width="4"/>
-    <path d="M55 119 L39 100 Q34 91 41 88 Q45 86 54 94 L54 74 C54 63 68 63 68 74 L68 86 Q76 81 81 88 Q89 85 93 91 Q105 90 104 104 L102 119" fill="#ffd16c"/>
-    <path d="M39 73 H44 M46 60 L50 64 M61 56 V60 M76 60 L72 64 M83 73 H78" stroke-width="4"/>
+    <path d="M84 114 L83 16 Q83 11 88 11 H97 Q102 11 102 16 L101 114Z" fill="#fffef9"/>
+    <path d="M40 22 Q85 21 129 22 Q133 22 136 25 L161 48 Q166 53 161 57 L136 81 Q133 84 129 84 L40 84 Q32 84 32 76 L32 30 Q32 22 40 22Z" fill="#ffd354"/>
+    <path d="M58 47 H110 L109 33 L137 53 L109 73 L110 59 H58Z" fill="#25252a" stroke-width="3"/>
+    <path d="M43 36 V32 H66" stroke="#fff6cb" stroke-width="5"/>
+    <path d="M155 27 L163 19 M168 36 L180 32 M171 70 L181 74" stroke-width="4"/>
+    <path d="M58 115 Q94 113 129 115"/>
   </g>
 </svg>
