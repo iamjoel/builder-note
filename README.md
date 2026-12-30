@@ -112,6 +112,8 @@ Reception drops at the underground theater. Some people discover at the door tha
 | [Distribution and Operations](docs/practice/operations/README.md) | When should the reminder appear and stop? | Delivery rules |
 | [Analysis and Iteration](docs/practice/analytics/README.md) | Who saved a ticket? What should change next? | Results and next steps |
 
+Write down what you expect to change, then check the simulated results in [Reviewing a Ticket Reminder](docs/cases/ticket-saving/README.md).
+
 ### Design and writing
 
 #### Getting started
@@ -236,6 +238,7 @@ Which colors and motifs connect a ticket to its concert poster?
 
 - **Close reading** · [How 37signals Writes](docs/aesthetics/37signals-writing.md) shows how a single trade-off can carry an argument.
 - **Redesign** · [Redesigning a Ticket Checkout](docs/aesthetics/checkout-redesign/README.md) asks you to change the budget and sketch the screen with paper tickets selected.
+- **Retrospective** · [Reviewing a Ticket Reminder](docs/cases/ticket-saving/README.md) asks what else to check when more people start saving tickets.
 
 <br clear="all">
 
@@ -258,6 +261,6 @@ Which colors and motifs connect a ticket to its concert poster?
 - **03 Aesthetics**
   - [Color and Style](#color-and-style) · [Examples in Practice](#examples-in-practice) · [Design exercises](#design-exercises)
 - **04 Cases**
-  - [How 37signals Writes](docs/aesthetics/37signals-writing.md) · [Redesigning a Ticket Checkout](docs/aesthetics/checkout-redesign/README.md)
+  - [How 37signals Writes](docs/aesthetics/37signals-writing.md) · [Redesigning a Ticket Checkout](docs/aesthetics/checkout-redesign/README.md) · [Reviewing a Ticket Reminder](docs/cases/ticket-saving/README.md)
 - **05 Resources and Tools**
   - [Illustration catalog](assets/illustrations/README.md) · [Creative Tools](docs/resources/tools.md)

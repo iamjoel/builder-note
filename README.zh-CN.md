@@ -116,6 +116,8 @@
 | [分发与运营](docs/practice/operations/README.zh-CN.md) | 什么时候显示，什么时候撤下？ | 投放规则 |
 | [数据分析与迭代](docs/practice/analytics/README.zh-CN.md) | 有多少人存好了票，下一次改哪里？ | 验证结果与下一步 |
 
+先写下你预计会发生的变化，再看[存票提醒复盘](docs/cases/ticket-saving/README.zh-CN.md)里的模拟数据。
+
 ### 设计与写作
 
 #### 从零开始
@@ -240,6 +242,7 @@
 
 - **优秀案例** · 读[37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md)，看作者如何用一个取舍讲清一个观点。
 - **改造案例** · [一步步改造购票确认页](docs/aesthetics/checkout-redesign/README.zh-CN.md)，换一个预算，试着画出选中纸质票的页面。
+- **实践复盘** · [存票提醒复盘](docs/cases/ticket-saving/README.zh-CN.md)中，更多人开始保存，为什么还要再查一步？
 
 <br clear="all">
 
@@ -262,6 +265,6 @@
 - **03 审美**
   - [色彩与风格](#色彩与风格) · [作品赏析](#作品赏析) · [设计拆解与练习](#设计拆解与练习)
 - **04 案例**
-  - [37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md) · [一步步改造购票确认页](docs/aesthetics/checkout-redesign/README.zh-CN.md)
+  - [37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md) · [一步步改造购票确认页](docs/aesthetics/checkout-redesign/README.zh-CN.md) · [存票提醒复盘](docs/cases/ticket-saving/README.zh-CN.md)
 - **05 资源与工具**
   - [插图素材库](assets/illustrations/README.md) · [创作工具](docs/resources/tools.zh-CN.md)
