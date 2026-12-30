@@ -23,8 +23,8 @@
       <a name="挖掘需求"></a>
       <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
       <strong>挖掘需求</strong>
-      <p>翻看求助记录和用户评论。用户想做成什么事？常卡在哪一步？</p>
-      <a href="docs/principles/user-tasks/README.zh-CN.md">用户任务</a> · <a href="docs/principles/audience-segmentation/README.zh-CN.md">用户分群</a> · <a href="docs/principles/pain-points/README.zh-CN.md">痛点</a> · <a href="docs/principles/unmet-needs/README.zh-CN.md">未满足的需求</a>
+      <p>用户在哪里提问？试过哪些办法？还得自己多做哪一步？</p>
+      <a href="docs/principles/need-signals/README.zh-CN.md">需求线索</a> · <a href="docs/principles/user-tasks/README.zh-CN.md">用户任务</a> · <a href="docs/principles/audience-segmentation/README.zh-CN.md">用户分群</a> · <a href="docs/principles/pain-points/README.zh-CN.md">痛点</a> · <a href="docs/principles/unmet-needs/README.zh-CN.md">未满足的需求</a>
     </td>
     <td width="600" align="left" valign="top">
       <a name="收集证据"></a>

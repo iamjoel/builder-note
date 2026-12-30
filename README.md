@@ -23,8 +23,8 @@ Understand what people need and find **a problem worth solving**.
       <a name="uncover-user-needs"></a>
       <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
       <strong>Uncover User Needs</strong>
-      <p>Look through support requests and user reviews. What are people trying to do? Where do they keep getting stuck?</p>
-      <a href="docs/principles/user-tasks/README.md">User Tasks</a> · <a href="docs/principles/audience-segmentation/README.md">Audience Segmentation</a> · <a href="docs/principles/pain-points/README.md">Pain Points</a> · <a href="docs/principles/unmet-needs/README.md">Unmet Needs</a>
+      <p>Where do people ask for help? What have they tried? What extra steps do they take?</p>
+      <a href="docs/principles/need-signals/README.md">Clues to User Needs</a> · <a href="docs/principles/user-tasks/README.md">User Tasks</a> · <a href="docs/principles/audience-segmentation/README.md">Audience Segmentation</a> · <a href="docs/principles/pain-points/README.md">Pain Points</a> · <a href="docs/principles/unmet-needs/README.md">Unmet Needs</a>
     </td>
     <td width="600" align="left" valign="top">
       <a name="gather-evidence"></a>

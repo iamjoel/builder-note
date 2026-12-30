@@ -6,7 +6,9 @@ Suppose Sunset Jazz takes place in an underground theater with poor reception at
 
 ## Who had trouble at the door?
 
-Review requests for help at the last show in the same theater. Separate “My barcode won’t load without a signal” from login problems and missing transfers. Count each person once, even if they asked for help several times.
+If you can’t access the venue’s help log, look for [Clues to User Needs](../../principles/need-signals/README.md) in guides to similar venues. Check those leads with people who have visited this theater.
+
+If you have the log, review requests for help at the last show in the same theater. Separate “My barcode won’t load without a signal” from login problems and missing transfers. Count each person once, even if they asked for help several times.
 
 What share of digital ticket holders at the door asked for help because of poor reception? Recruiting only from the help log introduces [sampling bias](../../principles/sampling-bias/README.md). Some people may have struggled without asking for help.
 
