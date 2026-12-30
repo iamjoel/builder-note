@@ -16,16 +16,7 @@ The library is closing early. Someone heading out to return a book wants to know
 
 Two words, “east entrance,” can save someone a walk around the building.
 
-## How many controls does one action need?
-
-A reader finds a book in their account and wants to keep it for another week. Suppose these three controls all perform the same renewal.
-
-- Before · “Renew” beside the title, “Extend loan” below the card, and “Keep for another week” in a menu.
-- After · One button beside the title reads “Renew for one week.”
-
-If borrowing it again requires joining a waiting list, keep that option and explain how it differs from renewal.
-
-If people still reread the shorter copy, one sentence may be doing too many jobs. Try separating the steps.
+If several buttons seem to do the same thing, use the test in [Fewer Options](../fewer-options/README.md) to compare their outcomes before merging them.
 
 ## Applications
 
