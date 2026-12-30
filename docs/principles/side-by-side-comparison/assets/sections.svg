@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Compare two seats in A and B without switching between cards</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="a" d="M-15 19 L-1 -19 Q0 -22 2 -18 L15 19 M-10 6 L10 6"/>
+      <path id="b" d="M-12 19 L-13 -19 C17 -25 19 -3 -1 -1 C21 -3 19 23 -12 19Z M-12 -1 H-1"/>
+      <g id="seat">
+        <path d="M-21 -2 Q-21 -23 -15 -24 Q0 -26 15 -24 Q21 -24 21 -2 L20 13 L-20 13Z"/>
+        <path d="M-24 -4 Q-19 -5 -16 -3 L-15 10 Q-2 9 15 10 L16 -3 Q20 -5 24 -4 L24 16 Q24 23 16 23 L-16 23 Q-24 23 -24 16Z"/>
+      </g>
+      <path id="dyen" d="M0 0 L11 13 L22 0 M2 13 H20 M2 20 H20 M11 13 V28"/>
+      <path id="d0" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+      <path id="d2" d="M1 7 C5 -5 26 1 19 12 Q15 18 1 28 L21 28"/>
+      <path id="d3" d="M1 4 C16 -5 29 11 9 14 C30 13 21 35 1 26"/>
+      <path id="d6" d="M16 1 C3 4 -5 29 10 29 C24 29 24 8 4 15"/>
+      <path id="d8" d="M11 14 C-4 10 0 0 11 0 C24 0 24 10 11 14 C-3 17 -3 29 11 29 C24 29 25 18 11 14Z"/>
+      <g id="card">
+        <path d="M-78 -113 Q-4 -116 78 -113 Q94 -113 94 -96 L94 94 Q94 113 78 113 Q0 115 -78 113 Q-94 113 -94 95 L-94 -97 Q-94 -113 -78 -113Z" fill="#fffef9"/>
+        <path d="M-81 -42 Q0 -44 81 -42" stroke="#c9bead" stroke-width="3" stroke-dasharray="6 8"/>
+        <use xlink:href="#seat" x="-33" y="0" fill="#ffd354"/>
+        <use xlink:href="#seat" x="33" y="0" fill="#ffd354"/>
+      </g>
+      <g id="section-a">
+        <use xlink:href="#card"/>
+        <use xlink:href="#a" y="-78" stroke-width="6"/>
+        <g transform="translate(0 66) scale(1.22) translate(-54 -14)" stroke-width="4.7">
+          <use xlink:href="#dyen"/>
+          <use xlink:href="#d3" x="29"/>
+          <use xlink:href="#d6" x="58"/>
+          <use xlink:href="#d0" x="87"/>
+        </g>
+      </g>
+      <g id="section-b">
+        <use xlink:href="#card"/>
+        <use xlink:href="#b" y="-78" stroke-width="6"/>
+        <g transform="translate(0 66) scale(1.22) translate(-54 -14)" stroke-width="4.7">
+          <use xlink:href="#dyen"/>
+          <use xlink:href="#d2" x="29"/>
+          <use xlink:href="#d8" x="58"/>
+          <use xlink:href="#d0" x="87"/>
+        </g>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#section-a" x="240" y="214"/>
+      <path d="M96 192 L74 214 L96 237 M384 192 L407 214 L384 237" stroke-width="8"/>
+      <circle cx="222" cy="356" r="8" fill="#25252a"/>
+      <circle cx="258" cy="356" r="8" fill="#fffef9"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#section-a" x="133" y="214"/>
+      <use xlink:href="#section-b" x="347" y="214"/>
+    </g>
+  </g>
+</svg>

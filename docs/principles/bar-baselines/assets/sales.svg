@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Bar lengths for sales of 80 and 100 tickets with baselines at 60 and 0</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="zero" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+      <path id="six" d="M16 1 C3 4 -5 29 10 29 C24 29 24 8 4 15"/>
+      <path id="eight" d="M11 14 C-4 10 0 0 11 0 C24 0 24 10 11 14 C-3 17 -3 29 11 29 C24 29 25 18 11 14Z"/>
+      <g id="eighty"><use xlink:href="#eight"/><use xlink:href="#zero" x="26"/></g>
+      <g id="hundred"><path d="M3 8 L12 1 V28 M4 28 H20"/><use xlink:href="#zero" x="26"/><use xlink:href="#zero" x="52"/></g>
+      <g id="axis">
+        <path d="M70 88 V306 H421 M70 306 V317 M330 306 V317" stroke-width="5"/>
+        <use xlink:href="#hundred" x="296" y="334"/>
+      </g>
+    </defs>
+    <g id="before">
+      <path d="M70 112 H200 V169 H70Z" fill="#ffd354"/>
+      <path d="M70 214 H330 V271 H70Z" fill="#ffd354"/>
+      <use xlink:href="#axis"/>
+      <use xlink:href="#eighty" x="220" y="126"/>
+      <use xlink:href="#hundred" x="350" y="228"/>
+      <use xlink:href="#six" transform="translate(46 334) scale(1)"/>
+      <use xlink:href="#zero" transform="translate(72 334) scale(1)"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <path d="M70 112 H278 V169 H70Z" fill="#ffd354"/>
+      <path d="M70 214 H330 V271 H70Z" fill="#ffd354"/>
+      <use xlink:href="#axis"/>
+      <use xlink:href="#eighty" x="298" y="126"/>
+      <use xlink:href="#hundred" x="350" y="228"/>
+      <use xlink:href="#zero" transform="translate(59 334) scale(1)"/>
+    </g>
+  </g>
+</svg>

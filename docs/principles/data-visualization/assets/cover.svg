@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">Two bars on the same scale, with the difference marked</title>
+  <rect width="200" height="128" rx="14" fill="#dcf3e8"/>
+  <g stroke="#25252a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path d="M36 42L138 41L138 64L36 65Z" fill="#fffaf0"/>
+    <path d="M36 77Q99 76 164 77L164 100L36 99Z" fill="#ffd354"/>
+    <path d="M35 29Q36 70 35 110M138 30L138 21L164 21V30"/>
+    <path d="M164 38V68" stroke-dasharray="2 8" stroke-width="3"/>
+  </g>
+</svg>

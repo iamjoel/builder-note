@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">The two loops of an eight and the outline of a snowman</title>
+  <rect width="200" height="128" rx="14" fill="#dceefb"/>
+  <defs>
+      <path id="eight" d="M0 -8 C-41 -12 -43 -70 -1 -70 C41 -70 43 -12 0 -8 C-52 -5 -53 65 0 66 C50 66 51 -4 0 -8Z" stroke-width="12"/>
+      <g id="snowman">
+        <path d="M-30 17 L-62 -1 M-57 2 L-57 -12 M30 17 L62 -1 M57 2 L57 -12" stroke="#874c35" stroke-width="5"/>
+        <circle cy="27" r="39" fill="#ffffff"/>
+        <circle cy="-39" r="31" fill="#ffffff"/>
+        <path d="M-12 -44 v2 M12 -44 v2 M0 15 v1 M0 32 v1 M0 49 v1" stroke-width="6"/>
+        <path d="M-2 -36 L19 -32 L-2 -28Z" fill="#ff9662" stroke-width="2.5"/>
+        <path d="M13 -9 Q12 9 23 18 L36 10 Q24 -2 28 -12Z" fill="#eb7056"/>
+        <rect x="-27" y="-17" width="55" height="13" rx="6" fill="#eb7056"/>
+      </g>
+  </defs>
+  <g fill="none" stroke="#25252a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <use xlink:href="#eight" transform="translate(49 65) scale(.65)"/>
+    <path d="M87 58 H100 M87 70 H100"/>
+    <use xlink:href="#snowman" transform="translate(146 65) scale(.72)"/>
+  </g>
+</svg>

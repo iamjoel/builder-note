@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">Checking a source with a magnifying glass</title>
+  <rect width="200" height="128" rx="14" fill="#d9f3ed"/>
+  <g stroke="#25252a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" fill="none">
+    <path d="M49 13 Q97 12 129 14 Q134 14 134 20 L133 108 Q133 114 126 114 Q84 115 48 113 Q42 113 42 107 L43 20 Q43 13 49 13Z" fill="#fffef9"/>
+    <path d="M58 31 Q80 30 96 31" stroke-width="7"/>
+    <path d="M58 47 H117 M58 62 H77 M58 77 H88 M58 92 H75" stroke-width="5" stroke="#75757e"/>
+    <path d="M136 87 L161 109 Q168 116 175 108 Q180 101 172 96 L145 77Z" fill="#ff9979"/>
+    <circle cx="119" cy="65" r="32" fill="#ffd354"/>
+    <path d="M104 65 L115 76 L135 54" stroke-width="7"/>
+  </g>
+</svg>

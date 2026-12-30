@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">A new notice on just one of two tickets</title>
+  <rect width="200" height="128" rx="14" fill="#ffecde"/>
+  <defs>
+      <g id="bell">
+        <circle cy="-27" r="7" fill="#ffd354"/>
+        <circle cy="20" r="10" fill="#ffac69"/>
+        <path d="M-29 17 Q-20 5 -20 -9 C-20 -34 19 -35 20 -8 Q20 3 29 16 Q31 21 27 21 L-26 21 Q-32 20 -29 17Z" fill="#ffd354"/>
+        <path d="M-13 -7 Q-12 -15 -6 -17" stroke="#fffef9" stroke-width="4"/>
+        <path d="M-30 -29 L-39 -38 M-36 -17 L-46 -20 M30 -29 L40 -38 M36 -17 L46 -20"/>
+      </g>
+  </defs>
+  <g fill="none" stroke="#25252a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M21 36 Q20 27 30 27 H72 Q81 27 81 36 V95 Q81 104 72 104 H30 Q21 104 21 95Z M112 36 Q112 27 121 27 H163 Q172 27 172 36 V95 Q172 104 163 104 H121 Q112 104 112 95Z" fill="#fffef9"/>
+    <path d="M34 47 H63 M34 60 H53 M125 60 H144 M34 84 H67 M125 84 H158" stroke="#87818c" stroke-width="5"/>
+    <use xlink:href="#bell" transform="translate(153 36) scale(.81)"/>
+  </g>
+</svg>

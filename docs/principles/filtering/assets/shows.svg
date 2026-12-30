@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Filter by ticket price — only the first and third shows have tickets for 180 yuan</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="price">
+        <g transform="translate(-54 -14)">
+          <path transform="translate(0)" d="M0 0 L11 13 L22 0 M2 13 H20 M2 20 H20 M11 13 V28"/>
+          <path transform="translate(58)" d="M11 14 C-4 10 0 0 11 0 C24 0 24 10 11 14 C-3 17 -3 29 11 29 C24 29 25 18 11 14Z"/>
+          <path transform="translate(87)" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+        </g>
+      </g>
+      <g id="low">
+        <use xlink:href="#price"/>
+        <path d="M-22 -6 L-13 -13 V14 M-21 14 H-5"/>
+      </g>
+      <g id="high">
+        <use xlink:href="#price"/>
+        <path d="M-24 -7 C-20 -19 1 -13 -6 -2 Q-10 4 -24 14 H-4"/>
+      </g>
+      <path id="pill" d="M-88 -29 Q-113 0 -88 29 H83 Q114 -1 83 -29Z"/>
+      <path id="filter" d="M-20 -16 H20 L6 1 V15 L-6 21 V1Z" fill="#fffef9"/>
+      <path id="line" d="M-78 0 H78" stroke="#777580" stroke-width="9"/>
+      <g id="item">
+        <path d="M-55 22 H272" stroke="#d7cfc0" stroke-width="2"/>
+        <use xlink:href="#line" x="108"/>
+      </g>
+      <path id="one" d="M-8 -6 L1 -13 V14 M-7 14 H9"/>
+      <path id="two" d="M-10 -7 C-6 -19 15 -13 8 -2 Q3 4 -10 14 H10"/>
+      <path id="three" d="M-10 -10 C5 -19 18 -3 -2 0 C19 -1 10 21 -10 12"/>
+      <path id="four" d="M5 -14 L-11 5 H10 M5 -14 V15"/>
+    </defs>
+    <g id="before">
+      <use xlink:href="#pill" transform="translate(240 105) scale(1)" fill="#fffef9"/>
+      <use xlink:href="#filter" transform="translate(238 105) scale(1)"/>
+      <use xlink:href="#item" transform="translate(96 185) scale(1)"/>
+      <use xlink:href="#one" transform="translate(79 185) scale(1.14)"/>
+      <use xlink:href="#low" transform="translate(354 185) scale(1.09)"/>
+      <use xlink:href="#item" transform="translate(96 240) scale(1)"/>
+      <use xlink:href="#two" transform="translate(79 240) scale(1.14)"/>
+      <use xlink:href="#high" transform="translate(354 240) scale(1.09)"/>
+      <use xlink:href="#item" transform="translate(96 295) scale(1)"/>
+      <use xlink:href="#three" transform="translate(79 295) scale(1.14)"/>
+      <use xlink:href="#low" transform="translate(354 295) scale(1.09)"/>
+      <use xlink:href="#item" transform="translate(96 350) scale(1)"/>
+      <use xlink:href="#four" transform="translate(79 350) scale(1.14)"/>
+      <use xlink:href="#high" transform="translate(354 350) scale(1.09)"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#pill" transform="translate(240 105) scale(1)" fill="#ffd354"/>
+      <use xlink:href="#low" transform="translate(219 104) scale(1)"/>
+      <path d="M290 94 L310 114 M290 114 L310 94" stroke-width="6"/>
+      <use xlink:href="#item" transform="translate(96 185) scale(1)"/>
+      <use xlink:href="#one" transform="translate(79 185) scale(1.14)"/>
+      <use xlink:href="#low" transform="translate(354 185) scale(1.09)"/>
+      <use xlink:href="#item" transform="translate(96 240) scale(1)"/>
+      <use xlink:href="#three" transform="translate(79 240) scale(1.14)"/>
+      <use xlink:href="#low" transform="translate(354 240) scale(1.09)"/>
+    </g>
+  </g>
+</svg>

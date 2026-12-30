@@ -17,6 +17,8 @@ Fill one segment for each saved ticket. At “3/4” you know there’s one to g
 
 ## When should you skip percentages?
 
+![Three of the four segments are filled.](./assets/cover.svg)
+
 The four files may differ in size. Three saved tickets tell you how many are left, but not how much longer the last one will take. If the total is unknown, show “Finding your tickets” until the list is ready to count.
 
 If the fourth download fails, keep the other three and [identify the ticket to retry](../error-messages/README.md).

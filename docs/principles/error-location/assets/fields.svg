@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Error location — move the same warning next to the empty email field</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="bunny">
+        <path d="M-22 -11 C-37 -49 -15 -55 -9 -17 L6 -17 C11 -54 34 -53 21 -11 C39 2 33 29 1 29 C-30 30 -41 4 -22 -11Z" fill="#fff"/>
+        <path d="M-20 -30 l3 11 M17 -30 l-3 11 M-21 11 h4 M17 11 h4" stroke="#f09880" stroke-width="5"/>
+        <path d="M-11 2 v3 M11 2 v3" stroke-width="5"/>
+        <path d="M-3 8 l6 5 M3 8 l-6 5" stroke-width="2.8"/>
+      </g>
+      <g id="warning">
+        <circle r="23" fill="#c63b36" stroke="none"/>
+        <path d="M0 -12 L0 1 M0 12 v.5" stroke="#fffef9" stroke-width="6"/>
+      </g>
+      <path id="input" d="M-123 -38 Q7 -40 123 -38 Q138 -38 138 -23 L138 24 Q138 39 122 39 L-124 38 Q-139 38 -139 23 L-138 -23 Q-138 -38 -123 -38Z" fill="#fffef9"/>
+      <g id="form">
+        <use xlink:href="#cat" transform="translate(78 170) scale(1.18)"/>
+        <use xlink:href="#bunny" transform="translate(78 310) scale(1.18)"/>
+        <use xlink:href="#input" x="286" y="166"/>
+        <path d="M171 166 H217 M280 166 H384" stroke-width="10" stroke="#747279"/>
+        <path d="M257 159 C248 149 238 164 246 171 Q258 179 258 157 Q256 178 267 171 C278 159 263 140 246 146 C222 151 225 198 264 184" stroke-width="4.5"/>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#form" transform="translate(0 0) scale(1)"/>
+      <use xlink:href="#input" transform="translate(286 303) scale(1)"/>
+      <use xlink:href="#warning" transform="translate(391 90) scale(1)"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#form" transform="translate(0 0) scale(1)"/>
+      <use xlink:href="#input" transform="translate(286 303) scale(1)" stroke="#c63b36" stroke-width="6"/>
+      <use xlink:href="#warning" transform="translate(391 303) scale(1)"/>
+    </g>
+  </g>
+</svg>

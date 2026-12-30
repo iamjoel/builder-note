@@ -1,0 +1,19 @@
+# Subheadings
+
+**Subheadings tell readers what each section covers so they can jump straight to the one they need.**
+
+Identify what makes each section distinct. Name it with words a reader would search for, then read the headings together to see if their scopes are clear.
+
+## Can I leave a suitcase at the venue?
+
+You have a train to catch after the concert. Before you arrive, you want to check whether the venue stores luggage. Both guides contain the same information. Here are their tables of contents.
+
+| Before | After |
+| --- | --- |
+| Helpful tips | Ticket pickup |
+| Entry information | Luggage storage |
+| Important notes | Arriving late |
+
+Any of the headings on the left could cover luggage. On the right, you can go straight to the second section.
+
+If people find “Luggage storage” but miss the pickup deadline inside that section, try [highlighting keywords](../keywords/README.md).

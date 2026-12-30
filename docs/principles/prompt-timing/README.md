@@ -1,0 +1,17 @@
+# Timing a Prompt
+
+**A prompt is easier to notice and less disruptive when it arrives at a moment people can act on it.**
+
+Name the action the prompt supports. Find the first point in the task when someone needs it.
+
+## When should you ask about alerts?
+
+A visitor may just be browsing weekend shows. Ticket alerts become useful when they find a show they want and it’s sold out.
+
+| Before | After |
+| --- | --- |
+| Ask “Enable ticket alerts?” on the home screen. | Ask for notification permission after the visitor selects “Tell me when tickets are available” on a sold-out show. |
+
+Try browsing without subscribing. Can you finish without having to dismiss a prompt?
+
+Disclose restrictions that affect a purchase before people decide to pay.

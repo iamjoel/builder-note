@@ -13,80 +13,99 @@ English · [简体中文](README.zh-CN.md)
 <table>
   <tr>
     <td width="50%" align="left" valign="top">
+      <a name="attract-attention"></a>
+      <img src="docs/principles/relevance/assets/cover.svg" width="104" alt=""><br>
+      <strong>Attract Attention</strong>
+      <p>Show people why this matters to them.</p>
+      <strong>General</strong> <a href="docs/principles/relevance/README.md">Relevance</a> · <a href="docs/principles/curiosity/README.md">Curiosity</a><br>
+      <strong>Visual</strong> <a href="docs/principles/scale/README.md">Scale</a> · <a href="docs/principles/visual-hierarchy/README.md">Visual Hierarchy</a><br>
+      <strong>Interaction</strong> <a href="docs/principles/prompt-timing/README.md">Timing a Prompt</a><br>
+      <strong>Writing</strong> <a href="docs/principles/headlines/README.md">Headlines</a> · <a href="docs/principles/benefits/README.md">Benefits</a>
+    </td>
+    <td width="50%" align="left" valign="top">
       <a name="easy-to-find"></a>
       <img src="docs/principles/contrast/assets/cover.svg" width="104" alt=""><br>
       <strong>Easy to Find</strong>
-      <p>Help people spot the information they need for the task at hand.</p>
-      <a href="docs/principles/information-architecture/README.md">Information Architecture</a> ·
-      <a href="docs/principles/visual-hierarchy/README.md">Visual Hierarchy</a> ·
-      <a href="docs/principles/scale/README.md">Scale</a> ·
-      <a href="docs/principles/contrast/README.md">Contrast</a> ·
-      <a href="docs/principles/balance/README.md">Balance</a>
-    </td>
-    <td width="50%" align="left" valign="top">
-      <a name="easy-to-understand"></a>
-      <img src="docs/principles/proximity/assets/cover.svg" width="104" alt=""><br>
-      <strong>Easy to Understand</strong>
-      <p>Make each detail legible and show which details belong together.</p>
-      <a href="docs/principles/proximity/README.md">Proximity</a> ·
-      <a href="docs/principles/similarity/README.md">Similarity</a> ·
-      <a href="docs/principles/alignment/README.md">Alignment</a> ·
-      <a href="docs/principles/typography/README.md">Typography</a> ·
-      <a href="docs/principles/text-contrast/README.md">Text Contrast</a> ·
-      <a href="docs/principles/non-color-cues/README.md">Non-Color Cues</a>
+      <p>Help people find what they need at a glance.</p>
+      <strong>General</strong> <a href="docs/principles/information-architecture/README.md">Information Architecture</a> · <a href="docs/principles/information-grouping/README.md">Information Grouping</a> · <a href="docs/principles/contrast/README.md">Contrast</a><br>
+      <strong>Visual</strong> <a href="docs/principles/similarity/README.md">Similarity</a> · <a href="docs/principles/alignment/README.md">Alignment</a> · <a href="docs/principles/balance/README.md">Balance</a> · <a href="docs/principles/whitespace/README.md">Whitespace</a><br>
+      <strong>Interaction</strong> <a href="docs/principles/filtering/README.md">Filtering</a><br>
+      <strong>Writing</strong> <a href="docs/principles/lead-with-the-point/README.md">Lead with the Point</a> · <a href="docs/principles/subheadings/README.md">Subheadings</a> · <a href="docs/principles/keywords/README.md">Highlighting Keywords</a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="left" valign="top">
-      <a name="easy-to-decide"></a>
-      <img src="docs/principles/information-grouping/assets/cover.svg" width="104" alt=""><br>
-      <strong>Easy to Decide</strong>
-      <p>Put the options side by side so people have less to remember and calculate.</p>
-      <a href="docs/principles/information-grouping/README.md">Information Grouping</a> ·
-      <a href="docs/principles/progressive-disclosure/README.md">Progressive Disclosure</a> ·
-      <a href="docs/principles/defaults/README.md">Sensible Defaults</a> ·
-      <a href="docs/principles/recognition-over-recall/README.md">Recognition over Recall</a>
+      <a name="easy-to-understand"></a>
+      <img src="docs/principles/proximity/assets/cover.svg" width="104" alt=""><br>
+      <strong>Easy to Understand</strong>
+      <p>Make the meaning and connections clear.</p>
+      <strong>General</strong> <a href="docs/principles/concision/README.md">Concision</a> · <a href="docs/principles/specificity/README.md">Specificity</a> · <a href="docs/principles/consistency/README.md">Consistency</a><br>
+      <strong>Visual</strong> <a href="docs/principles/proximity/README.md">Proximity</a> · <a href="docs/principles/typography/README.md">Typography</a> · <a href="docs/principles/text-contrast/README.md">Text Contrast</a> · <a href="docs/principles/non-color-cues/README.md">Non-Color Cues</a><br>
+      <strong>Interaction</strong> <a href="docs/principles/spatial-continuity/README.md">Spatial Continuity</a> · <a href="docs/principles/easing/README.md">Easing</a><br>
+      <strong>Writing</strong> <a href="docs/principles/conversational-writing/README.md">Conversational Writing</a> · <a href="docs/principles/short-sentences/README.md">Short Sentences</a> · <a href="docs/principles/analogy/README.md">Analogy</a> · <a href="docs/principles/plain-language/README.md">Plain Language</a>
     </td>
     <td width="50%" align="left" valign="top">
-      <a name="easy-to-use"></a>
-      <img src="docs/principles/consistency/assets/cover.svg" width="104" alt=""><br>
-      <strong>Easy to Use</strong>
-      <p>Make the next action easy to discover and carry out.</p>
-      <a href="docs/principles/consistency/README.md">Consistency</a> ·
-      <a href="docs/principles/composition/README.md">Composition</a> ·
-      <a href="docs/principles/affordances/README.md">Affordances</a> ·
-      <a href="docs/principles/target-size/README.md">Interaction Targets</a> ·
-      <a href="docs/principles/direct-manipulation/README.md">Direct Manipulation</a>
+      <a name="easy-to-remember"></a>
+      <img src="docs/principles/association/assets/cover.svg" width="104" alt=""><br>
+      <strong>Easy to Remember</strong>
+      <p>Help people recall key details when they need them.</p>
+      <strong>General</strong> <a href="docs/principles/repetition/README.md">Repetition</a><br>
+      <strong>Visual</strong> <a href="docs/principles/association/README.md">Association</a><br>
+      <strong>Interaction</strong> <a href="docs/principles/retrieval-practice/README.md">Retrieval Practice</a><br>
+      <strong>Writing</strong> <a href="docs/principles/storytelling/README.md">Storytelling</a> · <a href="docs/principles/rhythm/README.md">Rhythm</a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="left" valign="top">
       <a name="clear-results"></a>
-      <img src="docs/principles/progress-indicators/assets/cover.svg" width="104" alt=""><br>
-      <strong>Clear Results</strong>
-      <p>Show what changed after each action and how far the task has progressed.</p>
-      <a href="docs/principles/immediate-feedback/README.md">Immediate Feedback</a> ·
-      <a href="docs/principles/spatial-continuity/README.md">Spatial Continuity</a> ·
-      <a href="docs/principles/easing/README.md">Easing</a> ·
-      <a href="docs/principles/system-status/README.md">Visibility of System Status</a> ·
-      <a href="docs/principles/progress-indicators/README.md">Progress Indicators</a>
+      <a name="build-trust"></a>
+      <img src="docs/principles/evidence/assets/cover.svg" width="104" alt=""><br>
+      <strong>Build Trust</strong>
+      <p>Let people verify claims and check progress.</p>
+      <strong>General</strong> <a href="docs/principles/evidence/README.md">Facts and Evidence</a> · <a href="docs/principles/transparency/README.md">Transparency</a><br>
+      <strong>Visual</strong> <a href="docs/principles/bar-baselines/README.md">Zero Baselines for Bar Charts</a><br>
+      <strong>Interaction</strong> <a href="docs/principles/system-status/README.md">Visibility of System Status</a> · <a href="docs/principles/progress-indicators/README.md">Progress Indicators</a><br>
+      <strong>Writing</strong> <a href="docs/principles/data-context/README.md">Data in Context</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a name="easy-to-decide"></a>
+      <img src="docs/principles/information-grouping/assets/cover.svg" width="104" alt=""><br>
+      <strong>Easy to Decide</strong>
+      <p>Help people compare options and choose what fits.</p>
+      <strong>General</strong> <a href="docs/principles/progressive-disclosure/README.md">Progressive Disclosure</a> · <a href="docs/principles/recognition-over-recall/README.md">Recognition over Recall</a> · <a href="docs/principles/fewer-options/README.md">Fewer Options</a><br>
+      <strong>Visual</strong> <a href="docs/principles/side-by-side-comparison/README.md">Side-by-Side Comparison</a><br>
+      <strong>Interaction</strong> <a href="docs/principles/defaults/README.md">Sensible Defaults</a><br>
+      <strong>Writing</strong> <a href="docs/principles/quantification/README.md">Quantifying a Claim</a> · <a href="docs/principles/addressing-concerns/README.md">Addressing Concerns</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a name="easy-to-use"></a>
+      <a name="easy-to-act"></a>
+      <img src="docs/principles/consistency/assets/cover.svg" width="104" alt=""><br>
+      <strong>Easy to Act</strong>
+      <p>Show what to do next and whether it worked.</p>
+      <strong>General</strong> <a href="docs/principles/next-step/README.md">The Next Step</a> · <a href="docs/principles/fewer-steps/README.md">Fewer Steps</a><br>
+      <strong>Visual</strong> <a href="docs/principles/composition/README.md">Composition</a><br>
+      <strong>Interaction</strong> <a href="docs/principles/affordances/README.md">Affordances</a> · <a href="docs/principles/target-size/README.md">Interaction Targets</a> · <a href="docs/principles/direct-manipulation/README.md">Direct Manipulation</a> · <a href="docs/principles/immediate-feedback/README.md">Immediate Feedback</a><br>
+      <strong>Writing</strong> <a href="docs/principles/call-to-action/README.md">Calls to Action</a> · <a href="docs/principles/verb-first/README.md">Lead with a Verb</a> · <a href="docs/principles/instructions/README.md">Clear Instructions</a>
     </td>
     <td width="50%" align="left" valign="top">
       <a name="easy-to-correct"></a>
       <img src="docs/principles/reversible-actions/assets/cover.svg" width="104" alt=""><br>
       <strong>Easy to Correct</strong>
-      <p>Help people catch mistakes early and recover without starting over.</p>
-      <a href="docs/principles/reversible-actions/README.md">Reversible Actions</a> ·
-      <a href="docs/principles/error-prevention/README.md">Error Prevention</a> ·
-      <a href="docs/principles/input-constraints/README.md">Input Constraints</a> ·
-      <a href="docs/principles/error-messages/README.md">Error Messages</a>
+      <p>Help people catch mistakes and recover.</p>
+      <strong>General</strong> <a href="docs/principles/error-prevention/README.md">Error Prevention</a><br>
+      <strong>Visual</strong> <a href="docs/principles/error-location/README.md">Locating Errors</a><br>
+      <strong>Interaction</strong> <a href="docs/principles/reversible-actions/README.md">Reversible Actions</a> · <a href="docs/principles/input-constraints/README.md">Input Constraints</a><br>
+      <strong>Writing</strong> <a href="docs/principles/error-messages/README.md">Error Messages</a>
     </td>
   </tr>
 </table>
 
 ### Topics
 
-<table>
+<table align="left">
   <tr>
     <td align="center" valign="top">
       <a href="docs/principles/visual-design/README.md" title="Visual Design">
@@ -100,13 +119,23 @@ English · [简体中文](README.zh-CN.md)
         Layout &amp; Typography
       </a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top">
       <a href="docs/principles/color-principles/README.md" title="How to Choose a Color Palette">
         <img src="docs/principles/color-principles/assets/cover.svg" width="148" alt=""><br>
         Color
       </a>
     </td>
+    <td align="center" valign="top">
+      <a href="docs/principles/data-visualization/README.md" title="Data Visualization">
+        <img src="docs/principles/data-visualization/assets/cover.svg" width="148" alt=""><br>
+        Data Visualization
+      </a>
+    </td>
   </tr>
+</table>
+<table align="left">
   <tr>
     <td align="center" valign="top">
       <a href="docs/principles/interaction-design/README.md" title="Interaction Design">
@@ -120,14 +149,23 @@ English · [简体中文](README.zh-CN.md)
         Motion Design
       </a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top">
       <a href="docs/principles/ui-design-dimensions/README.md" title="Ten Dimensions of UI Design">
         <img src="docs/principles/ui-design-dimensions/assets/cover.svg" width="148" alt=""><br>
         UI Design
       </a>
     </td>
+    <td align="center" valign="top">
+      <a href="docs/principles/copywriting/README.md" title="Copywriting">
+        <img src="docs/principles/copywriting/assets/cover.svg" width="148" alt=""><br>
+        Copywriting
+      </a>
+    </td>
   </tr>
 </table>
+<br clear="all">
 
 ### Classic frameworks
 
@@ -182,11 +220,11 @@ The right assets and tools **cut down on repetitive work**.
 ## All notes and resources
 
 - **01 Principles**
-  - [Easy to Find](#easy-to-find) · [Easy to Understand](#easy-to-understand) · [Easy to Decide](#easy-to-decide)
-  - [Easy to Use](#easy-to-use) · [Clear Results](#clear-results) · [Easy to Correct](#easy-to-correct)
+  - [Attract Attention](#attract-attention) · [Easy to Find](#easy-to-find) · [Easy to Understand](#easy-to-understand) · [Easy to Remember](#easy-to-remember)
+  - [Build Trust](#build-trust) · [Easy to Decide](#easy-to-decide) · [Easy to Act](#easy-to-act) · [Easy to Correct](#easy-to-correct)
   - Topics
-    - [Visual Design](docs/principles/visual-design/README.md) · [Layout and Typography](docs/principles/layout-and-typography/README.md) · [How to Choose a Color Palette](docs/principles/color-principles/README.md)
-    - [Interaction Design](docs/principles/interaction-design/README.md) · [Motion](docs/principles/motion/README.md) · [Ten Dimensions of UI Design](docs/principles/ui-design-dimensions/README.md)
+    - [Visual Design](docs/principles/visual-design/README.md) · [Layout and Typography](docs/principles/layout-and-typography/README.md) · [How to Choose a Color Palette](docs/principles/color-principles/README.md) · [Data Visualization](docs/principles/data-visualization/README.md)
+    - [Interaction Design](docs/principles/interaction-design/README.md) · [Motion](docs/principles/motion/README.md) · [Ten Dimensions of UI Design](docs/principles/ui-design-dimensions/README.md) · [Copywriting](docs/principles/copywriting/README.md)
   - [Classic frameworks](#classic-frameworks)
 - **02 Aesthetics**
   - [Color and Style](#color-and-style)

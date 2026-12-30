@@ -1,0 +1,22 @@
+# Repetition
+
+**Repeating a key detail when people need it again saves them a trip back to an earlier message.**
+
+Pick one detail worth remembering. Trace the moments between first learning it and putting it to use.
+
+## Which entrance was it?
+
+The Sunset Jazz ticket says B2. You bought it last week, but only need the entrance number today. Repeat B2 in the same-day reminder and on the sign outside the venue.
+
+![On the left, only the ticket says B2. On the right, the reminder and the direction sign also show B2.](./assets/entrance.svg)
+
+## Should you repeat the whole sentence?
+
+Keep the entrance number intact and change the words around it to suit the moment.
+
+| When | General reminder | With the entrance number |
+| --- | --- | --- |
+| Leaving home | See you tonight. Bring your ticket. | Use entrance B2 tonight. Bring your ticket. |
+| At the corner | Turn right for the entrance. | Turn right for B2. |
+
+At the corner, people need directions. Reprinting the entire booking notice would make the turn harder to spot. Whether B2 always refers to the same door is a question of [consistency](../consistency/README.md).

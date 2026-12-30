@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Remember locker 8 by picturing a snowman with the same outline</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <path id="eight" d="M0 -8 C-41 -12 -43 -70 -1 -70 C41 -70 43 -12 0 -8 C-52 -5 -53 65 0 66 C50 66 51 -4 0 -8Z" stroke-width="12"/>
+      <g id="snowman">
+        <path d="M-30 17 L-62 -1 M-57 2 L-57 -12 M30 17 L62 -1 M57 2 L57 -12" stroke="#874c35" stroke-width="5"/>
+        <circle cy="27" r="39" fill="#ffffff"/>
+        <circle cy="-39" r="31" fill="#ffffff"/>
+        <path d="M-12 -44 v2 M12 -44 v2 M0 15 v1 M0 32 v1 M0 49 v1" stroke-width="6"/>
+        <path d="M-2 -36 L19 -32 L-2 -28Z" fill="#ff9662" stroke-width="2.5"/>
+        <path d="M13 -9 Q12 9 23 18 L36 10 Q24 -2 28 -12Z" fill="#eb7056"/>
+        <rect x="-27" y="-17" width="55" height="13" rx="6" fill="#eb7056"/>
+      </g>
+      <g id="door">
+        <path d="M89 85 Q237 82 392 85 Q413 85 413 104 L412 342 Q412 363 392 363 Q248 366 87 363 Q67 363 67 342 V104 Q67 86 89 85Z" fill="#cfe6f3" stroke-width="5"/>
+        <rect x="96" y="113" width="288" height="179" rx="12" fill="#fffef9"/>
+        <path d="M241 130 V276" stroke="#c9bead" stroke-dasharray="6 9" stroke-width="3"/>
+        <use xlink:href="#eight" x="169" y="204"/>
+        <circle cx="352" cy="329" r="19" fill="#fffef9"/>
+        <path d="M352 322 v13" stroke-width="7"/>
+        <path d="M107 325 L179 325 M107 339 L179 339"/>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#door"/>
+      <use xlink:href="#cat" transform="translate(311 208) scale(1.33)"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#door"/>
+      <use xlink:href="#snowman" transform="translate(312 204) scale(.97)"/>
+    </g>
+  </g>
+</svg>

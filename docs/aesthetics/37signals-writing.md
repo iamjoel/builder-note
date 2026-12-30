@@ -14,7 +14,7 @@ To make the case for building less, show what you left out of the first release.
 
 ## Lead with the conclusion
 
-Move the sentence you most want readers to remember to the top of your draft. Read it again. How much of the introduction can you cut now?
+[Move the sentence you most want readers to remember to the top of your draft](../principles/lead-with-the-point/README.md). Read it again. How much of the introduction can you cut now?
 
 ## Make the idea concrete
 
@@ -24,7 +24,7 @@ Remove the sidebar from a blog post and you can still read the article. What hap
 
 ## Talk to a friend
 
-Jason Fried opens [an essay on workplace stress](https://world.hey.com/jason/it-doesn-t-have-to-be-crazy-at-work-66b05283) with a familiar line. “It’s crazy at work.” Can you remember the last time you said that?
+Jason Fried opens [an essay on workplace stress](https://world.hey.com/jason/it-doesn-t-have-to-be-crazy-at-work-66b05283) with [a familiar line](../principles/conversational-writing/README.md). “It’s crazy at work.” Can you remember the last time you said that?
 
 ## Stop when you're done
 

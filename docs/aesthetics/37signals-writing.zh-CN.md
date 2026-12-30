@@ -14,7 +14,7 @@
 
 ## 结论优先
 
-试着把草稿里最想让人记住的那句话挪到开头。再读一遍，看看前面的铺垫还能删掉多少。
+试着把草稿里[最想让人记住的那句话挪到开头](../principles/lead-with-the-point/README.zh-CN.md)。再读一遍，看看前面的铺垫还能删掉多少。
 
 ## 用具体例子讲道理
 
@@ -24,7 +24,7 @@
 
 ## 像朋友一样说话
 
-Jason Fried [写工作压力](https://world.hey.com/jason/it-doesn-t-have-to-be-crazy-at-work-66b05283)时，从一句人人都说过的「最近忙疯了」讲起。你能想起自己上一次说这句话的情景吗？
+Jason Fried [写工作压力](https://world.hey.com/jason/it-doesn-t-have-to-be-crazy-at-work-66b05283)时，从一句[人人都说过的](../principles/conversational-writing/README.zh-CN.md)「最近忙疯了」讲起。你能想起自己上一次说这句话的情景吗？
 
 ## 说完就停
 

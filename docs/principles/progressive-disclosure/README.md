@@ -13,3 +13,15 @@ You and a friend are paying ¥360 for two tickets yourselves. Two empty fields m
 ![Both orders total ¥360 and the invoice checkbox is clear. The left already shows fields for a billing name and email. The right reveals them only on request.](./assets/invoice.svg)
 
 Check the order with the option collapsed. Any mandatory fees and the full amount due should still be visible before payment.
+
+## Does the email need the full refund policy?
+
+Keep the conditions that affect everyone’s plans in the message. Put instructions for a smaller group in a clearly named section or attachment.
+
+Suppose everyone can get a full refund by 6 pm on Friday. Only people with paper tickets need to mail them back.
+
+| Before | After |
+| --- | --- |
+| The show has moved to Sunday. See the attachment for refunds. | The show has moved to Sunday. You can get a full refund until 6 pm Friday. Have a paper ticket? See the attachment “How to mail back your ticket.” |
+
+People with digital tickets can tell how long they have without opening the attachment. Check for [fees or restrictions](../transparency/README.md) that might change their decision.

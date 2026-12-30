@@ -4,6 +4,18 @@
 
 Use the same words, colors, or icons for the same meaning. Make sure the same action produces the same result under the same conditions.
 
+## One name for one action
+
+Read the instructions in an email alongside the buttons on the page. Can people find the exact words they saw in the email?
+
+The order page has a button labeled “Request a refund.” Imagine following these instructions after a show has moved.
+
+| Before | After |
+| --- | --- |
+| In your order, choose “Cancel booking.” | In your order, choose “Request a refund.” |
+
+“Cancel booking” might sound like losing the whole order. Using the button’s own label takes the guesswork out of the next step.
+
 ## Headings at the same level
 
 Line up the headings at one level and compare their size, weight, and background. Choose one treatment for the start of each section.

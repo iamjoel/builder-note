@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Highlight just the opening time when friends are meeting at the door</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="marker" d="M6 3 L217 0 L210 51 L0 54Z" fill="#ffd354" stroke="none"/>
+      <g id="time">
+        <g transform="translate(-68.5 -14)">
+          <path transform="translate(0)" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+          <path transform="translate(29)" d="M5 29 C17 25 26 0 11 0 C-3 0 -3 22 17 14"/>
+          <path transform="translate(58)" d="M10 6 v1 M10 21 v1"/>
+          <path transform="translate(87)" d="M1 4 C16 -5 29 11 9 14 C30 13 21 35 1 26"/>
+          <path transform="translate(116)" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+        </g>
+      </g>
+      <g id="doors">
+        <g transform="translate(-68.5 -14)">
+          <path transform="translate(0)" d="M3 8 L12 1 L12 28 M4 28 H20"/>
+          <path transform="translate(29)" d="M5 29 C17 25 26 0 11 0 C-3 0 -3 22 17 14"/>
+          <path transform="translate(58)" d="M10 6 v1 M10 21 v1"/>
+          <path transform="translate(87)" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+          <path transform="translate(116)" d="M11 0 C-2 0 -3 28 10 29 C24 30 24 0 11 0Z"/>
+        </g>
+      </g>
+      <g id="entry" stroke-width="6">
+        <path d="M-33 36 V-34 Q0 -36 32 -34 V36 M-42 36 H42"/>
+        <path d="M-32 -34 L11 -20 V45 L-32 36Z" fill="#aad6c6"/>
+        <path d="M-2 11 v1" stroke-width="8"/>
+      </g>
+      <g id="notes" stroke-width="6">
+        <path d="M-17 26 V-23 L34 -34 V14 M-17 -11 L34 -22" />
+        <ellipse cx="-29" cy="26" rx="13" ry="9" transform="rotate(-20 -29 26)" fill="#25252a"/>
+        <ellipse cx="22" cy="14" rx="13" ry="9" transform="rotate(-20 22 14)" fill="#25252a"/>
+      </g>
+      <g id="card">
+        <path d="M54 82 Q230 80 427 82 Q449 82 449 103 L448 342 Q449 362 428 362 Q229 365 54 362 Q32 362 32 340 V103 Q32 82 54 82Z" fill="#fffef9"/>
+        <path d="M56 223 Q230 225 425 223" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="6 9"/>
+        <use xlink:href="#entry" x="104" y="149"/>
+        <use xlink:href="#notes" x="104" y="291"/>
+        <use xlink:href="#marker" transform="translate(161 111) scale(1.2 1.52)"/>
+      </g>
+      <g id="times" stroke-width="4.6">
+        <use xlink:href="#doors" transform="translate(291 152) scale(1.55)"/>
+        <use xlink:href="#time" transform="translate(291 292) scale(1.55)"/>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#card"/>
+      <use xlink:href="#marker" transform="translate(161 251) scale(1.2 1.52)"/>
+      <use xlink:href="#times"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#card"/>
+      <use xlink:href="#times"/>
+    </g>
+  </g>
+</svg>

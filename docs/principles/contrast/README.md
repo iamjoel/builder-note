@@ -2,7 +2,7 @@
 
 **Contrast highlights what matters and reduces the mental effort it takes to understand what you see.**
 
-Vary size, weight, color, or shape to make key information stand out from its surroundings.
+In a layout, vary size, weight, color, or shape. In writing, put the old and new situations side by side.
 
 ## Make the headline stand out
 
@@ -27,6 +27,18 @@ Cover the labels. What looks clickable? If two elements with different jobs both
 When “Sold out” and “Seats” both sit in black boxes with rounded corners, a buyer might try clicking Friday’s sold-out status. Set “Sold out” in plain text so it’s clear that only Saturday offers a choice of seats.
 
 ![On the left, both “Sold out” and “Seats” look clickable. On the right, only “Seats” keeps the black button shape.](./assets/action.svg)
+
+## Show what changed
+
+Use the same phrasing for the old and new arrangements so the difference stands out.
+
+The theater has two entrances. Regulars who usually head for the east door are most likely to go the wrong way.
+
+| Before | After |
+| --- | --- |
+| Tonight’s entrance has changed. Please use the west door. | We usually open the east door. Tonight we open the west door. |
+
+For first-time visitors, “Use the west door tonight” is enough.
 
 ## Where to use contrast
 

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206" height="140" viewBox="-3 -6 206 140" role="img" aria-labelledby="title">
+  <title id="title">A pencil underlines the headline of a short note</title>
+  <rect width="200" height="128" rx="14" fill="#ffe4ce"/>
+  <g stroke="#25252a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M38 14Q87 13 138 15L137 114Q89 116 39 113Z" fill="#fffaf0"/>
+    <path d="M55 43L111 42" stroke="#ffd354" stroke-width="13"/>
+    <path d="M55 38L110 37" stroke-width="7"/>
+    <path d="M54 64Q84 62 116 64M54 80L99 79M55 95L81 95" stroke="#878787" stroke-width="5"/>
+    <g transform="rotate(38 144 63)">
+      <path d="M133 18Q144 14 155 18L154 89L144 111L133 89Z" fill="#fffaf0"/>
+      <path d="M133 18Q144 14 155 18L154 89L133 89Z" fill="#ffd354"/>
+      <path d="M133 33L133 18Q144 14 155 18V33Z" fill="#f98271"/>
+      <path d="M141 104L144 111L147 104Z" fill="#25252a"/>
+    </g>
+  </g>
+</svg>

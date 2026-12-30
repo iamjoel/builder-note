@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Repeat B2 at the moments when visitors need to recall the entrance</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="entrance" d="M-29 20 V-20 C5 -24 6 -3 -14 -1 C8 -1 5 23 -29 20 M8 -11 C10 -24 34 -22 33 -7 Q32 0 8 20 H35" stroke-width="6"/>
+      <g id="route">
+        <path d="M128 89 Q229 87 350 89 Q365 89 365 103 V118 C350 120 350 140 365 141 V155 Q365 169 351 169 H128 Q115 169 115 155 V141 C130 140 130 120 115 118 V103 Q115 89 128 89Z" fill="#fffef9"/>
+        <path d="M277 93 V163" stroke="#a29b8e" stroke-dasharray="6 8" stroke-width="3"/>
+        <path d="M143 127 H249" stroke="#ffd354" stroke-width="37"/>
+        <path d="M165 113 V145 M185 113 V145 M215 113 V145 M237 113 V145" stroke-linecap="butt" stroke-width="8"/>
+        <path d="M155 113 V145 M175 113 V145 M196 113 V145 M204 113 V145 M225 113 V145 M247 113 V145" stroke-linecap="butt" stroke-width="3"/>
+        <use xlink:href="#entrance" transform="translate(315 129) scale(.77)"/>
+        <rect x="75" y="195" width="331" height="75" rx="30" fill="#fffef9"/>
+        <path d="M134 252 Q140 265 147 252" stroke-width="4"/>
+        <path d="M114 248 Q124 237 124 226 C124 203 157 203 157 226 Q157 238 166 247Z" fill="#ffd354"/>
+        <path d="M194 224 H253 M194 241 H236" stroke="#888282" stroke-width="7"/>
+        <path d="M111 298 L330 298 L374 332 L330 366 H111 Q103 366 103 357 V307 Q103 298 111 298Z" fill="#ffd354"/>
+        <path d="M134 333 H211 M194 317 L211 333 L194 349" stroke-width="7"/>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#route"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#route"/>
+      <use xlink:href="#entrance" transform="translate(315 232) scale(.84)"/>
+      <use xlink:href="#entrance" transform="translate(293 331) scale(.93)"/>
+    </g>
+  </g>
+</svg>
