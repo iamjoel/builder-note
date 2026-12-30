@@ -2,9 +2,9 @@
 
 # Builder Note
 
-**I write these notes** to collect practical ways to create high-quality content efficiently.
+I collect practical design and writing techniques here so I can **create better content more efficiently**.
 
-English · [简体中文](README.zh-CN.md) · [Browse all](#all-notes-and-resources)
+English · [简体中文](README.zh-CN.md)
 
 ## 01 Principles
 
