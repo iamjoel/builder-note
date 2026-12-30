@@ -28,3 +28,4 @@
 
 - 用[产品规则](../product-rules/README.zh-CN.md)核对拒绝后谁能用票，再用[频次控制](../frequency-capping/README.zh-CN.md)检查有没有多发提醒。
 - 回到[产品设计](../../practice/product-design/README.zh-CN.md#怎么测试)，请两个人分别说说产品怎样处理拒绝。
+- 读[《微信背后的产品观》](../../resources/reading/zhang-xiaolong.zh-CN.md)，比较两种转票规则对双方的影响。

@@ -29,3 +29,4 @@ Ask the creator to find her credit link on the ticket. If the platform used only
 
 - Use [User Value](../user-value/README.md) to compare following the guide with asking for directions on arrival.
 - Use [Transaction Costs](../transaction-costs/README.md) to record the time the theater, creator and platform spend agreeing on who handles updates.
+- Read Chapter 3 of [Yu Jun’s Product Methodology](../../resources/reading/yu-jun.md) and check whether the people contributing their time can set the terms of the deal.

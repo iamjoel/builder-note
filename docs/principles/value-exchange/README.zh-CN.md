@@ -29,3 +29,4 @@
 
 - 用[用户价值](../user-value/README.zh-CN.md)比较观众看指南和到场问路的差别。
 - 用[交易成本](../transaction-costs/README.zh-CN.md)记录剧场、作者和平台为确认更新责任花的时间。
+- 读[《俞军产品方法论》](../../resources/reading/yu-jun.zh-CN.md)第 3 章，检查付出时间的人能否决定合作条件。

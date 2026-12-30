@@ -328,7 +328,17 @@
 
 ## 04 资源
 
-从[精读文章](#精读文章)、[赏析](#赏析)和[案例](#案例)中学习如何取舍，用[素材](#素材)和[工具](#工具)完成自己的作品。
+从[经典书籍与课程](#经典书籍与课程)、[精读文章](#精读文章)、[赏析](#赏析)和[案例](#案例)中学习如何取舍，用[素材](#素材)和[工具](#工具)完成自己的作品。
+
+### 经典书籍与课程
+
+用一道题串起两本书和一份课程笔记。[谁需要离线验票？](docs/resources/reading/product-classics.zh-CN.md)
+
+| 导读 | 作者或主讲人 | 带着什么问题读 |
+| --- | --- | --- |
+| [《俞军产品方法论》](docs/resources/reading/yu-jun.zh-CN.md) | 俞军等 | 对谁来说，改用新办法才划算？ |
+| [《微信背后的产品观》](docs/resources/reading/zhang-xiaolong.zh-CN.md) | 张小龙 | 一条规则会怎样改变两个人的行为？ |
+| [《王慧文清华产品课》](docs/resources/reading/wang-huiwen.zh-CN.md) | 王慧文 | 规模扩大后，哪些成本会下降，哪些体验会改善？ |
 
 ### 精读文章
 
@@ -469,6 +479,7 @@
   - **原则** [明确价值](#明确价值) · [触达用户](#触达用户) · [改善转化](#改善转化) · [持续受益](#持续受益) · [持续经营](#持续经营)
   - **[实践](#增长实践)** [分发与运营](docs/practice/operations/README.zh-CN.md) · [数据分析与迭代](docs/practice/analytics/README.zh-CN.md)
 - **[04 资源](#04-资源)**
+  - **[经典书籍与课程](#经典书籍与课程)** [谁需要离线验票？](docs/resources/reading/product-classics.zh-CN.md)
   - **[精读文章](#精读文章)** [精读文章导航](docs/resources/reading/README.zh-CN.md)
   - **[赏析](#赏析)** [优秀配色赏析](docs/aesthetics/color-examples/README.zh-CN.md) · [优秀动效赏析](docs/aesthetics/motion-examples/README.zh-CN.md)
   - **[案例](#案例)** [37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md) · [一步步改造购票确认页](docs/aesthetics/checkout-redesign/README.zh-CN.md) · [存票提醒复盘](docs/cases/ticket-saving/README.zh-CN.md)

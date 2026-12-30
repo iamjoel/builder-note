@@ -37,3 +37,4 @@ Before expanding promotion, follow another group facing the same choice for the 
 
 - Return to [Analysis and Iteration](../../practice/analytics/README.md#will-people-save-a-ticket-for-their-next-show) to record the first save, later choice and scan at the door separately.
 - Use [Cohort Analysis](../cohort-analysis/README.md) to align follow-up periods. Use [Alternatives](../alternatives/README.md) to verify that the attachment actually worked.
+- Read the product strategy section in [Wang Huiwen’s Tsinghua Product Course](../../resources/reading/wang-huiwen.md) and identify who will face the same problem again.

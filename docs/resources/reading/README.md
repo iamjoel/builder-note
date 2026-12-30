@@ -6,6 +6,8 @@
 
 Choose a topic for a reading guide and exercise, or select a publisher to open the source. Articles are in English unless marked otherwise.
 
+**Classic Books and Courses** [Who Needs Offline Ticket Checks?](product-classics.md) · [Yu Jun’s Product Methodology](yu-jun.md) · [The Product Thinking Behind WeChat](zhang-xiaolong.md) · [Wang Huiwen’s Tsinghua Product Course](wang-huiwen.md)
+
 ## Research
 
 [Uncover User Needs](#uncover-user-needs) · [Gather Evidence](#gather-evidence) · [Analyze User Needs](#analyze-user-needs) · [Test a Hypothesis](#test-a-hypothesis) · [Research Practice](#research-practice)

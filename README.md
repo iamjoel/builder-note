@@ -334,7 +334,17 @@ Predict what will change, then compare your prediction with the simulated result
 
 ## 04 Resources
 
-Explore [reading guides](#further-reading), [galleries](#galleries), and [cases](#cases) to see how creators make decisions. Use the [assets](#assets) and [tools](#tools) in your own work.
+Explore [books and courses](#classic-books-and-courses), [reading guides](#further-reading), [galleries](#galleries), and [cases](#cases) to see how creators make decisions. Use the [assets](#assets) and [tools](#tools) in your own work.
+
+### Classic Books and Courses
+
+Read two Chinese books and a set of lecture notes through one exercise. [Who Needs Offline Ticket Checks?](docs/resources/reading/product-classics.md)
+
+| Guide | Author or lecturer | Question to explore |
+| --- | --- | --- |
+| [Yu Jun’s Product Methodology](docs/resources/reading/yu-jun.md) | Yu Jun and coauthors | Who gains enough to switch? |
+| [The Product Thinking Behind WeChat](docs/resources/reading/zhang-xiaolong.md) | Zhang Xiaolong | How does one rule change what two people do? |
+| [Wang Huiwen’s Tsinghua Product Course](docs/resources/reading/wang-huiwen.md) | Wang Huiwen | What gets cheaper or better as the service grows? |
 
 ### Further Reading
 
@@ -475,6 +485,7 @@ Start with [Reading Guide · Clues to User Needs](docs/resources/reading/need-si
   - **Principles** [Define the Benefit](#define-the-benefit) · [Reach the Audience](#reach-the-audience) · [Improve Conversion](#improve-conversion) · [Check Lasting Value](#check-lasting-value) · [Sustain the Business](#sustain-the-business)
   - **[Practice](#growth-practice)** [Distribution and Operations](docs/practice/operations/README.md) · [Analysis and Iteration](docs/practice/analytics/README.md)
 - **[04 Resources](#04-resources)**
+  - **[Classic Books and Courses](#classic-books-and-courses)** [Who Needs Offline Ticket Checks?](docs/resources/reading/product-classics.md)
   - **[Further Reading](#further-reading)** [Reading Guide Index](docs/resources/reading/README.md)
   - **[Galleries](#galleries)** [Color Palettes in Practice](docs/aesthetics/color-examples/README.md) · [Motion Design in Practice](docs/aesthetics/motion-examples/README.md)
   - **[Cases](#cases)** [How 37signals Writes](docs/aesthetics/37signals-writing.md) · [Redesigning a Ticket Checkout](docs/aesthetics/checkout-redesign/README.md) · [Reviewing a Ticket Reminder](docs/cases/ticket-saving/README.md)
