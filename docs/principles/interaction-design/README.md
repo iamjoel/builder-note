@@ -52,6 +52,8 @@ Run through a test order. Select A1 and A2, leave and return to check the hold. 
 
 ## Related content
 
+To transfer A2 to a friend, check what both people see in the [Product Design](../../practice/product-design/README.md#draft-transfer-flow) draft.
+
 Use [Task Observation](../task-observation/README.md) to record pauses on a first attempt and [Motion](../motion/README.md) to investigate repeated taps.
 
 [Reading Guide · Interaction Design](../../resources/reading/interaction-design.md) Can you refund one ticket and verify the other stays valid?

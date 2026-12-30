@@ -152,13 +152,22 @@ Turn ideas into work people can **understand and use with ease**.
 
 <table width="100%">
   <tr>
-    <td width="600" align="left" valign="top">
+    <td colspan="2" align="left" valign="top">
       <img src="docs/practice/planning/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/practice/planning/README.md">Content Planning</a></strong>
       <p>Who needs a reminder, and why put it in the ticket wallet?</p>
-      <a href="docs/practice/planning/README.md#content-brief">Content brief</a> · <a href="docs/practice/planning/README.md#why-start-with-the-wallet">Choose a placement</a>
+      <a href="docs/practice/planning/README.md#content-brief">Content brief</a> · <a href="docs/practice/planning/README.md#why-test-a-short-reminder-first">Decide what to test</a> · <a href="docs/practice/planning/README.md#why-start-with-the-wallet">Choose a placement</a>
     </td>
-    <td width="600" align="left" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/progress-indicators/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/practice/product-design/README.md">Product Design</a></strong>
+      <p>When two friends arrive separately, who can use A2 after the invitation goes out?</p>
+      <a href="docs/principles/usage-scenarios/README.md">Usage Scenarios</a> · <a href="docs/principles/feature-prioritization/README.md">Feature Prioritization</a> · <a href="docs/principles/product-rules/README.md">Product Rules</a><br>
+      <a href="docs/principles/mental-models/README.md">Mental Models</a> · <a href="docs/principles/product-personality/README.md">Product Personality</a>
+    </td>
+    <td width="50%" align="left" valign="top">
       <img src="docs/cases/ticket-saving/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/practice/creation/README.md">Content Creation</a></strong>
       <p>What belongs beside the ticket? What can wait?</p>
@@ -172,6 +181,20 @@ Turn ideas into work people can **understand and use with ease**.
       <strong><a href="docs/principles/visual-design/README.md">Visual Design</a></strong>
       <p>What draws the eye as someone moves from poster to order?</p>
       <a href="docs/principles/visual-design/README.md#1-keep-a-recognizable-detail-from-the-poster">Pick a concert</a> · <a href="docs/principles/visual-design/README.md#3-pick-seats-and-check-the-price">Check the total</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/interaction-design/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/interaction-design/README.md">Interaction Design</a></strong>
+      <p>Choose two seats, then try to return just one ticket.</p>
+      <a href="docs/principles/interaction-design/README.md#3-review-and-change-the-selection">Review seats</a> · <a href="docs/principles/interaction-design/README.md#5-list-affected-seats-before-a-refund">Refunds</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/copywriting/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/copywriting/README.md">Copywriting</a></strong>
+      <p>The show has moved. What should each ticket holder do?</p>
+      <a href="docs/principles/copywriting/README.md#1-announce-the-change-in-the-subject-line">Subject line</a> · <a href="docs/principles/copywriting/README.md#2-organize-the-body-around-readers-choices">Separate the options</a>
     </td>
     <td width="50%" align="left" valign="top">
       <img src="docs/principles/layout-and-typography/assets/cover.svg" width="104" alt=""><br>
@@ -200,20 +223,6 @@ Turn ideas into work people can **understand and use with ease**.
       <strong><a href="docs/principles/data-visualization/README.md">Data Visualization</a></strong>
       <p>Does selling more tickets mean Saturday was more popular?</p>
       <a href="docs/principles/data-visualization/README.md#1-state-the-sales-difference-in-the-headline">Write a headline</a> · <a href="docs/principles/data-visualization/README.md#2-draw-both-bars-on-the-same-scale">Check proportions</a>
-    </td>
-    <td width="50%" align="left" valign="top">
-      <img src="docs/principles/copywriting/assets/cover.svg" width="104" alt=""><br>
-      <strong><a href="docs/principles/copywriting/README.md">Copywriting</a></strong>
-      <p>The show has moved. What should each ticket holder do?</p>
-      <a href="docs/principles/copywriting/README.md#1-announce-the-change-in-the-subject-line">Subject line</a> · <a href="docs/principles/copywriting/README.md#2-organize-the-body-around-readers-choices">Separate the options</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="left" valign="top">
-      <img src="docs/principles/interaction-design/assets/cover.svg" width="104" alt=""><br>
-      <strong><a href="docs/principles/interaction-design/README.md">Interaction Design</a></strong>
-      <p>Choose two seats, then try to return just one ticket.</p>
-      <a href="docs/principles/interaction-design/README.md#3-review-and-change-the-selection">Review seats</a> · <a href="docs/principles/interaction-design/README.md#5-list-affected-seats-before-a-refund">Refunds</a>
     </td>
     <td width="50%" align="left" valign="top">
       <img src="docs/principles/motion/assets/cover.svg" width="104" alt=""><br>
@@ -460,7 +469,7 @@ Start with [Reading Guide · Clues to User Needs](docs/resources/reading/need-si
   - **[Practice](#research-practice)** [Market Research](docs/practice/research/README.md)
 - **[02 Creation](#02-creation)**
   - **Principles** [Attract Attention](#attract-attention) · [Easy to Find](#easy-to-find) · [Easy to Understand](#easy-to-understand) · [Easy to Act](#easy-to-act)
-  - **[Practice](#creation-practice)** [Content Planning](docs/practice/planning/README.md) · [Content Creation](docs/practice/creation/README.md) · [Design and writing](#design-and-writing) · [Getting started](#getting-started) · [Design reviews](#design-reviews)
+  - **[Practice](#creation-practice)** [Content Planning](docs/practice/planning/README.md) · [Product Design](docs/practice/product-design/README.md) · [Content Creation](docs/practice/creation/README.md) · [Design and writing](#design-and-writing) · [Getting started](#getting-started) · [Design reviews](#design-reviews)
   - **[Exercises](#exercises)** Ticket checkout · Coastal lighthouse · Send button
 - **[03 Growth](#03-growth)**
   - **Principles** [Define the Benefit](#define-the-benefit) · [Reach the Audience](#reach-the-audience) · [Improve Conversion](#improve-conversion) · [Check Lasting Value](#check-lasting-value) · [Sustain the Business](#sustain-the-business)

@@ -22,6 +22,8 @@ If both can already enter independently, drop the claim that they can’t. If th
 
 ## Related content
 
+If separate pickup is unavailable, follow [Product Design](../../practice/product-design/README.md) to transfer A2 to a friend and try entering separately.
+
 Use [User Tasks](../user-tasks/README.md) to describe the outcome. In [Market Research](../../practice/research/README.md), check [Alternatives](../alternatives/README.md) to find out who still can’t achieve it.
 
 [Reading Guide · Unmet Needs](../../resources/reading/unmet-needs.md) What would forwarding a ticket let someone do?

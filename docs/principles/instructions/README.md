@@ -12,7 +12,7 @@ A friend can find her order but has never used the app. “Distribute tickets”
 
 | Before | After |
 | --- | --- |
-| Open the order to distribute tickets. | Open “My tickets,” select A2, and tap “Forward.” Choose a recipient and tap “Send.” Look for “Sent” beside A2. |
+| Open the order to distribute tickets. | Open “My tickets,” select A2, and tap “Forward.” Choose a recipient and tap “Send.” “Sent” beside A2 means the invitation went out. The ticket moves once your friend accepts. |
 
 ## How to check
 

@@ -146,13 +146,22 @@
 
 <table width="100%">
   <tr>
-    <td width="600" align="left" valign="top">
+    <td colspan="2" align="left" valign="top">
       <img src="docs/practice/planning/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/practice/planning/README.zh-CN.md">内容策划</a></strong>
       <p>谁需要存票提醒？为什么把它放在票夹里？</p>
-      <a href="docs/practice/planning/README.zh-CN.md#选题简报">选题简报</a> · <a href="docs/practice/planning/README.zh-CN.md#为什么先选票夹">选择展示位置</a>
+      <a href="docs/practice/planning/README.zh-CN.md#选题简报">选题简报</a> · <a href="docs/practice/planning/README.zh-CN.md#为什么值得先试一句提醒">判断是否值得做</a> · <a href="docs/practice/planning/README.zh-CN.md#为什么先选票夹">选择展示位置</a>
     </td>
-    <td width="600" align="left" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/progress-indicators/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/practice/product-design/README.zh-CN.md">产品设计</a></strong>
+      <p>朋友分开到场，转票邀请发出后，谁能用 A2 入场？</p>
+      <a href="docs/principles/usage-scenarios/README.zh-CN.md">使用场景</a> · <a href="docs/principles/feature-prioritization/README.zh-CN.md">功能取舍</a> · <a href="docs/principles/product-rules/README.zh-CN.md">产品规则</a><br>
+      <a href="docs/principles/mental-models/README.zh-CN.md">用户心智模型</a> · <a href="docs/principles/product-personality/README.zh-CN.md">产品气质</a>
+    </td>
+    <td width="50%" align="left" valign="top">
       <img src="docs/cases/ticket-saving/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/practice/creation/README.zh-CN.md">内容创作</a></strong>
       <p>票旁写哪一句，哪些说明可以展开？</p>
@@ -166,6 +175,20 @@
       <strong><a href="docs/principles/visual-design/README.zh-CN.md">视觉设计</a></strong>
       <p>从海报到订单，读者每一步先看哪里？</p>
       <a href="docs/principles/visual-design/README.zh-CN.md#1-保留海报上容易辨认的图案">选演出</a> · <a href="docs/principles/visual-design/README.zh-CN.md#3-挑座位核对总价">核对总价</a>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/interaction-design/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/interaction-design/README.zh-CN.md">交互设计</a></strong>
+      <p>试着选两张票，再单独退掉其中一张。</p>
+      <a href="docs/principles/interaction-design/README.zh-CN.md#3-核对和改选">核对和改选</a> · <a href="docs/principles/interaction-design/README.zh-CN.md#5-退票前列出受影响的座位">退票</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <img src="docs/principles/copywriting/assets/cover.svg" width="104" alt=""><br>
+      <strong><a href="docs/principles/copywriting/README.zh-CN.md">文案写作</a></strong>
+      <p>演出临时改期，能来和不能来的人分别要做什么？</p>
+      <a href="docs/principles/copywriting/README.zh-CN.md#1-在标题里交代变化">邮件标题</a> · <a href="docs/principles/copywriting/README.zh-CN.md#2-按读者的选择分开写正文">分情况说明</a>
     </td>
     <td width="50%" align="left" valign="top">
       <img src="docs/principles/layout-and-typography/assets/cover.svg" width="104" alt=""><br>
@@ -194,20 +217,6 @@
       <strong><a href="docs/principles/data-visualization/README.zh-CN.md">数据可视化</a></strong>
       <p>周六多卖了票，能说周六更受欢迎吗？</p>
       <a href="docs/principles/data-visualization/README.zh-CN.md#1-把销量差写进图表标题">写图表标题</a> · <a href="docs/principles/data-visualization/README.zh-CN.md#2-用相同的刻度画两根横柱">核对比例</a>
-    </td>
-    <td width="50%" align="left" valign="top">
-      <img src="docs/principles/copywriting/assets/cover.svg" width="104" alt=""><br>
-      <strong><a href="docs/principles/copywriting/README.zh-CN.md">文案写作</a></strong>
-      <p>演出临时改期，能来和不能来的人分别要做什么？</p>
-      <a href="docs/principles/copywriting/README.zh-CN.md#1-在标题里交代变化">邮件标题</a> · <a href="docs/principles/copywriting/README.zh-CN.md#2-按读者的选择分开写正文">分情况说明</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="left" valign="top">
-      <img src="docs/principles/interaction-design/assets/cover.svg" width="104" alt=""><br>
-      <strong><a href="docs/principles/interaction-design/README.zh-CN.md">交互设计</a></strong>
-      <p>试着选两张票，再单独退掉其中一张。</p>
-      <a href="docs/principles/interaction-design/README.zh-CN.md#3-核对和改选">核对和改选</a> · <a href="docs/principles/interaction-design/README.zh-CN.md#5-退票前列出受影响的座位">退票</a>
     </td>
     <td width="50%" align="left" valign="top">
       <img src="docs/principles/motion/assets/cover.svg" width="104" alt=""><br>
@@ -454,7 +463,7 @@
   - **[实践](#调研实践)** [市场调研](docs/practice/research/README.zh-CN.md)
 - **[02 创作](#02-创作)**
   - **原则** [吸引注意](#吸引注意) · [易于查找](#易于查找) · [易于理解](#易于理解) · [易于行动](#易于行动)
-  - **[实践](#创作实践)** [内容策划](docs/practice/planning/README.zh-CN.md) · [内容创作](docs/practice/creation/README.zh-CN.md) · [设计与写作](#设计与写作) · [从零开始](#从零开始) · [设计检查](#设计检查)
+  - **[实践](#创作实践)** [内容策划](docs/practice/planning/README.zh-CN.md) · [产品设计](docs/practice/product-design/README.zh-CN.md) · [内容创作](docs/practice/creation/README.zh-CN.md) · [设计与写作](#设计与写作) · [从零开始](#从零开始) · [设计检查](#设计检查)
   - **[练习](#练习)** 购票确认页 · 海边灯塔 · 发送按钮
 - **[03 增长](#03-增长)**
   - **原则** [明确价值](#明确价值) · [触达用户](#触达用户) · [改善转化](#改善转化) · [持续受益](#持续受益) · [持续经营](#持续经营)

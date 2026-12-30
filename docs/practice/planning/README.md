@@ -11,10 +11,18 @@ Suppose [Market Research](../research/README.md) found that some people assumed 
 | Topic | How do I save my ticket before heading to the underground theater? |
 | Audience | People who first open the wallet at least 24 hours before the show and already have a digital ticket for it. Include only those who haven’t saved it offline. Assume one ticket per person for this show. |
 | Reader’s question | My ticket is already in the wallet. Why save it again? |
+| [Alternatives](../../principles/alternatives/README.md) | Load the barcode online at the door. Some guests already have a downloaded email attachment the venue accepts. |
+| [User Value](../../principles/user-value/README.md) | Saving in advance can spare someone a trip upstairs for a signal. For guests with a usable attachment, it may just add a step. |
 | Channel and format | Place a short reminder beside the ticket. Let people expand the instructions to check the result. Leave email out of this test. |
 | [Value proposition](../../principles/value-proposition/README.md) | The underground theater has poor reception. Save in advance to show the barcode without a signal. |
 | Action | Tap “Save to phone” and check that the ticket says “Saved.” |
 | Before publishing | [Check the offline promise](../../principles/benefits/README.md#how-to-check) with a test ticket. Hold the guide if only the seat number loads. |
+
+## Why test a short reminder first?
+
+Suppose guests can save the ticket and open the barcode offline after a single prompt. The feature already works for them. A short reminder lets us check whether a few words clear up the misunderstanding. The wallet can’t tell who has an attachment, so keep the existing controls available and let people skip the reminder. Include attachment users in the test. Do they think they must save a second copy?
+
+If a guest wants to send a ticket to a friend arriving later but both barcodes are on one phone, use [Product Design](../product-design/README.md) to explore separate entry.
 
 For [Content Creation](../creation/README.md), include views of the ticket before and after saving. Have the writer try the copy beside the actual ticket. Can people tell where to tap and when they can put their phones away?
 
