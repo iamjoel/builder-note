@@ -2,7 +2,7 @@
 
 # Builder Note
 
-I collect practical ways to discover what people need, create and distribute content, and **find out whether it helps**.
+**How to start with user needs, create great content, and sustain growth.**
 
 English · [简体中文](README.zh-CN.md)
 
