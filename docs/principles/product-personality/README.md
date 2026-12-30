@@ -29,3 +29,5 @@ If Mia worries that opening the link will notify the sender each time, check whe
 - Check who can use the ticket after a refusal in [Product Rules](../product-rules/README.md). Use [Frequency Capping](../frequency-capping/README.md) to check for unwanted reminders.
 - Return to [Product Design](../../practice/product-design/README.md#how-will-you-test-it) and ask each person how the product handles a refusal.
 - Read [The Product Thinking Behind WeChat](../../resources/reading/zhang-xiaolong.md) to consider how a transfer rule affects both friends.
+
+[Reading Guide · Product Personality](../../resources/reading/product-personality.md) How should the wallet speak when Mia is stuck at the gate?

@@ -29,3 +29,5 @@ If individual transfers take too long, reconsider batch transfer. Test whether t
 
 - Use [Alternatives](../alternatives/README.md) to check what people can still do without each feature.
 - Set the scope in [Product Design](../../practice/product-design/README.md#what-should-the-prototype-support), then use [Recognition over Recall](../recognition-over-recall/README.md) to check how people recognize recipients.
+
+[Reading Guide · Feature Prioritization](../../resources/reading/feature-prioritization.md) If an invitation fails, can you defer automatic retries?

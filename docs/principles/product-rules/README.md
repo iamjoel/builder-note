@@ -35,3 +35,5 @@ If both barcodes work, check how quickly the scanner learns of the transfer. Sus
 
 - Use [Mental Models](../mental-models/README.md) to check whether both people know when the old barcode stops working.
 - Return to [Product Design](../../practice/product-design/README.md#how-will-you-test-it) to test withdrawal and acceptance in both orders.
+
+[Reading Guide · Product Rules](../../resources/reading/product-rules.md) Which status tells the sender it’s too late to cancel?

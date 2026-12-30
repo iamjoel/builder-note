@@ -29,3 +29,5 @@
 
 - 用[任务观察](../task-observation/README.zh-CN.md)分开记录自发行动和提示后的表现。
 - 用[产品规则](../product-rules/README.zh-CN.md)核对实际结果，再到[产品设计](../../practice/product-design/README.zh-CN.md#怎么测试)安排双人测试。
+
+[精读 · 用户心智模型](../../resources/reading/mental-models.zh-CN.md) 退回上一页，已经发出的邀请也会撤回吗？

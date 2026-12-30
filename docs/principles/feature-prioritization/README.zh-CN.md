@@ -29,3 +29,5 @@
 
 - 用[替代方案](../alternatives/README.zh-CN.md)核对拿掉功能后用户还能怎么做。
 - 回到[产品设计](../../practice/product-design/README.zh-CN.md#原型要支持什么)写下这版的范围，再用[识别优于回忆](../recognition-over-recall/README.zh-CN.md)检查收件人能否辨认。
+
+[精读 · 功能取舍](../../resources/reading/feature-prioritization.zh-CN.md) 邀请没发出去，自动重试能推迟到下一版吗？

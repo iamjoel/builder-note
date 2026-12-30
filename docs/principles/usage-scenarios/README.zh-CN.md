@@ -33,3 +33,5 @@
 
 - 用[未满足的需求](../unmet-needs/README.zh-CN.md)核对朋友能否凭证件独自取票。
 - 回到[产品设计](../../practice/product-design/README.zh-CN.md#原型要支持什么)，选出原型要演练的到场安排。
+
+[精读 · 使用场景](../../resources/reading/usage-scenarios.zh-CN.md) 不提转票按钮，能说清 Mia 到场时的处境吗？

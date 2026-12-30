@@ -35,3 +35,5 @@
 
 - 用[用户心智模型](../mental-models/README.zh-CN.md)检查双方是否知道哪一步会让原票码失效。
 - 回到[产品设计](../../practice/product-design/README.zh-CN.md#怎么测试)，把撤回和接收的两种顺序都放进测试。
+
+[精读 · 产品规则](../../resources/reading/product-rules.zh-CN.md) 看到哪个状态，发送人就不能再撤回了？

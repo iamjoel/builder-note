@@ -70,7 +70,7 @@
 
 ## 创作
 
-[吸引注意](#吸引注意) · [易于查找](#易于查找) · [易于理解](#易于理解) · [易于行动](#易于行动) · [创作实践](#创作实践)
+[吸引注意](#吸引注意) · [易于查找](#易于查找) · [易于理解](#易于理解) · [易于行动](#易于行动) · [产品设计](#产品设计) · [创作实践](#创作实践)
 
 ### 吸引注意
 
@@ -164,6 +164,16 @@
 | [动词优先](verb-first.zh-CN.md) | 只看菜单项开头，能选对转发操作吗？ | [GOV.UK Design System](https://design-system.service.gov.uk/components/button/) |
 | [明确指令](instructions.zh-CN.md) | 第一次转票，怎么确认已经发出？ | [Google](https://developers.google.com/style/procedures) |
 | [错误提示](error-messages.zh-CN.md) | 邮箱只填了一半，提示能帮人接着补全吗？ | [GOV.UK Design System](https://design-system.service.gov.uk/components/error-message/) |
+
+### 产品设计
+
+| 精读主题 | 带着什么问题读 | 原文 |
+| --- | --- | --- |
+| [使用场景](usage-scenarios.zh-CN.md) | 不提转票按钮，能说清 Mia 到场时的处境吗？ | [Nielsen Norman Group](https://www.nngroup.com/articles/scenario-mapping-personas/) |
+| [功能取舍](feature-prioritization.zh-CN.md) | 邀请没发出去，自动重试能推迟到下一版吗？ | [Basecamp](https://basecamp.com/shapeup/3.5-chapter-14) |
+| [产品规则](product-rules.zh-CN.md) | 看到哪个状态，发送人就不能再撤回了？ | [Ticketmaster](https://help.ticketmaster.com/hc/en-us/articles/9786975926673-How-does-Ticket-Transfer-work) |
+| [用户心智模型](mental-models.zh-CN.md) | 退回上一页，已经发出的邀请也会撤回吗？ | [Nielsen Norman Group](https://www.nngroup.com/articles/mental-models/) |
+| [产品气质](product-personality.zh-CN.md) | Mia 在入口遇到麻烦时，票夹该用什么语气？ | [Atlassian](https://atlassian.design/foundations/content/voice-tone/) |
 
 ### 创作实践
 

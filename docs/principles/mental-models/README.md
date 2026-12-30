@@ -29,3 +29,5 @@ If someone thinks opening the link is enough to get in, ask which clue led them 
 
 - Use [Task Observation](../task-observation/README.md) to separate independent actions from anything people do after a hint.
 - Check the actual outcome against [Product Rules](../product-rules/README.md), then plan a two-person test in [Product Design](../../practice/product-design/README.md#how-will-you-test-it).
+
+[Reading Guide · Mental Models](../../resources/reading/mental-models.md) Will going back a screen undo an invitation?

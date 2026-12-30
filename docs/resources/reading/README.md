@@ -70,7 +70,7 @@ Choose a topic for a reading guide and exercise, or select a publisher to open t
 
 ## Creation
 
-[Attract Attention](#attract-attention) · [Easy to Find](#easy-to-find) · [Easy to Understand](#easy-to-understand) · [Easy to Act](#easy-to-act) · [Creation Practice](#creation-practice)
+[Attract Attention](#attract-attention) · [Easy to Find](#easy-to-find) · [Easy to Understand](#easy-to-understand) · [Easy to Act](#easy-to-act) · [Product Design](#product-design) · [Creation Practice](#creation-practice)
 
 ### Attract Attention
 
@@ -164,6 +164,16 @@ Choose a topic for a reading guide and exercise, or select a publisher to open t
 | [Lead with a Verb](verb-first.md) | Can readers spot Forward from the first word alone? | [GOV.UK Design System](https://design-system.service.gov.uk/components/button/) |
 | [Clear Instructions](instructions.md) | How can first-time users tell the ticket was sent? | [Google](https://developers.google.com/style/procedures) |
 | [Error Messages](error-messages.md) | Can someone finish a partial email address using the error message? | [GOV.UK Design System](https://design-system.service.gov.uk/components/error-message/) |
+
+### Product Design
+
+| Reading guide | Question to explore | Source |
+| --- | --- | --- |
+| [Usage Scenarios](usage-scenarios.md) | Can you describe Mia’s arrival without assuming she needs a transfer button? | [Nielsen Norman Group](https://www.nngroup.com/articles/scenario-mapping-personas/) |
+| [Feature Prioritization](feature-prioritization.md) | If an invitation fails, can you defer automatic retries? | [Basecamp](https://basecamp.com/shapeup/3.5-chapter-14) |
+| [Product Rules](product-rules.md) | Which status tells the sender it’s too late to cancel? | [Ticketmaster](https://help.ticketmaster.com/hc/en-us/articles/9786975926673-How-does-Ticket-Transfer-work) |
+| [Mental Models](mental-models.md) | Will going back a screen undo an invitation? | [Nielsen Norman Group](https://www.nngroup.com/articles/mental-models/) |
+| [Product Personality](product-personality.md) | How should the wallet speak when Mia is stuck at the gate? | [Atlassian](https://atlassian.design/foundations/content/voice-tone/) |
 
 ### Creation Practice
 

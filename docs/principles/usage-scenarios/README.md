@@ -33,3 +33,5 @@ As long as you enter separately, she needs to show A2 herself. If you enter toge
 
 - Use [Unmet Needs](../unmet-needs/README.md) to check whether Mia can collect a ticket on her own with ID.
 - Return to [Product Design](../../practice/product-design/README.md#what-should-the-prototype-support) to choose which arrival plans to rehearse.
+
+[Reading Guide · Usage Scenarios](../../resources/reading/usage-scenarios.md) Can you describe Mia’s arrival without assuming she needs a transfer button?
