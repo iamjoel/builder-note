@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="24" viewBox="0 0 76 24">
+  <title>Writing</title>
+  <style>
+    text { fill: #1f2328; font: 600 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif }
+    @media (prefers-color-scheme: dark) { text { fill: #e6edf3 } }
+  </style>
+  <text x="0" y="18">Writing</text>
+</svg>
