@@ -10,6 +10,10 @@ English · [简体中文](README.zh-CN.md)
 
 ## 01 Principles
 
+[Cognition and Communication](#cognition-and-communication) · [Research and Judgment](#research-and-judgment) · [Value and Growth](#value-and-growth)
+
+### Cognition and Communication
+
 **Help people do what they came to do with as little mental effort as possible.**
 
 <!-- The first row gives both columns room to grow in Markdown renderers that size tables to their content. The remaining rows keep the split at 50%. -->
@@ -85,6 +89,14 @@ English · [简体中文](README.zh-CN.md)
     </td>
   </tr>
 </table>
+
+### Research and Judgment
+
+Who shares the same problem? Use [Audience Segmentation](docs/principles/audience-segmentation/README.md) to distinguish people who need help from those who have finished the task.
+
+### Value and Growth
+
+If more people open a reminder, has it helped? [Meaningful Outcomes](docs/principles/meaningful-outcomes/README.md) separates reading the instructions, saving a ticket, and getting through the door.
 
 <a name="02-design-and-writing-in-practice"></a>
 
@@ -226,6 +238,7 @@ Which colors and motifs connect a ticket to its concert poster?
 ## All notes and resources
 
 - **01 Principles**
+  - [Cognition and Communication](#cognition-and-communication) · [Research and Judgment](#research-and-judgment) · [Value and Growth](#value-and-growth)
   - [Attract Attention](#attract-attention) · [Easy to Find](#easy-to-find)
   - [Easy to Understand](#easy-to-understand) · [Easy to Decide](#easy-to-decide)
   - [Build Trust](#build-trust) · [Easy to Correct](#easy-to-correct)
