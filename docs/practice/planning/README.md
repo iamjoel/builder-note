@@ -1,0 +1,31 @@
+# Content Planning
+
+**A useful content brief names the reader, the moment they need help, and the result that will show whether the content helped.**
+
+Suppose [Market Research](../research/README.md) found that some people assumed their Sunset Jazz ticket was saved as soon as it appeared in the wallet. Reception is poor at the underground theater. By the time they discover the barcode won’t load, it may be too late to download it.
+
+## Content brief
+
+| Decision | Choice for this guide |
+| --- | --- |
+| Topic | How do I save my ticket before heading to the underground theater? |
+| Audience | People who first open the wallet at least 24 hours before the show and already have a digital ticket for it. Include only those who haven’t saved it offline. Assume one ticket per person for this show. |
+| Reader’s question | My ticket is already in the wallet. Why save it again? |
+| Channel and format | Place a short reminder beside the ticket. Let people expand the instructions to check the result. Leave email out of this test. |
+| Key point | The underground theater has poor reception. Save in advance to show the barcode without a signal. |
+| Action | Tap “Save to phone” and check that the ticket says “Saved.” |
+| Before publishing | [Check the offline promise](../../principles/benefits/README.md#can-you-keep-the-promise) with a test ticket. Hold the guide if only the seat number loads. |
+
+For Content Creation, include views of the ticket before and after saving. Have the writer try the copy beside the actual ticket. Can people tell where to tap and when they can put their phones away?
+
+## Why start with the wallet?
+
+A confirmation email can reach people earlier, but they still have to find the ticket in the app. Use [Audience Segmentation](../../principles/audience-segmentation/README.md) to choose the channel. This test is for people who already see their ticket and may think it’s ready. For people who never open the wallet before leaving, try an earlier reminder in a separate test.
+
+Ask Distribution and Operations to keep the existing wallet for one group. Both groups can tap “Save to phone.” Only one sees the guide.
+
+## How will you decide whether to keep the guide?
+
+Use [Meaningful Outcomes](../../principles/meaningful-outcomes/README.md) to choose the primary measure. Compare the 24-hour save rate across groups. If only taps increase, check for failed downloads.
+
+During Analysis and Iteration, check for delays at the door too. If people see “Saved” but can’t open the barcode at the door, investigate before expanding the test, even if the save rate rises.

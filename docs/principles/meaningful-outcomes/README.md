@@ -17,7 +17,7 @@ Assume each person holds one ticket for this show. Follow one person through the
 | The device confirms the barcode opens offline and the wallet says “Saved” | Entry will go smoothly | The save succeeded. Check entry separately. |
 | Their ticket passes the check at the door | They used the offline ticket | The ticket passed. They may have opened it online. |
 
-For the audience defined in Content Planning, check how many people saved their tickets within 24 hours. People who saved on their own without expanding the instructions count too.
+For the audience defined in [Content Planning](../../practice/planning/README.md), check how many people saved their tickets within 24 hours. People who saved on their own without expanding the instructions count too.
 
 ## What should you check after a save?
 

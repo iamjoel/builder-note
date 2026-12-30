@@ -107,6 +107,7 @@ Reception drops at the underground theater. Some people discover at the door tha
 | Stage | Decision | Output |
 | --- | --- | --- |
 | [Market Research](docs/practice/research/README.md) | Did people think the ticket was saved, or did the app fail? | A finding to test |
+| [Content Planning](docs/practice/planning/README.md) | Who needs the reminder? What counts as success? | A brief |
 
 ### Design and writing
 
@@ -249,7 +250,7 @@ Which colors and motifs connect a ticket to its concert poster?
   - [Easy to Understand](#easy-to-understand) · [Easy to Decide](#easy-to-decide)
   - [Build Trust](#build-trust) · [Easy to Correct](#easy-to-correct)
 - **02 Practice**
-  - [Market Research](docs/practice/research/README.md)
+  - [Market Research](docs/practice/research/README.md) · [Content Planning](docs/practice/planning/README.md)
   - [Getting started](#getting-started) · [Browse by topic](#browse-by-topic) · [Design reviews](#design-reviews)
 - **03 Aesthetics**
   - [Color and Style](#color-and-style) · [Examples in Practice](#examples-in-practice) · [Design exercises](#design-exercises)

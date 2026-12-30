@@ -34,6 +34,6 @@ If they stop when the ticket appears, ask what they expect to see without a sign
 
 ## What goes into the research summary?
 
-Separate what you saw from what you recommend and what remains uncertain. If the first pattern holds, this is a useful starting point for Content Planning.
+Separate what you saw from what you recommend and what remains uncertain. If the first pattern holds, this is a useful starting point for [Content Planning](../planning/README.md).
 
 > Some people put their phones away as soon as they saw their seat number. They expected to be able to show the barcode at the door. Try a short reminder beside the ticket. The interviews uncovered a misunderstanding. We still need to test whether the reminder helps more people save before they leave.

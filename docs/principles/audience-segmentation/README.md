@@ -20,7 +20,7 @@ Check the show first. Someone with only a Friday ticket falls outside Saturdayâ€
 
 ## When do you check?
 
-Someone meets the criteria in the Content Planning brief when they first open the wallet. They save the ticket ten minutes later and reopen the wallet several times that evening. Should you take them off the list?
+Someone meets the criteria in the [Content Planning](../../practice/planning/README.md) brief when they first open the wallet. They save the ticket ten minutes later and reopen the wallet several times that evening. Should you take them off the list?
 
 | Decision | Reuse one list | Choose when to check |
 | --- | --- | --- |
