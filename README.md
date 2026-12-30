@@ -18,8 +18,8 @@ Understand what people need and find **a problem worth solving**.
       <a name="uncover-user-needs"></a>
       <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
       <strong>Uncover User Needs</strong>
-      <p>Find a sizable niche audience with purchasing power and focus on essential needs, especially recurring ones.</p>
-      <a href="docs/principles/finding-users/README.md">Finding Users</a> · <a href="docs/principles/audience-segmentation/README.md">Audience Segmentation</a> · <a href="docs/principles/market-size/README.md">Market Size</a> · <a href="docs/principles/purchasing-power/README.md">Purchasing Power</a> · <a href="docs/principles/essential-needs/README.md">Essential Needs</a> · <a href="docs/principles/need-frequency/README.md">Need Frequency</a>
+      <p>Who needs a better solution and would pay for it? When the stakes are similar, prioritize the more frequent need.</p>
+      <a href="docs/principles/finding-users/README.md">Finding Users</a> · <a href="docs/principles/audience-segmentation/README.md">Audience Segmentation</a> · <a href="docs/principles/market-size/README.md">Market Size</a> · <a href="docs/principles/purchasing-power/README.md">Purchasing Power</a> · <a href="docs/principles/willingness-to-pay/README.md">Willingness to Pay</a> · <a href="docs/principles/essential-needs/README.md">Essential Needs</a> · <a href="docs/principles/need-frequency/README.md">Need Frequency</a>
     </td>
     <td width="600" align="left" valign="top">
       <a name="gather-evidence"></a>
@@ -35,14 +35,23 @@ Understand what people need and find **a problem worth solving**.
       <img src="docs/principles/cross-checking/assets/cover.svg" width="104" alt=""><br>
       <strong>Analyze User Needs</strong>
       <p>Why do people struggle? Where do current options fall short?</p>
-      <a href="docs/principles/user-tasks/README.md">User Tasks</a> · <a href="docs/principles/pain-points/README.md">Pain Points</a> · <a href="docs/principles/unmet-needs/README.md">Unmet Needs</a> · <a href="docs/principles/alternatives/README.md">Alternatives</a> · <a href="docs/principles/competitive-analysis/README.md">Competitive Analysis</a> · <a href="docs/principles/cross-checking/README.md">Cross-Checking Sources</a>
+      <a href="docs/principles/user-tasks/README.md">User Tasks</a> · <a href="docs/principles/user-motivation/README.md">User Motivation</a> · <a href="docs/principles/pain-points/README.md">Pain Points</a> · <a href="docs/principles/unmet-needs/README.md">Unmet Needs</a> · <a href="docs/principles/alternatives/README.md">Alternatives</a> · <a href="docs/principles/competitive-analysis/README.md">Competitive Analysis</a> · <a href="docs/principles/user-value/README.md">User Value</a> · <a href="docs/principles/cross-checking/README.md">Cross-Checking Sources</a>
     </td>
     <td width="50%" align="left" valign="top">
+      <a name="assess-market-opportunities"></a>
+      <img src="docs/practice/analytics/assets/cover.svg" width="104" alt=""><br>
+      <strong>Assess Market Opportunities</strong>
+      <p>Who serves this market today? What makes this a good time to enter?</p>
+      <a href="docs/principles/market-growth/README.md">Market Growth</a> · <a href="docs/principles/market-concentration/README.md">Market Concentration</a> · <a href="docs/principles/differentiation/README.md">Differentiation</a> · <a href="docs/principles/market-entry-timing/README.md">Market Entry Timing</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="left" valign="top">
       <a name="test-a-hypothesis"></a>
       <img src="docs/principles/testable-hypotheses/assets/cover.svg" width="104" alt=""><br>
       <strong>Test a Hypothesis</strong>
       <p>Is the need real and worth addressing? What would change your mind?</p>
-      <a href="docs/principles/testable-hypotheses/README.md">Testable Hypotheses</a> · <a href="docs/principles/counterexamples/README.md">Counterexamples</a> · <a href="docs/principles/alternative-explanations/README.md">Alternative Explanations</a> · <a href="docs/principles/control-groups/README.md">Control Groups</a> · <a href="docs/principles/decision-thresholds/README.md">Decision Thresholds</a>
+      <a href="docs/principles/testable-hypotheses/README.md">Testable Hypotheses</a> · <a href="docs/principles/counterexamples/README.md">Counterexamples</a> · <a href="docs/principles/alternative-explanations/README.md">Alternative Explanations</a> · <a href="docs/principles/control-groups/README.md">Control Groups</a> · <a href="docs/principles/decision-thresholds/README.md">Decision Thresholds</a> · <a href="docs/principles/opportunity-cost/README.md">Opportunity Cost</a>
     </td>
   </tr>
 </table>
@@ -59,7 +68,7 @@ Understand what people need and find **a problem worth solving**.
     <td width="1072" align="left" valign="top">
       <strong><a href="docs/practice/research/README.md">Market Research</a></strong>
       <p>Did people think the ticket was saved, or did the app fail?</p>
-      <a href="docs/practice/research/README.md#who-had-trouble-at-the-door">Check support requests</a> · <a href="docs/practice/research/README.md#what-else-could-they-do">Compare alternatives</a> · <a href="docs/practice/research/README.md#what-goes-into-the-research-summary">A finding to test</a>
+      <a href="docs/practice/research/README.md#who-had-trouble-at-the-door">Check support requests</a> · <a href="docs/practice/research/README.md#what-else-could-they-do">Compare alternatives</a> · <a href="docs/practice/research/README.md#what-goes-into-the-research-summary">A finding to test</a> · <a href="docs/practice/research/README.md#should-you-launch-the-paid-service-now">Assess a paid service</a>
     </td>
   </tr>
 </table>
@@ -280,6 +289,15 @@ Help **more people** discover your work, use it, and **keep benefiting from it**
       <a href="docs/principles/repeat-use/README.md">Opportunities for Repeat Use</a> · <a href="docs/principles/retention/README.md">Retention Rate</a> · <a href="docs/principles/cohort-analysis/README.md">Cohort Analysis</a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="left" valign="top">
+      <a name="sustain-the-business"></a>
+      <img src="docs/principles/data-visualization/assets/cover.svg" width="104" alt=""><br>
+      <strong>Sustain the Business</strong>
+      <p>How many paying customers cover costs?</p>
+      <a href="docs/principles/unit-economics/README.md">Unit Economics</a>
+    </td>
+  </tr>
 </table>
 
 <a name="growth-practice"></a>
@@ -438,14 +456,14 @@ Start with [Reading Guide · Clues to User Needs](docs/resources/reading/need-si
 ## All notes and resources
 
 - **[01 Research](#01-research)**
-  - **Principles** [Uncover User Needs](#uncover-user-needs) · [Gather Evidence](#gather-evidence) · [Analyze User Needs](#analyze-user-needs) · [Test a Hypothesis](#test-a-hypothesis)
+  - **Principles** [Uncover User Needs](#uncover-user-needs) · [Gather Evidence](#gather-evidence) · [Analyze User Needs](#analyze-user-needs) · [Assess Market Opportunities](#assess-market-opportunities) · [Test a Hypothesis](#test-a-hypothesis)
   - **[Practice](#research-practice)** [Market Research](docs/practice/research/README.md)
 - **[02 Creation](#02-creation)**
   - **Principles** [Attract Attention](#attract-attention) · [Easy to Find](#easy-to-find) · [Easy to Understand](#easy-to-understand) · [Easy to Act](#easy-to-act)
   - **[Practice](#creation-practice)** [Content Planning](docs/practice/planning/README.md) · [Content Creation](docs/practice/creation/README.md) · [Design and writing](#design-and-writing) · [Getting started](#getting-started) · [Design reviews](#design-reviews)
   - **[Exercises](#exercises)** Ticket checkout · Coastal lighthouse · Send button
 - **[03 Growth](#03-growth)**
-  - **Principles** [Define the Benefit](#define-the-benefit) · [Reach the Audience](#reach-the-audience) · [Improve Conversion](#improve-conversion) · [Check Lasting Value](#check-lasting-value)
+  - **Principles** [Define the Benefit](#define-the-benefit) · [Reach the Audience](#reach-the-audience) · [Improve Conversion](#improve-conversion) · [Check Lasting Value](#check-lasting-value) · [Sustain the Business](#sustain-the-business)
   - **[Practice](#growth-practice)** [Distribution and Operations](docs/practice/operations/README.md) · [Analysis and Iteration](docs/practice/analytics/README.md)
 - **[04 Resources](#04-resources)**
   - **[Further Reading](#further-reading)** [Reading Guide Index](docs/resources/reading/README.md)

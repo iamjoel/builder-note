@@ -18,8 +18,8 @@
       <a name="挖掘需求"></a>
       <img src="docs/principles/user-tasks/assets/cover.svg" width="104" alt=""><br>
       <strong>挖掘需求</strong>
-      <p>找到有一定规模和购买力的细分人群，优先解决他们的刚需，高频更好。</p>
-      <a href="docs/principles/finding-users/README.zh-CN.md">寻找用户</a> · <a href="docs/principles/audience-segmentation/README.zh-CN.md">用户分群</a> · <a href="docs/principles/market-size/README.zh-CN.md">市场规模</a> · <a href="docs/principles/purchasing-power/README.zh-CN.md">购买力</a> · <a href="docs/principles/essential-needs/README.zh-CN.md">刚需</a> · <a href="docs/principles/need-frequency/README.zh-CN.md">需求频率</a>
+      <p>谁有非解决不可的问题，又愿意付钱？后果相近时，优先解决更常遇到的问题。</p>
+      <a href="docs/principles/finding-users/README.zh-CN.md">寻找用户</a> · <a href="docs/principles/audience-segmentation/README.zh-CN.md">用户分群</a> · <a href="docs/principles/market-size/README.zh-CN.md">市场规模</a> · <a href="docs/principles/purchasing-power/README.zh-CN.md">购买力</a> · <a href="docs/principles/willingness-to-pay/README.zh-CN.md">支付意愿</a> · <a href="docs/principles/essential-needs/README.zh-CN.md">刚需</a> · <a href="docs/principles/need-frequency/README.zh-CN.md">需求频率</a>
     </td>
     <td width="600" align="left" valign="top">
       <a name="收集证据"></a>
@@ -35,14 +35,23 @@
       <img src="docs/principles/cross-checking/assets/cover.svg" width="104" alt=""><br>
       <strong>分析需求</strong>
       <p>用户为什么会遇到困难？现有办法还差在哪里？</p>
-      <a href="docs/principles/user-tasks/README.zh-CN.md">用户任务</a> · <a href="docs/principles/pain-points/README.zh-CN.md">痛点</a> · <a href="docs/principles/unmet-needs/README.zh-CN.md">未满足的需求</a> · <a href="docs/principles/alternatives/README.zh-CN.md">替代方案</a> · <a href="docs/principles/competitive-analysis/README.zh-CN.md">竞品分析</a> · <a href="docs/principles/cross-checking/README.zh-CN.md">交叉验证</a>
+      <a href="docs/principles/user-tasks/README.zh-CN.md">用户任务</a> · <a href="docs/principles/user-motivation/README.zh-CN.md">用户动机</a> · <a href="docs/principles/pain-points/README.zh-CN.md">痛点</a> · <a href="docs/principles/unmet-needs/README.zh-CN.md">未满足的需求</a> · <a href="docs/principles/alternatives/README.zh-CN.md">替代方案</a> · <a href="docs/principles/competitive-analysis/README.zh-CN.md">竞品分析</a> · <a href="docs/principles/user-value/README.zh-CN.md">用户价值</a> · <a href="docs/principles/cross-checking/README.zh-CN.md">交叉验证</a>
     </td>
     <td width="50%" align="left" valign="top">
+      <a name="判断市场机会"></a>
+      <img src="docs/practice/analytics/assets/cover.svg" width="104" alt=""><br>
+      <strong>判断市场机会</strong>
+      <p>谁已经在服务这些人？现在进入市场，有什么机会？</p>
+      <a href="docs/principles/market-growth/README.zh-CN.md">市场增长</a> · <a href="docs/principles/market-concentration/README.zh-CN.md">市场集中度</a> · <a href="docs/principles/differentiation/README.zh-CN.md">差异化</a> · <a href="docs/principles/market-entry-timing/README.zh-CN.md">入场时机</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="left" valign="top">
       <a name="验证判断"></a>
       <img src="docs/principles/testable-hypotheses/assets/cover.svg" width="104" alt=""><br>
       <strong>验证判断</strong>
       <p>这个需求确实存在吗？值得投入吗？什么结果会让你改变判断？</p>
-      <a href="docs/principles/testable-hypotheses/README.zh-CN.md">可检验的假设</a> · <a href="docs/principles/counterexamples/README.zh-CN.md">反例</a> · <a href="docs/principles/alternative-explanations/README.zh-CN.md">其他解释</a> · <a href="docs/principles/control-groups/README.zh-CN.md">对照组</a> · <a href="docs/principles/decision-thresholds/README.zh-CN.md">决策门槛</a>
+      <a href="docs/principles/testable-hypotheses/README.zh-CN.md">可检验的假设</a> · <a href="docs/principles/counterexamples/README.zh-CN.md">反例</a> · <a href="docs/principles/alternative-explanations/README.zh-CN.md">其他解释</a> · <a href="docs/principles/control-groups/README.zh-CN.md">对照组</a> · <a href="docs/principles/decision-thresholds/README.zh-CN.md">决策门槛</a> · <a href="docs/principles/opportunity-cost/README.zh-CN.md">机会成本</a>
     </td>
   </tr>
 </table>
@@ -59,7 +68,7 @@
     <td width="1072" align="left" valign="top">
       <strong><a href="docs/practice/research/README.zh-CN.md">市场调研</a></strong>
       <p>观众以为票已经存好，还是应用出了问题？</p>
-      <a href="docs/practice/research/README.zh-CN.md#谁在门口遇到了麻烦">核对求助记录</a> · <a href="docs/practice/research/README.zh-CN.md#观众还有什么办法">比较现有办法</a> · <a href="docs/practice/research/README.zh-CN.md#给策划留下什么">需求判断</a>
+      <a href="docs/practice/research/README.zh-CN.md#谁在门口遇到了麻烦">核对求助记录</a> · <a href="docs/practice/research/README.zh-CN.md#观众还有什么办法">比较现有办法</a> · <a href="docs/practice/research/README.zh-CN.md#给策划留下什么">需求判断</a> · <a href="docs/practice/research/README.zh-CN.md#现在值得推出收费服务吗">评估收费服务</a>
     </td>
   </tr>
 </table>
@@ -274,6 +283,15 @@
       <a href="docs/principles/repeat-use/README.zh-CN.md">复用场景</a> · <a href="docs/principles/retention/README.zh-CN.md">留存率</a> · <a href="docs/principles/cohort-analysis/README.zh-CN.md">同期群分析</a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="left" valign="top">
+      <a name="持续经营"></a>
+      <img src="docs/principles/data-visualization/assets/cover.svg" width="104" alt=""><br>
+      <strong>持续经营</strong>
+      <p>多少人付费才能收支平衡？</p>
+      <a href="docs/principles/unit-economics/README.zh-CN.md">单位经济模型</a>
+    </td>
+  </tr>
 </table>
 
 <a name="增长实践"></a>
@@ -432,14 +450,14 @@
 ## 全部内容
 
 - **[01 调研](#01-调研)**
-  - **原则** [挖掘需求](#挖掘需求) · [收集证据](#收集证据) · [分析需求](#分析需求) · [验证判断](#验证判断)
+  - **原则** [挖掘需求](#挖掘需求) · [收集证据](#收集证据) · [分析需求](#分析需求) · [判断市场机会](#判断市场机会) · [验证判断](#验证判断)
   - **[实践](#调研实践)** [市场调研](docs/practice/research/README.zh-CN.md)
 - **[02 创作](#02-创作)**
   - **原则** [吸引注意](#吸引注意) · [易于查找](#易于查找) · [易于理解](#易于理解) · [易于行动](#易于行动)
   - **[实践](#创作实践)** [内容策划](docs/practice/planning/README.zh-CN.md) · [内容创作](docs/practice/creation/README.zh-CN.md) · [设计与写作](#设计与写作) · [从零开始](#从零开始) · [设计检查](#设计检查)
   - **[练习](#练习)** 购票确认页 · 海边灯塔 · 发送按钮
 - **[03 增长](#03-增长)**
-  - **原则** [明确价值](#明确价值) · [触达用户](#触达用户) · [改善转化](#改善转化) · [持续受益](#持续受益)
+  - **原则** [明确价值](#明确价值) · [触达用户](#触达用户) · [改善转化](#改善转化) · [持续受益](#持续受益) · [持续经营](#持续经营)
   - **[实践](#增长实践)** [分发与运营](docs/practice/operations/README.zh-CN.md) · [数据分析与迭代](docs/practice/analytics/README.zh-CN.md)
 - **[04 资源](#04-资源)**
   - **[精读文章](#精读文章)** [精读文章导航](docs/resources/reading/README.zh-CN.md)

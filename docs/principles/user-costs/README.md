@@ -6,7 +6,7 @@
 
 ### 1. Separate setup costs from recurring costs
 
-Follow the task from preparation to completion. Record time spent, details to remember, and what happens if something fails. Separate one-time costs from recurring ones.
+Ask, “Which steps could you skip if you did this again tomorrow?” Count installation, migration and learning required to adopt the new method as switching costs. Count preparation, waiting and checks that happen each time as recurring costs.
 
 Suppose a venue accepts both downloaded email attachments and offline tickets in its app. These simulated times describe one person using each method.
 
@@ -19,10 +19,13 @@ For one visit, the attachment takes 30 seconds and the app takes 130. If the app
 
 ## How to check
 
-Check the totals at six and seven uses. At seven, the attachment takes 210 seconds in all and the app takes 190. If every visit requires a login, add that time back for each visit.
+At seven visits, the attachment takes 210 seconds in all and the app takes 190. Does the app still save time if signing in again takes 20 seconds on each return visit?
+
+The initial 120 seconds already includes the first sign-in. Add 6 × 20 = 120 seconds for the next six, bringing the app total to 310 seconds. Each method now takes 30 seconds per visit, so the app never recovers the extra setup time.
 
 ## Related content
 
-This comparison covers lookup alone. Frequent sign-ins or attachments that still need downloading change the calculation. During [Content Planning](../../practice/planning/README.md), find out what readers have already done before recommending a method.
+- During [Content Planning](../../practice/planning/README.md), check whether readers have downloaded the attachment or installed the app before recommending a method.
+- Return to [User Value](../user-value/README.md) to compare time saved and switching costs over the same period.
 
 [Reading Guide · Costs to the User](../../resources/reading/user-costs.md) What does the task cost beyond extra taps?

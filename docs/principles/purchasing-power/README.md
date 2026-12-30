@@ -22,7 +22,7 @@ Here are simulated budget checks for the current month at the 16 theaters from [
 | Under ¥300 | 4 |
 | Unverified | 2 |
 
-Ten theaters can afford the service. If you need eight paying customers to launch, you’d have to win 8 ÷ 10 = 80% of those ten. Give them a concrete offer to find out who will sign.
+Ten theaters can afford the service. If eight paying customers cover monthly costs, 8 ÷ 10 = 80% of those ten would have to pay full price. Test [Willingness to Pay](../willingness-to-pay/README.md) with one concrete offer. The budget establishes affordability. Check signed orders and actual payments separately.
 
 ## How to check
 
