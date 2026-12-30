@@ -2,7 +2,7 @@
 
 **A good palette sets the mood, draws attention to what matters, and helps people tell things apart.**
 
-For Sunset Jazz, the colors have three jobs. The poster should evoke dusk, the tickets should make it easy to pick the right show, and the map should help someone find a seat next to a friend.
+Follow the Sunset Jazz palette from the poster to the tickets, seating map, and order screen. What job does color do in each place?
 
 ## Does the poster feel like dusk?
 
@@ -21,6 +21,10 @@ For Sunset Jazz, the colors have three jobs. The poster should evoke dusk, the t
 Your friend is in section A. Why do the blue seats lead you to section B? Check [color consistency between the map and its legend](../consistency/README.md#map-and-legend).
 
 Switch the map to grayscale. Can you still [find section A](../non-color-cues/README.md#label-seating-sections) and [tell which seats are available](../non-color-cues/README.md#mark-seat-states-with-symbols)?
+
+## Can you tell the ticket is ready?
+
+On the order screen, can you see the check against its green background? Compare the [shades for the fill, border, and symbol](../ui-palette/README.md#shades-by-role).
 
 ## Does the palette work?
 

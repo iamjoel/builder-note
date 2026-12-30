@@ -53,6 +53,7 @@
 | 视觉 | [文字对比度](../text-contrast/README.zh-CN.md) | 保留票面金黄底色，把白色日期改成炭黑色。 |
 | 视觉 | [视觉层级](../visual-hierarchy/README.zh-CN.md) | 确认订单时，「付款」用实心按钮，「改座」保留描边。 |
 | 视觉 | [间距与字号体系](../size-scales/README.zh-CN.md) | 日期用 24 px，时间用 16 px，让人先看到日期。 |
+| 视觉 | [界面色阶](../ui-palette/README.zh-CN.md) | 用浅绿底衬出深绿色的出票勾号。 |
 | 视觉 | [空间层次](../depth/README.zh-CN.md) | 调暗座位图，让退票确认框的边界清晰可见。 |
 | 交互 | [即时反馈](../immediate-feedback/README.zh-CN.md) | 点选 A2 时，立刻给座位加上勾号。 |
 | 文字 | [关键词突出](../keywords/README.zh-CN.md) | 只突出入场时间，让开演时间保持原来的字重。 |

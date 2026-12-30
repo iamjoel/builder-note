@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">Use light, medium and dark greens for the background, border and check on a ticket confirmation</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="swatch" d="M-40 -29 Q0 -31 41 -29 Q48 -29 48 -21 L49 20 Q49 29 41 29 Q3 30 -39 29 Q-48 29 -48 21 L-49 -20 Q-49 -29 -40 -29Z" stroke-width="3.5"/>
+      <path id="badge" d="M-35 -45 Q0 -46 35 -45 Q46 -45 46 -34 L45 35 Q45 45 34 45 Q0 46 -35 45 Q-46 45 -46 35 L-46 -34 Q-46 -45 -35 -45Z" stroke-width="5" stroke="#26956F"/>
+      <path id="check" d="M-25 1 L-8 18 Q10 -4 25 -20" stroke-width="12"/>
+      <g id="ticket">
+        <path d="M64 188 Q227 185 416 188 Q434 188 434 205 L434 254 C410 255 410 288 434 289 L434 336 Q434 354 416 354 Q232 356 65 354 Q46 354 46 336 L46 289 C70 288 70 255 46 254 L46 206 Q46 188 64 188Z" fill="#fffef9"/>
+        <path d="M262 200 L263 341" stroke="#c9bead" stroke-dasharray="6 9" stroke-width="3"/>
+        <g transform="translate(95 222) scale(1.5)" stroke-width="4.5">
+          <path d="M0 28 L10 1 L21 28 M5 18 L17 18 M32 8 L41 1 L41 28 M33 28 H49"/>
+        </g>
+        <g stroke-linecap="butt">
+          <path d="M96 285 V319 M111 285 V319 M136 285 V319 M149 285 V319 M163 285 V319 M186 285 V319 M210 285 V319" stroke-width="7"/>
+          <path d="M103 285 V319 M119 285 V319 M125 285 V319 M141 285 V319 M156 285 V319 M172 285 V319 M179 285 V319 M195 285 V319 M202 285 V319 M218 285 V319" stroke-width="3"/>
+        </g>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#swatch" x="118" y="121" fill="#56B18E"/>
+      <use xlink:href="#swatch" x="240" y="121" fill="#26956F"/>
+      <use xlink:href="#swatch" x="362" y="121" fill="#238265"/>
+      <use xlink:href="#ticket"/>
+      <use xlink:href="#badge" x="344" y="271" fill="#56B18E"/>
+      <use xlink:href="#check" x="344" y="271" stroke="#238265"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#swatch" x="118" y="121" fill="#D8F5E7"/>
+      <use xlink:href="#swatch" x="240" y="121" fill="#26956F"/>
+      <use xlink:href="#swatch" x="362" y="121" fill="#10553E"/>
+      <use xlink:href="#ticket"/>
+      <use xlink:href="#badge" x="344" y="271" fill="#D8F5E7"/>
+      <use xlink:href="#check" x="344" y="271" stroke="#10553E"/>
+    </g>
+  </g>
+</svg>
