@@ -272,7 +272,7 @@ Help **more people** discover your work, use it, and **keep benefiting from it**
       <img src="docs/principles/meaningful-outcomes/assets/cover.svg" width="104" alt=""><br>
       <strong>Define the Benefit</strong>
       <p>What would people gain by switching?</p>
-      <a href="docs/principles/value-proposition/README.md">Value Proposition</a> · <a href="docs/principles/user-costs/README.md">Costs to the User</a> · <a href="docs/principles/meaningful-outcomes/README.md">Meaningful Outcomes</a>
+      <a href="docs/principles/value-proposition/README.md">Value Proposition</a> · <a href="docs/principles/user-costs/README.md">Costs to the User</a> · <a href="docs/principles/transaction-costs/README.md">Transaction Costs</a> · <a href="docs/principles/value-exchange/README.md">Value Exchange</a> · <a href="docs/principles/meaningful-outcomes/README.md">Meaningful Outcomes</a>
     </td>
     <td width="600" align="left" valign="top">
       <a name="reach-the-audience"></a>
@@ -295,7 +295,7 @@ Help **more people** discover your work, use it, and **keep benefiting from it**
       <img src="docs/principles/retention/assets/cover.svg" width="104" alt=""><br>
       <strong>Check Lasting Value</strong>
       <p>Who returns when the same need arises again?</p>
-      <a href="docs/principles/repeat-use/README.md">Opportunities for Repeat Use</a> · <a href="docs/principles/retention/README.md">Retention Rate</a> · <a href="docs/principles/cohort-analysis/README.md">Cohort Analysis</a>
+      <a href="docs/principles/repeat-use/README.md">Opportunities for Repeat Use</a> · <a href="docs/principles/retention/README.md">Retention Rate</a> · <a href="docs/principles/cohort-analysis/README.md">Cohort Analysis</a> · <a href="docs/principles/product-market-fit/README.md">Product-Market Fit</a>
     </td>
   </tr>
   <tr>
@@ -303,8 +303,8 @@ Help **more people** discover your work, use it, and **keep benefiting from it**
       <a name="sustain-the-business"></a>
       <img src="docs/principles/data-visualization/assets/cover.svg" width="104" alt=""><br>
       <strong>Sustain the Business</strong>
-      <p>How many paying customers cover costs?</p>
-      <a href="docs/principles/unit-economics/README.md">Unit Economics</a>
+      <p>How many paying customers cover costs? What changes for them when another customer joins?</p>
+      <a href="docs/principles/unit-economics/README.md">Unit Economics</a> · <a href="docs/principles/economies-of-scale/README.md">Economies of Scale</a> · <a href="docs/principles/network-effects/README.md">Network Effects</a>
     </td>
   </tr>
 </table>

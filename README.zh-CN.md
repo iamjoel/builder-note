@@ -266,7 +266,7 @@
       <img src="docs/principles/meaningful-outcomes/assets/cover.svg" width="104" alt=""><br>
       <strong>明确价值</strong>
       <p>换一种做法，读者能多解决什么问题？</p>
-      <a href="docs/principles/value-proposition/README.zh-CN.md">价值主张</a> · <a href="docs/principles/user-costs/README.zh-CN.md">使用成本</a> · <a href="docs/principles/meaningful-outcomes/README.zh-CN.md">有效行动</a>
+      <a href="docs/principles/value-proposition/README.zh-CN.md">价值主张</a> · <a href="docs/principles/user-costs/README.zh-CN.md">使用成本</a> · <a href="docs/principles/transaction-costs/README.zh-CN.md">交易成本</a> · <a href="docs/principles/value-exchange/README.zh-CN.md">价值交换</a> · <a href="docs/principles/meaningful-outcomes/README.zh-CN.md">有效行动</a>
     </td>
     <td width="600" align="left" valign="top">
       <a name="触达用户"></a>
@@ -289,7 +289,7 @@
       <img src="docs/principles/retention/assets/cover.svg" width="104" alt=""><br>
       <strong>持续受益</strong>
       <p>下次有同样的需求，哪些人还会回来？</p>
-      <a href="docs/principles/repeat-use/README.zh-CN.md">复用场景</a> · <a href="docs/principles/retention/README.zh-CN.md">留存率</a> · <a href="docs/principles/cohort-analysis/README.zh-CN.md">同期群分析</a>
+      <a href="docs/principles/repeat-use/README.zh-CN.md">复用场景</a> · <a href="docs/principles/retention/README.zh-CN.md">留存率</a> · <a href="docs/principles/cohort-analysis/README.zh-CN.md">同期群分析</a> · <a href="docs/principles/product-market-fit/README.zh-CN.md">产品市场匹配</a>
     </td>
   </tr>
   <tr>
@@ -297,8 +297,8 @@
       <a name="持续经营"></a>
       <img src="docs/principles/data-visualization/assets/cover.svg" width="104" alt=""><br>
       <strong>持续经营</strong>
-      <p>多少人付费才能收支平衡？</p>
-      <a href="docs/principles/unit-economics/README.zh-CN.md">单位经济模型</a>
+      <p>多少人付费才能收支平衡？多一位用户，其他人能得到什么？</p>
+      <a href="docs/principles/unit-economics/README.zh-CN.md">单位经济模型</a> · <a href="docs/principles/economies-of-scale/README.zh-CN.md">规模效应</a> · <a href="docs/principles/network-effects/README.zh-CN.md">网络效应</a>
     </td>
   </tr>
 </table>

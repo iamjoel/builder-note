@@ -29,3 +29,4 @@ Would adding two free trials for the whole month at ¥100 each close the gap? Re
 ## Related content
 
 - Use [Willingness to Pay](../willingness-to-pay/README.md) to distinguish signed agreements, trial requests and payments.
+- Check [Economies of Scale](../economies-of-scale/README.md) to see how many theaters the maintenance budget can support as demand grows.

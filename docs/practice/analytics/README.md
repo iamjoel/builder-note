@@ -50,4 +50,6 @@ Choose one change to test and write down how you’ll judge it. Compare your pla
 
 After this show, some people may go months without buying another ticket. To study [retention](../../principles/retention/README.md), first check who got another ticket they could save offline. When comparing people who first saved in different months, use [cohort analysis](../../principles/cohort-analysis/README.md) to check that each group has had a full calendar month after its first month.
 
+If some shows require the wallet, does saving again tell you whether people want to use it? Follow the example in [Product-Market Fit](../../principles/product-market-fit/README.md) to examine guests who could also use an email attachment. Record which method they chose and whether the ticket passed the scan.
+
 [Reading Guide · Analysis and Iteration](../../resources/reading/analytics.md) Which funnel step should you inspect first?
