@@ -2,9 +2,11 @@
 
 **Showing costs and conditions before a decision helps people avoid surprises at the last step.**
 
-Identify any fee, restriction, or exception that could change the choice. Explain when it applies and what it changes where people first see the option.
+## How to apply it
 
-## What would paper tickets cost?
+### 1. Show extra fees and totals at the point of choice
+
+Identify any fee, restriction, or exception that could change the choice. Explain when it applies and what it changes where people first see the option.
 
 Suppose two concert tickets cost ¥360. Digital delivery is free and mailing paper tickets costs ¥10 per order. You’d like to keep a paper ticket as a souvenir, but your budget is ¥365.
 
@@ -14,7 +16,11 @@ Suppose two concert tickets cost ¥360. Digital delivery is free and mailing pap
 
 Seeing both totals at the point of choice lets you pick digital tickets right away. If the fee depends on the address, say so up front and calculate the total once the address is known. The full delivery terms can [open on demand](../progressive-disclosure/README.md).
 
-## Applications
+## How to check
+
+Give someone a ¥365 budget and show only the delivery options. Can they choose digital tickets and explain why postage puts the paper option ¥5 over budget?
+
+## Related content
 
 ![Transparency branches into Interaction and Writing. All 3 techniques are linked below.](./assets/applications.svg)
 

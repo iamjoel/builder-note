@@ -2,9 +2,11 @@
 
 **Giving each shade a purpose makes it easier to choose foregrounds and backgrounds on a new screen.**
 
-Pick the lightest and darkest shades in the interface itself. Add a shade in between when you find a job that neither end can do well.
+## How to apply it
 
-## Shades by role
+### 1. Assign shades to backgrounds, borders and foregrounds
+
+Pick the lightest and darkest shades in the interface itself. Add a shade in between when you find a job that neither end can do well.
 
 Group the colors in the booking flow by purpose. Try each group on a real component, such as the seat picker or the ticket confirmation badge. Record each value and its use.
 
@@ -18,9 +20,13 @@ After paying, you want to know whether the ticket for A1 is ready. With three si
 
 ![On the left, three similar greens make the check next to A1 hard to see. On the right, the middle green stays on the border. The lightest green fills the badge and the darkest draws the check.](./assets/issued.svg)
 
+## How to check
+
+Find A1 on the order page and in the wallet. In both places the dark green check should stand out against the pale green background.
+
 Try the existing shades on the next message. If you add words, measure the [text contrast](../text-contrast/README.md). Switch to grayscale to check which [non-color cues](../non-color-cues/README.md) still identify each state.
 
-## Related principles
+## Related content
 
 ![Knowledge map linking UI Color Scales to Contrast.](./assets/related-principles.svg)
 

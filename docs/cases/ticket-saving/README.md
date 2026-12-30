@@ -30,6 +30,6 @@ A difference of 10 people at one show could reflect chance. We also lack records
 
 ## What will we do at the next show?
 
-1. Use [Alternative Explanations](../../principles/alternative-explanations/README.md#did-all-50-downloads-fail) to investigate missing records in both groups. If late reporting alone explains the gap, correct the counts and keep the current download process.
+1. Use [Alternative Explanations](../../principles/alternative-explanations/README.md#1-identify-records-that-distinguish-possible-causes) to investigate missing records in both groups. If late reporting alone explains the gap, correct the counts and keep the current download process.
 2. If lost connections interrupted downloads, keep the reminder the same for everyone at the next show. Randomly assign one group to resume downloads automatically on reconnection. The other keeps manual retries. Before the trial, agree on [the smallest worthwhile improvement](../../principles/decision-thresholds/README.md) and how many people to observe. If the results are too uncertain to tell, keep manual retries while gathering more evidence.
 3. Return to [Market Research](../../practice/research/README.md) and look for reports of barcodes that failed to open at the door despite a “Saved” label. If we can reproduce the problem, fix offline access first. Once both groups have the same save process, test the reminder again. Consider expanding only if the save rate improves again and offline tickets pass a test at the gate.

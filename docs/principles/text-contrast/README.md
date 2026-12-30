@@ -4,7 +4,9 @@
 
 Contrast depends on the difference in brightness between the letters and the background directly behind them.
 
-## Text on a solid color
+## How to apply it
+
+### 1. Measure text contrast on a solid background
 
 Test the actual text and background colors with a contrast checker. [WCAG 2.2 Level AA](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) calls for a contrast ratio of at least 4.5:1 for normal body text.
 
@@ -14,7 +16,7 @@ White lettering on gold (`#FFD354`) gives a contrast ratio of about 1.43:1. Chan
 
 If you need to keep the white lettering, try darkening the background and measuring again.
 
-## Text over an image
+### 2. Check the least legible stroke over an image
 
 Follow the strokes of each letter to find the spot with the least contrast. For white lettering, pay particular attention to highlights. Check again whenever the crop changes.
 
@@ -22,7 +24,11 @@ On the Sunset Jazz poster, the white letters SAT cross a dark sky and a bright s
 
 ![On the left, the white T in SAT falls on the bright yellow sun. On the right, a charcoal strip sits behind SAT. The image and lettering stay the same.](./assets/poster.svg)
 
-## Related principles
+## How to check
+
+Try a narrow crop and find the lowest contrast under each letter in SAT. When testing against the normal text criterion, even the lowest ratio should reach 4.5:1. If the T falls over the sun, adjust the backing and measure again.
+
+## Related content
 
 ![Knowledge map linking Text Contrast to Contrast.](./assets/related-principles.svg)
 

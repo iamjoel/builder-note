@@ -40,7 +40,7 @@ Subtract the number of people with a recorded save from the number who tapped th
 - In the original group, 100 − 80 = 20 people tapped the button but had no recorded save.
 - In the reminder group, 140 − 90 = 50 people had no recorded save after tapping, 30 more than in the original group.
 
-Start by looking at what happened after the tap. Did both groups record saves the same way? To find out whether downloads failed, use [Alternative Explanations](../../principles/alternative-explanations/README.md#did-all-50-downloads-fail) to check each person’s records.
+Start by looking at what happened after the tap. Did both groups record saves the same way? To find out whether downloads failed, use [Alternative Explanations](../../principles/alternative-explanations/README.md#1-identify-records-that-distinguish-possible-causes) to check each person’s records.
 
 Suppose a different trial shows that many people opened the guide but few tapped the button. Look one step earlier. Did the expanded guide hide the button? If so, try keeping the button in place and compare save rates again.
 

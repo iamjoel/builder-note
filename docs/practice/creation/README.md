@@ -8,7 +8,7 @@ Take the fictional Sunset Jazz show from the [content brief](../planning/README.
 
 The first draft reads “For a better concert experience, please prepare for entry in advance.” Hand it to a friend. Would they save the ticket or leave home earlier?
 
-Keep the two details that affect the decision. **Why act now? What will that make possible?** Put the answer beside the ticket and use [the same button label](../../principles/consistency/README.md#one-name-for-one-action) people see in the app.
+Keep the two details that affect the decision. **Why act now? What will that make possible?** Put the answer beside the ticket and use [the same button label](../../principles/consistency/README.md#1-use-the-button-label-in-instructions) people see in the app.
 
 > **Sunset Jazz · Saturday 19:30**<br>
 > Reception is poor underground. Save your ticket now to show the barcode offline.<br>
@@ -16,7 +16,7 @@ Keep the two details that affect the decision. **Why act now? What will that mak
 
 ## What can wait until someone asks?
 
-Tapping “Save to phone” starts the save immediately. People who want to [verify offline access](../../principles/addressing-concerns/README.md#will-my-ticket-work-without-a-signal) can expand the instructions.
+Tapping “Save to phone” starts the save immediately. People who want to [verify offline access](../../principles/addressing-concerns/README.md#1-answer-the-concern-beside-the-option) can expand the instructions.
 
 > **How do I check that it’s saved?**<br>
 > When “Saved” appears beside your ticket, turn on airplane mode. Close and reopen the app. Go to My Tickets and open Saturday’s show. If the barcode appears, you can show it offline. Turn airplane mode off when you finish.

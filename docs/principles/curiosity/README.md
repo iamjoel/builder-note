@@ -2,9 +2,11 @@
 
 **A specific unanswered question gives people a reason to keep reading.**
 
-Start with a fact the reader can grasp, leave one surprising detail unexplained, and deliver the answer in the next paragraph or interaction.
+## How to apply it
 
-## Who’s the sixth musician?
+### 1. Open with a discrepancy
+
+Start with a fact the reader can grasp, leave one surprising detail unexplained, and deliver the answer in the next paragraph or interaction.
 
 Open a recap of Sunset Jazz with a puzzle even someone who missed the show can solve.
 
@@ -14,13 +16,19 @@ Open a recap of Sunset Jazz with a puzzle even someone who missed the show can s
 
 Pay it off in the next lines. “The drummer pointed his sticks at the audience. We all started clapping in time. The sixth name in the program was ‘You.’”
 
-## Let people guess first
+### 2. Let people guess first
+
+Show the clues before the action. Label the reveal button with the question it will answer.
 
 In an interactive program, show a photo of the stage and let readers uncover the sixth name. Label the button “Reveal the sixth musician” so they know what a tap will get them.
 
+## How to check
+
+Pause after the opening and ask what the reader wants to know. After reading on or turning the page, can they explain why the audience counts as the sixth musician?
+
 When an entrance changes, say [which show is affected](../relevance/README.md) right away. People rushing to a show have no time for a puzzle.
 
-## Applications
+## Related content
 
 ![Curiosity branches into Interaction and Writing. All 2 techniques are linked below.](./assets/applications.svg)
 

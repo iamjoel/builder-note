@@ -2,9 +2,11 @@
 
 **Concrete details give people something they can recognize and verify when they reach the page or place you describe.**
 
-Circle words like “nearby,” “convenient,” or “advanced.” Ask what someone could see on arrival that would identify the right thing.
+## How to apply it
 
-## Where do I pick up my tickets?
+### 1. Give directions with visible landmarks
+
+Circle words like “nearby,” “convenient,” or “advanced.” Ask what someone could see on arrival that would identify the right thing.
 
 A friend visiting the theater for the first time comes through the east entrance and sees several counters. Send them directions.
 
@@ -16,16 +18,22 @@ A friend visiting the theater for the first time comes through the east entrance
 
 Your friend can check the direction, the color, and the wording on the sign. If the counter moves often, keep the sign description and drop the direction.
 
-## Which seat map should I open?
+### 2. Name views by what they show
+
+Identify what each view alone shows and use that detail in its label.
 
 Your friend wants to locate the stage, then find A2. Which pair of labels helps them choose a view?
 
 - Before · Basic / Advanced
 - After · Full venue map / Seat details
 
+## How to check
+
+Ask a first-time visitor to start at the east entrance. Can they find the counter with the blue pickup sign using the message alone?
+
 Show someone just the labels and ask what they expect to see after tapping each one. If people picture very different screens, look for a more distinctive detail.
 
-## Applications
+## Related content
 
 ![Specificity branches into Visual, Interaction, and Writing. All 7 techniques are linked below.](./assets/applications.svg)
 

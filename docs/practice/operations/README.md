@@ -30,12 +30,12 @@ Before launch, use a test ticket to check each of these situations.
 
 | What happened? | What should happen when the wallet reopens? |
 | --- | --- |
-| The save succeeded. | Show “Saved” and remove the reminder. Reopen the app offline and [check that the barcode works](../../principles/benefits/README.md#can-you-keep-the-promise). |
+| The save succeeded. | Show “Saved” and remove the reminder. Reopen the app offline and [check that the barcode works](../../principles/benefits/README.md#how-to-check). |
 | The save failed. | Explain why and offer a retry. Keep “Saved” off the screen. |
 | The person dismissed the reminder. | Stop reminding them about this performance. Keep the original save button. |
 | The ticket was refunded or transferred away. | Remove the reminder for that ticket. |
 | The first visit was 24 hours ago. | End this reminder even if the ticket is still unsaved. Send no follow-up email. |
 
-Pause the launch if a saved barcode fails to open offline during testing. For each person and performance, log the group assignment and the time of each wallet visit. Record when the reminder appeared on screen, when it was dismissed, and [save attempts and results](../../principles/meaningful-outcomes/README.md#which-step-counts-as-success) for that ticket.
+Pause the launch if a saved barcode fails to open offline during testing. For each person and performance, log the group assignment and the time of each wallet visit. Record when the reminder appeared on screen, when it was dismissed, and [save attempts and results](../../principles/meaningful-outcomes/README.md#1-choose-the-observable-outcome-closest-to-the-goal) for that ticket.
 
 To check [reach](../../principles/reach/README.md), count how many people in the reminder group actually had the reminder on screen. Add a [guardrail metric](../../principles/guardrail-metrics/README.md) for unwanted repeats. Among people who dismissed the reminder and reopened the wallet, what share saw it again? Use these records in [Analysis and Iteration](../analytics/README.md) to decide whether to continue.

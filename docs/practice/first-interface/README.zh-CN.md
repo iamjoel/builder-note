@@ -11,16 +11,16 @@
 | 朋友的问题 | 画什么 | 试一试 |
 | --- | --- | --- |
 | 周六还有两张票吗？ | 周五售完，周六余 3 张 | [要点开几场才能知道？](../../principles/information-architecture/README.zh-CN.md) |
-| 哪两个座位挨着？ | 一排座位中只有 A1、A2、A5 可选 | [能分清空座和已售座位吗？](../../principles/non-color-cues/README.zh-CN.md#用符号标出座位状态) |
-| 两张票会超预算吗？ | 已选 A1、A2，每张 180 元，合计 360 元 | [先看到单价还是总价？](../../principles/visual-hierarchy/README.zh-CN.md#核对总价) |
+| 哪两个座位挨着？ | 一排座位中只有 A1、A2、A5 可选 | [能分清空座和已售座位吗？](../../principles/non-color-cues/README.zh-CN.md#2-用符号标出座位状态) |
+| 两张票会超预算吗？ | 已选 A1、A2，每张 180 元，合计 360 元 | [先看到单价还是总价？](../../principles/visual-hierarchy/README.zh-CN.md#2-突出总价保留计算过程) |
 
-让朋友在纸上点选，你来换纸。选了 A1，就在座位上打勾，把总价写成 180 元。再点 A2 时，他会去哪里看[新的总价](../../principles/immediate-feedback/README.zh-CN.md#座位和总价一起变)？
+让朋友在纸上点选，你来换纸。选了 A1，就在座位上打勾，把总价写成 180 元。再点 A2 时，他会去哪里看[新的总价](../../principles/immediate-feedback/README.zh-CN.md#2-座位和总价一起变)？
 
 ## 哪些内容要放在一起？
 
 如果朋友来回翻第二、三张纸才能确认座号和总价，试试把[订单摘要和座位图放在同一屏](../../principles/composition/README.zh-CN.md)。用黑白草图再走一遍。现在他能在改选时看到金额变化吗？
 
-做一个能点的原型，先让朋友能选座、取消和核对订单。把窗口收窄到手机宽度，看看[两栏什么时候需要上下排列](../../principles/composition/README.zh-CN.md#窄屏上把两栏改成上下排列)。
+做一个能点的原型，先让朋友能选座、取消和核对订单。把窗口收窄到手机宽度，看看[两栏什么时候需要上下排列](../../principles/composition/README.zh-CN.md#2-窄屏上把两栏改成上下排列)。
 
 ## 如果买不到呢？
 

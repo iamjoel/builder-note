@@ -2,9 +2,11 @@
 
 **When people can see what they can do with an object, they spend less time guessing how to use it.**
 
-Check which actions people can actually perform, then give each one a visible clue.
+## How to apply it
 
-## Where’s the second ticket?
+### 1. Make the next action visible
+
+Check which actions people can actually perform, then give each one a visible clue.
 
 Being able to swipe between tickets on a phone is an affordance. The edge of the next ticket peeking in from the right is a signifier. It hints that you can swipe left.
 
@@ -12,9 +14,11 @@ The usher has scanned A1 and is waiting for A2. If you see just one ticket, you 
 
 ![Both views support swiping. The left shows only A1. The right reveals the edge of another ticket and two dots below, with the first filled in.](./assets/tickets.svg)
 
+## How to check
+
 Ask a first-time user to show A2 without mentioning the swipe. If they spot the second ticket but can’t work out how to reach it, try turning the dots into page buttons.
 
-## Related principles
+## Related content
 
 ![Knowledge map linking Affordances to The Next Step.](./assets/related-principles.svg)
 

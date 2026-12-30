@@ -4,7 +4,9 @@
 
 Use the same words, colors, or icons for the same meaning. Make sure the same action produces the same result under the same conditions.
 
-## One name for one action
+## How to apply it
+
+### 1. Use the button label in instructions
 
 Read the instructions in an email alongside the buttons on the page. Can people find the exact words they saw in the email?
 
@@ -16,7 +18,7 @@ The order page has a button labeled “Request a refund.” Imagine following th
 
 “Cancel booking” might sound like losing the whole order. Using the button’s own label takes the guesswork out of the next step.
 
-## Headings at the same level
+### 2. Style headings at the same level alike
 
 Line up the headings at one level and compare their size, weight, and background. Choose one treatment for the start of each section.
 
@@ -24,7 +26,7 @@ In an animal guide, the cat, bunny, and bear each get a different heading style.
 
 ![The names on the left use white on black, blue italics, and an orange frame. On the right, all three use bold black letters on yellow.](./assets/headings.svg)
 
-## Map and legend
+### 3. Match section colors to the legend
 
 Pick a color in the legend. Follow it to the corresponding area on the map and check its label.
 
@@ -32,7 +34,7 @@ Your friend is in section A. The legend sends you to the blue seats, but that ro
 
 ![On the left, the legend shows blue for A and orange for B, but the seat colors are reversed. On the right, only the seats change color to match the legend.](./assets/legend.svg)
 
-## Selection marks
+### 4. Keep selection marks across views
 
 Select an item and compare its icon with the one in the order summary. Where space is tight, shrink the icon while keeping its shape and color.
 
@@ -40,7 +42,7 @@ A1 and A2 have check marks on the map, but the summary shows stars. Are those re
 
 ![On the left, the map uses checks and the summary uses stars. On the right, both show selected seats as yellow squares with checks.](./assets/selection.svg)
 
-## Results of an action
+### 5. Give the same action the same result
 
 Start in the same state in two views. Perform the same action in each and compare the results.
 
@@ -48,11 +50,13 @@ On the seat map, clicking the check on A2 clears the selection. In the list, cli
 
 ![Each panel shows a map above a list. On the left, clicking A2 clears the check only on the map. On the right, the click works in either view.](./assets/toggle.svg)
 
-## What can change
+## How to check
 
-The same “Seats” button works for every available show. Giving “Sold out” that same shape invites people to click a status label. Use [contrast](../contrast/README.md#distinguish-a-status-from-an-action) to make the two roles clear.
+Ask someone to follow the refund email. Then have them switch from the seat map to the list and deselect A2. Can they reuse the labels, marks and actions they learned without searching for another control?
 
-## Applications
+The same “Seats” button works for every available show. Giving “Sold out” that same shape invites people to click a status label. Use [contrast](../contrast/README.md#3-distinguish-a-status-from-an-action) to make the two roles clear.
+
+## Related content
 
 ![Consistency branches into Visual, Interaction, and Writing. All 6 techniques are linked below.](./assets/applications.svg)
 

@@ -2,9 +2,11 @@
 
 **Short sentences let readers follow a complex procedure one step at a time without rereading the whole thing.**
 
-Mark the actions, who performs them, and any conditions. Try a sentence break when the person or step changes. Keep each condition with the action it governs.
+## How to apply it
 
-## Whose tap completes the ticket transfer?
+### 1. Start a new sentence when the actor or step changes
+
+Mark the actions, who performs them, and any conditions. Try a sentence break when the person or step changes. Keep each condition with the action it governs.
 
 You’re sending A2 to a friend and want to know when the transfer takes effect. The instructions squeeze both people’s actions and the final condition into a single sentence.
 
@@ -14,9 +16,13 @@ You’re sending A2 to a friend and want to know when the transfer takes effect.
 > **After**<br>
 > Select A2 and send the link to your friend. Your friend opens the link and taps “Accept.” A2 moves to their wallet only after they accept.
 
+## How to check
+
 Ask who acts in each sentence. “Open the link. Tap Accept.” still leaves the reader wondering whose turn it is.
 
-## Related principles
+Ask when A2 leaves the original wallet. The answer should be after the friend accepts it.
+
+## Related content
 
 ![Knowledge map linking Short Sentences to Concision.](./assets/related-principles.svg)
 

@@ -2,9 +2,11 @@
 
 **A clear call to action gives people the confidence to click by telling them what will happen.**
 
-Name the action and its outcome in the button or link. Check that the surrounding copy makes the same promise.
+## How to apply it
 
-## Will this charge me?
+### 1. Name the immediate result of a click
+
+Name the action and its outcome in the button or link. Check that the surrounding copy makes the same promise.
 
 An email says Sunday tickets are available. The link opens a seating map. Payment comes after seat selection.
 
@@ -12,9 +14,13 @@ An email says Sunday tickets are available. The link opens a seating map. Paymen
 | --- | --- |
 | Buy now | View available seats for Sunday |
 
-Read the link on its own. Can you predict the next screen? At the final payment step, use “Pay ¥360” only if the click actually submits the payment.
+## How to check
 
-## Related principles
+Ask readers what they expect to see, then open the link to compare. Revise the label if they expect an immediate charge.
+
+At the final payment step, use “Pay ¥360” only if the click actually submits the payment.
+
+## Related content
 
 ![Knowledge map linking Calls to Action to Repetition, Transparency, and The Next Step.](./assets/related-principles.svg)
 

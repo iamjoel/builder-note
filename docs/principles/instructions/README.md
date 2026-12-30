@@ -2,9 +2,11 @@
 
 **Clear instructions help first-time users complete a task on their own and check that it worked.**
 
-Write in the order people act, using the labels they can see. End with an observable sign of success.
+## How to apply it
 
-## Sending the second ticket
+### 1. Write the steps using the labels on screen
+
+Write in the order people act, using the labels they can see. End with an observable sign of success.
 
 A friend can find her order but has never used the app. “Distribute tickets” gives her no clue where to tap.
 
@@ -12,9 +14,11 @@ A friend can find her order but has never used the app. “Distribute tickets”
 | --- | --- |
 | Open the order to distribute tickets. | Open “My tickets,” select A2, and tap “Forward.” Choose a recipient and tap “Send.” Look for “Sent” beside A2. |
 
+## How to check
+
 Have a friend follow the instructions without help. Check the label at any step where they need you to point. If everyone misses the same control, check its [affordances](../affordances/README.md).
 
-## Related principles
+## Related content
 
 ![Knowledge map linking Clear Instructions to Specificity and Consistency.](./assets/related-principles.svg)
 

@@ -2,19 +2,23 @@
 
 **Evidence beside a claim lets readers check for themselves how much to trust it.**
 
-Identify the claim that needs support. Link to a record that directly supports it and point to the relevant entry.
+## How to apply it
 
-## Will we really save ¥80?
+### 1. Point to the record that supports the claim
+
+Identify the claim that needs support. Link to a record that directly supports it and point to the relevant entry.
 
 You’re recommending seats to a friend. They want to know whether the saving applies to each ticket or to the pair. Try these two versions using sample prices for the fictional Sunset Jazz concert.
 
 | Before | After |
 | --- | --- |
-| A pair in B saves you ¥80. | Two tickets in B cost ¥80 less than two in A. The [bottom right of the price list](../information-grouping/README.md#which-section-works-for-two) shows ¥360 for A and ¥280 for B. |
+| A pair in B saves you ¥80. | Two tickets in B cost ¥80 less than two in A. The [bottom right of the price list](../information-grouping/README.md#1-group-by-the-requirement-already-decided) shows ¥360 for A and ¥280 for B. |
+
+## How to check
 
 Open the source and cover your conclusion. Can you calculate the same difference from the prices? The list supports the saving. To judge the view from B, you’d want a photo taken from those seats.
 
-## Applications
+## Related content
 
 ![Facts and Evidence branches into Visual, Interaction, and Writing. All 4 techniques are linked below.](./assets/applications.svg)
 

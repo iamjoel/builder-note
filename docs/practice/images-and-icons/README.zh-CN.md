@@ -10,16 +10,16 @@
 
 ## 在列表里认得出演出吗？
 
-遮住演出名称，只看方形缩略图。朋友能指认出弹琴的小猫吗？先看[方框裁掉了什么](../../principles/art-direction/README.zh-CN.md#裁切时保留主体)。如果猫脸完整却看不出轮廓，再看[音符离猫耳有多近](../../principles/whitespace/README.zh-CN.md#海报上藏着哪只动物)。
+遮住演出名称，只看方形缩略图。朋友能指认出弹琴的小猫吗？先看[方框裁掉了什么](../../principles/art-direction/README.zh-CN.md#2-裁切时保留主体)。如果猫脸完整却看不出轮廓，再看[音符离猫耳有多近](../../principles/whitespace/README.zh-CN.md#1-移开紧挨主体的装饰)。
 
 ## 打开海报，能选对周六场吗？
 
-把横幅换成手机上的窄图。白色的 SAT 现在落在天空还是太阳上？检查[最难读的那个字母](../../principles/text-contrast/README.zh-CN.md#图片上的文字)。
+把横幅换成手机上的窄图。白色的 SAT 现在落在天空还是太阳上？检查[最难读的那个字母](../../principles/text-contrast/README.zh-CN.md#2-检查图片上最难读的笔画)。
 
 ## 到了检票口，能找到票吗？
 
-1. 打开票夹，按实际大小看一排图标。朋友还能认出[猫脸和琴键](../../principles/art-direction/README.zh-CN.md#把海报简化成图标)吗？
-2. 请他点开周六场。点在图标旁的日期上，[这一行有反应吗](../../principles/target-size/README.zh-CN.md#点座号也能选座吗)？
-3. 出示电子票。哪些[海报上的图案](../../principles/art-direction/README.zh-CN.md#从演出海报到电子票)可以留下，又能给条码留够地方？
+1. 打开票夹，按实际大小看一排图标。朋友还能认出[猫脸和琴键](../../principles/art-direction/README.zh-CN.md#3-把海报简化成图标)吗？
+2. 请他点开周六场。点在图标旁的日期上，[这一行有反应吗](../../principles/target-size/README.zh-CN.md#1-把可点击范围扩展到整行)？
+3. 出示电子票。哪些[海报上的图案](../../principles/art-direction/README.zh-CN.md#1-把海报上的识别特征带到票面)可以留下，又能给条码留够地方？
 
-最后在列表里加上同一支乐队的周五场。就算两场的图标完全一样，朋友还能[一眼挑出周六的票](../../principles/contrast/README.zh-CN.md#让两张票容易比较)吗？
+最后在列表里加上同一支乐队的周五场。就算两场的图标完全一样，朋友还能[一眼挑出周六的票](../../principles/contrast/README.zh-CN.md#2-让两张票容易比较)吗？

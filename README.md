@@ -19,29 +19,45 @@ Help people do what they came to do with **as little mental effort as possible**
 <!-- The first row gives both columns room to grow in Markdown renderers that size tables to their content. The remaining rows keep the split at 50%. -->
 <table width="100%">
   <tr>
-    <td width="600" align="left" valign="top">
+    <td colspan="2" width="600" align="left" valign="top">
       <a name="attract-attention"></a>
       <img src="docs/principles/relevance/assets/cover.svg" width="104" alt=""><br>
       <strong>Attract Attention</strong>
       <p>Show people why this matters to them.</p>
-      <strong>General</strong> <a href="docs/principles/relevance/README.md">Relevance</a> · <a href="docs/principles/curiosity/README.md">Curiosity</a><br>
-      <strong>Visual</strong> <a href="docs/principles/scale/README.md">Scale</a> · <a href="docs/principles/visual-hierarchy/README.md">Visual Hierarchy</a><br>
-      <strong>Interaction</strong> <a href="docs/principles/prompt-timing/README.md">Timing a Prompt</a><br>
-      <strong>Writing</strong> <a href="docs/principles/headlines/README.md">Headlines</a> · <a href="docs/principles/benefits/README.md">Benefits</a>
     </td>
-    <td width="600" align="left" valign="top">
+    <td colspan="2" width="600" align="left" valign="top">
       <a name="easy-to-find"></a>
       <img src="docs/principles/contrast/assets/cover.svg" width="104" alt=""><br>
       <strong>Easy to Find</strong>
       <p>Help people find what they need at a glance.</p>
-      <strong>General</strong> <a href="docs/principles/information-architecture/README.md">Information Architecture</a> · <a href="docs/principles/information-grouping/README.md">Information Grouping</a> · <a href="docs/principles/contrast/README.md">Contrast</a><br>
-      <strong>Visual</strong> <a href="docs/principles/similarity/README.md">Similarity</a> · <a href="docs/principles/alignment/README.md">Alignment</a> · <a href="docs/principles/balance/README.md">Balance</a> · <a href="docs/principles/whitespace/README.md">Whitespace</a> · <a href="docs/principles/size-scales/README.md">Spacing and Type Scales</a> · <a href="docs/principles/error-location/README.md">Locating Errors</a><br>
-      <strong>Interaction</strong> <a href="docs/principles/filtering/README.md">Filtering</a> · <a href="docs/principles/empty-states/README.md">Empty States</a><br>
-      <strong>Writing</strong> <a href="docs/principles/lead-with-the-point/README.md">Lead with the Point</a> · <a href="docs/principles/subheadings/README.md">Subheadings</a> · <a href="docs/principles/keywords/README.md">Highlighting Keywords</a>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="left" valign="top">
+    <th align="left" valign="top">General</th>
+    <td valign="top"><a href="docs/principles/relevance/README.md">Relevance</a> · <a href="docs/principles/curiosity/README.md">Curiosity</a></td>
+    <th align="left" valign="top">General</th>
+    <td valign="top"><a href="docs/principles/information-architecture/README.md">Information Architecture</a> · <a href="docs/principles/information-grouping/README.md">Information Grouping</a> · <a href="docs/principles/contrast/README.md">Contrast</a></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top">Visual</th>
+    <td valign="top"><a href="docs/principles/scale/README.md">Scale</a> · <a href="docs/principles/visual-hierarchy/README.md">Visual Hierarchy</a></td>
+    <th align="left" valign="top">Visual</th>
+    <td valign="top"><a href="docs/principles/similarity/README.md">Similarity</a> · <a href="docs/principles/alignment/README.md">Alignment</a> · <a href="docs/principles/balance/README.md">Balance</a> · <a href="docs/principles/whitespace/README.md">Whitespace</a> · <a href="docs/principles/size-scales/README.md">Spacing and Type Scales</a> · <a href="docs/principles/error-location/README.md">Locating Errors</a></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top">Interaction</th>
+    <td valign="top"><a href="docs/principles/prompt-timing/README.md">Timing a Prompt</a></td>
+    <th align="left" valign="top">Interaction</th>
+    <td valign="top"><a href="docs/principles/filtering/README.md">Filtering</a> · <a href="docs/principles/empty-states/README.md">Empty States</a></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top">Writing</th>
+    <td valign="top"><a href="docs/principles/headlines/README.md">Headlines</a> · <a href="docs/principles/benefits/README.md">Benefits</a></td>
+    <th align="left" valign="top">Writing</th>
+    <td valign="top"><a href="docs/principles/lead-with-the-point/README.md">Lead with the Point</a> · <a href="docs/principles/subheadings/README.md">Subheadings</a> · <a href="docs/principles/keywords/README.md">Highlighting Keywords</a></td>
+  </tr>
+  <tr>
+    <td colspan="2" width="50%" align="left" valign="top">
       <a name="easy-to-understand"></a>
       <a name="easy-to-remember"></a>
       <a name="clear-results"></a>
@@ -49,12 +65,8 @@ Help people do what they came to do with **as little mental effort as possible**
       <img src="docs/principles/proximity/assets/cover.svg" width="104" alt=""><br>
       <strong>Easy to Understand</strong>
       <p>Help people understand how ideas connect and remember what matters.</p>
-      <strong>General</strong> <a href="docs/principles/concision/README.md">Concision</a> · <a href="docs/principles/specificity/README.md">Specificity</a> · <a href="docs/principles/consistency/README.md">Consistency</a> · <a href="docs/principles/repetition/README.md">Repetition</a> · <a href="docs/principles/evidence/README.md">Facts and Evidence</a> · <a href="docs/principles/transparency/README.md">Transparency</a><br>
-      <strong>Visual</strong> <a href="docs/principles/proximity/README.md">Proximity</a> · <a href="docs/principles/depth/README.md">Depth</a> · <a href="docs/principles/typography/README.md">Typography</a> · <a href="docs/principles/text-contrast/README.md">Text Contrast</a> · <a href="docs/principles/non-color-cues/README.md">Non-Color Cues</a> · <a href="docs/principles/ui-palette/README.md">UI Color Scales</a> · <a href="docs/principles/association/README.md">Association</a> · <a href="docs/principles/bar-baselines/README.md">Zero Baselines for Bar Charts</a><br>
-      <strong>Interaction</strong> <a href="docs/principles/spatial-continuity/README.md">Spatial Continuity</a> · <a href="docs/principles/easing/README.md">Easing</a> · <a href="docs/principles/retrieval-practice/README.md">Retrieval Practice</a> · <a href="docs/principles/system-status/README.md">Visibility of System Status</a> · <a href="docs/principles/progress-indicators/README.md">Progress Indicators</a><br>
-      <strong>Writing</strong> <a href="docs/principles/conversational-writing/README.md">Conversational Writing</a> · <a href="docs/principles/short-sentences/README.md">Short Sentences</a> · <a href="docs/principles/analogy/README.md">Analogy</a> · <a href="docs/principles/plain-language/README.md">Plain Language</a> · <a href="docs/principles/storytelling/README.md">Storytelling</a> · <a href="docs/principles/rhythm/README.md">Rhythm</a> · <a href="docs/principles/data-context/README.md">Data in Context</a>
     </td>
-    <td width="50%" align="left" valign="top">
+    <td colspan="2" width="50%" align="left" valign="top">
       <a name="easy-to-decide"></a>
       <a name="easy-to-use"></a>
       <a name="easy-to-act"></a>
@@ -62,11 +74,31 @@ Help people do what they came to do with **as little mental effort as possible**
       <img src="docs/principles/consistency/assets/cover.svg" width="104" alt=""><br>
       <strong>Easy to Act</strong>
       <p>Help people compare options, make a choice, and take the next step with ease.</p>
-      <strong>General</strong> <a href="docs/principles/progressive-disclosure/README.md">Progressive Disclosure</a> · <a href="docs/principles/recognition-over-recall/README.md">Recognition over Recall</a> · <a href="docs/principles/fewer-options/README.md">Fewer Options</a> · <a href="docs/principles/next-step/README.md">The Next Step</a> · <a href="docs/principles/fewer-steps/README.md">Fewer Steps</a> · <a href="docs/principles/error-prevention/README.md">Error Prevention</a><br>
-      <strong>Visual</strong> <a href="docs/principles/side-by-side-comparison/README.md">Side-by-Side Comparison</a> · <a href="docs/principles/composition/README.md">Composition</a><br>
-      <strong>Interaction</strong> <a href="docs/principles/defaults/README.md">Sensible Defaults</a> · <a href="docs/principles/affordances/README.md">Affordances</a> · <a href="docs/principles/target-size/README.md">Interaction Targets</a> · <a href="docs/principles/direct-manipulation/README.md">Direct Manipulation</a> · <a href="docs/principles/immediate-feedback/README.md">Immediate Feedback</a> · <a href="docs/principles/reversible-actions/README.md">Reversible Actions</a> · <a href="docs/principles/input-constraints/README.md">Input Constraints</a><br>
-      <strong>Writing</strong> <a href="docs/principles/quantification/README.md">Quantifying a Claim</a> · <a href="docs/principles/addressing-concerns/README.md">Addressing Concerns</a> · <a href="docs/principles/call-to-action/README.md">Calls to Action</a> · <a href="docs/principles/verb-first/README.md">Lead with a Verb</a> · <a href="docs/principles/instructions/README.md">Clear Instructions</a> · <a href="docs/principles/error-messages/README.md">Error Messages</a>
     </td>
+  </tr>
+  <tr>
+    <th align="left" valign="top">General</th>
+    <td valign="top"><a href="docs/principles/concision/README.md">Concision</a> · <a href="docs/principles/specificity/README.md">Specificity</a> · <a href="docs/principles/consistency/README.md">Consistency</a> · <a href="docs/principles/repetition/README.md">Repetition</a> · <a href="docs/principles/evidence/README.md">Facts and Evidence</a> · <a href="docs/principles/transparency/README.md">Transparency</a></td>
+    <th align="left" valign="top">General</th>
+    <td valign="top"><a href="docs/principles/progressive-disclosure/README.md">Progressive Disclosure</a> · <a href="docs/principles/recognition-over-recall/README.md">Recognition over Recall</a> · <a href="docs/principles/fewer-options/README.md">Fewer Options</a> · <a href="docs/principles/next-step/README.md">The Next Step</a> · <a href="docs/principles/fewer-steps/README.md">Fewer Steps</a> · <a href="docs/principles/error-prevention/README.md">Error Prevention</a></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top">Visual</th>
+    <td valign="top"><a href="docs/principles/proximity/README.md">Proximity</a> · <a href="docs/principles/depth/README.md">Depth</a> · <a href="docs/principles/typography/README.md">Typography</a> · <a href="docs/principles/text-contrast/README.md">Text Contrast</a> · <a href="docs/principles/non-color-cues/README.md">Non-Color Cues</a> · <a href="docs/principles/ui-palette/README.md">UI Color Scales</a> · <a href="docs/principles/association/README.md">Association</a> · <a href="docs/principles/bar-baselines/README.md">Zero Baselines for Bar Charts</a></td>
+    <th align="left" valign="top">Visual</th>
+    <td valign="top"><a href="docs/principles/side-by-side-comparison/README.md">Side-by-Side Comparison</a> · <a href="docs/principles/composition/README.md">Composition</a></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top">Interaction</th>
+    <td valign="top"><a href="docs/principles/spatial-continuity/README.md">Spatial Continuity</a> · <a href="docs/principles/easing/README.md">Easing</a> · <a href="docs/principles/retrieval-practice/README.md">Retrieval Practice</a> · <a href="docs/principles/system-status/README.md">Visibility of System Status</a> · <a href="docs/principles/progress-indicators/README.md">Progress Indicators</a></td>
+    <th align="left" valign="top">Interaction</th>
+    <td valign="top"><a href="docs/principles/defaults/README.md">Sensible Defaults</a> · <a href="docs/principles/affordances/README.md">Affordances</a> · <a href="docs/principles/target-size/README.md">Interaction Targets</a> · <a href="docs/principles/direct-manipulation/README.md">Direct Manipulation</a> · <a href="docs/principles/immediate-feedback/README.md">Immediate Feedback</a> · <a href="docs/principles/reversible-actions/README.md">Reversible Actions</a> · <a href="docs/principles/input-constraints/README.md">Input Constraints</a></td>
+  </tr>
+  <tr>
+    <th align="left" valign="top">Writing</th>
+    <td valign="top"><a href="docs/principles/conversational-writing/README.md">Conversational Writing</a> · <a href="docs/principles/short-sentences/README.md">Short Sentences</a> · <a href="docs/principles/analogy/README.md">Analogy</a> · <a href="docs/principles/plain-language/README.md">Plain Language</a> · <a href="docs/principles/storytelling/README.md">Storytelling</a> · <a href="docs/principles/rhythm/README.md">Rhythm</a> · <a href="docs/principles/data-context/README.md">Data in Context</a></td>
+    <th align="left" valign="top">Writing</th>
+    <td valign="top"><a href="docs/principles/quantification/README.md">Quantifying a Claim</a> · <a href="docs/principles/addressing-concerns/README.md">Addressing Concerns</a> · <a href="docs/principles/call-to-action/README.md">Calls to Action</a> · <a href="docs/principles/verb-first/README.md">Lead with a Verb</a> · <a href="docs/principles/instructions/README.md">Clear Instructions</a> · <a href="docs/principles/error-messages/README.md">Error Messages</a></td>
   </tr>
 </table>
 
@@ -222,13 +254,13 @@ Predict what will change, then compare your prediction with the simulated result
       <img src="docs/principles/visual-design/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/principles/visual-design/README.md">Visual Design</a></strong>
       <p>What draws the eye as someone moves from poster to order?</p>
-      <a href="docs/principles/visual-design/README.md#pick-a-concert">Pick a concert</a> · <a href="docs/principles/visual-design/README.md#pick-seats-and-check-the-price">Check the total</a>
+      <a href="docs/principles/visual-design/README.md#1-keep-a-recognizable-detail-from-the-poster">Pick a concert</a> · <a href="docs/principles/visual-design/README.md#3-pick-seats-and-check-the-price">Check the total</a>
     </td>
     <td width="50%" align="left" valign="top">
       <img src="docs/principles/layout-and-typography/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/principles/layout-and-typography/README.md">Layout and Typography</a></strong>
       <p>Does the show list still read well on a phone?</p>
-      <a href="docs/principles/layout-and-typography/README.md#which-details-belong-in-a-row">Arrange a row</a> · <a href="docs/principles/layout-and-typography/README.md#what-happens-on-a-phone">Mobile layout</a>
+      <a href="docs/principles/layout-and-typography/README.md#2-pair-details-in-rows-and-align-columns">Arrange a row</a> · <a href="docs/principles/layout-and-typography/README.md#how-to-check">Mobile layout</a>
     </td>
   </tr>
   <tr>
@@ -236,13 +268,13 @@ Predict what will change, then compare your prediction with the simulated result
       <img src="docs/principles/color-principles/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/principles/color-principles/README.md">How to Choose a Color Palette</a></strong>
       <p>How can people spot Saturday’s show and find a free seat?</p>
-      <a href="docs/principles/color-principles/README.md#can-you-pick-out-saturdays-ticket-at-a-glance">Distinguish shows</a> · <a href="docs/principles/color-principles/README.md#can-you-find-an-open-seat-next-to-a-friend">Find open seats</a>
+      <a href="docs/principles/color-principles/README.md#2-emphasize-the-date-on-the-ticket">Distinguish shows</a> · <a href="docs/principles/color-principles/README.md#3-match-each-section-to-the-legend">Find open seats</a>
     </td>
     <td width="50%" align="left" valign="top">
       <img src="docs/principles/data-visualization/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/principles/data-visualization/README.md">Data Visualization</a></strong>
       <p>Does selling more tickets mean Saturday was more popular?</p>
-      <a href="docs/principles/data-visualization/README.md#give-the-chart-a-headline">Write a headline</a> · <a href="docs/principles/data-visualization/README.md#cover-the-numbers-do-the-bars-tell-the-same-story">Check proportions</a>
+      <a href="docs/principles/data-visualization/README.md#1-state-the-sales-difference-in-the-headline">Write a headline</a> · <a href="docs/principles/data-visualization/README.md#2-draw-both-bars-on-the-same-scale">Check proportions</a>
     </td>
   </tr>
   <tr>
@@ -250,13 +282,13 @@ Predict what will change, then compare your prediction with the simulated result
       <img src="docs/principles/interaction-design/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/principles/interaction-design/README.md">Interaction Design</a></strong>
       <p>Choose two seats, then try to return just one ticket.</p>
-      <a href="docs/principles/interaction-design/README.md#review-and-change-the-selection">Review seats</a> · <a href="docs/principles/interaction-design/README.md#what-if-plans-change">Refunds</a>
+      <a href="docs/principles/interaction-design/README.md#3-review-and-change-the-selection">Review seats</a> · <a href="docs/principles/interaction-design/README.md#5-list-affected-seats-before-a-refund">Refunds</a>
     </td>
     <td width="50%" align="left" valign="top">
       <img src="docs/principles/motion/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/principles/motion/README.md">Motion</a></strong>
       <p>Can people follow a seat selection or a swipe to the next ticket?</p>
-      <a href="docs/principles/motion/README.md#when-should-feedback-start">Time feedback</a> · <a href="docs/principles/motion/README.md#where-should-you-zoom-in">Choose a zoom point</a>
+      <a href="docs/principles/motion/README.md#1-start-feedback-on-tap">Time feedback</a> · <a href="docs/principles/motion/README.md#2-center-the-zoom-on-the-seats-under-review">Choose a zoom point</a>
     </td>
   </tr>
   <tr>
@@ -270,7 +302,7 @@ Predict what will change, then compare your prediction with the simulated result
       <img src="docs/principles/copywriting/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/principles/copywriting/README.md">Copywriting</a></strong>
       <p>The show has moved. What should each ticket holder do?</p>
-      <a href="docs/principles/copywriting/README.md#can-people-spot-the-change-in-their-inbox">Subject line</a> · <a href="docs/principles/copywriting/README.md#how-quickly-can-readers-find-their-options">Separate the options</a>
+      <a href="docs/principles/copywriting/README.md#1-announce-the-change-in-the-subject-line">Subject line</a> · <a href="docs/principles/copywriting/README.md#2-organize-the-body-around-readers-choices">Separate the options</a>
     </td>
   </tr>
 </table>

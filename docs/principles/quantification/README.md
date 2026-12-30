@@ -2,9 +2,11 @@
 
 **A number with a useful unit helps readers judge how much a difference matters to them.**
 
-Start with the decision the reader faces. Choose a unit they can compare directly and state any assumptions behind an estimate.
+## How to apply it
 
-## Is there time to stop for coffee?
+### 1. Use the same unit for quantities readers compare
+
+Start with the decision the reader faces. Choose a unit they can compare directly and state any assumptions behind an estimate.
 
 Suppose the walking route from subway exit B to the ticket gate is 600 meters long. You reach the exit ten minutes before the show and wonder if you can stop for coffee.
 
@@ -14,9 +16,13 @@ Suppose the walking route from subway exit B to the ticket gate is 600 meters lo
 
 You’d have about two minutes left to get through the queue. You decide to go straight in. Keeping the distance in the directions lets a slower walker recalculate.
 
+## How to check
+
+Try a walking speed of 60 meters per minute. At that pace 600 meters takes all ten minutes, leaving no time to queue. Readers should be able to redo the estimate at their own pace.
+
 If you only know the straight-line distance, label it as such. Wait until you know the walking route before giving a time estimate.
 
-## Related principles
+## Related content
 
 ![Knowledge map linking Quantifying a Claim to Contrast and Facts and Evidence.](./assets/related-principles.svg)
 

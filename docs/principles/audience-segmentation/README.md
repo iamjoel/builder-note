@@ -2,9 +2,11 @@
 
 **Separate people into groups only when differences in their needs or behavior change what you do next.**
 
-Write down the decision you need to make. What would you do differently for the next group? If the answer is the same, combine the groups for this decision.
+## How to apply it
 
-## Who still needs the guide?
+### 1. Group people by a condition that changes the decision
+
+Write down the decision you need to make. What would you do differently for the next group? If the answer is the same, combine the groups for this decision.
 
 Sunset Jazz takes place in an underground theater with poor reception at the door. Assume each person holds one ticket for this show. You want to remind them to save it to their phone in advance.
 
@@ -18,7 +20,9 @@ Try the rule on a few cases. A first-time buyer may have already saved the ticke
 
 Check the show first. Someone with only a Friday ticket falls outside Saturday’s audience. Record an unavailable status as **unknown**. A missing save record alone can’t tell you whether the ticket is on the phone.
 
-## When do you check?
+### 2. Choose when to check membership
+
+Use current status to decide who needs a reminder. Keep the original eligible group when measuring outcomes.
 
 Someone meets the criteria in the [Content Planning](../../practice/planning/README.md) brief when they first open the wallet. They save the ticket ten minutes later and reopen the wallet several times that evening. Should you take them off the list?
 
@@ -26,5 +30,11 @@ Someone meets the criteria in the [Content Planning](../../practice/planning/REA
 | --- | --- | --- |
 | Who needs a reminder that evening? | Remind someone who already saved the ticket | Check again before showing the reminder. Stop when the ticket says “Saved.” |
 | How many people who needed help at the start saved their tickets? | Count from the evening list and miss people who succeeded | Keep the group from the first opening and record later saves as outcomes |
+
+## How to check
+
+Change one person’s status from unsaved to saved and reopen the wallet. The reminder should disappear. That person should remain in the original group with a successful outcome.
+
+## Related content
 
 In [Market Research](../../practice/research/README.md), ask people who saved tickets and people who didn’t how they got in last time. In [Distribution and Operations](../../practice/operations/README.md), check the current status to decide who still needs the guide.

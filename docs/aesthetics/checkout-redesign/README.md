@@ -18,7 +18,7 @@ If postage depends on the address, explain when you can calculate it. A fee you 
 
 ## 2. Does yellow mean selected or recommended?
 
-You want digital tickets. The phone row has a yellow background, which could also mean the theater recommends it. Add a [check mark](../../principles/non-color-cues/README.md#mark-seat-states-with-symbols) to the current choice. Can you spot your selection in grayscale?
+You want digital tickets. The phone row has a yellow background, which could also mean the theater recommends it. Add a [check mark](../../principles/non-color-cues/README.md#2-mark-seat-states-with-symbols) to the current choice. Can you spot your selection in grayscale?
 
 ![Both versions highlight digital delivery in pale yellow. The right adds a check at the end of that row.](./assets/selection.svg)
 

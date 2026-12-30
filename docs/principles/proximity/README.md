@@ -2,9 +2,11 @@
 
 **Proximity helps people see what belongs together so they’re less likely to match a detail to the wrong item.**
 
-People naturally group nearby elements. Leave less space within a group than between groups. Hide the dividers and check whether the groups still stand out.
+Readers are more likely to group nearby elements when the gaps within a group are smaller than the gaps between groups.
 
-## Headings and paragraphs
+## How to apply it
+
+### 1. Move headings closer to the paragraphs they introduce
 
 Compare the space above and below a heading between two paragraphs. Move it closer to the paragraph it introduces.
 
@@ -12,7 +14,7 @@ In an animal guide, “Bear” sits equally far from both paragraphs and could p
 
 ![Even spacing makes the left side look like one block. On the right, each heading sits close to its paragraph, with a larger gap between the cat and bear sections.](./assets/headings.svg)
 
-## Shows and availability
+### 2. Keep availability in the same row as the show
 
 Put each detail in its own row alongside the item it describes. Cover the other rows and check whether this one makes sense on its own.
 
@@ -20,7 +22,7 @@ When “3 left” sits halfway between Friday and Saturday, it’s hard to tell 
 
 ![On the left, “3 left” sits midway between Friday and Saturday. On the right, it sits on the same line as Saturday.](./assets/shows.svg)
 
-## Seat numbers and barcodes
+### 3. Bring each seat number closer to its barcode
 
 When two groups look alike, tighten each group first, then widen the gap between them.
 
@@ -28,7 +30,11 @@ Both tickets are on your phone. Put A1 and A2 just above their respective barcod
 
 ![Even spacing leaves A2 midway between two barcodes on the left. On the right, each seat number sits close to its own barcode.](./assets/barcodes.svg)
 
-## Related principles
+## How to check
+
+Hide the dividers. Ask someone to point to the bear’s paragraph, the show with three tickets left and the barcode for A2. For each mismatch, compare the gaps within and between groups.
+
+## Related content
 
 ![Knowledge map linking Proximity to Information Grouping.](./assets/related-principles.svg)
 

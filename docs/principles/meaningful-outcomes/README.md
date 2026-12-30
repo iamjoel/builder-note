@@ -2,9 +2,11 @@
 
 **Choose an outcome that shows whether readers accomplished the task the reminder was meant to support.**
 
-Name the problem people want to solve. Trace the steps and choose the one closest to that goal whose completion you can verify.
+## How to apply it
 
-## Which step counts as success?
+### 1. Choose the observable outcome closest to the goal
+
+Name the problem people want to solve. Trace the steps and choose the one closest to that goal whose completion you can verify.
 
 Reception is poor at the underground theater hosting Sunset Jazz. People want to show a barcode at the door even without a signal. The guide can help them save the ticket to their phone in advance.
 
@@ -19,10 +21,12 @@ Assume each person holds one ticket for this show. Follow one person through the
 
 For the audience defined in [Content Planning](../../practice/planning/README.md), check how many people saved their tickets within 24 hours. People who saved on their own without expanding the instructions count too.
 
-## What should you check after a save?
+## How to check
 
 Suppose a new headline gets more people to expand the instructions, but the share who save their tickets stays the same. Check whether people found the button and whether downloads failed. More views alone tell you little about how many people are ready for the door.
 
-Pick a ticket marked “Saved” and [reopen its barcode offline](../benefits/README.md#can-you-keep-the-promise). If the barcode won’t load, fix offline access first. To find out whether entry got easier, check at the theater for delays caused by poor reception.
+Pick a ticket marked “Saved” and [reopen its barcode offline](../benefits/README.md#how-to-check). If the barcode won’t load, fix offline access first. To find out whether entry got easier, check at the theater for delays caused by poor reception.
+
+## Related content
 
 Use [Distribution and Operations](../../practice/operations/README.md) to check where the guide appears. Follow [Analysis and Iteration](../../practice/analytics/README.md) to compare the two groups.

@@ -2,9 +2,11 @@
 
 **Error prevention gives people a chance to catch mistakes before the consequences become hard to reverse.**
 
-Identify actions that are difficult to undo. Before asking for confirmation, show exactly what the action will affect, what will happen, and how to go back and make changes.
+## How to apply it
 
-## Which ticket will you return?
+### 1. List affected items before confirmation
+
+Identify actions that are difficult to undo. Before asking for confirmation, show exactly what the action will affect, what will happen, and how to go back and make changes.
 
 Your friend can’t make the concert. You want a refund for A2 and still need A1 for yourself. Suppose the organizer offers a full refund of ¥180 per ticket. You accidentally select the whole order.
 
@@ -12,9 +14,13 @@ A prompt asking “Confirm refund?” gives you little reason to pause. Seeing A
 
 ![The left refund dialog shows only a question mark. The right lists tickets A1 and A2 and a refund of ¥360 above the same buttons.](./assets/refund.svg)
 
+## How to check
+
+Preselect both tickets in a test order and ask someone to return only A2. Can they spot A1 before confirming, correct the selection and verify the new refund of ¥180?
+
 Before paying, people can usually [undo a seat selection](../reversible-actions/README.md) directly. Asking for confirmation on every click can teach people to skip the warning.
 
-## Applications
+## Related content
 
 ![Error Prevention branches into Visual and Interaction. All 4 techniques are linked below.](./assets/applications.svg)
 

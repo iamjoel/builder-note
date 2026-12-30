@@ -2,9 +2,11 @@
 
 **Removing details that have no bearing on a decision helps people see what matters and what to do next.**
 
-Cover one phrase or control at a time. Would its absence change someone’s choice, hide a condition, or leave them unsure how to proceed?
+## How to apply it
 
-## How often does the notice say it?
+### 1. Cut repetition and keep details that guide action
+
+Cover one phrase or control at a time. Would its absence change someone’s choice, hide a condition, or leave them unsure how to proceed?
 
 The library is closing early. Someone heading out to return a book wants to know when it closes and where to leave the book afterward.
 
@@ -16,9 +18,13 @@ The library is closing early. Someone heading out to return a book wants to know
 
 Two words, “east entrance,” can save someone a walk around the building.
 
+## How to check
+
+Ask readers when the library closes and where to return a book at 19:00. They should be able to say “It closes at 18:00. Use the book drop at the east entrance.”
+
 If several buttons seem to do the same thing, use the test in [Fewer Options](../fewer-options/README.md) to compare their outcomes before merging them.
 
-## Applications
+## Related content
 
 ![Concision branches into Visual, Interaction, and Writing. All 5 techniques are linked below.](./assets/applications.svg)
 

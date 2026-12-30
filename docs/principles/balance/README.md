@@ -4,7 +4,9 @@
 
 Visual weight is how strongly an area draws the eye. Reduce the area of a dark block or lighten its fill to give it less weight.
 
-## Find the date and the Seats button
+## How to apply it
+
+### 1. Reduce the weight of a dominant block of color
 
 Zoom out and see which side draws your eye. Keep the type size fixed while adjusting the block of color around the words.
 
@@ -12,7 +14,11 @@ When the black Seats button fills most of the row, the date on the left is easy 
 
 ![The black Seats button fills most of Saturday’s row on the left. On the right, the black background shrinks while the label stays the same size.](./assets/balance.svg)
 
-## Related principles
+## How to check
+
+Ask someone to pick seats for Saturday. Can they identify the date before tapping Seats? If they struggle to find the button, restore some padding on each side.
+
+## Related content
 
 ![Knowledge map linking Balance to Information Architecture.](./assets/related-principles.svg)
 

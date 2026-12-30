@@ -4,7 +4,9 @@
 
 In a layout, vary size, weight, color, or shape. In writing, put the old and new situations side by side.
 
-## Make the headline stand out
+## How to apply it
+
+### 1. Make the headline stand out
 
 Zoom out and see whether the headline blends into the body text. Try a larger size and heavier weight first. Then decide whether it still needs a highlight.
 
@@ -12,7 +14,7 @@ When someone flips to the cat’s story, a small gray “Meow!” looks like the
 
 ![On the left, a small gray “Meow!” blends into the text. On the right, a yellow stroke runs behind the lower half of the large, bold headline.](./assets/headline.svg)
 
-## Make two tickets easy to compare
+### 2. Make two tickets easy to compare
 
 Put the items side by side. Find the detail that determines which one to pick. Try removing the accent color everywhere else.
 
@@ -20,7 +22,7 @@ Both shows start at 19:30. When both tickets are solid gold, the whole ticket ca
 
 ![Both tickets are solid gold on the left. On the right, only FRI and SAT keep their gold background. The time and barcode sit on cream.](./assets/accent.svg)
 
-## Distinguish a status from an action
+### 3. Distinguish a status from an action
 
 Cover the labels. What looks clickable? If two elements with different jobs both look like buttons, try removing the fill and border from one of them.
 
@@ -28,7 +30,7 @@ When “Sold out” and “Seats” both sit in black boxes with rounded corners
 
 ![On the left, both “Sold out” and “Seats” look clickable. On the right, only “Seats” keeps the black button shape.](./assets/action.svg)
 
-## Show what changed
+### 4. Show what changed
 
 Use the same phrasing for the old and new arrangements so the difference stands out.
 
@@ -40,11 +42,13 @@ The theater has two entrances. Regulars who usually head for the east door are m
 
 For first-time visitors, “Use the west door tonight” is enough.
 
-## Where to use contrast
+## How to check
+
+Ask someone to find the start of the story, pick Saturday’s ticket, identify the active button and name tonight’s entrance. Does the first difference they notice help them get each answer right?
 
 Give Friday and Saturday a [consistent style](../consistency/README.md) so people can compare dates across rows. Make the dates stand out from the surrounding details. If people can find the day but struggle to read it, check the contrast between the text and its background.
 
-## Applications
+## Related content
 
 ![Contrast branches into Visual, Interaction, and Writing. All 10 techniques are linked below.](./assets/applications.svg)
 

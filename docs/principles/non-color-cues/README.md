@@ -4,7 +4,9 @@
 
 Label each category and give each state a distinct symbol. This follows the [WCAG 2.2 guidance on color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html).
 
-## Label seating sections
+## How to apply it
+
+### 1. Label seating sections
 
 Place the section letter inside the area it identifies so people can find it directly on the map.
 
@@ -12,7 +14,7 @@ On a black-and-white printout, the blue and orange seats look almost identical. 
 
 ![On the left, only the legend has letters. On the right, the front row is also marked A and the back row B.](./assets/cues.svg)
 
-## Mark seat states with symbols
+### 2. Mark seat states with symbols
 
 Keep the checks and slashes. Remove the bright fills from sold and available seats. Can the symbols carry the meaning on their own?
 
@@ -20,7 +22,11 @@ You’ve selected A1. Is A2 available? A1 has a check, sold seats have slashes, 
 
 ![Both maps use checks and slashes. The left uses orange, yellow, and blue. On the right, only the checked seat A1 keeps its bright yellow fill. A2 beside it is an empty outline.](./assets/color.svg)
 
-## Related principles
+## How to check
+
+Convert the whole map to grayscale. Find section A, then identify A1 as selected and A2 as available. If you need to ask which color means sold, revisit the symbols and legend.
+
+## Related content
 
 ![Knowledge map linking Non-Color Cues to Concision, Specificity, Consistency, and Recognition over Recall.](./assets/related-principles.svg)
 

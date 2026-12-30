@@ -19,30 +19,46 @@
 <!-- 首行用相同的宽度提示，让按内容定宽的渲染器展开表格。其余各行保持两栏各占 50%。 -->
 <table width="100%">
   <tr>
-    <td width="600" align="left" valign="top">
+    <td colspan="2" width="600" align="left" valign="top">
       <a name="吸引注意"></a>
       <img src="docs/principles/relevance/assets/cover.svg" width="104" alt=""><br>
       <strong>吸引注意</strong>
       <p>让人一眼看出这件事和自己有什么关系。</p>
-      <strong>通用</strong> <a href="docs/principles/relevance/README.zh-CN.md">相关性</a> · <a href="docs/principles/curiosity/README.zh-CN.md">好奇心</a><br>
-      <strong>视觉</strong> <a href="docs/principles/scale/README.zh-CN.md">尺度</a> · <a href="docs/principles/visual-hierarchy/README.zh-CN.md">视觉层级</a><br>
-      <strong>交互</strong> <a href="docs/principles/prompt-timing/README.zh-CN.md">提示时机</a><br>
-      <strong>文字</strong> <a href="docs/principles/headlines/README.zh-CN.md">标题</a> · <a href="docs/principles/benefits/README.zh-CN.md">利益点</a>
     </td>
-    <td width="600" align="left" valign="top">
+    <td colspan="2" width="600" align="left" valign="top">
       <a name="容易找到"></a>
       <a name="易于查找"></a>
       <img src="docs/principles/contrast/assets/cover.svg" width="104" alt=""><br>
       <strong>易于查找</strong>
       <p>快速找到眼下需要的信息。</p>
-      <strong>通用</strong> <a href="docs/principles/information-architecture/README.zh-CN.md">信息架构</a> · <a href="docs/principles/information-grouping/README.zh-CN.md">信息分组</a> · <a href="docs/principles/contrast/README.zh-CN.md">对比</a><br>
-      <strong>视觉</strong> <a href="docs/principles/similarity/README.zh-CN.md">相似律</a> · <a href="docs/principles/alignment/README.zh-CN.md">对齐</a> · <a href="docs/principles/balance/README.zh-CN.md">平衡</a> · <a href="docs/principles/whitespace/README.zh-CN.md">留白</a> · <a href="docs/principles/size-scales/README.zh-CN.md">间距与字号体系</a> · <a href="docs/principles/error-location/README.zh-CN.md">错误定位</a><br>
-      <strong>交互</strong> <a href="docs/principles/filtering/README.zh-CN.md">筛选</a> · <a href="docs/principles/empty-states/README.zh-CN.md">空状态</a><br>
-      <strong>文字</strong> <a href="docs/principles/lead-with-the-point/README.zh-CN.md">结论先行</a> · <a href="docs/principles/subheadings/README.zh-CN.md">小标题</a> · <a href="docs/principles/keywords/README.zh-CN.md">关键词突出</a>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="left" valign="top">
+    <th width="64" align="left" valign="top">通用</th>
+    <td valign="top"><a href="docs/principles/relevance/README.zh-CN.md">相关性</a> · <a href="docs/principles/curiosity/README.zh-CN.md">好奇心</a></td>
+    <th width="64" align="left" valign="top">通用</th>
+    <td valign="top"><a href="docs/principles/information-architecture/README.zh-CN.md">信息架构</a> · <a href="docs/principles/information-grouping/README.zh-CN.md">信息分组</a> · <a href="docs/principles/contrast/README.zh-CN.md">对比</a></td>
+  </tr>
+  <tr>
+    <th width="64" align="left" valign="top">视觉</th>
+    <td valign="top"><a href="docs/principles/scale/README.zh-CN.md">尺度</a> · <a href="docs/principles/visual-hierarchy/README.zh-CN.md">视觉层级</a></td>
+    <th width="64" align="left" valign="top">视觉</th>
+    <td valign="top"><a href="docs/principles/similarity/README.zh-CN.md">相似律</a> · <a href="docs/principles/alignment/README.zh-CN.md">对齐</a> · <a href="docs/principles/balance/README.zh-CN.md">平衡</a> · <a href="docs/principles/whitespace/README.zh-CN.md">留白</a> · <a href="docs/principles/size-scales/README.zh-CN.md">间距与字号体系</a> · <a href="docs/principles/error-location/README.zh-CN.md">错误定位</a></td>
+  </tr>
+  <tr>
+    <th width="64" align="left" valign="top">交互</th>
+    <td valign="top"><a href="docs/principles/prompt-timing/README.zh-CN.md">提示时机</a></td>
+    <th width="64" align="left" valign="top">交互</th>
+    <td valign="top"><a href="docs/principles/filtering/README.zh-CN.md">筛选</a> · <a href="docs/principles/empty-states/README.zh-CN.md">空状态</a></td>
+  </tr>
+  <tr>
+    <th width="64" align="left" valign="top">文字</th>
+    <td valign="top"><a href="docs/principles/headlines/README.zh-CN.md">标题</a> · <a href="docs/principles/benefits/README.zh-CN.md">利益点</a></td>
+    <th width="64" align="left" valign="top">文字</th>
+    <td valign="top"><a href="docs/principles/lead-with-the-point/README.zh-CN.md">结论先行</a> · <a href="docs/principles/subheadings/README.zh-CN.md">小标题</a> · <a href="docs/principles/keywords/README.zh-CN.md">关键词突出</a></td>
+  </tr>
+  <tr>
+    <td colspan="2" width="50%" align="left" valign="top">
       <a name="容易理解"></a>
       <a name="易于理解"></a>
       <a name="容易记住"></a>
@@ -51,12 +67,8 @@
       <img src="docs/principles/proximity/assets/cover.svg" width="104" alt=""><br>
       <strong>易于理解</strong>
       <p>看懂信息之间的关系，记住关键内容。</p>
-      <strong>通用</strong> <a href="docs/principles/concision/README.zh-CN.md">简洁</a> · <a href="docs/principles/specificity/README.zh-CN.md">具体化</a> · <a href="docs/principles/consistency/README.zh-CN.md">一致性</a> · <a href="docs/principles/repetition/README.zh-CN.md">重复</a> · <a href="docs/principles/evidence/README.zh-CN.md">事实与证据</a> · <a href="docs/principles/transparency/README.zh-CN.md">透明度</a><br>
-      <strong>视觉</strong> <a href="docs/principles/proximity/README.zh-CN.md">接近律</a> · <a href="docs/principles/depth/README.zh-CN.md">空间层次</a> · <a href="docs/principles/typography/README.zh-CN.md">字体排印</a> · <a href="docs/principles/text-contrast/README.zh-CN.md">文字对比度</a> · <a href="docs/principles/non-color-cues/README.zh-CN.md">颜色以外的提示</a> · <a href="docs/principles/ui-palette/README.zh-CN.md">界面色阶</a> · <a href="docs/principles/association/README.zh-CN.md">联想</a> · <a href="docs/principles/bar-baselines/README.zh-CN.md">柱状图的零基线</a><br>
-      <strong>交互</strong> <a href="docs/principles/spatial-continuity/README.zh-CN.md">空间连续性</a> · <a href="docs/principles/easing/README.zh-CN.md">缓动</a> · <a href="docs/principles/retrieval-practice/README.zh-CN.md">回忆练习</a> · <a href="docs/principles/system-status/README.zh-CN.md">状态可见性</a> · <a href="docs/principles/progress-indicators/README.zh-CN.md">进度提示</a><br>
-      <strong>文字</strong> <a href="docs/principles/conversational-writing/README.zh-CN.md">口语化</a> · <a href="docs/principles/short-sentences/README.zh-CN.md">短句</a> · <a href="docs/principles/analogy/README.zh-CN.md">类比</a> · <a href="docs/principles/plain-language/README.zh-CN.md">避免术语</a> · <a href="docs/principles/storytelling/README.zh-CN.md">故事</a> · <a href="docs/principles/rhythm/README.zh-CN.md">节奏</a> · <a href="docs/principles/data-context/README.zh-CN.md">数据的上下文</a>
     </td>
-    <td width="50%" align="left" valign="top">
+    <td colspan="2" width="50%" align="left" valign="top">
       <a name="容易决策"></a>
       <a name="易于决策"></a>
       <a name="容易操作"></a>
@@ -67,11 +79,31 @@
       <img src="docs/principles/consistency/assets/cover.svg" width="104" alt=""><br>
       <strong>易于行动</strong>
       <p>看清选项的差别，做出选择，轻松完成下一步。</p>
-      <strong>通用</strong> <a href="docs/principles/progressive-disclosure/README.zh-CN.md">渐进披露</a> · <a href="docs/principles/recognition-over-recall/README.zh-CN.md">识别优于回忆</a> · <a href="docs/principles/fewer-options/README.zh-CN.md">减少选项</a> · <a href="docs/principles/next-step/README.zh-CN.md">明确下一步</a> · <a href="docs/principles/fewer-steps/README.zh-CN.md">减少步骤</a> · <a href="docs/principles/error-prevention/README.zh-CN.md">错误预防</a><br>
-      <strong>视觉</strong> <a href="docs/principles/side-by-side-comparison/README.zh-CN.md">并排比较</a> · <a href="docs/principles/composition/README.zh-CN.md">构图</a><br>
-      <strong>交互</strong> <a href="docs/principles/defaults/README.zh-CN.md">合理默认值</a> · <a href="docs/principles/affordances/README.zh-CN.md">可供性</a> · <a href="docs/principles/target-size/README.zh-CN.md">操作目标</a> · <a href="docs/principles/direct-manipulation/README.zh-CN.md">直接操作</a> · <a href="docs/principles/immediate-feedback/README.zh-CN.md">即时反馈</a> · <a href="docs/principles/reversible-actions/README.zh-CN.md">可逆操作</a> · <a href="docs/principles/input-constraints/README.zh-CN.md">输入约束</a><br>
-      <strong>文字</strong> <a href="docs/principles/quantification/README.zh-CN.md">量化表达</a> · <a href="docs/principles/addressing-concerns/README.zh-CN.md">消除顾虑</a> · <a href="docs/principles/call-to-action/README.zh-CN.md">行动号召</a> · <a href="docs/principles/verb-first/README.zh-CN.md">动词优先</a> · <a href="docs/principles/instructions/README.zh-CN.md">明确指令</a> · <a href="docs/principles/error-messages/README.zh-CN.md">错误提示</a>
     </td>
+  </tr>
+  <tr>
+    <th width="64" align="left" valign="top">通用</th>
+    <td valign="top"><a href="docs/principles/concision/README.zh-CN.md">简洁</a> · <a href="docs/principles/specificity/README.zh-CN.md">具体化</a> · <a href="docs/principles/consistency/README.zh-CN.md">一致性</a> · <a href="docs/principles/repetition/README.zh-CN.md">重复</a> · <a href="docs/principles/evidence/README.zh-CN.md">事实与证据</a> · <a href="docs/principles/transparency/README.zh-CN.md">透明度</a></td>
+    <th width="64" align="left" valign="top">通用</th>
+    <td valign="top"><a href="docs/principles/progressive-disclosure/README.zh-CN.md">渐进披露</a> · <a href="docs/principles/recognition-over-recall/README.zh-CN.md">识别优于回忆</a> · <a href="docs/principles/fewer-options/README.zh-CN.md">减少选项</a> · <a href="docs/principles/next-step/README.zh-CN.md">明确下一步</a> · <a href="docs/principles/fewer-steps/README.zh-CN.md">减少步骤</a> · <a href="docs/principles/error-prevention/README.zh-CN.md">错误预防</a></td>
+  </tr>
+  <tr>
+    <th width="64" align="left" valign="top">视觉</th>
+    <td valign="top"><a href="docs/principles/proximity/README.zh-CN.md">接近律</a> · <a href="docs/principles/depth/README.zh-CN.md">空间层次</a> · <a href="docs/principles/typography/README.zh-CN.md">字体排印</a> · <a href="docs/principles/text-contrast/README.zh-CN.md">文字对比度</a> · <a href="docs/principles/non-color-cues/README.zh-CN.md">颜色以外的提示</a> · <a href="docs/principles/ui-palette/README.zh-CN.md">界面色阶</a> · <a href="docs/principles/association/README.zh-CN.md">联想</a> · <a href="docs/principles/bar-baselines/README.zh-CN.md">柱状图的零基线</a></td>
+    <th width="64" align="left" valign="top">视觉</th>
+    <td valign="top"><a href="docs/principles/side-by-side-comparison/README.zh-CN.md">并排比较</a> · <a href="docs/principles/composition/README.zh-CN.md">构图</a></td>
+  </tr>
+  <tr>
+    <th width="64" align="left" valign="top">交互</th>
+    <td valign="top"><a href="docs/principles/spatial-continuity/README.zh-CN.md">空间连续性</a> · <a href="docs/principles/easing/README.zh-CN.md">缓动</a> · <a href="docs/principles/retrieval-practice/README.zh-CN.md">回忆练习</a> · <a href="docs/principles/system-status/README.zh-CN.md">状态可见性</a> · <a href="docs/principles/progress-indicators/README.zh-CN.md">进度提示</a></td>
+    <th width="64" align="left" valign="top">交互</th>
+    <td valign="top"><a href="docs/principles/defaults/README.zh-CN.md">合理默认值</a> · <a href="docs/principles/affordances/README.zh-CN.md">可供性</a> · <a href="docs/principles/target-size/README.zh-CN.md">操作目标</a> · <a href="docs/principles/direct-manipulation/README.zh-CN.md">直接操作</a> · <a href="docs/principles/immediate-feedback/README.zh-CN.md">即时反馈</a> · <a href="docs/principles/reversible-actions/README.zh-CN.md">可逆操作</a> · <a href="docs/principles/input-constraints/README.zh-CN.md">输入约束</a></td>
+  </tr>
+  <tr>
+    <th width="64" align="left" valign="top">文字</th>
+    <td valign="top"><a href="docs/principles/conversational-writing/README.zh-CN.md">口语化</a> · <a href="docs/principles/short-sentences/README.zh-CN.md">短句</a> · <a href="docs/principles/analogy/README.zh-CN.md">类比</a> · <a href="docs/principles/plain-language/README.zh-CN.md">避免术语</a> · <a href="docs/principles/storytelling/README.zh-CN.md">故事</a> · <a href="docs/principles/rhythm/README.zh-CN.md">节奏</a> · <a href="docs/principles/data-context/README.zh-CN.md">数据的上下文</a></td>
+    <th width="64" align="left" valign="top">文字</th>
+    <td valign="top"><a href="docs/principles/quantification/README.zh-CN.md">量化表达</a> · <a href="docs/principles/addressing-concerns/README.zh-CN.md">消除顾虑</a> · <a href="docs/principles/call-to-action/README.zh-CN.md">行动号召</a> · <a href="docs/principles/verb-first/README.zh-CN.md">动词优先</a> · <a href="docs/principles/instructions/README.zh-CN.md">明确指令</a> · <a href="docs/principles/error-messages/README.zh-CN.md">错误提示</a></td>
   </tr>
 </table>
 
@@ -227,13 +259,13 @@
       <img src="docs/principles/visual-design/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/principles/visual-design/README.zh-CN.md">视觉设计</a></strong>
       <p>从海报到订单，读者每一步先看哪里？</p>
-      <a href="docs/principles/visual-design/README.zh-CN.md#选演出">选演出</a> · <a href="docs/principles/visual-design/README.zh-CN.md#挑座位核对总价">核对总价</a>
+      <a href="docs/principles/visual-design/README.zh-CN.md#1-保留海报上容易辨认的图案">选演出</a> · <a href="docs/principles/visual-design/README.zh-CN.md#3-挑座位核对总价">核对总价</a>
     </td>
     <td width="50%" align="left" valign="top">
       <img src="docs/principles/layout-and-typography/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/principles/layout-and-typography/README.zh-CN.md">布局与排版</a></strong>
       <p>同一份场次列表，在手机上还能读清吗？</p>
-      <a href="docs/principles/layout-and-typography/README.zh-CN.md#一行里的信息能配对吗">行内对齐</a> · <a href="docs/principles/layout-and-typography/README.zh-CN.md#换到手机上还读得清吗">手机排版</a>
+      <a href="docs/principles/layout-and-typography/README.zh-CN.md#2-按行配对按列对齐">行内对齐</a> · <a href="docs/principles/layout-and-typography/README.zh-CN.md#怎么检验">手机排版</a>
     </td>
   </tr>
   <tr>
@@ -241,13 +273,13 @@
       <img src="docs/principles/color-principles/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/principles/color-principles/README.zh-CN.md">如何配色</a></strong>
       <p>怎样让人认出周六场，分清哪些座位能选？</p>
-      <a href="docs/principles/color-principles/README.zh-CN.md#能一眼挑出周六的票吗">区分场次</a> · <a href="docs/principles/color-principles/README.zh-CN.md#能找到朋友旁边的空座吗">识别空座</a>
+      <a href="docs/principles/color-principles/README.zh-CN.md#2-在票面突出场次日期">区分场次</a> · <a href="docs/principles/color-principles/README.zh-CN.md#3-让图例和座区一一对应">识别空座</a>
     </td>
     <td width="50%" align="left" valign="top">
       <img src="docs/principles/data-visualization/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/principles/data-visualization/README.zh-CN.md">数据可视化</a></strong>
       <p>周六多卖了票，能说周六更受欢迎吗？</p>
-      <a href="docs/principles/data-visualization/README.zh-CN.md#先给这张图起个标题">写图表标题</a> · <a href="docs/principles/data-visualization/README.zh-CN.md#遮住数字图形讲的是同一件事吗">核对比例</a>
+      <a href="docs/principles/data-visualization/README.zh-CN.md#1-把销量差写进图表标题">写图表标题</a> · <a href="docs/principles/data-visualization/README.zh-CN.md#2-用相同的刻度画两根横柱">核对比例</a>
     </td>
   </tr>
   <tr>
@@ -255,13 +287,13 @@
       <img src="docs/principles/interaction-design/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/principles/interaction-design/README.zh-CN.md">交互设计</a></strong>
       <p>试着选两张票，再单独退掉其中一张。</p>
-      <a href="docs/principles/interaction-design/README.zh-CN.md#核对和改选">核对和改选</a> · <a href="docs/principles/interaction-design/README.zh-CN.md#如果行程有变">退票</a>
+      <a href="docs/principles/interaction-design/README.zh-CN.md#3-核对和改选">核对和改选</a> · <a href="docs/principles/interaction-design/README.zh-CN.md#5-退票前列出受影响的座位">退票</a>
     </td>
     <td width="50%" align="left" valign="top">
       <img src="docs/principles/motion/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/principles/motion/README.zh-CN.md">动效</a></strong>
       <p>从点中座位到切换门票，怎样让人跟得上？</p>
-      <a href="docs/principles/motion/README.zh-CN.md#什么时候开始动">反馈时机</a> · <a href="docs/principles/motion/README.zh-CN.md#围绕哪里放大">缩放中心</a>
+      <a href="docs/principles/motion/README.zh-CN.md#1-让反馈跟上点击">反馈时机</a> · <a href="docs/principles/motion/README.zh-CN.md#2-围绕要核对的座位放大">缩放中心</a>
     </td>
   </tr>
   <tr>
@@ -275,7 +307,7 @@
       <img src="docs/principles/copywriting/assets/cover.svg" width="104" alt=""><br>
       <strong><a href="docs/principles/copywriting/README.zh-CN.md">文案写作</a></strong>
       <p>演出临时改期，能来和不能来的人分别要做什么？</p>
-      <a href="docs/principles/copywriting/README.zh-CN.md#读者能从收件箱看出变化吗">邮件标题</a> · <a href="docs/principles/copywriting/README.zh-CN.md#打开邮件多久能找到自己的情况">分情况说明</a>
+      <a href="docs/principles/copywriting/README.zh-CN.md#1-在标题里交代变化">邮件标题</a> · <a href="docs/principles/copywriting/README.zh-CN.md#2-按读者的选择分开写正文">分情况说明</a>
     </td>
   </tr>
 </table>

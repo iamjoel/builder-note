@@ -4,15 +4,19 @@
 
 ![Announce the new date in the subject line, separate entry and refund instructions, then check button labels and deadlines.](./assets/topic-map.svg)
 
-[Subject line](#can-people-spot-the-change-in-their-inbox) · [Body](#how-quickly-can-readers-find-their-options) · [Instructions](#can-people-follow-the-instructions)
+[Subject line](#1-announce-the-change-in-the-subject-line) · [Body](#2-organize-the-body-around-readers-choices) · [Instructions](#how-to-check)
 
 Suppose Saturday’s Sunset Jazz show moves to Sunday. Some ticket holders can still go. Others need a refund.
 
-## Can people spot the change in their inbox?
+## How to apply it
+
+### 1. Announce the change in the subject line
+
+Identify what readers need to reschedule and put it next to the concert name in the subject line.
 
 “Important update about the event” could refer to any show. Put the [show name and new day in the subject line](../headlines/README.md) so people can tell whether the message concerns them.
 
-## How quickly can readers find their options?
+### 2. Organize the body around readers’ choices
 
 [Lead with the news everyone needs](../lead-with-the-point/README.md). Use [subheadings](../subheadings/README.md) to give each group a separate path.
 
@@ -34,6 +38,12 @@ Suppose Saturday’s Sunset Jazz show moves to Sunday. Some ticket holders can s
 > **Can’t make it?**<br>
 > By 6 pm this Friday, open “My orders,” find Sunset Jazz, and choose “Request a refund.”
 
-## Can people follow the instructions?
+## How to check
 
-Compare the email with the order page. Do the [button labels match](../consistency/README.md#one-name-for-one-action)? Ask two people to try one path each. Does the person who can go still look for a ticket exchange? Can the other name the [deadline and the first step](../instructions/README.md)?
+Compare the email with the order page. Do the [button labels match](../consistency/README.md#1-use-the-button-label-in-instructions)? Ask two people to try one path each. Does the person who can go still look for a ticket exchange? Can the other name the [deadline and the first step](../instructions/README.md)?
+
+People who can attend should know their tickets are valid. Others should find “Request a refund” in “My orders” and know the deadline is 6 pm Friday.
+
+## Related content
+
+Use [Clear Instructions](../instructions/README.md) to check the refund steps and [Concision](../concision/README.md) to remove repetition.

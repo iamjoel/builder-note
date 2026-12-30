@@ -36,26 +36,32 @@ In `docs/`, start the body immediately after the title. Omit navigation links ba
 - Cite sources for real findings. Label fictional scenarios, simulated data, and assumptions where they first appear. Keep the numbers, sample definitions, dates, and interface labels consistent between stages and languages.
 - Use a worked decision, sample brief, or calculation when it best illustrates a method. Reserve the visual comparison template for design changes.
 
+### Structure of every note in `docs/principles/`
+
+Use the same structure for every concept, method, and topic in English and Simplified Chinese. See [Relevance](docs/principles/relevance/README.md) and [相关性](docs/principles/relevance/README.zh-CN.md). Use exactly three second-level headings in the order below.
+
+- **Opening without a section heading.** Put one bold sentence immediately after the title. Explain the idea and why it matters. Add a short explanation of how it works if helpful. Omit “What it is” and “是什么” headings.
+- **`## How to apply it` / `## 怎么做`.** Give each distinct method a numbered third-level heading, starting with `### 1. ` even for a single method. Use an action as the heading. Explain what to do first, then show a concrete example. Keep each example and its illustration, table, or calculation with the method it demonstrates. Repeat this sequence for each method.
+- **`## How to check` / `## 怎么检验`.** Give readers a task, question, or calculation they can try on the example. State what they should observe and how to judge the result. Explain what to revisit if the check fails.
+- **`## Related content` / `## 相关内容`.** End with relevant links and explain how each helps with the task. Keep existing maps and their links together here. For notes without a relationship map, link to a useful concept, practice, or case. Use unnumbered third-level headings for groups within this section.
+
+Keep methods in the same order in both languages. When renaming or numbering headings, update links to those sections in the note, both indexes, and other notes. Verify that each link reaches the intended section in the reader’s language.
+
 ### Linking general principles and their applications
 
 These maps and return links apply to the goals under Cognition and Communication. For methods shared across stages, link to the relevant practice from the method and back to the method where readers use it.
 
 - **Keep the README organized by goal.** List each concept once under its primary goal and group. Show connections across goals in the notes. A general principle can inform several techniques, and one technique can apply several principles.
-- **End a general principle with “Applications” (具体应用).** Start with a hand-drawn knowledge map connecting the principle to its areas and techniques. Share one bilingual `./assets/applications.svg` across both notes. See [Contrast](docs/principles/contrast/assets/applications.svg) for an example.
+- **General principles.** Start “Related content” (相关内容) with a hand-drawn knowledge map connecting the principle to its areas and techniques. Share one bilingual `./assets/applications.svg` across both notes. See [Contrast](docs/principles/contrast/assets/applications.svg) for an example.
 - **Follow the map with links.** Use a subheading for each area in README order, Visual, Interaction, then Writing (视觉、交互、文字). List the techniques in map order. Give each a clickable Markdown link and one concrete detail from its example so the list also works without the image.
-- **End a technique with “Related principles” (相关原则).** Start with a hand-drawn map from the technique to its general principles. Share one bilingual `./assets/related-principles.svg` across both notes. Use a single arrow for one principle and a branch for each additional principle. See [Non-Color Cues](docs/principles/non-color-cues/assets/related-principles.svg) for an example.
+- **Techniques.** Start “Related content” (相关内容) with a hand-drawn map from the technique to its general principles. Share one bilingual `./assets/related-principles.svg` across both notes. Use a single arrow for one principle and a branch for each additional principle. See [Non-Color Cues](docs/principles/non-color-cues/assets/related-principles.svg) for an example.
 - **Follow the map with return links.** List each principle in map order as a short bullet with a clickable Markdown link. Explain why it matters in this example or give the reader a question to check their work.
-- **Choose links that teach something.** Include only relationships the examples support. Skip empty categories and omit the section if there is no relevant connection. Keep full explanations and illustrations in their original notes.
+- **Choose links that teach something.** Include only relationships the examples support. Skip empty categories. Keep full explanations and illustrations in their original notes.
 - **Maintain both directions together.** When adding, changing, or removing a relationship, update both maps and both notes in English and Simplified Chinese. Use relative links with the target note’s title in the same language. Verify that the maps, application lists, and return links cover the same pairs in both languages.
 
 ### Explaining a design principle
 
-Use **Principle → Practical steps → Real-world example → Illustration** in both versions of the concept note. State the principle once, then repeat steps 2–4 for each distinct application.
-
-1. **Principle.** Open with one bold sentence explaining what the principle achieves and why it matters. Use the next sentence to explain how it works.
-2. **Practical steps.** Name the elements to adjust and explain how to change them.
-3. **Real-world example.** Show how the change helps someone complete a specific task.
-4. **Illustration.** Place the before-and-after comparison directly below the example. Match its labels and visual changes to the text.
+For each numbered method, name the elements to adjust and explain how to change them. Show how the change helps someone complete a specific task. Place the before-and-after comparison directly below the example. Match its labels and visual changes to the text.
 
 ### Curating excellent examples
 

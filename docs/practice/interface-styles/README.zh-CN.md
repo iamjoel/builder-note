@@ -8,7 +8,7 @@
 
 把截图里用途相同的元素圈起来。例如，两处的辅助文字分别用了 15 和 16 像素。把它们暂时都换成 16 像素。放到手机上看，时间还能完整显示吗？如果可以，就只记一档。
 
-遇到看不出区别的选项，试试相邻两档。先看[间距能否分清场次](../../principles/size-scales/README.zh-CN.md#间距档位)，再看[字号能否区分日期和时间](../../principles/size-scales/README.zh-CN.md#字号档位)。
+遇到看不出区别的选项，试试相邻两档。先看[间距能否分清场次](../../principles/size-scales/README.zh-CN.md#1-为组内和组间间距选档)，再看[字号能否区分日期和时间](../../principles/size-scales/README.zh-CN.md#2-按信息层级选字号)。
 
 ## 给每个值写一句用法
 
@@ -22,10 +22,10 @@
 | 辅助文字 | 16 px，常规 | 座号旁的座区说明 |
 | 核对日期 | 金黄底、炭黑字 | 票面上的「周六」 |
 
-从海报取来的金黄色还适合表示「已验票」吗？给状态另外选一组[界面色阶](../../principles/ui-palette/README.zh-CN.md#按用途选深浅)，再关掉颜色，看看[符号和文字](../../principles/non-color-cues/README.zh-CN.md)能否独立说明状态。
+从海报取来的金黄色还适合表示「已验票」吗？给状态另外选一组[界面色阶](../../principles/ui-palette/README.zh-CN.md#1-给底色边框和前景分配不同深浅)，再关掉颜色，看看[符号和文字](../../principles/non-color-cues/README.zh-CN.md)能否独立说明状态。
 
 ## 什么时候值得新增一档？
 
-把两张电子票放在同一屏，请朋友指出 [A2 的条码](../../principles/proximity/README.zh-CN.md#座号与条码)。再调大系统字号，换上更长的座区名。
+把两张电子票放在同一屏，请朋友指出 [A2 的条码](../../principles/proximity/README.zh-CN.md#3-收紧座号和条码之间的间距)。再调大系统字号，换上更长的座区名。
 
 如果只有长名称会挤掉座号，先[调整换行位置](../../principles/typography/README.zh-CN.md)。如果多张票在相邻两档间距下都出现同一个问题，一档容易配错，另一档把条码推出屏幕，再试一个中间值。把它的用途和适用条件一起记下来。

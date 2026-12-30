@@ -14,7 +14,7 @@ Suppose [Market Research](../research/README.md) found that some people assumed 
 | Channel and format | Place a short reminder beside the ticket. Let people expand the instructions to check the result. Leave email out of this test. |
 | [Value proposition](../../principles/value-proposition/README.md) | The underground theater has poor reception. Save in advance to show the barcode without a signal. |
 | Action | Tap “Save to phone” and check that the ticket says “Saved.” |
-| Before publishing | [Check the offline promise](../../principles/benefits/README.md#can-you-keep-the-promise) with a test ticket. Hold the guide if only the seat number loads. |
+| Before publishing | [Check the offline promise](../../principles/benefits/README.md#how-to-check) with a test ticket. Hold the guide if only the seat number loads. |
 
 For [Content Creation](../creation/README.md), include views of the ticket before and after saving. Have the writer try the copy beside the actual ticket. Can people tell where to tap and when they can put their phones away?
 

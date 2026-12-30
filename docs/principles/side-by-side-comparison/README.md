@@ -2,9 +2,11 @@
 
 **Seeing options together lets people compare them without switching screens or remembering the last price they saw.**
 
-Show the same details in the same order for each option. Match the units, then line up each detail across the row.
+## How to apply it
 
-## How much do the sections differ in price?
+### 1. Align matching details in a single row
+
+Show the same details in the same order for each option. Match the units, then line up each detail across the row.
 
 You and a friend want a pair of tickets to Sunset Jazz. If you can only see one section at a time, you have to remember the total for A as you swipe to B.
 
@@ -12,9 +14,13 @@ Put the two cards together. Check that each shows two seats, then read across th
 
 ![The left shows section A with arrows to switch sections. On the right, A and B are both visible, with seat icons in one row and prices for two in the next.](./assets/sections.svg)
 
+## How to check
+
+Ask someone to compare the offers on one screen. They should be able to read both totals and say that the ¥80 difference covers two people.
+
 On a narrow phone, let people pick the two sections they want to compare. Squeezing in more cards defeats the purpose if the prices become hard to read.
 
-## Related principles
+## Related content
 
 ![Knowledge map linking Side-by-Side Comparison to Recognition over Recall.](./assets/related-principles.svg)
 

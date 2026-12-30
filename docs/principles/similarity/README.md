@@ -4,7 +4,9 @@
 
 People naturally group elements that look alike. Give related items a shared color, shape, or pattern and keep their labels visible.
 
-## Find seats in the same price range
+## How to apply it
+
+### 1. Give seats at one price the same fill
 
 Choose the set of seats buyers need to compare. Keep each seat in its actual location and add a background color only to that price tier.
 
@@ -14,7 +16,11 @@ You can spend ¥180 per ticket. When every price looks alike, you have to read e
 
 Seats in a row look like a group because of their [proximity](../proximity/README.md). The purple fill lets you see another group across those rows.
 
-## Related principles
+## How to check
+
+Ask someone to point out all the ¥180 seats, then check each price. The fill should lead to all three seats and none at a different price.
+
+## Related content
 
 ![Knowledge map linking Similarity to Information Grouping.](./assets/related-principles.svg)
 

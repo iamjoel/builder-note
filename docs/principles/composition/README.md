@@ -2,9 +2,11 @@
 
 **Good composition gives people room to act while keeping the information they need to check in view.**
 
+## How to apply it
+
 Identify where people work and where they look for confirmation. Divide the available space according to what each area needs, then check that both are visible at once.
 
-## Pick seats and check the order
+### 1. Give the seat map room to grow
 
 Move the divider between the two panels. Give the summary enough room for the seat numbers and total. Once they fit comfortably, widen the window and let the map take the extra space.
 
@@ -12,7 +14,7 @@ On a desktop, finding adjacent seats means seeing the gaps between them. Move th
 
 ![On the left, the order summary crowds the map. On the right, the map gets more space while the seat numbers and total remain visible.](./assets/composition.svg)
 
-## Stack the panels on narrow screens
+### 2. Stack the panels on narrow screens
 
 Narrow the window until the seats become hard to tell apart. At that width, move the summary below the map. Check that the last row of seats and the total still fit on screen together.
 
@@ -20,7 +22,11 @@ On a phone, the summary takes up half the width. Give the map the full width and
 
 ![The same phone shows a tiny seat map beside the summary on the left. On the right, the map spans the screen above A1, A2, and ¥360.](./assets/narrow-screen.svg)
 
-## Related principles
+## How to check
+
+Try selecting A1 and A2 at widths from desktop to phone. At each width you should see that the seats are adjacent and confirm both seat numbers and the ¥360 total on the same screen.
+
+## Related content
 
 ![Knowledge map linking Composition to Fewer Steps.](./assets/related-principles.svg)
 

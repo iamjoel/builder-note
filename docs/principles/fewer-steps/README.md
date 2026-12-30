@@ -2,9 +2,11 @@
 
 **Removing steps that leave the outcome unchanged helps people finish sooner and lose their place less often.**
 
-Trace the route from start to finish. At each stop, ask whether it provides new information, a necessary choice, or a chance to catch a mistake.
+## How to apply it
 
-## Finding a ticket at the door
+### 1. Skip pages that require no decision
+
+Trace the route from start to finish. At each stop, ask whether it provides new information, a necessary choice, or a chance to catch a mistake.
 
 The usher is waiting. The order list already shows the concert, date, and seat. Opening the details page adds a stop without adding a decision.
 
@@ -14,7 +16,11 @@ The usher is waiting. The order list already shows the concert, date, and seat. 
 
 Put “View ticket” beside the order. The confirmation email can also link straight to the ticket. Check the refund flow separately. Reviewing the seat number can [prevent a mistaken refund](../error-prevention/README.md), so keep that step.
 
-## Applications
+## How to check
+
+Open a ticket for a particular show from the order list. Keep the shortcut if it saves a tap and still opens the right barcode when you repeat the task for another show.
+
+## Related content
 
 ![Fewer Steps branches into Visual and Interaction. All 3 techniques are linked below.](./assets/applications.svg)
 

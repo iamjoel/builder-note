@@ -2,9 +2,11 @@
 
 **A prompt is easier to notice and less disruptive when it arrives at a moment people can act on it.**
 
-Name the action the prompt supports. Find the first point in the task when someone needs it.
+## How to apply it
 
-## When should you ask about alerts?
+### 1. Wait for a sign of intent
+
+Name the action the prompt supports. Find the first point in the task when someone needs it.
 
 A visitor may just be browsing weekend shows. Ticket alerts become useful when they find a show they want and it’s sold out.
 
@@ -12,11 +14,15 @@ A visitor may just be browsing weekend shows. Ticket alerts become useful when t
 | --- | --- |
 | Ask “Enable ticket alerts?” on the home screen. | Ask for notification permission after the visitor selects “Tell me when tickets are available” on a sold-out show. |
 
+## How to check
+
 Try browsing without subscribing. Can you finish without having to dismiss a prompt?
+
+Then tap “Tell me when tickets are available” beside a sold-out show. The permission request should first appear at that point.
 
 Disclose restrictions that affect a purchase before people decide to pay.
 
-## Related principles
+## Related content
 
 ![Knowledge map linking Timing a Prompt to Relevance and Progressive Disclosure.](./assets/related-principles.svg)
 

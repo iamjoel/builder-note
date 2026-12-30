@@ -2,9 +2,11 @@
 
 **Highlight the words that answer the reader’s question so they can pick the answer out of a passage at a glance.**
 
-Ask what the reader is looking for. Mark the shortest phrase that answers the question on its own. Read just that phrase to check for missing units, negatives, or conditions.
+## How to apply it
 
-## When do the doors open?
+### 1. Highlight the shortest complete answer
+
+Ask what the reader is looking for. Mark the shortest phrase that answers the question on its own. Read just that phrase to check for missing units, negatives, or conditions.
 
 You plan to meet a friend as soon as the doors open. Highlighting both times in the reminder still leaves you checking which one to use.
 
@@ -13,9 +15,13 @@ You plan to meet a friend as soon as the doors open. Highlighting both times in 
 
 ![On the left, both times have yellow backgrounds. On the right, only 19:00 beside the door is highlighted. The 19:30 start time beside the notes remains legible.](./assets/doors.svg)
 
+## How to check
+
+Cover the unmarked words. Can readers tell that 19:00 is when doors open? If only the time remains, include “Doors open” in the highlight.
+
 Once people are seated, the start time matters more. Change the emphasis to match.
 
-## Related principles
+## Related content
 
 ![Knowledge map linking Highlighting Keywords to Contrast, Concision, and Consistency.](./assets/related-principles.svg)
 

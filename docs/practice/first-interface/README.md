@@ -11,16 +11,16 @@ Write down three decisions your friend has to make. Sketch each on a separate sh
 | Your friend’s question | What to draw | What to watch |
 | --- | --- | --- |
 | Are there two tickets left for Saturday? | Friday sold out, three left for Saturday | [How many shows do they open to find out?](../../principles/information-architecture/README.md) |
-| Which seats are together? | A row with only A1, A2, and A5 available | [Can they tell open seats from sold ones?](../../principles/non-color-cues/README.md#mark-seat-states-with-symbols) |
-| Can I afford both tickets? | A1 and A2 at ¥180 each, ¥360 total | [Which price do they see first?](../../principles/visual-hierarchy/README.md#check-the-total) |
+| Which seats are together? | A row with only A1, A2, and A5 available | [Can they tell open seats from sold ones?](../../principles/non-color-cues/README.md#2-mark-seat-states-with-symbols) |
+| Can I afford both tickets? | A1 and A2 at ¥180 each, ¥360 total | [Which price do they see first?](../../principles/visual-hierarchy/README.md#2-emphasize-the-total-and-keep-the-calculation-visible) |
 
-Have your friend tap the paper while you swap sheets. When they choose A1, draw a check on the seat and write ¥180 as the total. When they tap A2, where do they look for [the new total](../../principles/immediate-feedback/README.md#update-the-seat-and-total-together)?
+Have your friend tap the paper while you swap sheets. When they choose A1, draw a check on the seat and write ¥180 as the total. When they tap A2, where do they look for [the new total](../../principles/immediate-feedback/README.md#2-update-the-seat-and-total-together)?
 
 ## What belongs on the same screen?
 
 If your friend keeps flipping between sheets two and three to check the seat numbers and price, try [putting the summary beside the map](../../principles/composition/README.md). Run the task again in black and white. Can they see the cost change as they switch seats?
 
-Make a clickable version that supports selecting, deselecting, and reviewing seats. Narrow the window to phone width. At what point do [the two panels need to stack](../../principles/composition/README.md#stack-the-panels-on-narrow-screens)?
+Make a clickable version that supports selecting, deselecting, and reviewing seats. Narrow the window to phone width. At what point do [the two panels need to stack](../../principles/composition/README.md#2-stack-the-panels-on-narrow-screens)?
 
 ## What if they can’t get the seats?
 

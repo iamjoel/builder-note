@@ -2,9 +2,11 @@
 
 **Trying to recall an idea before checking the answer helps readers discover what they actually remember.**
 
-Turn a lesson into a concrete question. Let readers answer before showing the solution and the reason behind it.
+## How to apply it
 
-## Can you apply proximity?
+### 1. Ask for an answer before showing the reasoning
+
+Turn a lesson into a concrete question. Let readers answer before showing the solution and the reason behind it.
 
 You just read about [proximity](../proximity/README.md). Both review cards teach the same rule. Only the timing of the answer changes.
 
@@ -19,9 +21,13 @@ Shrink the gap below. The heading introduces the next paragraph, so moving them 
 
 </details>
 
+## How to check
+
+Give readers a fresh layout without hints. Ask them to move the heading and explain why. Moving it closer to the following paragraph and explaining that the two belong together shows they can apply what they recalled.
+
 Hiding the answer makes sense for practice. At the venue, let people [recognize their tickets](../recognition-over-recall/README.md) without testing their memory.
 
-## Related principles
+## Related content
 
 ![Knowledge map linking Retrieval Practice to Curiosity and Repetition.](./assets/related-principles.svg)
 
