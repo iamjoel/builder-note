@@ -334,7 +334,7 @@ Predict what will change, then compare your prediction with the simulated result
     <td width="50%" align="left" valign="top">
       <img src="docs/cases/ticket-saving/assets/cover.svg" width="104" alt=""><br>
       <strong>Review an Experiment</strong>
-      <p>More people tried to save a ticket. Why examine the attempts that failed?</p>
+      <p>More people tried to save a ticket. Does a missing record mean the download failed?</p>
       <strong>Case</strong> <a href="docs/cases/ticket-saving/README.md">Reviewing a Ticket Reminder</a><br>
       <strong>Analysis</strong> <a href="docs/cases/ticket-saving/README.md#what-surprised-us">Check counts</a> · <a href="docs/cases/ticket-saving/README.md#did-the-reminder-make-downloads-less-reliable">Test explanations</a><br>
       <strong>Decision</strong> <a href="docs/cases/ticket-saving/README.md#what-will-we-do-at-the-next-show">Plan the next show</a>

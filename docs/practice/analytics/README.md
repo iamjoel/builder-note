@@ -35,14 +35,16 @@ In the [funnel analysis](../../principles/funnel-analysis/README.md), track guid
 
 ## What should we change next?
 
-The counts show where the groups differ. The cause needs a separate check. For example, 20 people started saving without finishing in the original wallet, compared with 50 in the reminder group. How many of those 50 saw a download error? What [other explanations](../../principles/alternative-explanations/README.md) fit the same records?
+Subtract the number of people with a recorded save from the number who tapped the button. This tells you how many people in each group need a closer look.
 
-| Observation | What should we check first? | One change to test |
-| --- | --- | --- |
-| Many open the guide but few start saving. | Is the save button still visible when the guide expands? | Keep the button in place and measure the save rate again. |
-| More people start saving but successful saves barely change. | Did devices report errors, did records arrive late or did people leave? | If connections dropped, test resuming the download automatically when the device reconnects. |
+- In the original group, 100 − 80 = 20 people tapped the button but had no recorded save.
+- In the reminder group, 140 − 90 = 50 people had no recorded save after tapping, 30 more than in the original group.
 
-If the groups record success differently, fix that discrepancy before comparing them. Write down a decision, an explanation to test and a condition for continuing. Compare your reasoning with [Reviewing a Ticket Reminder](../../cases/ticket-saving/README.md). To find out how people fared at the door, return to [Market Research](../research/README.md) and check the venue’s records.
+Start by looking at what happened after the tap. Did both groups record saves the same way? To find out whether downloads failed, use [Alternative Explanations](../../principles/alternative-explanations/README.md#did-all-50-downloads-fail) to check each person’s records.
+
+Suppose a different trial shows that many people opened the guide but few tapped the button. Look one step earlier. Did the expanded guide hide the button? If so, try keeping the button in place and compare save rates again.
+
+Choose one change to test and write down how you’ll judge it. Compare your plan with [the decision for the next show](../../cases/ticket-saving/README.md#what-will-we-do-at-the-next-show). To find out how people fared at the door, return to [Market Research](../research/README.md) and check the venue’s records.
 
 ## Will people save a ticket for their next show?
 

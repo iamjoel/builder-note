@@ -339,7 +339,7 @@
     <td width="50%" align="left" valign="top">
       <img src="docs/cases/ticket-saving/assets/cover.svg" width="104" alt=""><br>
       <strong>实践复盘</strong>
-      <p>更多人开始存票，为什么还要查一查没存成的人？</p>
+      <p>更多人开始存票。查不到成功记录，就能说下载失败了吗？</p>
       <strong>案例</strong> <a href="docs/cases/ticket-saving/README.zh-CN.md">存票提醒复盘</a><br>
       <strong>分析</strong> <a href="docs/cases/ticket-saving/README.zh-CN.md#哪个结果出乎意料">核对人数</a> · <a href="docs/cases/ticket-saving/README.zh-CN.md#是提醒让下载更容易失败吗">排查原因</a><br>
       <strong>决策</strong> <a href="docs/cases/ticket-saving/README.zh-CN.md#下一场怎么决定">下一场怎么做</a>
