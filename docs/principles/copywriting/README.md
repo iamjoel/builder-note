@@ -2,6 +2,10 @@
 
 **Start with the decision readers need to make, then arrange the copy around their questions.**
 
+![Announce the new date in the subject line, separate entry and refund instructions, then check button labels and deadlines.](./assets/topic-map.svg)
+
+[Subject line](#can-people-spot-the-change-in-their-inbox) · [Body](#how-quickly-can-readers-find-their-options) · [Instructions](#can-people-follow-the-instructions)
+
 Suppose Saturday’s Sunset Jazz show moves to Sunday. Some ticket holders can still go. Others need a refund.
 
 ## Can people spot the change in their inbox?

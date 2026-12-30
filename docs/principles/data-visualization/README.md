@@ -2,6 +2,10 @@
 
 **Decide what readers need to compare, then make the shapes, scale, and words agree on the size of the difference.**
 
+![State the difference in ticket sales, start both bars at zero and check whether you can compare occupancy.](./assets/topic-map.svg)
+
+[Headline](#give-the-chart-a-headline) · [Bars](#cover-the-numbers-do-the-bars-tell-the-same-story) · [Conclusion](#was-saturday-more-popular)
+
 Suppose Sunset Jazz sold 80 tickets on Friday and 100 on Saturday. The organizer wants a chart for the weekly report. How many more tickets did Saturday sell?
 
 ## Give the chart a headline

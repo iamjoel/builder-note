@@ -2,6 +2,10 @@
 
 **Good motion gives people immediate feedback and helps them follow what changes on screen.**
 
+![Check tap feedback, the zoom center and how swipes end. Try reversing a swipe and reducing motion.](./assets/topic-map.svg)
+
+[Tap](#when-should-feedback-start) · [Zoom](#where-should-you-zoom-in) · [Swipe](#how-should-the-motion-end) · [Testing](#try-two-more-checks)
+
 Follow two Sunset Jazz tickets from booking to check-in. Notice when you tap twice, lose your place, or wait for something to settle.
 
 ## When should feedback start?

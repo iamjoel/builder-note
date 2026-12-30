@@ -2,6 +2,10 @@
 
 **Good interactions make it clear what you can do next, whether an action worked, and how to change your mind.**
 
+![Open the wallet, book two seats, change the selection, retrieve both tickets and try refunding just one.](./assets/topic-map.svg)
+
+[Wallet](#open-the-ticket-wallet) · [Booking](#choose-two-tickets) · [Changes](#review-and-change-the-selection) · [Delivery](#get-the-tickets) · [Refunds](#what-if-plans-change)
+
 Try buying two tickets for Sunset Jazz. Then deliberately miss a target, leave the page, and change the order. Notice where you have to guess.
 
 ## Open the ticket wallet

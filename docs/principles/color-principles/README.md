@@ -2,6 +2,10 @@
 
 **A good palette sets the mood, draws attention to what matters, and helps people tell things apart.**
 
+![Use warm colors for dusk and gold for the date, then check seat availability and the ticket confirmation mark.](./assets/topic-map.svg)
+
+[Poster](#does-the-poster-feel-like-dusk) · [Tickets](#can-you-pick-out-saturdays-ticket-at-a-glance) · [Seat map](#can-you-find-an-open-seat-next-to-a-friend) · [Order](#can-you-tell-the-ticket-is-ready) · [Testing](#does-the-palette-work)
+
 Follow the Sunset Jazz palette from the poster to the tickets, seating map, and order screen. What job does color do in each place?
 
 ## Does the poster feel like dusk?

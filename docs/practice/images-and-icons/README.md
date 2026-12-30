@@ -2,6 +2,10 @@
 
 **As an image changes shape and size, people still need to recognize its subject and read the details that guide their next step.**
 
+![Check the cat’s face in the thumbnail, the date on the poster and the path from the wallet icon to the barcode.](./assets/topic-map.svg)
+
+[Thumbnail](#can-they-recognize-the-show-in-the-list) · [Poster](#can-they-pick-saturday-from-the-poster) · [Wallet](#can-they-find-the-ticket-at-the-door)
+
 A friend saw Sunset Jazz on a banner and wants to find Saturday’s show on a phone. Follow the image from the listings to the theater door.
 
 ## Can they recognize the show in the list?

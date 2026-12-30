@@ -2,6 +2,10 @@
 
 **Visual design helps people find the information they need to make a decision at a glance.**
 
+![Follow a buyer’s attention from the date on the poster to seat availability and the order total.](./assets/topic-map.svg)
+
+[Concert](#pick-a-concert) · [Showtimes](#choose-a-show) · [Checkout](#pick-seats-and-check-the-price) · [User test](#try-it-with-someone-else)
+
 What matters changes as a buyer goes from browsing concerts to paying. Follow a Sunset Jazz booking and see where attention needs to go at each step.
 
 ## Pick a concert

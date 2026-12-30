@@ -2,6 +2,10 @@
 
 **Good layout and typography help readers follow a page and see which details belong together.**
 
+![Check the columns, rows, grouped options and paragraph spacing, then try larger text on a phone.](./assets/topic-map.svg)
+
+[Screen](#what-fits-on-one-screen) · [Rows](#which-details-belong-in-a-row) · [Options](#how-should-you-arrange-options-and-details) · [Paragraphs](#can-you-follow-a-whole-paragraph) · [Mobile](#what-happens-on-a-phone)
+
 Lay out the show listings, seat map, and tickets for Sunset Jazz on screens of different sizes. Start with the whole page and work down to a single line.
 
 ## What fits on one screen?
