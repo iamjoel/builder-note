@@ -18,13 +18,14 @@ Help people do what they came to do with **as little mental effort as possible**
 
 <!-- The first row gives both columns room to grow in Markdown renderers that size tables to their content. The remaining rows keep the split at 50%. -->
 <!-- Float each label beside the links. List indentation keeps wrapped lines aligned without adding cell borders. -->
+<ul>
 <table width="100%">
   <tr>
     <td width="600" align="left" valign="top">
       <a name="attract-attention"></a>
       <img src="docs/principles/relevance/assets/cover.svg" width="104" alt=""><br>
       <strong>Attract Attention</strong>
-      <p>Show people why this matters to them.</p>
+      <div>Show people why this matters to them.</div>
       <img align="left" src="assets/index/general.en.svg" alt="General" width="76" height="24">
       <ul><ul><ul><a href="docs/principles/relevance/README.md">Relevance</a>&nbsp;· <a href="docs/principles/curiosity/README.md">Curiosity</a></ul></ul></ul>
       <img align="left" src="assets/index/visual.en.svg" alt="Visual" width="76" height="24">
@@ -38,7 +39,7 @@ Help people do what they came to do with **as little mental effort as possible**
       <a name="easy-to-find"></a>
       <img src="docs/principles/contrast/assets/cover.svg" width="104" alt=""><br>
       <strong>Easy to Find</strong>
-      <p>Help people find what they need at a glance.</p>
+      <div>Help people find what they need at a glance.</div>
       <img align="left" src="assets/index/general.en.svg" alt="General" width="76" height="24">
       <ul><ul><ul><a href="docs/principles/information-architecture/README.md">Information Architecture</a>&nbsp;· <a href="docs/principles/information-grouping/README.md">Information Grouping</a>&nbsp;· <a href="docs/principles/contrast/README.md">Contrast</a></ul></ul></ul>
       <img align="left" src="assets/index/visual.en.svg" alt="Visual" width="76" height="24">
@@ -57,7 +58,7 @@ Help people do what they came to do with **as little mental effort as possible**
       <a name="build-trust"></a>
       <img src="docs/principles/proximity/assets/cover.svg" width="104" alt=""><br>
       <strong>Easy to Understand</strong>
-      <p>Help people understand how ideas connect and remember what matters.</p>
+      <div>Help people understand how ideas connect and remember what matters.</div>
       <img align="left" src="assets/index/general.en.svg" alt="General" width="76" height="24">
       <ul><ul><ul><a href="docs/principles/concision/README.md">Concision</a>&nbsp;· <a href="docs/principles/specificity/README.md">Specificity</a>&nbsp;· <a href="docs/principles/consistency/README.md">Consistency</a>&nbsp;· <a href="docs/principles/repetition/README.md">Repetition</a>&nbsp;· <a href="docs/principles/evidence/README.md">Facts and Evidence</a>&nbsp;· <a href="docs/principles/transparency/README.md">Transparency</a></ul></ul></ul>
       <img align="left" src="assets/index/visual.en.svg" alt="Visual" width="76" height="24">
@@ -74,7 +75,7 @@ Help people do what they came to do with **as little mental effort as possible**
       <a name="easy-to-correct"></a>
       <img src="docs/principles/consistency/assets/cover.svg" width="104" alt=""><br>
       <strong>Easy to Act</strong>
-      <p>Help people compare options, make a choice, and take the next step with ease.</p>
+      <div>Help people compare options, make a choice, and take the next step with ease.</div>
       <img align="left" src="assets/index/general.en.svg" alt="General" width="76" height="24">
       <ul><ul><ul><a href="docs/principles/progressive-disclosure/README.md">Progressive Disclosure</a>&nbsp;· <a href="docs/principles/recognition-over-recall/README.md">Recognition over Recall</a>&nbsp;· <a href="docs/principles/fewer-options/README.md">Fewer Options</a>&nbsp;· <a href="docs/principles/next-step/README.md">The Next Step</a>&nbsp;· <a href="docs/principles/fewer-steps/README.md">Fewer Steps</a>&nbsp;· <a href="docs/principles/error-prevention/README.md">Error Prevention</a></ul></ul></ul>
       <img align="left" src="assets/index/visual.en.svg" alt="Visual" width="76" height="24">
@@ -86,6 +87,7 @@ Help people do what they came to do with **as little mental effort as possible**
     </td>
   </tr>
 </table>
+</ul>
 
 ### Research and Judgment
 
