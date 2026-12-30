@@ -28,3 +28,5 @@
 
 - 用[价值交换](../value-exchange/README.zh-CN.md)查出借方愿意承担哪些交接工作。
 - 对照[规模效应](../economies-of-scale/README.zh-CN.md)。如果剧场只共用一套软件，维护费可以摊薄，即使彼此从不借设备。
+
+[精读 · 网络效应](../../resources/reading/network-effects.zh-CN.md) 借方十分钟内就得做决定，多人愿借设备还管用吗？

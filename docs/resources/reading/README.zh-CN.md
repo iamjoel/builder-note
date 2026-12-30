@@ -197,7 +197,7 @@
 
 ## 增长
 
-[明确价值](#明确价值) · [触达用户](#触达用户) · [改善转化](#改善转化) · [持续受益](#持续受益) · [增长实践](#增长实践)
+[明确价值](#明确价值) · [触达用户](#触达用户) · [改善转化](#改善转化) · [持续受益](#持续受益) · [持续经营](#持续经营) · [增长实践](#增长实践)
 
 ### 明确价值
 
@@ -205,6 +205,8 @@
 | --- | --- | --- |
 | [价值主张](value-proposition.zh-CN.md) | 提前存票能让哪些观众少跑一趟？ | [Strategyzer](https://www.strategyzer.com/library/great-value-propositions) |
 | [使用成本](user-costs.zh-CN.md) | 除了多点几次，用户还得付出什么？ | [Nielsen Norman Group](https://www.nngroup.com/articles/interaction-cost-definition/) |
+| [交易成本](transaction-costs.zh-CN.md) | 哪些扫码器检查可以由供应商统一做一次？ | [Econlib](https://www.econlib.org/measurement-costs-and-economic-calculation/) |
+| [价值交换](value-exchange.zh-CN.md) | 观众报错后，谁把正确的入口告诉他？ | [Service Design Tools](https://servicedesigntools.org/tools/system-map) |
 | [有效行动](meaningful-outcomes.zh-CN.md) | 哪条记录能证明票已离线可用？ | [GOV.UK](https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate) |
 
 ### 触达用户
@@ -230,6 +232,15 @@
 | [复用场景](repeat-use.zh-CN.md) | 没再存票的人有过新票吗？ | [Amplitude](https://amplitude.com/docs/analytics/charts/retention-analysis/retention-analysis-interpret-usage) |
 | [留存率](retention.zh-CN.md) | 隔月才回来，算次月留存吗？ | [Amplitude](https://amplitude.com/docs/analytics/charts/retention-analysis/retention-analysis-calculation) |
 | [同期群分析](cohort-analysis.zh-CN.md) | 两组人都经历了完整的次月吗？ | [Amplitude](https://amplitude.com/blog/churn-rate-cohort-analysis) |
+| [产品市场匹配](product-market-fit.zh-CN.md) | 只访谈两周内用过两次票夹的人，会漏掉谁？ | [First Round Review](https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/) |
+
+### 持续经营
+
+| 精读主题 | 带着什么问题读 | 原文 |
+| --- | --- | --- |
+| [单位经济模型](unit-economics.zh-CN.md) | 支持费既收底费又按剧场数收费，几家付费才能打平？ | [U.S. SBA](https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point) |
+| [规模效应](economies-of-scale.zh-CN.md) | 服务多少家剧场后，固定成本更高的方案才更省钱？ | [OpenStax](https://openstax.org/books/principles-economics-3e/pages/7-5-costs-in-the-long-run) |
+| [网络效应](network-effects.zh-CN.md) | 借方十分钟内就得做决定，多人愿借设备还管用吗？ | [a16z](https://a16z.com/16-ways-to-measure-network-effects/) |
 
 ### 增长实践
 

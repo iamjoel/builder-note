@@ -385,13 +385,15 @@ Start with [Reading Guide · Clues to User Needs](docs/resources/reading/need-si
 
 **Growth**
 
-[Reading Guide · Value Proposition](docs/resources/reading/value-proposition.md) · [Reading Guide · Costs to the User](docs/resources/reading/user-costs.md) · [Reading Guide · Meaningful Outcomes](docs/resources/reading/meaningful-outcomes.md)
+[Reading Guide · Value Proposition](docs/resources/reading/value-proposition.md) · [Reading Guide · Costs to the User](docs/resources/reading/user-costs.md) · [Reading Guide · Transaction Costs](docs/resources/reading/transaction-costs.md) · [Reading Guide · Value Exchange](docs/resources/reading/value-exchange.md) · [Reading Guide · Meaningful Outcomes](docs/resources/reading/meaningful-outcomes.md)
 
 [Reading Guide · Choosing a Channel](docs/resources/reading/channel-fit.md) · [Reading Guide · Reach Rate](docs/resources/reading/reach.md) · [Reading Guide · Frequency Capping](docs/resources/reading/frequency-capping.md)
 
 [Reading Guide · Conversion Rate](docs/resources/reading/conversion-rates.md) · [Reading Guide · Funnel Analysis](docs/resources/reading/funnel-analysis.md) · [Reading Guide · Guardrail Metrics](docs/resources/reading/guardrail-metrics.md)
 
-[Reading Guide · Opportunities for Repeat Use](docs/resources/reading/repeat-use.md) · [Reading Guide · Retention Rate](docs/resources/reading/retention.md) · [Reading Guide · Cohort Analysis](docs/resources/reading/cohort-analysis.md)
+[Reading Guide · Opportunities for Repeat Use](docs/resources/reading/repeat-use.md) · [Reading Guide · Retention Rate](docs/resources/reading/retention.md) · [Reading Guide · Cohort Analysis](docs/resources/reading/cohort-analysis.md) · [Reading Guide · Product-Market Fit](docs/resources/reading/product-market-fit.md)
+
+[Reading Guide · Unit Economics](docs/resources/reading/unit-economics.md) · [Reading Guide · Economies of Scale](docs/resources/reading/economies-of-scale.md) · [Reading Guide · Network Effects](docs/resources/reading/network-effects.md)
 
 [Reading Guide · Distribution and Operations](docs/resources/reading/operations.md) · [Reading Guide · Analysis and Iteration](docs/resources/reading/analytics.md)
 

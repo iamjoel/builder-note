@@ -197,7 +197,7 @@ Choose a topic for a reading guide and exercise, or select a publisher to open t
 
 ## Growth
 
-[Define the Benefit](#define-the-benefit) · [Reach the Audience](#reach-the-audience) · [Improve Conversion](#improve-conversion) · [Check Lasting Value](#check-lasting-value) · [Growth Practice](#growth-practice)
+[Define the Benefit](#define-the-benefit) · [Reach the Audience](#reach-the-audience) · [Improve Conversion](#improve-conversion) · [Check Lasting Value](#check-lasting-value) · [Sustain the Business](#sustain-the-business) · [Growth Practice](#growth-practice)
 
 ### Define the Benefit
 
@@ -205,6 +205,8 @@ Choose a topic for a reading guide and exercise, or select a publisher to open t
 | --- | --- | --- |
 | [Value Proposition](value-proposition.md) | Who saves an extra trip by downloading tickets in advance? | [Strategyzer](https://www.strategyzer.com/library/great-value-propositions) |
 | [Costs to the User](user-costs.md) | What does the task cost beyond extra taps? | [Nielsen Norman Group](https://www.nngroup.com/articles/interaction-cost-definition/) |
+| [Transaction Costs](transaction-costs.md) | Which scanner checks can the supplier do once for everyone? | [Econlib](https://www.econlib.org/measurement-costs-and-economic-calculation/) |
+| [Value Exchange](value-exchange.md) | When a guest reports a wrong entrance, who sends the correction back? | [Service Design Tools](https://servicedesigntools.org/tools/system-map) |
 | [Meaningful Outcomes](meaningful-outcomes.md) | Which record confirms the ticket works offline? | [GOV.UK](https://www.gov.uk/service-manual/measuring-success/measuring-completion-rate) |
 
 ### Reach the Audience
@@ -230,6 +232,15 @@ Choose a topic for a reading guide and exercise, or select a publisher to open t
 | [Opportunities for Repeat Use](repeat-use.md) | Did guests who never saved again get another ticket? | [Amplitude](https://amplitude.com/docs/analytics/charts/retention-analysis/retention-analysis-interpret-usage) |
 | [Retention Rate](retention.md) | Does a later return count as next-month retention? | [Amplitude](https://amplitude.com/docs/analytics/charts/retention-analysis/retention-analysis-calculation) |
 | [Cohort Analysis](cohort-analysis.md) | Did both groups have a full second month? | [Amplitude](https://amplitude.com/blog/churn-rate-cohort-analysis) |
+| [Product-Market Fit](product-market-fit.md) | Would a two-week survey window miss regular ticket wallet users? | [First Round Review](https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/) |
+
+### Sustain the Business
+
+| Reading guide | Question to explore | Source |
+| --- | --- | --- |
+| [Unit Economics](unit-economics.md) | How many theaters cover a support bill with a base fee and a usage charge? | [U.S. SBA](https://legacy.sba.gov/business-guide/plan-your-business/calculate-your-startup-costs/break-even-point) |
+| [Economies of Scale](economies-of-scale.md) | At what volume does a higher fixed cost become worthwhile? | [OpenStax](https://openstax.org/books/principles-economics-3e/pages/7-5-costs-in-the-long-run) |
+| [Network Effects](network-effects.md) | Do more offers help if borrowers must decide within ten minutes? | [a16z](https://a16z.com/16-ways-to-measure-network-effects/) |
 
 ### Growth Practice
 

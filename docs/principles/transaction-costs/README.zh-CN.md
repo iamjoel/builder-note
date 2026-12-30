@@ -28,3 +28,5 @@
 
 - 用[价值交换](../value-exchange/README.zh-CN.md)核对哪一方投入工时，哪一方得到好处。
 - 观众每次进场要花多久找票，另见[使用成本](../user-costs/README.zh-CN.md)。
+
+[精读 · 交易成本](../../resources/reading/transaction-costs.zh-CN.md) 哪些扫码器检查可以由供应商统一做一次？

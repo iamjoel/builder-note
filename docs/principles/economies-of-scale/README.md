@@ -31,3 +31,5 @@ How many theaters would cover the extra shift? If the new schedule can support 1
 
 - Check [Market Size](../market-size/README.md) for potential buyers. Some theaters on the list may lack the budget.
 - [Network Effects](../network-effects/README.md) asks a different question. If fees stay the same, what do existing theaters gain from another member joining?
+
+[Reading Guide · Economies of Scale](../../resources/reading/economies-of-scale.md) At what volume does a higher fixed cost become worthwhile?

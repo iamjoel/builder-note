@@ -28,3 +28,5 @@ If the provider alone makes the list, its own saving is 30 − 5 = 25 minutes pe
 
 - Use [Value Exchange](../value-exchange/README.md) to check who does the work and who benefits.
 - See [Costs to the User](../user-costs/README.md) for the time guests spend finding their tickets at each show.
+
+[Reading Guide · Transaction Costs](../../resources/reading/transaction-costs.md) Which scanner checks can the supplier do once for everyone?

@@ -379,13 +379,15 @@
 
 **增长**
 
-[精读 · 价值主张](docs/resources/reading/value-proposition.zh-CN.md) · [精读 · 使用成本](docs/resources/reading/user-costs.zh-CN.md) · [精读 · 有效行动](docs/resources/reading/meaningful-outcomes.zh-CN.md)
+[精读 · 价值主张](docs/resources/reading/value-proposition.zh-CN.md) · [精读 · 使用成本](docs/resources/reading/user-costs.zh-CN.md) · [精读 · 交易成本](docs/resources/reading/transaction-costs.zh-CN.md) · [精读 · 价值交换](docs/resources/reading/value-exchange.zh-CN.md) · [精读 · 有效行动](docs/resources/reading/meaningful-outcomes.zh-CN.md)
 
 [精读 · 渠道选择](docs/resources/reading/channel-fit.zh-CN.md) · [精读 · 触达率](docs/resources/reading/reach.zh-CN.md) · [精读 · 频次控制](docs/resources/reading/frequency-capping.zh-CN.md)
 
 [精读 · 转化率](docs/resources/reading/conversion-rates.zh-CN.md) · [精读 · 漏斗分析](docs/resources/reading/funnel-analysis.zh-CN.md) · [精读 · 护栏指标](docs/resources/reading/guardrail-metrics.zh-CN.md)
 
-[精读 · 复用场景](docs/resources/reading/repeat-use.zh-CN.md) · [精读 · 留存率](docs/resources/reading/retention.zh-CN.md) · [精读 · 同期群分析](docs/resources/reading/cohort-analysis.zh-CN.md)
+[精读 · 复用场景](docs/resources/reading/repeat-use.zh-CN.md) · [精读 · 留存率](docs/resources/reading/retention.zh-CN.md) · [精读 · 同期群分析](docs/resources/reading/cohort-analysis.zh-CN.md) · [精读 · 产品市场匹配](docs/resources/reading/product-market-fit.zh-CN.md)
+
+[精读 · 单位经济模型](docs/resources/reading/unit-economics.zh-CN.md) · [精读 · 规模效应](docs/resources/reading/economies-of-scale.zh-CN.md) · [精读 · 网络效应](docs/resources/reading/network-effects.zh-CN.md)
 
 [精读 · 分发与运营](docs/resources/reading/operations.zh-CN.md) · [精读 · 数据分析与迭代](docs/resources/reading/analytics.zh-CN.md)
 

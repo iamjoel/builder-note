@@ -31,3 +31,5 @@
 
 - 用[市场规模](../market-size/README.zh-CN.md)核实还有多少家可能购买。名单上的剧场未必都付得起。
 - 用[网络效应](../network-effects/README.zh-CN.md)追问另一件事。即使月费不变，原来的剧场会因为新成员加入而得到什么？
+
+[精读 · 规模效应](../../resources/reading/economies-of-scale.zh-CN.md) 服务多少家剧场后，固定成本更高的方案才更省钱？

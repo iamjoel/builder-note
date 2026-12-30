@@ -38,3 +38,5 @@
 - 回到[数据分析与迭代](../../practice/analytics/README.zh-CN.md#下次看演出还会存票吗)，把首次存票、再次选择和现场验票分开记录。
 - 用[同期群分析](../cohort-analysis/README.zh-CN.md)对齐新旧两组的观察时间，再用[替代方案](../alternatives/README.zh-CN.md)核实邮件附件是否真的可用。
 - 读[《王慧文清华产品课》](../../resources/reading/wang-huiwen.zh-CN.md)的产品战略部分，想想哪些人下次还会遇到同一个问题。
+
+[精读 · 产品市场匹配](../../resources/reading/product-market-fit.zh-CN.md) 只访谈两周内用过两次票夹的人，会漏掉谁？

@@ -30,3 +30,5 @@
 
 - 用[支付意愿](../willingness-to-pay/README.zh-CN.md)区分签约、请求试用和实际付款。
 - 用[规模效应](../economies-of-scale/README.zh-CN.md)检查客户增加后，原来的维护预算还能支持多少家。
+
+[精读 · 单位经济模型](../../resources/reading/unit-economics.zh-CN.md) 支持费既收底费又按剧场数收费，几家付费才能打平？

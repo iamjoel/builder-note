@@ -28,3 +28,5 @@ Recruit nearby theaters that can fill the gaps. Then check handover records to c
 
 - Use [Value Exchange](../value-exchange/README.md) to check which handover tasks lenders are willing to handle.
 - Compare [Economies of Scale](../economies-of-scale/README.md). Theaters can share software maintenance costs even if they never lend each other equipment.
+
+[Reading Guide · Network Effects](../../resources/reading/network-effects.md) Do more offers help if borrowers must decide within ten minutes?
