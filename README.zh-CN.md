@@ -6,6 +6,8 @@
 
 [English](README.md) · 简体中文
 
+[原则](#01-原则) · [实践](#02-设计与写作实践) · [审美](#03-审美) · [资源与工具](#04-资源与工具)
+
 ## 01 原则
 
 **让用户以最小的心智成本完成任务。**
@@ -104,6 +106,13 @@
   </tr>
 </table>
 
+## 02 设计与写作实践
+
+### 从零开始
+
+1. [如何从零设计一个界面](docs/practice/first-interface/README.zh-CN.md) · 用几张草图，请朋友试着选两张连座票。
+2. [如何建立一套界面样式](docs/practice/interface-styles/README.zh-CN.md) · 沿用场次列表和订单摘要的样式，做一张电子票。
+
 ### 主题
 
 <table align="left">
@@ -153,12 +162,6 @@
   </tr>
   <tr>
     <td align="center" valign="top">
-      <a href="docs/principles/ui-design-dimensions/README.zh-CN.md" title="UI 设计的十个维度">
-        <img src="docs/principles/ui-design-dimensions/assets/cover.svg" width="148" alt=""><br>
-        UI 设计
-      </a>
-    </td>
-    <td align="center" valign="top">
       <a href="docs/principles/copywriting/README.zh-CN.md" title="文案写作">
         <img src="docs/principles/copywriting/assets/cover.svg" width="148" alt=""><br>
         文案写作
@@ -168,11 +171,15 @@
 </table>
 <br clear="all">
 
-### 经典框架
+<a name="经典框架"></a>
 
-[设计四原则](docs/principles/design-principles/README.zh-CN.md) · [视觉设计五原则](docs/principles/visual-design-principles/README.zh-CN.md)
+### 设计检查
 
-## 02 审美
+- **走完一个流程** · 用 [UI 设计的十个维度](docs/principles/ui-design-dimensions/README.zh-CN.md)检查从选座到入场的每一步。
+- **检查一屏界面** · 用[视觉设计五原则](docs/principles/visual-design-principles/README.zh-CN.md)看读者能否从场次列表找到选座入口。
+- **检查一页图文** · 用[设计四原则](docs/principles/design-principles/README.zh-CN.md)看标题、插图和正文怎样配合。
+
+## 03 审美
 
 审美是**看出作品好在哪里**的能力。
 
@@ -214,7 +221,7 @@
 </table>
 <br clear="all">
 
-## 03 资源与工具
+## 04 资源与工具
 
 合适的素材和工具能**减少重复劳动**。
 
@@ -223,17 +230,19 @@
 - **01 原则**
   - [吸引注意](#吸引注意) · [容易找到](#容易找到) · [容易理解](#容易理解) · [容易记住](#容易记住)
   - [建立信任](#建立信任) · [容易决策](#容易决策) · [容易行动](#容易行动) · [容易纠正](#容易纠正)
+- **02 设计与写作实践**
+  - [从零开始](#从零开始)
   - 主题
     - [视觉设计](docs/principles/visual-design/README.zh-CN.md) · [布局与排版](docs/principles/layout-and-typography/README.zh-CN.md) · [如何配色](docs/principles/color-principles/README.zh-CN.md) · [数据可视化](docs/principles/data-visualization/README.zh-CN.md)
-    - [交互设计](docs/principles/interaction-design/README.zh-CN.md) · [动效](docs/principles/motion/README.zh-CN.md) · [UI 设计的十个维度](docs/principles/ui-design-dimensions/README.zh-CN.md) · [文案写作](docs/principles/copywriting/README.zh-CN.md)
-  - [经典框架](#经典框架)
-- **02 审美**
+    - [交互设计](docs/principles/interaction-design/README.zh-CN.md) · [动效](docs/principles/motion/README.zh-CN.md) · [文案写作](docs/principles/copywriting/README.zh-CN.md)
+  - [设计检查](#设计检查)
+- **03 审美**
   - [色彩与风格](#色彩与风格)
   - 设计赏析
     - [优秀配色赏析](docs/aesthetics/color-examples/README.zh-CN.md)
     - [优秀动效赏析](docs/aesthetics/motion-examples/README.zh-CN.md)
   - 写作
     - [37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md)
-- **03 资源与工具**
+- **04 资源与工具**
   - [插图素材库](assets/illustrations/README.md)
   - [创作工具](docs/resources/tools.zh-CN.md)

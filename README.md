@@ -6,6 +6,8 @@ I collect practical design and writing techniques here so I can **create better 
 
 English · [简体中文](README.zh-CN.md)
 
+[Principles](#01-principles) · [Practice](#02-design-and-writing-in-practice) · [Aesthetics](#03-aesthetics) · [Resources](#04-resources-and-tools)
+
 ## 01 Principles
 
 **Help people do what they came to do with as little mental effort as possible.**
@@ -104,6 +106,13 @@ English · [简体中文](README.zh-CN.md)
   </tr>
 </table>
 
+## 02 Design and Writing in Practice
+
+### Getting started
+
+1. [Designing an Interface from Scratch](docs/practice/first-interface/README.md) · Sketch a seat picker and let a friend try it.
+2. [Building a Set of UI Styles](docs/practice/interface-styles/README.md) · Reuse the styles from the show list and order summary on a ticket.
+
 ### Topics
 
 <table align="left">
@@ -153,12 +162,6 @@ English · [简体中文](README.zh-CN.md)
   </tr>
   <tr>
     <td align="center" valign="top">
-      <a href="docs/principles/ui-design-dimensions/README.md" title="Ten Dimensions of UI Design">
-        <img src="docs/principles/ui-design-dimensions/assets/cover.svg" width="148" alt=""><br>
-        UI Design
-      </a>
-    </td>
-    <td align="center" valign="top">
       <a href="docs/principles/copywriting/README.md" title="Copywriting">
         <img src="docs/principles/copywriting/assets/cover.svg" width="148" alt=""><br>
         Copywriting
@@ -168,11 +171,15 @@ English · [简体中文](README.zh-CN.md)
 </table>
 <br clear="all">
 
-### Classic frameworks
+<a name="classic-frameworks"></a>
 
-[Four Principles of Design](docs/principles/design-principles/README.md) · [Five Principles of Visual Design](docs/principles/visual-design-principles/README.md)
+### Design reviews
 
-## 02 Aesthetics
+- **A full task** · [Ten Dimensions of UI Design](docs/principles/ui-design-dimensions/README.md) follows a buyer from seat selection to the theater door.
+- **One screen** · [Five Principles of Visual Design](docs/principles/visual-design-principles/README.md) checks whether the show list leads buyers to an available seat.
+- **An illustrated page** · [Four Principles of Design](docs/principles/design-principles/README.md) examines how headings, pictures, and text fit together.
+
+## 03 Aesthetics
 
 A good eye helps you **see what makes a piece of work effective**.
 
@@ -214,7 +221,7 @@ Which colors and motifs connect a ticket to its concert poster?
 </table>
 <br clear="all">
 
-## 03 Resources and Tools
+## 04 Resources and Tools
 
 The right assets and tools **cut down on repetitive work**.
 
@@ -223,17 +230,19 @@ The right assets and tools **cut down on repetitive work**.
 - **01 Principles**
   - [Attract Attention](#attract-attention) · [Easy to Find](#easy-to-find) · [Easy to Understand](#easy-to-understand) · [Easy to Remember](#easy-to-remember)
   - [Build Trust](#build-trust) · [Easy to Decide](#easy-to-decide) · [Easy to Act](#easy-to-act) · [Easy to Correct](#easy-to-correct)
+- **02 Design and Writing in Practice**
+  - [Getting started](#getting-started)
   - Topics
     - [Visual Design](docs/principles/visual-design/README.md) · [Layout and Typography](docs/principles/layout-and-typography/README.md) · [How to Choose a Color Palette](docs/principles/color-principles/README.md) · [Data Visualization](docs/principles/data-visualization/README.md)
-    - [Interaction Design](docs/principles/interaction-design/README.md) · [Motion](docs/principles/motion/README.md) · [Ten Dimensions of UI Design](docs/principles/ui-design-dimensions/README.md) · [Copywriting](docs/principles/copywriting/README.md)
-  - [Classic frameworks](#classic-frameworks)
-- **02 Aesthetics**
+    - [Interaction Design](docs/principles/interaction-design/README.md) · [Motion](docs/principles/motion/README.md) · [Copywriting](docs/principles/copywriting/README.md)
+  - [Design reviews](#design-reviews)
+- **03 Aesthetics**
   - [Color and Style](#color-and-style)
   - Design
     - [Color Palettes in Practice](docs/aesthetics/color-examples/README.md)
     - [Motion Design in Practice](docs/aesthetics/motion-examples/README.md)
   - Writing
     - [How 37signals Writes](docs/aesthetics/37signals-writing.md)
-- **03 Resources and Tools**
+- **04 Resources and Tools**
   - [Illustration catalog](assets/illustrations/README.md)
   - [Creative Tools](docs/resources/tools.md)
