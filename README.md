@@ -102,6 +102,12 @@ If more people open a reminder, has it helped? [Meaningful Outcomes](docs/princi
 
 ## 02 Practice
 
+Reception drops at the underground theater. Some people discover at the door that they can’t open their barcodes. Follow a reminder for the fictional Sunset Jazz show from the first question to the decision after launch.
+
+| Stage | Decision | Output |
+| --- | --- | --- |
+| [Market Research](docs/practice/research/README.md) | Did people think the ticket was saved, or did the app fail? | A finding to test |
+
 ### Design and writing
 
 #### Getting started
@@ -243,6 +249,7 @@ Which colors and motifs connect a ticket to its concert poster?
   - [Easy to Understand](#easy-to-understand) · [Easy to Decide](#easy-to-decide)
   - [Build Trust](#build-trust) · [Easy to Correct](#easy-to-correct)
 - **02 Practice**
+  - [Market Research](docs/practice/research/README.md)
   - [Getting started](#getting-started) · [Browse by topic](#browse-by-topic) · [Design reviews](#design-reviews)
 - **03 Aesthetics**
   - [Color and Style](#color-and-style) · [Examples in Practice](#examples-in-practice) · [Design exercises](#design-exercises)

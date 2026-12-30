@@ -27,4 +27,4 @@ Someone meets the criteria in the Content Planning brief when they first open th
 | Who needs a reminder that evening? | Remind someone who already saved the ticket | Check again before showing the reminder. Stop when the ticket says “Saved.” |
 | How many people who needed help at the start saved their tickets? | Count from the evening list and miss people who succeeded | Keep the group from the first opening and record later saves as outcomes |
 
-In Market Research, ask people who saved tickets and people who didn’t how they got in last time. In Distribution and Operations, check the current status to decide who still needs the guide.
+In [Market Research](../../practice/research/README.md), ask people who saved tickets and people who didn’t how they got in last time. In Distribution and Operations, check the current status to decide who still needs the guide.
