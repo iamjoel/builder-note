@@ -65,7 +65,7 @@
       <p>能核实说法，也能确认事情的进展。</p>
       <strong>通用</strong> <a href="docs/principles/evidence/README.zh-CN.md">事实与证据</a> · <a href="docs/principles/transparency/README.zh-CN.md">透明度</a><br>
       <strong>视觉</strong> <a href="docs/principles/bar-baselines/README.zh-CN.md">柱状图的零基线</a><br>
-      <strong>交互</strong> <a href="docs/principles/system-status/README.zh-CN.md">状态可见性</a> · <a href="docs/principles/progress-indicators/README.zh-CN.md">进度提示</a><br>
+      <strong>交互</strong> <a href="docs/principles/system-status/README.zh-CN.md">状态可见性</a> · <a href="docs/principles/empty-states/README.zh-CN.md">空状态</a> · <a href="docs/principles/progress-indicators/README.zh-CN.md">进度提示</a><br>
       <strong>文字</strong> <a href="docs/principles/data-context/README.zh-CN.md">数据的上下文</a>
     </td>
     <td width="50%" align="left" valign="top">

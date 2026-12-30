@@ -31,6 +31,7 @@
 | --- | --- | --- |
 | 视觉 | [颜色以外的提示](../non-color-cues/README.zh-CN.md) | 在座位图的每个色块里写上对应的座区字母。 |
 | 视觉 | [错误定位](../error-location/README.zh-CN.md) | 让警示图标紧挨着漏填的邮箱，指明要补哪一项。 |
+| 交互 | [空状态](../empty-states/README.zh-CN.md) | 写明「共 2 张，周五 0 张」，让人知道票还在。 |
 | 文字 | [口语化](../conversational-writing/README.zh-CN.md) | 找围巾的回复里，说清谁去找、谁会在何时回信。 |
 | 文字 | [类比](../analogy/README.zh-CN.md) | 用公告栏和照片，演示地址改动后哪一份会跟着变。 |
 | 文字 | [避免术语](../plain-language/README.zh-CN.md) | 把退票条件里的「未核销」换成「还没扫码入场」。 |

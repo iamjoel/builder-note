@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">The Friday filter hides both tickets. Showing zero out of two and a clear button helps bring them back</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <path id="pointer" d="M0 0 L11 62 L24 48 L41 74 L56 64 L39 38 L60 34Z" fill="#fffef9" stroke-width="5"/>
+      <g id="results">
+        <path d="M75 82 Q239 81 405 82 Q424 82 424 102 L423 346 Q423 366 404 366 Q240 367 76 366 Q57 366 57 346 L56 103 Q56 82 75 82Z" fill="#fffef9"/>
+        <path d="M58 188 Q239 186 422 188" stroke="#dfd6c9"/>
+        <path d="M163 105 Q240 104 318 105 C358 105 358 165 318 165 Q236 166 163 165 C122 165 122 105 163 105Z" fill="#ffd354"/>
+        <path d="M154 120 H190 L177 135 V147 L167 151 V135Z" fill="#fffef9"/>
+        <path d="M207 151 L207 120 H227 M207 135 H225 M238 151 L237 121 C267 117 267 141 238 137 L259 151 M269 120 H287 M278 121 V151 M269 151 H287" stroke-width="5.5"/>
+        <path d="M126 222 Q236 220 354 222 L354 251 C319 251 319 301 354 301 V331 Q242 333 126 331 V301 C161 301 161 251 126 251Z" stroke="#928c86" stroke-dasharray="10 10" stroke-width="5"/>
+      </g>
+      <path id="zero" d="M0 -23 C-24 -23 -24 23 0 23 C24 23 24 -23 0 -23Z" stroke-width="8"/>
+    </defs>
+    <g id="before">
+      <use xlink:href="#results"/>
+      <use xlink:href="#zero" x="240" y="276"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#results"/>
+      <path d="M308 125 L329 146 M329 125 L308 146" stroke-width="6"/>
+      <use xlink:href="#zero" x="191" y="276"/>
+      <path d="M250 248 L230 305 M272 264 C277 246 310 252 302 269 Q296 282 271 299 H306" stroke-width="8"/>
+      <use xlink:href="#pointer" transform="translate(323 143) scale(.81)"/>
+    </g>
+  </g>
+</svg>

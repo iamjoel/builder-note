@@ -10,7 +10,7 @@ A list shows the ticket price for each performance. Today you’re only consider
 
 ![The four shows on the left cost ¥180, ¥280, ¥180, and ¥280. The removable ¥180 filter on the right leaves the first and third shows.](./assets/shows.svg)
 
-Keep the filter visible even if nothing matches so people can broaden the search. If a choice makes no difference for anyone, consider [removing the redundant option](../fewer-options/README.md).
+Keep the filter visible even if [nothing matches](../empty-states/README.md#no-tickets-match-the-filter) so people can broaden the search. If a choice makes no difference for anyone, consider [removing the redundant option](../fewer-options/README.md).
 
 ## Related principles
 

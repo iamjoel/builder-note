@@ -4,6 +4,10 @@
 
 Try buying two tickets for Sunset Jazz. Then deliberately miss a target, leave the page, and change the order. Notice where you have to guess.
 
+## Open the ticket wallet
+
+Compare a [first visit](../empty-states/README.md#an-empty-ticket-wallet) with [a filter that hides every ticket](../empty-states/README.md#no-tickets-match-the-filter). Can you tell which wallet already has tickets? What would you tap in each one?
+
 ## Choose two tickets
 
 - You searched for two people. Does the [ticket count still show two](../defaults/README.md) when you start booking?

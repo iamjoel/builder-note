@@ -65,7 +65,7 @@ English · [简体中文](README.zh-CN.md)
       <p>Let people verify claims and check progress.</p>
       <strong>General</strong> <a href="docs/principles/evidence/README.md">Facts and Evidence</a> · <a href="docs/principles/transparency/README.md">Transparency</a><br>
       <strong>Visual</strong> <a href="docs/principles/bar-baselines/README.md">Zero Baselines for Bar Charts</a><br>
-      <strong>Interaction</strong> <a href="docs/principles/system-status/README.md">Visibility of System Status</a> · <a href="docs/principles/progress-indicators/README.md">Progress Indicators</a><br>
+      <strong>Interaction</strong> <a href="docs/principles/system-status/README.md">Visibility of System Status</a> · <a href="docs/principles/empty-states/README.md">Empty States</a> · <a href="docs/principles/progress-indicators/README.md">Progress Indicators</a><br>
       <strong>Writing</strong> <a href="docs/principles/data-context/README.md">Data in Context</a>
     </td>
     <td width="50%" align="left" valign="top">

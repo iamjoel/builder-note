@@ -21,6 +21,7 @@ Ask a friend what to do now. They should know to wait and when to act.
 | Interaction | [Affordances](../affordances/README.md) | Let the next ticket peek in from the right to suggest a swipe left. |
 | Interaction | [Visibility of System Status](../system-status/README.md) | When the hold expires, replace the countdown with a prompt to choose seats again. |
 | Interaction | [Easing](../easing/README.md) | Slow the ticket near the end of the swipe so people can line up the barcode. |
+| Interaction | [Empty States](../empty-states/README.md) | Offer a way to browse shows in a new wallet and to clear the filter when no tickets match. |
 | Writing | [Calls to Action](../call-to-action/README.md) | Label a link to the seating map “View available seats for Sunday.” |
 | Writing | [Lead with a Verb](../verb-first/README.md) | Start each menu item with the action, such as “Download,” “Forward,” or “Print.” |
 | Writing | [Error Messages](../error-messages/README.md) | When an email address is incomplete, say what to add after the @ sign. |

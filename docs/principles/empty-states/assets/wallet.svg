@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title">
+  <title id="title">A button to browse shows gives someone with an empty ticket wallet a place to start</title>
+  <rect width="960" height="400" rx="18" fill="#fffaf0"/>
+  <g fill="none" stroke="#25252a" stroke-linejoin="round" stroke-linecap="round" stroke-width="4">
+    <path d="M480 26 Q478 200 481 374" stroke="#c9bead" stroke-width="3.5" stroke-dasharray="5 10"/>
+    <path d="M223 25 Q240 37 257 58 M255 24 Q238 40 223 57" stroke="#db453c" stroke-width="13"/>
+    <path d="M697 40 L714 57 Q729 36 744 22" stroke="#13835f" stroke-width="13"/>
+    <defs>
+      <g id="cat">
+        <path d="M-32 -10 Q-35 -37 -29 -34 L-12 -22 Q0 -25 12 -22 Q30 -39 31 -32 L32 -9 C46 16 25 29 0 29 C-29 29 -45 14 -32 -10Z" fill="#ffcc65"/>
+        <path d="M-8 -21 L-7 -15 M1 -22 L1 -13 M10 -21 L9 -16" stroke="#bd702c" stroke-width="3.5"/>
+        <path d="M-31 3 l-10 -3 M-30 10 l-11 2 M31 3 l10 -3 M31 10 l11 2" stroke-width="3"/>
+        <path d="M-13 0 v3 M13 0 v3" stroke-width="5.5"/>
+        <path d="M-7 8 Q-4 14 0 8 Q4 14 7 8" stroke-width="3.2"/>
+        <path d="M-22 9 h4 M18 9 h4" stroke="#ee8655" stroke-width="5"/>
+      </g>
+      <g id="wallet">
+        <path d="M91 144 Q91 112 123 112 L353 96 Q374 94 374 113 L374 139Z" fill="#eadccc"/>
+        <use xlink:href="#cat" transform="translate(240 130) scale(1.32)"/>
+        <path d="M112 140 Q245 137 365 140 Q389 140 389 161 L388 253 Q388 272 366 272 Q242 274 112 272 Q91 272 91 251 L91 138 Q92 141 112 140Z" fill="#fffef9" stroke-width="5"/>
+        <path d="M362 183 H392 Q400 183 400 190 L399 220 Q399 230 391 230 H361 C329 230 329 183 362 183Z" fill="#ffd354"/>
+        <circle cx="362" cy="206" r="5" fill="#25252a"/>
+        <path d="M143 169 H292 V188 C270 188 270 221 292 221 V242 H143 V222 C165 222 165 189 143 189Z" stroke="#928c86" stroke-width="5" stroke-dasharray="8 10"/>
+      </g>
+      <g id="browse">
+        <path d="M132 299 Q244 297 346 299 Q363 299 363 315 L362 346 Q362 361 347 361 Q243 363 132 361 Q117 361 117 346 V315 Q117 299 132 299Z" fill="#ffd354"/>
+        <path d="M153 339 V313 L166 318 M196 319 C178 309 174 329 188 330 C205 333 195 350 179 342 M207 316 V344 M206 330 H226 M226 316 V344 M248 315 C233 315 233 345 248 345 C264 345 264 315 248 315Z M268 316 L275 344 L285 323 L294 344 L301 316 M327 319 C310 308 304 328 319 330 C338 333 325 350 310 342" stroke-width="5"/>
+        <ellipse cx="146" cy="340" rx="8" ry="5.5" fill="#25252a" transform="rotate(-20 146 340)"/>
+      </g>
+    </defs>
+    <g id="before">
+      <use xlink:href="#wallet"/>
+    </g>
+    <g id="after" transform="translate(480 0)">
+      <use xlink:href="#wallet"/>
+      <use xlink:href="#browse"/>
+    </g>
+  </g>
+</svg>
