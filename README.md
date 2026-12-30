@@ -227,6 +227,10 @@ Which colors and motifs connect a ticket to its concert poster?
 </table>
 <br clear="all">
 
+### Design exercises
+
+[Redesigning a Ticket Checkout](docs/aesthetics/checkout-redesign/README.md) · Compare the totals for digital and paper tickets, then try the same task with a different budget.
+
 ## 04 Resources and Tools
 
 The right assets and tools **cut down on repetitive work**.
@@ -249,6 +253,7 @@ The right assets and tools **cut down on repetitive work**.
     - [Motion Design in Practice](docs/aesthetics/motion-examples/README.md)
   - Writing
     - [How 37signals Writes](docs/aesthetics/37signals-writing.md)
+  - [Design exercises](#design-exercises)
 - **04 Resources and Tools**
   - [Illustration catalog](assets/illustrations/README.md)
   - [Creative Tools](docs/resources/tools.md)

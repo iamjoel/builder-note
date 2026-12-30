@@ -227,6 +227,10 @@
 </table>
 <br clear="all">
 
+### 设计拆解与练习
+
+[一步步改造购票确认页](docs/aesthetics/checkout-redesign/README.zh-CN.md) · 比较电子票和纸质票的总价，再换个预算试一次。
+
 ## 04 资源与工具
 
 合适的素材和工具能**减少重复劳动**。
@@ -249,6 +253,7 @@
     - [优秀动效赏析](docs/aesthetics/motion-examples/README.zh-CN.md)
   - 写作
     - [37signals 的写作风格](docs/aesthetics/37signals-writing.zh-CN.md)
+  - [设计拆解与练习](#设计拆解与练习)
 - **04 资源与工具**
   - [插图素材库](assets/illustrations/README.md)
   - [创作工具](docs/resources/tools.zh-CN.md)
