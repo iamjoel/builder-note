@@ -1,11 +1,6 @@
 ![A tabby sketches, a rabbit picks colors, and a bear works on a laptop at a shared desk.](assets/banner.svg)
 
-<header style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 0.5em; margin-bottom: 1em">
-  <h1 id="builder-note" style="margin: 0; padding: 0; border: 0; font-size: clamp(1.15em, 5vw, 2em)">Builder Note</h1>
-  <nav aria-label="Switch language" style="font-size: clamp(0.85em, 3.6vw, 1em)">
-    English · <a href="README.zh-CN.md" lang="zh-CN" hreflang="zh-CN">简体中文</a>
-  </nav>
-</header>
+# <a href="README.zh-CN.md" lang="zh-CN" hreflang="zh-CN"><img align="right" src="assets/index/language.zh-CN.svg" alt="简体中文"></a>Builder Note
 
 How to [**start with user needs**](#01-research), [**create great content**](#02-creation), and [**sustain growth**](#03-growth).
 

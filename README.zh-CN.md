@@ -1,11 +1,6 @@
 ![小猫画草图，小兔挑色卡，小熊在一旁用电脑。](assets/banner.svg)
 
-<header style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 0.5em; margin-bottom: 1em">
-  <h1 id="创作者笔记" style="margin: 0; padding: 0; border: 0; font-size: clamp(1.15em, 5vw, 2em)">创作者笔记</h1>
-  <nav aria-label="切换语言" style="font-size: clamp(0.85em, 3.6vw, 1em)">
-    <a href="README.md" lang="en" hreflang="en">English</a> · 简体中文
-  </nav>
-</header>
+# <a href="README.md" lang="en" hreflang="en"><img align="right" src="assets/index/language.en.svg" alt="English"></a>创作者笔记
 
 关于如何[**从用户需求出发**](#01-调研)，[**创作好内容**](#02-创作)，[**实现持续增长**](#03-增长)。
 
