@@ -1,6 +1,6 @@
 # 37signals 的写作风格
 
-**37signals 写文章，一篇只讲一个观点，开头就亮明主张，再用具体例子讲清理由和做法。**
+**《Getting Real》里的短章常把主张写进标题，再用一个具体的取舍讲清理由。**
 
 我喜欢《重来》和《Getting Real》里那种直截了当的口吻。读完一小节，就知道下次可以试试什么。
 
@@ -28,9 +28,9 @@ Jason Fried [写工作压力](https://world.hey.com/jason/it-doesn-t-have-to-be-
 
 ## 说完就停
 
-[37signals 把《重来》的英文稿从 5 万多词删到 2.7 万词](https://signalvnoise.com/posts/2746-all-the-wrong-things-we-did-with-rework)。多数短文只有一两页。每篇配一幅手绘插画，给读者留出停顿的空间。
+[37signals 把《重来》的英文稿从 5 万多词删到 2.7 万词](https://signalvnoise.com/posts/2746-all-the-wrong-things-we-did-with-rework)。每篇都配了 Mike Rohde 的插画，给读者留出停顿的空间。
 
-如果最后一段只是把第一段再说一遍，删掉它。
+如果最后一段只是把第一段再说一遍，删掉它。再看一封退票通知。末段重复了「申请退票」，却是唯一写明截止时间的地方。删之前，先把期限移到操作旁。
 
 ---
 

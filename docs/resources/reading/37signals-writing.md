@@ -8,7 +8,11 @@ Read the opening scenarios about competitors. Trace how the authors lay out a fa
 
 ## Try it
 
-Give a creative note a title that makes a claim on its own. Hide the body and ask what the reader thinks you recommend trying next.
+Turn “Choosing features” into a title that takes a position. Hide the body and ask what a reader would do next.
+
+Write two opening sentences. Name a feature competitors usually add, then show what following them would delay. Can a reader now explain why you recommend building less?
+
+Suppose readers already want to build less but can’t decide what to cut. Drop the sentence about competitors. Say what ships first and what can wait. Can readers still explain the trade-off?
 
 ## Related content
 

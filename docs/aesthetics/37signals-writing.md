@@ -1,6 +1,6 @@
 # How 37signals Writes
 
-**The writers at 37signals lead with one clear idea, then use concrete examples to show why it matters and how to put it into practice.**
+**Short chapters in Getting Real often put the argument in the title and show the reasoning through a concrete choice.**
 
 I like how directly the authors of *Rework* and *Getting Real* speak to you. A few paragraphs in, you know what to try next.
 
@@ -28,9 +28,9 @@ Jason Fried opens [an essay on workplace stress](https://world.hey.com/jason/it-
 
 ## Stop when you're done
 
-The team cut *Rework* from over 50,000 words to 27,000. Most essays fit on a page or two. A hand-drawn illustration gives you a moment to pause between ideas. [Read the team's account of making the book.](https://signalvnoise.com/posts/2746-all-the-wrong-things-we-did-with-rework)
+The team cut *Rework* from over 50,000 words to 27,000. Mike Rohde’s illustration for each essay gives you a moment to pause between ideas. [Read the team's account of making the book.](https://signalvnoise.com/posts/2746-all-the-wrong-things-we-did-with-rework)
 
-If the last paragraph just repeats the first, cut it.
+If the last paragraph just repeats the first, cut it. Now try that edit on a refund notice. Suppose the last paragraph repeats “Request a refund” but gives the deadline for the first time. Move the deadline next to the action before you cut the paragraph.
 
 ---
 
