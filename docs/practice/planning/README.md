@@ -15,7 +15,7 @@ Suppose [Market Research](../research/README.md) found that some people assumed 
 | [User Value](../../principles/user-value/README.md) | Saving in advance can spare someone a trip upstairs for a signal. For guests with a usable attachment, it may just add a step. |
 | Channel and format | Place a short reminder beside the ticket. Let people expand the instructions to check the result. Leave email out of this test. |
 | [Value proposition](../../principles/value-proposition/README.md) | The underground theater has poor reception. Save in advance to show the barcode without a signal. |
-| Action | Tap “Save to phone” and check that the ticket says “Saved.” |
+| Action | Guests without an offline ticket tap “Save to phone” and wait for “Saved.” Those with a usable attachment can skip this step. |
 | Before publishing | [Check the offline promise](../../principles/benefits/README.md#how-to-check) with a test ticket. Hold the guide if only the seat number loads. |
 
 ## Why test a short reminder first?
@@ -24,7 +24,7 @@ Suppose guests can save the ticket and open the barcode offline after a single p
 
 If a guest wants to send a ticket to a friend arriving later but both barcodes are on one phone, use [Product Design](../product-design/README.md) to explore separate entry.
 
-For [Content Creation](../creation/README.md), include views of the ticket before and after saving. Have the writer try the copy beside the actual ticket. Can people tell where to tap and when they can put their phones away?
+For [Content Creation](../creation/README.md), include views of the ticket before and after saving. Ask the writer to give both groups [the same entry task](../creation/README.md#how-do-you-test-the-draft). Both must be able to show the barcode offline. Guests with a usable attachment should also know they can skip the save.
 
 ## Why start with the wallet?
 
