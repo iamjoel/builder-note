@@ -8,7 +8,9 @@ A single ad interaction can lead to multiple conversions. Use the example to ide
 
 ## Try it
 
-Give one successful guest a second success event. Recompute the five-person save rate and check how much counting events instead would inflate it.
+Use the [five simulated guest records](../../principles/conversion-rates/README.md#1-define-the-start-and-deadline-and-count-each-person-once). Start with one success event for each person who saved. Add another for B. Does the save rate change?
+
+It stays at 3 ÷ 5 = 60%. Counting four events as four people gives 80%, an overestimate of 20 percentage points. What if the extra event were C’s first success instead?
 
 ## Related content
 

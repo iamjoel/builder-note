@@ -31,11 +31,15 @@ The original group saved at a rate of 80 ÷ 200 = 40%. The reminder group reache
 
 What share of people who tapped the button finished saving? This question [changes the denominator](../../principles/data-context/README.md). The original group reached 80 ÷ 100 = 80%, compared with 90 ÷ 140 ≈ 64.3% in the reminder group. Use these rates to investigate the save process.
 
-In the [funnel analysis](../../principles/funnel-analysis/README.md), track guide opens separately. Requiring this optional step would leave out people who saved directly. A device may report a successful save after it reconnects. Use the time of the save on the device to check the 24-hour window.
+In the [funnel analysis](../../principles/funnel-analysis/README.md), track guide opens separately. Requiring this optional step would leave out people who saved directly.
+
+**Check when the device saved the ticket.** Suppose two records arrive at hour 26. A saved at hour 23 and counts as a success. B saved at hour 25 and falls outside the window. Both stay in their original group denominators.
+
+If reports are still pending after the window closes, label the figures with the reporting cutoff. When more records arrive, deduplicate and recalculate under the same rules.
 
 ## What should we change next?
 
-Subtract the number of people with a recorded save from the number who tapped the button. This tells you how many people in each group need a closer look.
+Match records by person first. Everyone with a recorded save here also has a tap, so we can subtract the two counts. If some taps are missing, start with the people who have a recorded tap and count those without a recorded save.
 
 - In the original group, 100 − 80 = 20 people tapped the button but had no recorded save.
 - In the reminder group, 140 − 90 = 50 people had no recorded save after tapping, 30 more than in the original group.

@@ -1,14 +1,16 @@
 # Reading Guide · Retention Rate
 
-**Counting later returns in a specific month overstates how many people came back that month.**
+**Returning next month and returning at any point from next month onward answer different questions.**
 
 [How the Retention Analysis chart calculates retention](https://amplitude.com/docs/analytics/charts/retention-analysis/retention-analysis-calculation) · Amplitude · English
 
-Returning on a given day and returning on or after it answer different questions. Follow the same return event through both calculations.
+Compare the numerators for one cohort under **Return On** and **Return On or After**. If someone first returns on day 4, which curve includes them at day 3?
 
 ## Try it
 
-Suppose someone first saves in April, skips May, and saves again in June. Compare May alone with May through June and check which numerator includes them.
+Suppose someone first saves a ticket in April, skips May and saves a new ticket in June. Use calendar months and stop observing at the end of June. Does this person count for May alone? What about May through June?
+
+**Check your answer.** They count only for May through June. Move that save to May and they count in both measures. Even if they save once in each month, each measure counts them once.
 
 ## Related content
 

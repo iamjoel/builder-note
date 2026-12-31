@@ -8,7 +8,9 @@ Check whether a prediction is testable, precise, and limited to a single claim.
 
 ## Try it
 
-Turn “the reminder helps” into a comparison with a deadline. Can you judge the prediction if taps rise but the save rate stays flat?
+Turn “the reminder helps” into two predictions. For each group, use everyone assigned to it as the denominator. Predict how the reminder will affect the share who tap Save and the share who finish saving within 24 hours of first opening the wallet.
+
+Suppose you expected both rates to rise and only the tap rate rose. Which prediction does the result support? What question would you answer by dividing the number of people who saved by the number who tapped?
 
 ## Related content
 
