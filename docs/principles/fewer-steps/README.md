@@ -1,6 +1,6 @@
 # Fewer Steps
 
-**Removing steps that leave the outcome unchanged helps people finish sooner and lose their place less often.**
+**Skip steps that require no decision and keep the choices and checks that affect the outcome.**
 
 ## How to apply it
 
@@ -19,6 +19,8 @@ Put “View ticket” beside the order. The confirmation email can also link str
 ## How to check
 
 Open a ticket for a particular show from the order list. Keep the shortcut if it saves a tap and still opens the right barcode when you repeat the task for another show.
+
+Now try an order containing both A1 and A2. Ask someone to show A2. If the shortcut opens A1 with no way to switch, let people choose a ticket in the order list.
 
 ## Related content
 

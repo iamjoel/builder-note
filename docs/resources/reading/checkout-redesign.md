@@ -8,7 +8,9 @@ Compare a collapsed step that shows only its name with one that lists the select
 
 ## Try it
 
-Collapse the paper ticket choice to a summary of seats, delivery, and the total including postage. Can a friend tell whether ¥365 is enough and identify the extra charge?
+Collapse delivery to “A1, A2 · Paper tickets · Total ¥370.” Ask a friend whether ¥365 covers it. Can they tell how much postage costs without reopening the step?
+
+Try “A1, A2 · Paper tickets · Tickets ¥360 + postage ¥10 · Total ¥370.” Ask which charge put the order over budget and what the total should be if they switch to digital tickets with no postage.
 
 ## Related content
 

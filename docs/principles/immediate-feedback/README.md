@@ -26,7 +26,9 @@ Each ticket costs ¥180. When you select A2, the total rises from ¥180 to ¥360
 
 Delay the reservation response. Tapping A2 should show a check and a ¥360 total immediately. A confirmed hold should appear only after the response.
 
-Tap A2 again. Does [undoing the selection](../reversible-actions/README.md) also restore the previous total?
+After the hold succeeds, tap A2 again. Does [undoing the selection](../reversible-actions/README.md) restore the total to ¥180?
+
+Repeat the test with a different response from the system. A2 has sold, but A1 is still on hold. Even without another tap, clear the check on A2 and return the total to ¥180. Keep A1 selected and explain beside A2 that the buyer needs to pick another seat.
 
 ## Related content
 
