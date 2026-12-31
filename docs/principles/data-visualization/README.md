@@ -31,7 +31,9 @@ The gap is one block, or 20 tickets. Even without color, the [day labels and bar
 
 Cover the labels and count the difference in blocks. Check against the original figures. The difference of 100 − 80 = 20 should occupy exactly one block.
 
-If Friday offered only 80 seats and Saturday offered 150, Friday filled a larger share of its seats. To compare occupancy, include [the number of seats available for each show](../data-context/README.md) and plot the percentage sold. Sales alone can’t tell you which day people preferred.
+Which show sold a larger share of its seats? Add [the number of seats offered for each show](../data-context/README.md). Suppose each ticket covers one seat, with 80 on sale for Friday and 150 for Saturday. Friday sold 80 ÷ 80 = 100% and Saturday sold 100 ÷ 150 ≈ 66.7%. Saturday sold 20 more tickets, but Friday sold a larger share.
+
+To compare actual occupancy, check how many people took their seats and how many seats were open for each show. A sold seat can stay empty if the buyer misses the show. Sales alone also can’t tell you which day people preferred.
 
 ## Related content
 
