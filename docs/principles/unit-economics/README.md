@@ -12,7 +12,9 @@ Suppose you offer offline ticket verification to theaters. This simulated budget
 
 ### 2. Calculate the number of paying customers needed to break even
 
-Divide monthly fixed costs by the monthly contribution per theater. Round any fraction up to a whole customer. Here you need ¥1,600 ÷ ¥200 = **8 theaters**. Assume every theater served that month pays full price and maintenance costs stay fixed across this range.
+**First check that each theater contributes more than zero.** At a reduced price of ¥100, the fee covers only hosting and support. No number of customers would cover maintenance. At an even lower price, each new customer would widen the gap.
+
+At the original price, divide monthly fixed costs by the monthly contribution per theater. Round any fraction up to a whole customer. Here you need ¥1,600 ÷ ¥200 = **8 theaters**. Assume every theater served that month pays full price and maintenance costs stay fixed across this range.
 
 | Paying theaters that month | Revenue | Variable costs | Balance after maintenance |
 | --- | ---: | ---: | ---: |

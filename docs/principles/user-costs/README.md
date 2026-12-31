@@ -8,18 +8,18 @@
 
 Ask, “Which steps could you skip if you did this again tomorrow?” Count installation, migration and learning required to adopt the new method as switching costs. Count preparation, waiting and checks that happen each time as recurring costs.
 
-Suppose a venue accepts both downloaded email attachments and offline tickets in its app. These simulated times describe one person using each method.
+Suppose a venue accepts both downloaded email attachments and offline tickets in its app. These simulated times describe one person using each method. Assume that downloading each attachment takes as long as saving each ticket in the app and both succeed on the first try. The table shows only the steps that differ in duration.
 
 | Method | Setup | Each lookup |
 | --- | ---: | ---: |
 | Open a downloaded attachment | 0 s | 30 s |
 | Install the app and sign in | 120 s | 10 s |
 
-For one visit, the attachment takes 30 seconds and the app takes 130. If the app stays signed in, six visits cost 180 seconds either way. The app starts saving time on visit seven.
+For one visit, using the attachment saves 120 + 10 − 30 = 100 seconds. The app saves 20 seconds per lookup. If it stays signed in, 120 ÷ 20 = 6 lookups cover the setup time exactly. The app starts saving time on visit seven.
 
 ## How to check
 
-At seven visits, the attachment takes 210 seconds in all and the app takes 190. Does the app still save time if signing in again takes 20 seconds on each return visit?
+For the steps in the table, seven visits take 210 seconds with attachments and 190 with the app. Does the app still save time if signing in again takes 20 seconds on each return visit?
 
 The initial 120 seconds already includes the first sign-in. Add 6 × 20 = 120 seconds for the next six, bringing the app total to 310 seconds. Each method now takes 30 seconds per visit, so the app never recovers the extra setup time.
 
