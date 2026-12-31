@@ -8,7 +8,7 @@ See how to inspect the background immediately around letters and shade the area 
 
 ## Try it
 
-Place regular body text on the poster. Find the weakest contrast, darken that patch and measure again to check that the ratio reaches 4.5∶1.
+Place the show details in regular white body text on the poster. Find the stroke with the lowest contrast. If it falls below 4.5∶1, darken the area behind it. For black text, try lightening the background instead. After each change, find the weakest spot again and check that it reaches 4.5∶1.
 
 ## Related content
 

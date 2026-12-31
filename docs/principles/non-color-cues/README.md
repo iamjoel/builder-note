@@ -2,7 +2,7 @@
 
 **People who can’t tell colors apart still need to distinguish categories and states to make the right choice.**
 
-Label each category and give each state a distinct symbol. This follows the [WCAG 2.2 guidance on color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html).
+[WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html) requires a visual cue beyond color alone. On a seat map, labels can identify categories and symbols can distinguish states.
 
 ## How to apply it
 
@@ -24,7 +24,7 @@ You’ve selected A1. Is A2 available? A1 has a check, sold seats have slashes, 
 
 ## How to check
 
-Convert the whole map to grayscale. Find section A, then identify A1 as selected and A2 as available. If you need to ask which color means sold, revisit the symbols and legend.
+Convert the whole map to grayscale. Find section A, then identify A1 as selected and A2 as available. If you can still guess from the shades of gray, try the same fill for every seat. If readers see the slash but can’t interpret it, add “A slash means sold” beside the map.
 
 ## Related content
 

@@ -14,7 +14,7 @@ White lettering on gold (`#FFD354`) gives a contrast ratio of about 1.43:1. Chan
 
 ![Both tickets use the same gold background and type size. SAT is hard to read in white on the left and stands out in charcoal on the right.](./assets/contrast.svg)
 
-If you need to keep the white lettering, try darkening the background and measuring again.
+If you need to keep the white lettering, try darkening the background and measuring again. Compare the unrounded ratio with the threshold. A value of 4.49:1 falls short for normal text even if a tool displays 4.5:1.
 
 ### 2. Check the least legible stroke over an image
 
