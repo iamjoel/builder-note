@@ -1,5 +1,15 @@
 # Documentation guidelines
 
+## Editorial acceptance
+
+Use the [editorial workflow](editorial/README.md) for new and revised notes in both languages. Keep review records separate from reader-facing notes. For review-only requests, report findings without editing.
+
+1. **Start with the reader's need.** Name the reader, situation, current approach, obstacle and decision. Distinguish observed needs from assumptions.
+2. **Match the test to the material.** Choose a [task by note type](editorial/tasks.md). Fix the reading scope, original task, one changed condition, expected results and any inapplicable criteria before scoring. Check handoffs separately across notes.
+3. **Review independently.** Have two reviewers assess the same version and scope using the [rubric](editorial/rubric.md) without seeing each other's scores. Use a third reviewer for disagreements as specified in the workflow. Check the evidence, both languages and task results even when the score passes.
+4. **Keep changes focused.** Fix demonstrated obstacles to the promised task. Keep optional extensions out of the score. Prefer a precise condition or counterexample over expanding the scope.
+5. **Improve through use.** Repeat the original tests and compare revisions blind. Keep improvements that preserve prior successes. Record reader feedback and confirmed author preferences for later reviews. Distinguish simulated results from real outcomes.
+
 ## Writing style
 
 Apply these guidelines to both English and Chinese notes.
