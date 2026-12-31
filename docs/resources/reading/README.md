@@ -78,7 +78,7 @@ Choose a topic for a reading guide and exercise, or select a publisher to open t
 | --- | --- | --- |
 | [Relevance](relevance.md) | Does the headline tell guests which show requires a detour? | [Google](https://developers.google.com/tech-writing/one/audience) |
 | [Curiosity](curiosity.md) | The program lists six musicians. Why are only five onstage? | [The Open Notebook](https://www.theopennotebook.com/2015/07/14/good-beginnings/) |
-| [Scale](scale.md) | Can readers spot Saturday from afar and read the time nearby? | [Figma](https://www.figma.com/resource-library/what-is-visual-hierarchy/) |
+| [Scale](scale.md) | Can readers spot Saturday from a distance and read the date up close? | [Figma](https://www.figma.com/resource-library/what-is-visual-hierarchy/) |
 | [Visual Hierarchy](visual-hierarchy.md) | Can readers follow Saturday’s row to the ticket count? | [Nielsen Norman Group](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/) |
 | [Color Properties](color-properties.md) | What happens when you rotate only the orange sun’s hue? | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/hsl) |
 | [Color Schemes](color-schemes.md) | Which sky color makes the orange sun stand out? | [Sessions College](https://www.sessions.edu/color-calculator/) |

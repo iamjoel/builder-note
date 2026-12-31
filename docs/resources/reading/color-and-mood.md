@@ -8,7 +8,9 @@ Read the section on red. Compare an accent with a broad field of color and consi
 
 ## Try it
 
-Keep the stage composition fixed and compare bright red and yellow with peach and gold. Ask listeners to describe the mood of each and compare their words with the intended atmosphere.
+Compare bright red and yellow with peach and gold on the same stage sketch. Ask listeners to describe each mood. Can a change of palette tell you what the area of red contributed?
+
+Try the same shade of red in both versions. Widen only the narrow red trim on the curtain. Keep the layout and other swatches fixed. Do listeners still describe a difference?
 
 ## Related content
 

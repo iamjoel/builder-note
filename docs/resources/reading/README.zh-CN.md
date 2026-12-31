@@ -78,7 +78,7 @@
 | --- | --- | --- |
 | [相关性](relevance.zh-CN.md) | 只看标题，哪一场的观众需要改道？ | [Google](https://developers.google.com/tech-writing/one/audience) |
 | [好奇心](curiosity.zh-CN.md) | 节目单写了六人，台上怎么只有五人？ | [The Open Notebook](https://www.theopennotebook.com/2015/07/14/good-beginnings/) |
-| [尺度](scale.zh-CN.md) | 远看能找到周六，近看能读清时间吗？ | [Figma](https://www.figma.com/resource-library/what-is-visual-hierarchy/) |
+| [尺度](scale.zh-CN.md) | 远看能找到周六，近看能读清几月几日吗？ | [Figma](https://www.figma.com/resource-library/what-is-visual-hierarchy/) |
 | [视觉层级](visual-hierarchy.zh-CN.md) | 找到周六后，视线能顺着移到余票吗？ | [Nielsen Norman Group](https://www.nngroup.com/articles/visual-hierarchy-ux-definition/) |
 | [颜色的三属性](color-properties.zh-CN.md) | 只转动色相，橙色太阳会变成什么颜色？ | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/hsl) |
 | [色彩搭配](color-schemes.zh-CN.md) | 哪种天空配色更能衬出橙色太阳？ | [Sessions College](https://www.sessions.edu/color-calculator/) |

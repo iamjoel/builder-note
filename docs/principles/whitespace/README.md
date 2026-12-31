@@ -1,6 +1,6 @@
 # Whitespace
 
-**Whitespace makes a focal point easier to find by giving it room to stand out from nearby details.**
+**Whitespace around a subject separates its outline from nearby decorations.**
 
 ## How to apply it
 
@@ -14,7 +14,7 @@ A band uses a cat to identify its concert posters. Musical notes crowd its ears 
 
 ## How to check
 
-Reduce both posters to the same thumbnail size and cover the band name. Ask someone to identify the animal. Can they distinguish the ears and whiskers from the surrounding notes?
+Reduce both posters to the same thumbnail size. Ask someone to identify the animal. Can they distinguish the ears and whiskers from the surrounding notes? If a note looks like an extra whisker, move just that note and check again.
 
 A wide gap between a heading and its paragraph can separate details that belong together. Check those gaps using [proximity](../proximity/README.md).
 

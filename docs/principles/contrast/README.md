@@ -1,6 +1,6 @@
 # Contrast
 
-**Contrast highlights what matters and reduces the mental effort it takes to understand what you see.**
+**Contrast draws attention to the detail that helps readers make a decision.**
 
 In a layout, vary size, weight, color, or shape. In writing, put the old and new situations side by side.
 
@@ -8,9 +8,9 @@ In a layout, vary size, weight, color, or shape. In writing, put the old and new
 
 ### 1. Make the headline stand out
 
-Zoom out and see whether the headline blends into the body text. Try a larger size and heavier weight first. Then decide whether it still needs a highlight.
+Zoom out and see whether the headline blends into the body text. Increase the size first. If the opening is still hard to spot, try a heavier weight, then a highlight.
 
-When someone flips to the cat’s story, a small gray “Meow!” looks like the first line of a paragraph. Large, bold letters over a stroke of yellow make the start of the story easy to find.
+The original “Meow!” is the same gray as the body text. The version on the right uses large, bold letters over a stroke of yellow. Hide the yellow. If you can still find the start of the cat’s story as you flip through the pages, you can leave the highlight out.
 
 ![On the left, a small gray “Meow!” blends into the text. On the right, a yellow stroke runs behind the lower half of the large, bold headline.](./assets/headline.svg)
 
@@ -18,7 +18,7 @@ When someone flips to the cat’s story, a small gray “Meow!” looks like the
 
 Put the items side by side. Find the detail that determines which one to pick. Try removing the accent color everywhere else.
 
-Both shows start at 19:30. When both tickets are solid gold, the whole ticket catches your eye. Keep the gold behind just FRI and SAT and you can pick out Saturday’s ticket at a glance.
+Both shows start at 19:30, so the time won’t tell you which ticket is for Saturday. Restrict the gold background to FRI and SAT to highlight the one detail that distinguishes the shows.
 
 ![Both tickets are solid gold on the left. On the right, only FRI and SAT keep their gold background. The time and barcode sit on cream.](./assets/accent.svg)
 
@@ -34,7 +34,7 @@ When “Sold out” and “Seats” both sit in black boxes with rounded corners
 
 Use the same phrasing for the old and new arrangements so the difference stands out.
 
-The theater has two entrances. Regulars who usually head for the east door are most likely to go the wrong way.
+The theater is switching to the west door tonight. Regulars may head east out of habit.
 
 | Before | After |
 | --- | --- |
@@ -44,7 +44,11 @@ For first-time visitors, “Use the west door tonight” is enough.
 
 ## How to check
 
-Ask someone to find the start of the story, pick Saturday’s ticket, identify the active button and name tonight’s entrance. Does the first difference they notice help them get each answer right?
+Ask readers to find the start of the story, identify the active button and name tonight’s entrance. If they mistake “Sold out” for a button, cover the labels. What do the two outlines still have in common?
+
+Which design helps people find a ticket faster? Randomly assign each reader to one version and hide the cross and check mark. Ask them to pick Saturday’s ticket. Compare error rates first, then the time taken for correct choices. If people get faster but make more mistakes, check which detail they mistook for the day.
+
+Now try a Saturday matinee and evening show. Both tickets say SAT, so highlight the start times instead.
 
 Give Friday and Saturday a [consistent style](../consistency/README.md) so people can compare dates across rows. Make the dates stand out from the surrounding details. If people can find the day but struggle to read it, check the contrast between the text and its background.
 

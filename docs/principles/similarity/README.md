@@ -18,7 +18,9 @@ Seats in a row look like a group because of their [proximity](../proximity/READM
 
 ## How to check
 
-Ask someone to point out all the ¥180 seats, then check each price. The fill should lead to all three seats and none at a different price.
+Ask someone to point out all the ¥180 seats, then check each price. Even if they found all three, ask whether they followed the fill or read each number.
+
+Now cover the prices and ask them to point out seats with matching backgrounds. Uncover the numbers. If the group includes a ¥280 seat, check whether the same fill also means “available.”
 
 ## Related content
 

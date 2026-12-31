@@ -40,7 +40,7 @@ What do readers see as a group? Check [which date is closer to “3 left”](../
 
 Ask a friend, “How many tickets are left for Saturday? If there are any, go ahead and choose seats.” Watch where they hesitate before offering hints, then return to the relevant question.
 
-Someone who goes from Saturday to “3 left” and straight to seat selection has followed the intended order.
+Someone who says “3 left for Saturday” and opens seat selection has completed the task. To learn what caught their attention, ask “What did you notice first?” If they started with availability and still chose correctly, keep the layout. If they assigned the three tickets to Friday, check the row spacing first.
 
 ## Related content
 
