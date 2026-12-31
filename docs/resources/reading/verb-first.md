@@ -8,7 +8,9 @@ Compare simple button labels with the example of adding another address. Which w
 
 ## Try it
 
-Start three menu items with Download, Forward and Print. Cover the rest and ask a friend which one sends a ticket to someone else.
+Show only the first word of “Download ticket,” “Forward ticket” and “Print ticket.” Ask a friend which action sends the ticket to someone else.
+
+Repeat with “Download ticket” and “Download invoice.” Ask for the document needed for reimbursement. Which words must be visible to tell the two downloads apart?
 
 ## Related content
 

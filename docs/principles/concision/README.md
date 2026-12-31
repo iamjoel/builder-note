@@ -1,6 +1,6 @@
 # Concision
 
-**Removing details that have no bearing on a decision helps people see what matters and what to do next.**
+**Concise writing makes the next step clear while keeping the details that could change a decision.**
 
 ## How to apply it
 
@@ -16,11 +16,13 @@ The library is closing early. Someone heading out to return a book wants to know
 > **After**<br>
 > The library closes early at 18:00 tonight. After hours, use the book drop at the east entrance.
 
-Two words, “east entrance,” can save someone a walk around the building.
+You can cut the second “18:00.” Cutting two words, “east entrance,” could send someone walking around the building.
 
 ## How to check
 
 Ask readers when the library closes and where to return a book at 19:00. They should be able to say “It closes at 18:00. Use the book drop at the east entrance.”
+
+Suppose some picture books are too big for the slot. When must those readers arrive? Add “Return oversized picture books at the desk before 18:00.”
 
 If several buttons seem to do the same thing, use the test in [Fewer Options](../fewer-options/README.md) to compare their outcomes before merging them.
 

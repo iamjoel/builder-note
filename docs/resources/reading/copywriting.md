@@ -8,7 +8,9 @@ Read the sections on subject lines, preheaders and body copy together. Identify 
 
 ## Try it
 
-Write the subject and preview for the rescheduled show. Ask one reader how to keep their ticket and another how to get a refund.
+Suppose Sunset Jazz moves from Saturday to Sunday. Original tickets remain valid and refunds close at 6 pm on Friday. Write a subject line and preview for the [rescheduling email](../../principles/copywriting/README.md#2-organize-the-body-around-readers-choices).
+
+Show the subject alone, then add the preview. When does someone who can’t attend spot the Friday 6 pm deadline? Once they open the email, can they find “Request a refund”? Does someone who can attend know to keep their original ticket?
 
 ## Related content
 
