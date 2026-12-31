@@ -13,11 +13,13 @@ Suppose you’re planning a guide for Sunset Jazz. People may lose reception at 
 | Task description | How to check |
 | --- | --- |
 | Save the ticket to the phone. | Check whether the ticket says “Saved.” |
-| Show a valid barcode at the door without a signal. | Open the ticket offline and see whether the scanner accepts the barcode. |
+| Use a ticket to enter this show without a phone signal. | At an entrance without reception, check what the attendee presents and whether staff admit them. |
 
 ## How to check
 
-If the venue accepts printed tickets, someone who gets in with a printout has accomplished the second task. Someone whose phone says “Saved” but won’t open the barcode at the door still needs help.
+If the venue accepts paper tickets and someone gets in with one, which task have they completed? They can skip saving to a phone and still get through the gate. Conversely, someone whose phone says “Saved” but can’t open the barcode and has no other ticket has only completed the first task.
+
+To test the wallet’s offline feature specifically, ask wallet users to reopen the app offline and see whether the scanner accepts the barcode for this show.
 
 ## Related content
 

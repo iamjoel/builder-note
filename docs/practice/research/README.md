@@ -30,11 +30,11 @@ If people take screenshots, investigate [User Motivation](../../principles/user-
 
 ## What would rule out a guide?
 
-Start each [behavioral interview](../../principles/behavioral-interviews/README.md) by asking “The last time you bought a ticket, when did you first open it? What did you do next?”
+Start each [behavioral interview](../../principles/behavioral-interviews/README.md) by asking “Think back to the last show you attended. What did you do to get ready between buying the ticket and going in?” If they mention opening the wallet, ask what they saw and what they did next.
 
 Next, [observe the task](../../principles/task-observation/README.md). Hand the participant a test ticket and ask them to show how they would get ready. Let them decide when they’re done before mentioning offline access.
 
-If they stop when the ticket appears, ask what they expect to see without a signal. Have them go offline and reopen the app to [compare their prediction with what actually appears](../../principles/cross-checking/README.md). Give them a fresh test ticket and a one-line reminder to save it. Can they finish without further help?
+If they stop when the ticket appears, ask what they expect to see without a signal. Have them go offline and reopen the app to [compare their prediction with what actually appears](../../principles/cross-checking/README.md). Reconnect and give them a fresh test ticket and a one-line reminder to save it. Can they finish without further help?
 
 - **Try a guide** · Several people assumed that an issued ticket was already saved. With the reminder, they saved the ticket and opened the barcode offline.
 - **Fix the product first** · People knew to save and saw “Saved,” but the barcode still failed to load offline on that phone. This is a [counterexample](../../principles/counterexamples/README.md) to the promise that a saved ticket always works offline.
