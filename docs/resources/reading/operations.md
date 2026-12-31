@@ -8,7 +8,9 @@ Look at how recent behavior determines who gets a notification. Turn that choice
 
 ## Try it
 
-Prepare an unsaved ticket, a saved ticket, and one already transferred. Open each in the wallet and check that only the first shows a reminder.
+Use three test accounts, each with one unsaved ticket for the show. All first open the wallet at least 24 hours before showtime and join the reminder group. Leave one ticket alone, save the second and transfer the third to someone else.
+
+Reopen each wallet two hours later. Only the first account should see the reminder. Dismiss it there and reopen the wallet. The save button should remain available without the reminder.
 
 ## Related content
 

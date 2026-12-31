@@ -26,7 +26,7 @@ Keep each person in their original group on later visits. Check the ticket and i
 
 ## When should the reminder stop?
 
-Before launch, use a test ticket to check each of these situations.
+Test each situation separately before launch. Start each test with an unsaved ticket eligible for the reminder.
 
 | What happened? | What should happen when the wallet reopens? |
 | --- | --- |
@@ -35,6 +35,8 @@ Before launch, use a test ticket to check each of these situations.
 | The person dismissed the reminder. | Stop reminding them about this performance. Keep the original save button. |
 | The ticket was refunded or transferred away. | Remove the reminder for that ticket. |
 | The first visit was 24 hours ago. | End this reminder even if the ticket is still unsaved. Send no follow-up email. |
+
+Try a failed save just before the 24 hours end. When time runs out, **remove the reminder and keep the manual retry available**. Do the same if the person dismisses the reminder after a failed save.
 
 Pause the launch if a saved barcode fails to open offline during testing. For each person and performance, log the group assignment and the time of each wallet visit. Record when the reminder appeared on screen, when it was dismissed, and [save attempts and results](../../principles/meaningful-outcomes/README.md#1-choose-the-observable-outcome-closest-to-the-goal) for that ticket.
 

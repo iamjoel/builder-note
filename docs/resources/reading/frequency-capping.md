@@ -8,7 +8,9 @@ A channel limit and a shared cap suppress different messages. Check which channe
 
 ## Try it
 
-Schedule a push and an email for one show on the same day. Test a one-message limit per channel and across channels. Which rule stops the second send?
+Assume a guest has received no messages today. Send a push at 09:00 and schedule a separate email at 11:00 about saving the same ticket. Both sends count toward the limit.
+
+With one message per person per day **per channel**, the email can still go out. Switch to one per person per day **across all channels**. Which send used the allowance?
 
 ## Related content
 
